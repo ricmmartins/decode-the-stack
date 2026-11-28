@@ -1,0 +1,516 @@
+[
+  {
+    "id": "aae3abfdd1b167a6",
+    "title": "Prioritize CVE-2026-133311 as part of an exploited MiCollab cluster",
+    "url": "https://dev.to/stark_zhuang_df5076f35c68/prioritize-cve-2026-133311-as-part-of-an-exploited-micollab-cluster-cli",
+    "summary": "<h1>\n  \n  \n  Prioritize CVE-2026-133311 as part of an exploited MiCollab cluster\n</h1>\n\n<p>A vulnerability management queue can make CVE-2026-133311 look easy to defer. Mitel rates the MiCollab AWV issue 5.9, describes a high-complexity attack and limits the direct impact to sensitive information disclosure. The CVE alone does not receive a critical score. The surrounding evidence changes the priority. The same advisory contains command-execution issues, the five-CVE set has been exploited, and CISA ADP marks exploitation as active.</p>\n\n<p>That is not an argument for treating every medium issue as critical. It is an argument for grouping related findings when the vendor and attackers treat them as a set. A patch program that ranks each CVE in isolation may postpone the authentication flaw while a critical sibling is remediated. If both are fixed by the same advisory and affect the same component, splitting the work can leave a prepared or partially patched path behind.</p>\n\n<h2>\n  \n  ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:36:23+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/stark_zhuang_df5076f35c68/prioritize-cve-2026-133311-as-part-of-an-exploited-micollab-cluster-cli"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "be95a8faed327f7c",
+    "title": "Can AI agents maintain our software architecture documentation?",
+    "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
+    "summary": "<h2>\n  \n  \n  Introduction\n</h2>\n\n<p>With the advent of AI, documentation has taken a more important place than before. First, as we delegate more and more coding tasks to AI agents and we switch context a lot faster than before, it's easier to forget decisions. Second, AI is also a lot better at writing documentation so delegating it means we also don't have a hand in that anymore.</p>\n\n<p>But we still need to have access to the docs, the RFC and the ADR, written in order to know how the system is and how we got there. In this article, we'll explore a setup with Claude and Obsidian in order to maintain a project's documentation and see how it looks like. So in this article, I'll explore with you how I'm trying to set this up.</p>\n\n<h2>\n  \n  \n  The context\n</h2>\n\n<p>I will be using my side project Notifizz as an example. We have a few developers working on it, taking decisions with their own AI agents and modifying the code. Right now, the documentation in our project looks something li",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:36:20+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b203b3ff68cb97cd",
+    "title": "I audited the HTML of 10,512 US local business websites — 72% run Google Tags, only 18% use a Meta Pixel",
+    "url": "https://dev.to/slima/i-audited-the-html-of-10512-us-local-business-websites-72-run-google-tags-only-18-use-a-meta-16cg",
+    "summary": "<p>Over the past two weeks, I built a lightweight FastAPI + SQLite scanner to inspect the public homepage source code of <strong>10,512 unique US local businesses</strong> across high-ticket service niches (HVAC, roofers, medspas, dentists, plumbers, landscapers, plastic surgeons).</p>\n\n<p>Instead of guessing who needs digital marketing help, I wanted hard deterministic signals directly from the DOM. Here is what came out across the dataset:</p>\n\n<ul>\n<li>\n<strong>72%</strong> have a Google Tag (<code>gtag.js</code> / GTM) installed</li>\n<li>\n<strong>Only 18%</strong> fire a Meta / Facebook Pixel (<code>82%</code> have zero Meta retargeting)</li>\n<li>\n<strong>92%</strong> have no detectable online booking widget (Calendly, Acuity, ServiceTitan, Housecall Pro, etc.)</li>\n</ul>\n\n<p>Even in competitive ad markets—like <a href=\"https://triggercsv.com/leads/roofers/las-vegas-nv/no-facebook-pixel\" rel=\"noopener noreferrer\">Las Vegas roofers missing a Meta Pixel</a> or <a href=\"https://trigge",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:35:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/slima/i-audited-the-html-of-10512-us-local-business-websites-72-run-google-tags-only-18-use-a-meta-16cg"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "c98d5de1db282b75",
+    "title": "Cumulative Measurement Error",
+    "url": "https://aphyr.com/posts/431-cumulative-measurement-error",
+    "summary": "<p>Imagine you wanted to lay out a series of forty-five degree angles in a zig-zag pattern, like so:</p>\n<p><img alt=\"A horizontal line with nine identical right triangles hanging from it, like pennants on a string.\" class=\"attachment pure-img\" src=\"/data/posts/431/base.jpg\" title=\"A horizontal line with nine identical right triangles hanging from it, like pennants on a string.\" /></p>\n<p><a href=\"https://www.researchgate.net/publication/301899323_Overlapping_Circles_Grid_Drawn_with_Compass_and_Straightedge_on_an_Egyptian_Artifact_of_14th_Century_BC\">Ancient geometers</a> constructed forms like this using compass and straightedge. Today we have tools that make it easier. You might use a tape measure to measure distances, carpenter’s square to obtain measurements along right angles, and string and stakes to mark points and straight lines between them. You’d likely start by laying out the horizontal baseline using string. Then, since these are forty-five degree angles, you know each is t",
+    "category": "dev",
+    "source_name": "Kyle Kingsbury (Aphyr)",
+    "published": "2026-11-28T16:54:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Kyle Kingsbury (Aphyr)",
+        "url": "https://aphyr.com/posts/431-cumulative-measurement-error"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b63138070fafd31e",
+    "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+    "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/11/anthropic-claude-ship/en/headerimage/header-1795792564565.jpg\" /><p>Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans.</p> <i>By Daniel Dominguez</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-28T10:08:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 20.32
+  },
+  {
+    "id": "ba7b65f8d60f9eb3",
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-11-28T18:54:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+      }
+    ],
+    "score": 19.03
+  },
+  {
+    "id": "c60c8473d66ae452",
+    "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+    "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview.</p> <i>By Steef-Jan Wiggers</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-28T06:47:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 19.01
+  },
+  {
+    "id": "d0d4ba67ccb979ba",
+    "title": "A year from now, VMware wants AI troubleshooting your private cloud",
+    "url": "https://thenewstack.io/vmware-private-cloud-kubernetes/",
+    "summary": "<img alt=\"In this episode of The New Stack Podcast, recorded at KubeCon + CloudNativeCon North America 2026 in Salt Lake City, Mark, senior director of product marketing for VMware Cloud Foundation (VCF) at Broadcom, discusses the benefits of running virtual machines, containers and AI workloads on a unified private cloud platform.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/11/53dcd10c-thumbnail-21-1024x576.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>A developer who needs two containers to test a change or modification has a different problem from a platform engineer</p>\n<p>The post <a href=\"https://thenewstack.io/vmware-private-cloud-kubernetes/\">A year from now, VMware wants AI troubleshooting your private cloud</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-27T16:07:11+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/aws-nitro-sandboxes-agents/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/vmware-private-cloud-kubernetes/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "9522373586b376e4",
+    "title": "The Postgres mistakes we all still make",
+    "url": "https://neon.com/blog/postgres-mistakes-we-all-still-make",
+    "summary": "Postgres is thirty years old. I've been working on it for 22 of those years, and we're all still doing the same bad things over and over. Here are five mistakes, the query that detects each one, and the fix.",
+    "category": "dev",
+    "source_name": "Neon Blog",
+    "published": "2026-11-30T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Neon Blog",
+        "url": "https://neon.com/blog/postgres-mistakes-we-all-still-make"
+      }
+    ],
+    "score": 18.07
+  },
+  {
+    "id": "ccd1cfc1b6f70e87",
+    "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+    "url": "https://bouncemarket.minhanhday.com/",
+    "summary": "<p>a ball will fall. trade on where it lands.<p>I made this game! Some technical details:<p>The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome.<p>There's some AI traders to keep the market moving, but they drop out in any round that has more than five people. They operate using a naive set of rules that I wrote for them, so they're not too hard to beat -- it's when the market is full of real people that it gets tricky.<p>Curious to get feedback on anything you would change, and especially whether the mechanics were clear right away or not.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50667726\">https://news.ycombinator.com/item?id=50667726</a></p>\n<p>Points: 412</p>\n<p># Comments: 143</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-27T15:01:50+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://bouncemarket.minhanhday.com/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "bd6575b4964254b9",
+    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+    "summary": "<p>Article URL: <a href=\"https://research.google/blog/supercharging-transformer-residual-connections/\">https://research.google/blog/supercharging-transformer-residual-connections/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50672565\">https://news.ycombinator.com/item?id=50672565</a></p>\n<p>Points: 556</p>\n<p># Comments: 194</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-27T23:06:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+      }
+    ],
+    "score": 17.56
+  },
+  {
+    "id": "83ec2cd10d96ff14",
+    "title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
+    "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/11/uber-agent-spend-steady/en/headerimage/radar-header-1200x630-1795391031838.jpg\" /><p>PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a risk score and an LLM review. OpenAI, Anthropic and Sonar describe similar ways to automate approval while keeping humans on risky changes.</p> <i>By Andrew Hoblitzell</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-27T14:36:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 16.97
+  },
+  {
+    "id": "67fc6875277579f2",
+    "title": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
+    "url": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>Netflix developed Quasar, an internal tool that combines semantic code indexing and API comparisons to identify downstream consumers affected by library changes. Using SCIP, Amazon S3, and Athena, it traces API references across repositories, helping maintainers assess migration impact and make informed release decisions. Netflix is also exploring agent-assisted consumer migrations.</p> <i>By Leela Kumili</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-27T14:35:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 16.92
+  },
+  {
+    "id": "4fd9862ce1c794fb",
+    "title": "US Air Force's cloud computing platform hacked",
+    "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
+    "summary": "<p>Article URL: <a href=\"https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163\">https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50666375\">https://news.ycombinator.com/item?id=50666375</a></p>\n<p>Points: 356</p>\n<p># Comments: 215</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-27T12:54:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163"
+      }
+    ],
+    "score": 16.66
+  },
+  {
+    "id": "6ce5ba73a36861e1",
+    "title": "Houston, we have a networking problem: Why NTT thinks space computing is the final frontier",
+    "url": "https://thenewstack.io/ntt-space-computing-networking/",
+    "summary": "<img alt=\"Satellite view of India, the Himalayas and the Arabian Sea, with Southeast Asia&#039;s city lights glowing on Earth&#039;s night side\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/11/0a24aee8-carl-wang-oce8ctgymsq-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>After cloud computing comes space computing, obviously, right? There&#8217;s a neat irony here: Real-world clouds can interfere with optical satellite</p>\n<p>The post <a href=\"https://thenewstack.io/ntt-space-computing-networking/\">Houston, we have a networking problem: Why NTT thinks space computing is the final frontier</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-27T17:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/ntt-space-computing-networking/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "631eda479b0f340f",
+    "title": "Vercel’s CEO thinks the next big AI speedup won’t come from smarter models",
+    "url": "https://thenewstack.io/vercel-workflow-sdk-harness/",
+    "summary": "<img alt=\"Running neon robot\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"819\" src=\"https://cdn.thenewstack.io/media/2026/11/dd1dad7f-rizal-ramadhany-yc1ui68rkne-unsplash-1024x819.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Some of the biggest gains in AI performance over the past year have come from improvements to the harness, not</p>\n<p>The post <a href=\"https://thenewstack.io/vercel-workflow-sdk-harness/\">Vercel’s CEO thinks the next big AI speedup won’t come from smarter models</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-27T16:50:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/vercel-workflow-sdk-harness/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "08228917257ff710",
+    "title": "Same coding model, 10x the token speed. How did Cognition do it?",
+    "url": "https://thenewstack.io/cognition-swe21-coding-model/",
+    "summary": "<img alt=\"Abstract circuit board with red and white data streams linking chip modules and padlock icons, evoking AI coding and security\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"512\" src=\"https://cdn.thenewstack.io/media/2026/11/bda10133-getty-images-tattxwnyfes-unsplash-1024x512.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>This week, Cognition announced SWE-2.1, its latest in-house coding model trained with reinforcement learning (RL) on Moonshot AI’s open-weight model,</p>\n<p>The post <a href=\"https://thenewstack.io/cognition-swe21-coding-model/\">Same coding model, 10x the token speed. How did Cognition do it?</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-27T16:05:59+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/cognition-swe21-coding-model/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "63b8a8061ac292cf",
+    "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
+    "url": "https://eprint.iacr.org/2026/3020.pdf",
+    "summary": "<p>Article URL: <a href=\"https://eprint.iacr.org/2026/3020.pdf\">https://eprint.iacr.org/2026/3020.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50665968\">https://news.ycombinator.com/item?id=50665968</a></p>\n<p>Points: 217</p>\n<p># Comments: 94</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-27T12:08:51+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://eprint.iacr.org/2026/3020.pdf"
+      }
+    ],
+    "score": 15.77
+  },
+  {
+    "id": "2b7dd58e13a4df9c",
+    "title": "7 Pro Tips to Get More Out of the Google Health App",
+    "url": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
+    "summary": "Google has replaced the fitness tracking software for your Fitbit or Wear OS watch with an app called Google Health. Here’s how to make it do more than just the basics.",
+    "category": "news",
+    "source_name": "Wired",
+    "published": "2026-11-28T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/"
+      }
+    ],
+    "score": 14.68
+  },
+  {
+    "id": "e4c67a38e5ea96e4",
+    "title": "Quiz: What Are Python Asterisk and Slash Special Parameters For?",
+    "url": "https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/",
+    "summary": "Test your understanding of how Python's asterisk and slash special parameters control positional-only and keyword-only arguments.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-11-28T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/"
+      }
+    ],
+    "score": 14.29
+  },
+  {
+    "id": "f0f20bec173cbbb3",
+    "title": "Shaping the industry through independent reproduction of results within our companies",
+    "url": "https://lethain.com/independent-reproduction-of-results/",
+    "summary": "<p>A friend who angel invests shared that some of his pre-seed investments\nare considering shutting down before even <em>trying</em> to raise their next round.\nThis isn&rsquo;t super surprising; many early-stage startups are struggling to hit the growth expectations to raise,\nwhich are extremely high at the moment, but what&rsquo;s been interesting is\nwhy these companies are losing confidence: they&rsquo;re just not sure there&rsquo;s a need for software anymore,\ngiven how rapidly a good harness with a frontier model can build.\nThis anxiety about the future isn&rsquo;t limited to young startups; you can find it in startups of almost\nany size right now, boiling down to the fear that a lab might recreate your business tomorrow as a side project.</p>\n<p>The anxiety is not purely economic.\nFor folks who are personally ambitious and want to have an impact\non our profession, it&rsquo;s easy to feel like all work done outside of\nthe frontier labs is meaningless.\nThe tech ecosystem has always ",
+    "category": "dev",
+    "source_name": "Will Larson (Irrational Exuberance)",
+    "published": "2026-11-27T13:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Will Larson (Irrational Exuberance)",
+        "url": "https://lethain.com/independent-reproduction-of-results/"
+      }
+    ],
+    "score": 13.0
+  },
+  {
+    "id": "3e396ec7524dfc9f",
+    "title": "Announcing Rust 1.100.1",
+    "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
+    "summary": "<p>The Rust team has published a new point release of Rust, 1.100.1. Rust is a programming language that is empowering everyone to build reliable and efficient software.</p>\n<p>If you have a previous version of Rust installed via rustup, getting Rust 1.100.1 is as easy as:</p>\n<pre class=\"giallo z-l-code z-d-code\"><code><span class=\"giallo-l\"><span>$</span><span> rustup update stable</span></span></code></pre>\n<p>If you don't have it already, you can get <a href=\"https://www.rust-lang.org/install.html\" rel=\"external\"><code>rustup</code></a> from the appropriate page on our website.</p>\n<p>If you'd like to help us out by testing future releases, you might consider updating locally to use the beta channel (<code>rustup default beta</code>) or the nightly channel (<code>rustup default nightly</code>). Please <a href=\"https://github.com/rust-lang/rust/issues/new/choose\" rel=\"external\">report</a> any bugs you might come across!</p>\n<h2 id=\"what-s-in-1-100-1\"><a class=\"anchor\" href=\"https://",
+    "category": "dev",
+    "source_name": "Rust Blog",
+    "published": "2026-11-27T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Rust Blog",
+        "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/"
+      }
+    ],
+    "score": 13.0
+  },
+  {
+    "id": "051b0c49791bc3cc",
+    "title": "Laravel AutoBuilder: Build Visual Automation Workflows",
+    "url": "https://laravel-news.com/laravel-autobuilder?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/laravel-autobuilder\"><img alt=\"Laravel AutoBuilder: Build Visual Automation Workflows\" src=\"https://picperf.io/https://laravelnews.s3.amazonaws.com/featured-images/Laravel-AutoBuilder-LN.png\" /></a></p>\n                                        <hr />\n\n                    <p>Laravel AutoBuilder adds a visual workflow editor to your app. Connect Eloquent events, conditions, and actions, then extend it with custom PHP bricks.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-autobuilder\">Laravel AutoBuilder: Build Visual Automation Workflows</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-11-27T05:43:43+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-autobuilder?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ],
+    "score": 13.0
+  },
+  {
+    "id": "70f254871c41a913",
+    "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
+    "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
+    "summary": "Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th. Unfortunately for Xbox owners, the developer says it \"can't commit to any additional platforms for the foreseeable future.\" In a statement posted on X, Playtronic said that [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-11-27T23:30:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox"
+      }
+    ],
+    "score": 12.53
+  },
+  {
+    "id": "2c8d86557b8360af",
+    "title": "Sliding Tiles, a Sticky Note in the Wind and a Clock Full of Shapes: Building Loopsii",
+    "url": "https://tympanus.net/codrops/2026/11/28/loopsii/",
+    "summary": "How the Loopsii landing page was designed and built, from the first references to its sliding tiles, sticky-note pricing and WebGPU clock.",
+    "category": "dev",
+    "source_name": "Codrops",
+    "published": "2026-11-28T07:12:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Codrops",
+        "url": "https://tympanus.net/codrops/2026/11/28/loopsii/"
+      }
+    ],
+    "score": 12.38
+  },
+  {
+    "id": "483e2bc35dac8445",
+    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+    "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+    "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements.\n\nThe previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-11-27T16:36:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
+      }
+    ],
+    "score": 11.97
+  },
+  {
+    "id": "6c11304851e3e95a",
+    "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+    "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+    "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT.\n\nThe intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-11-27T11:49:34+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
+      }
+    ],
+    "score": 11.86
+  },
+  {
+    "id": "492fa998a174b54f",
+    "title": "September 29 Outage Incident Report: What we learnt",
+    "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/",
+    "summary": "<p>On September 29, Spotify experienced an outage that disrupted users’ access to the platform. This outage was...</p>\n<p>The post <a href=\"https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/\">September 29 Outage Incident Report: What we learnt</a> appeared first on <a href=\"https://engineering.atspotify.com\">Spotify Engineering</a>.</p>",
+    "category": "dev",
+    "source_name": "Spotify Engineering",
+    "published": "2026-11-27T14:00:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Spotify Engineering",
+        "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/"
+      }
+    ],
+    "score": 11.81
+  },
+  {
+    "id": "60fda0ff628f51d5",
+    "title": "Webinar Recap: Embedded Debugging With CLion and SEGGER",
+    "url": "https://blog.jetbrains.com/clion/2026/11/webinar-segger/",
+    "summary": "CLion supports debugging embedded targets with SEGGER J-Link. Recently, we extended this integration with one-click access to Ozone and SystemView, as well as the ability to run debug sessions using AI agents. We presented the updated integration together with SEGGER in a joint webinar, and this post summarizes the highlights. You can also watch the [&#8230;]",
+    "category": "dev",
+    "source_name": "JetBrains Blog",
+    "published": "2026-11-27T12:17:57+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "JetBrains Blog",
+        "url": "https://blog.jetbrains.com/clion/2026/11/webinar-segger/"
+      }
+    ],
+    "score": 11.61
+  },
+  {
+    "id": "e39cb8ca6be051cc",
+    "title": "Could we use the CoreApplication Properties to manage the lifetime of an object that refuses to be marshaled?",
+    "url": "https://devblogs.microsoft.com/oldnewthing/20261127-00/?p=112901/",
+    "summary": "<p>It doesn't help with the underlying problem.</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/oldnewthing/20261127-00/?p=112901/\">Could we use the CoreApplication Properties to manage the lifetime of an object that refuses to be marshaled?</a> appeared first on <a href=\"https://devblogs.microsoft.com/oldnewthing\">The Old New Thing</a>.</p>",
+    "category": "dev",
+    "source_name": "Raymond Chen (Old New Thing)",
+    "published": "2026-11-27T15:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Raymond Chen (Old New Thing)",
+        "url": "https://devblogs.microsoft.com/oldnewthing/20261127-00/?p=112901/"
+      }
+    ],
+    "score": 11.51
+  }
+]

@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-11-27T13:26:07.384499+00:00",
+  "updated_at": "2026-11-28T20:07:41.624504+00:00",
   "configured_feeds": 242,
-  "editions_published": 25,
-  "headlines_published": 1209,
-  "sources_credited": 100,
-  "latest_edition_date": "2026-11-27",
-  "latest_headlines": 49,
+  "editions_published": 26,
+  "headlines_published": 1259,
+  "sources_credited": 103,
+  "latest_edition_date": "2026-11-28",
+  "latest_headlines": 50,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 275
+      "headlines": 287
     },
     {
       "name": "InfoQ",
-      "headlines": 113
+      "headlines": 119
     },
     {
       "name": "The Hacker News",
-      "headlines": 108
+      "headlines": 111
     },
     {
       "name": "Hacker News (Best)",
-      "headlines": 79
+      "headlines": 84
     },
     {
       "name": "TechCrunch",
@@ -29,15 +29,15 @@
     },
     {
       "name": "The New Stack",
-      "headlines": 51
+      "headlines": 58
     },
     {
       "name": "The Verge - Tech",
-      "headlines": 42
+      "headlines": 44
     },
     {
       "name": "Simon Willison",
-      "headlines": 39
+      "headlines": 41
     },
     {
       "name": "Lobsters",
@@ -49,11 +49,11 @@
     },
     {
       "name": "Real Python",
-      "headlines": 27
+      "headlines": 28
     },
     {
       "name": "Wired",
-      "headlines": 25
+      "headlines": 26
     },
     {
       "name": "OpenAI Blog",
@@ -65,11 +65,11 @@
     },
     {
       "name": "JetBrains Blog",
-      "headlines": 20
+      "headlines": 21
     },
     {
       "name": "Schneier on Security",
-      "headlines": 18
+      "headlines": 19
     },
     {
       "name": "The Daily WTF",
@@ -93,7 +93,7 @@
     },
     {
       "name": "Laravel News",
-      "headlines": 9
+      "headlines": 10
     },
     {
       "name": "Grafana Blog",
@@ -156,6 +156,10 @@
       "headlines": 4
     },
     {
+      "name": "Raymond Chen (Old New Thing)",
+      "headlines": 4
+    },
+    {
       "name": "Zapier Engineering",
       "headlines": 4
     },
@@ -188,11 +192,11 @@
       "headlines": 3
     },
     {
-      "name": "Pulumi Blog",
+      "name": "Kyle Kingsbury (Aphyr)",
       "headlines": 3
     },
     {
-      "name": "Raymond Chen (Old New Thing)",
+      "name": "Pulumi Blog",
       "headlines": 3
     },
     {
@@ -224,6 +228,10 @@
       "headlines": 2
     },
     {
+      "name": "Codrops",
+      "headlines": 2
+    },
+    {
       "name": "GitHub Engineering",
       "headlines": 2
     },
@@ -237,10 +245,6 @@
     },
     {
       "name": "Kubernetes Blog",
-      "headlines": 2
-    },
-    {
-      "name": "Kyle Kingsbury (Aphyr)",
       "headlines": 2
     },
     {
@@ -276,6 +280,10 @@
       "headlines": 2
     },
     {
+      "name": "Will Larson (Irrational Exuberance)",
+      "headlines": 2
+    },
+    {
       "name": "Zendesk Engineering",
       "headlines": 2
     },
@@ -289,10 +297,6 @@
     },
     {
       "name": "Cassidy Williams",
-      "headlines": 1
-    },
-    {
-      "name": "Codrops",
       "headlines": 1
     },
     {
@@ -344,6 +348,10 @@
       "headlines": 1
     },
     {
+      "name": "Neon Blog",
+      "headlines": 1
+    },
+    {
       "name": "Netflix Tech Blog",
       "headlines": 1
     },
@@ -376,6 +384,14 @@
       "headlines": 1
     },
     {
+      "name": "Rust Blog",
+      "headlines": 1
+    },
+    {
+      "name": "Spotify Engineering",
+      "headlines": 1
+    },
+    {
       "name": "Supabase Blog",
       "headlines": 1
     },
@@ -400,10 +416,6 @@
       "headlines": 1
     },
     {
-      "name": "Will Larson (Irrational Exuberance)",
-      "headlines": 1
-    },
-    {
       "name": "Wise Engineering",
       "headlines": 1
     }
@@ -411,15 +423,15 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 889
+      "headlines": 932
     },
     {
       "name": "Security",
-      "headlines": 150
+      "headlines": 154
     },
     {
       "name": "AI/ML",
-      "headlines": 71
+      "headlines": 73
     },
     {
       "name": "Cloud",
@@ -555,6 +567,11 @@
       "date": "2026-11-27",
       "headlines": 49,
       "sources": 25
+    },
+    {
+      "date": "2026-11-28",
+      "headlines": 50,
+      "sources": 19
     }
   ]
 }

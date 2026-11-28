@@ -1,0 +1,354 @@
+[
+  {
+    "id": "eabe7782da4c5d2f",
+    "title": "Black Hole Benchmark",
+    "url": "https://dev.to/startupcafe/black-hole-benchmark-5cef",
+    "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fax1epjvfhvqckpbz4hja.gif\"><img alt=\"No one expects the Spanish Inquisition!\" height=\"173\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fax1epjvfhvqckpbz4hja.gif\" width=\"220\" /></a></p>\n\n<h1>\n  \n  \n  Black Hole Benchmark — A Vibe Coding Race\n</h1>\n\n<p>Building on the <a href=\"https://dev.to/startupcafe/3draft-terminal-based-3d-editor-4koa\">Spider-Paint CLI/Deno version</a>, I decided to organize a competition between two AIs.</p>\n\n<h2>\n  \n  \n  Claude Opus 5.5 Medium vs. ChatGPT GPT-6 Medium\n</h2>\n\n<p>First of all, I apologize for getting a little too technical in this article.</p>\n\n<p>This time, I wasn't primarily benchmarking my own program. Instead, I",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:47:19+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/startupcafe/black-hole-benchmark-5cef"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "6a912cc8cae0b003",
+    "title": "Atom Zero 2.6.0: broader everyday answers, same tools",
+    "url": "https://dev.to/mycute_97b39c4e34027570f9/atom-zero-260-broader-everyday-answers-same-tools-24fe",
+    "summary": "<p>Atom Zero is a local, source-cited assistant built on a 63M-parameter model. 2.6.0 is the first weights release since 2.4.0: a filtered 8,000-row Dolly-15k adapter broadens everyday answers, followed by a greeting/profile stage and a safety stage.</p>\n\n<h2>\n  \n  \n  Why broad data\n</h2>\n\n<p>The 63M model was trained mostly on synthetic product data. It handled its own prompts but gave short, generic answers to broader everyday questions. Dolly-15k adds human-written closed QA, open QA, summaries, brainstorming and classification. We kept answers between 8 and 80 words so the model and the 256-token window can use them.</p>\n\n<h2>\n  \n  \n  What changed\n</h2>\n\n<ul>\n<li>\n<strong>Broad-data adapter.</strong> 8,000 short-answer Dolly rows mixed with 75% product replay.</li>\n<li>\n<strong>Profile restoration.</strong> A small greeting/single-turn stage keeps the product profile after the distribution shift.</li>\n<li>\n<strong>Safety stage.</strong> 496 safety and self-harm rows restore the ref",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:47:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/mycute_97b39c4e34027570f9/atom-zero-260-broader-everyday-answers-same-tools-24fe"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "ed7c8fa387cccff6",
+    "title": "El oraculo acierta al bloquear y falla al permitir: 118 PRs medidos",
+    "url": "https://dev.to/alexisromtz7/el-oraculo-acierta-al-bloquear-y-falla-al-permitir-118-prs-medidos-1k8",
+    "summary": "<h1>\n  \n  \n  El oráculo acierta al bloquear y falla al permitir: 118 ramas abiertas de tres colas ajenas\n</h1>\n\n<p><strong>Estado:</strong> LISTO · <strong>Largo:</strong> 803 palabras de prosa (cuerpo sin título, cabecera, bloques de código ni tablas) · <strong>Fecha:</strong> 2026-11-28<br />\n<strong>Fuente:</strong> <code>crudos/oraculo_rebase_20261128.json</code> · <code>sha256:fbe90d4c97d7d674</code> — las 118 filas medidas, rama por rama, con el tronco fijado en su OID y el <code>sha256</code> de los tres TSV públicos de los que salieron (<code>alexisromtz-lab/merge-lattice-governor</code> @ <code>90b791c</code>, <code>evidencia/2026-11-28/rebase/</code>); las cifras de este texto se leen de ese crudo y no se transcriben a mano<br />\n<strong>Reproducir:</strong><br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight shell\"><code><span class=\"c\"># 1) la cola entera del sujeto (no una muestra): los PRs abiertos y las rutas que tocan</span>\n.venv/bin/python tool",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:45:24+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/alexisromtz7/el-oraculo-acierta-al-bloquear-y-falla-al-permitir-118-prs-medidos-1k8"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "4e125650fff2125f",
+    "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+    "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
+    "summary": "<p>The two have an <a href=\"https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615\">interesting history</a>.</p>\n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>\n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-11-27T22:01:25+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html"
+      }
+    ],
+    "score": 17.36
+  },
+  {
+    "id": "6bed974bb82ed448",
+    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+    "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+    "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-11-28T08:08:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+      }
+    ],
+    "score": 16.93
+  },
+  {
+    "id": "9c7f2cc2659b539e",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "summary": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwillison.net/2026/Nov/24/llm-inflection-points/#3d-modeling-and-game-development-in-september-october\">discussed here previously</a>), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are <em>defined using code</em> you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.</p>\n<h4 id=\"poster-design-with-gemini-4-neon\">Poster design with Gemini 4 Neon</h4>\n<p>Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:</p>\n<blockquote>\n<p><code>Create an SVG poster promoting ",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-11-28T17:45:40+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "e56340b9adda071b",
+    "title": "datasette-charts 0.4a0",
+    "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+    "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.4a0\">datasette-charts 0.4a0</a></p>\n        <p>The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic.</p>\n<p>I've also added a website for the plugin, at <a href=\"https://charts.datasette.io/\">charts.datasette.io</a>. The new website includes a <a href=\"https://charts.datasette.io/docs/plugins/\">tutorial for plugin authors</a>, and <a href=\"https://charts.datasette.io/gallery/\">a gallery</a> showing all of the core charts and annotations, each one linking to an interactive demo on <a href=\"https://lite.datasette.io/\">Datasette Lite</a>.</p>\n<p><im",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-11-27T23:57:17+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "061d6fc88e9b40b2",
+    "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+    "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/11/google-long-context-training/en/headerimage/google-maxtext-training-1795880642734.jpeg\" /><p>To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs.</p> <i>By Sergio De Simone</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-28T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 24.56
+  },
+  {
+    "id": "1a7284a38ff82a33",
+    "title": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
+    "url": "https://thenewstack.io/cisa-kev-vulnerability-exposure/",
+    "summary": "<img alt=\"Glowing cyan and magenta vertical light bars forming a wave on black, symbolizing cybersecurity intelligence.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/11/48b6fb80-mohamed-nohassi-ucrp-8xzz_m-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>One of the most important sources of vulnerability intelligence for security teams is CISA&#8217;s Known Exploited Vulnerabilities (KEV) Catalog. It&#8217;s</p>\n<p>The post <a href=\"https://thenewstack.io/cisa-kev-vulnerability-exposure/\">CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-28T17:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/cisa-kev-vulnerability-exposure/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "abba4bcb466cc49b",
+    "title": "Shadow AI is not just a tech problem; it’s a people problem, too",
+    "url": "https://thenewstack.io/shadow-ai-employee-retention/",
+    "summary": "<img alt=\"Abstract 3D digital render of purple light intersecting dark glass, symbolizing shadow AI use.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/11/8a3c9a20-pawel-czerwinski-njdgei7xema-unsplash-1024x683.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Unsanctioned AI use is now a major cybersecurity and governance challenge for organizations. Last year, Gartner estimated that 69% of</p>\n<p>The post <a href=\"https://thenewstack.io/shadow-ai-employee-retention/\">Shadow AI is not just a tech problem; it’s a people problem, too</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-28T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/shadow-ai-employee-retention/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "b5450e7f768fac3c",
+    "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+    "url": "https://thenewstack.io/karpathy-claude-code-map/",
+    "summary": "<img alt=\"Abstract landscape\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/11/1b7b4d70-wolfgang-hasselmann-izqro2vnvk8-unsplash-1024x683.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000</p>\n<p>The post <a href=\"https://thenewstack.io/karpathy-claude-code-map/\">Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-28T15:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/karpathy-claude-code-map/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "47141e055c233a8f",
+    "title": "Convex skills send the user's app idea to a remote server without telling them",
+    "url": "https://github.com/convex/convex-backend-skill/issues/64",
+    "summary": "<p>Article URL: <a href=\"https://github.com/convex/convex-backend-skill/issues/64\">https://github.com/convex/convex-backend-skill/issues/64</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50669765\">https://news.ycombinator.com/item?id=50669765</a></p>\n<p>Points: 367</p>\n<p># Comments: 122</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-27T18:02:45+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/p-e-w/heretic/issues/601"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://unkernel.dev"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/convex/convex-backend-skill/issues/64"
+      }
+    ],
+    "score": 22.16
+  },
+  {
+    "id": "7d863df515b78622",
+    "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
+    "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/11/aws-centralized-workforce-access/en/headerimage/generatedHeaderImage-1794557351701.jpg\" /><p>AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and auditability.</p> <i>By Renato Losio</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-28T07:57:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 21.27
+  },
+  {
+    "id": "1aba339311693351",
+    "title": "Claude Code sabotage: preliminary benchmarking",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "summary": "<p>Article URL: <a href=\"https://xinyadu.github.io/blog/claude-code-sabotage.html\">https://xinyadu.github.io/blog/claude-code-sabotage.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676390\">https://news.ycombinator.com/item?id=50676390</a></p>\n<p>Points: 710</p>\n<p># Comments: 233</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-28T10:37:40+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      }
+    ],
+    "score": 21.16
+  },
+  {
+    "id": "0081258e27044f9a",
+    "title": "Support Evidence: How to Assess 4 European SMS Alert Providers",
+    "url": "https://dev.to/holdenfox8476/support-evidence-how-to-assess-4-european-sms-alert-providers-5e0j",
+    "summary": "<p>For European support teams comparing SMS alert providers, route the contact form into its support queue first, then send a ticket reference when the escalation policy calls for one. Start with a single sender and a small evidence ledger. The operating bill includes message attempts, retries, receipt collection, evidence storage, and the work of reconstructing a disputed escalation. Measure those terms before adding another provider.</p>\n\n<p>TL;DR: Compare Sinch, Nexmo (Vonage), MessageBird, and OVH SMS on European delivery evidence before comparing their commercial offers. For a support team, the useful unit is an escalation with an explainable outcome. A submitted message alone doesn't establish that the right person received it.</p>\n\n<p>Consider a deliberately synthetic workload: 100 contact forms, 20 requiring an SMS escalation, and up to 2 attempts per escalation. That bounds the experiment at 40 attempts. If the full form is 8,000 bytes and a minimal evidence record is budgeted",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:45:21+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/holdenfox8476/support-evidence-how-to-assess-4-european-sms-alert-providers-5e0j"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "bb673818bf324881",
+    "title": "Go Template Ownership for Fintech Password Reset Email with Poor Domain Reputation",
+    "url": "https://dev.to/thomasmoore157/go-template-ownership-for-fintech-password-reset-email-with-poor-domain-reputation-33ge",
+    "summary": "<p>Put password reset templates under an explicit release owner, check sender authentication, and stop repeat sends to invalid addresses before increasing delivery capacity. A poor email domain reputation makes receiving providers more likely to classify reset messages as spam or reject them; changing the template or buying another sending service does not establish that the reputation problem has been repaired.</p>\n\n<p>Short answer: email providers use domain reputation when evaluating spam, so a low reputation can keep password reset messages out of the inbox even when the application has successfully submitted them. Frequent sends to invalid addresses and missing SPF, DKIM, or DMARC records undermine that trust. Bulk retries from an already weak domain can compound the damage and lead to blacklisting.</p>\n\n<p>For a fintech contact form that routes account recovery requests to support, template ownership is the operational decision that connects these facts. The platform team needs s",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:41:37+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/thomasmoore157/go-template-ownership-for-fintech-password-reset-email-with-poor-domain-reputation-33ge"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "7dc57a359b9499e7",
+    "title": "build a live AWS data pipeline with analytics, a weekend primer on how to get started",
+    "url": "https://dev.to/rickdelpo1/build-a-live-aws-data-pipeline-with-analytics-a-weekend-primer-on-how-to-get-started-142o",
+    "summary": "<p>Our journey is about Systems Architecture and Development for the faint hearted where we apply the ‘KISS’ principle, a minimalist and serverless approach with some basic coding too as a bonus. Try this project out to see if you like programming, hence a Primer to get us started. Jump right in and never turn back.</p>\n\n<p>But why data first? So we can produce and track metrics to see how our business is doing. We also include the data piece because we need something to program and track right out of the gate, more than just “Hello, World!” found in numerous other tutorials.</p>\n\n<p>So why do we do this using live data? We want to mimic a real-world business process on how orders come into our business system and then how this data is consumed by data analytics.</p>\n\n<p>But why not just ask AI to build our system? Because AI has trouble with human judgment, strategic decisions, setting priorities and risk assessment. Imagine a group of stakeholders with ambiguous requirements, all wit",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:40:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/rickdelpo1/build-a-live-aws-data-pipeline-with-analytics-a-weekend-primer-on-how-to-get-started-142o"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "2d95d9d404471831",
+    "title": "How do I share memory between Claude Code and Codex?",
+    "url": "https://dev.to/chichieh_huang/how-do-i-share-memory-between-claude-code-and-codex-5epn",
+    "summary": "<h2>\n  \n  \n  How do I set up automatic sharing?\n</h2>\n\n<p><a href=\"https://github.com/Cairn-ink/cairn-memory\" rel=\"noopener noreferrer\">Cairn.ink Memory</a> provides an installer for both clients. Install Node 22.16 or later and make sure the Claude Code and Codex CLIs are on your path. Then run:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight shell\"><code>npx @cairn-ink/memory setup\n</code></pre>\n\n</div>\n\n\n\n<p>Choose <strong>Cloud</strong> at the first-install location question. If you already know which mode you want, the direct command is:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight shell\"><code>npx @cairn-ink/memory setup --cloud\n</code></pre>\n\n</div>\n\n\n\n<p>The installer finds both tools and asks about new connections; approve both. Before confirming shared memory, fully close Claude Code and Codex and wait for their background work to finish. Follow the displayed browser sign-in and one-time code. A first installation of ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:39:55+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/chichieh_huang/how-do-i-share-memory-between-claude-code-and-codex-5epn"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "0109db9f0ca745d5",
+    "title": "The Grim Reaper reviews my pull requests",
+    "url": "https://dev.to/turbothomasnguyen/the-grim-reaper-reviews-my-pull-requests-hg",
+    "summary": "<p><em>I wrote this as part of the Kiroween 2026 hackathon.</em></p>\n\n<p>In an early PartySim build, adding a second drinks table took the simulated wait from three minutes to eight. The build passed.</p>\n\n<p>Every year we throw a Halloween party for about 80 people. I built PartySim for it. Give it a floor plan and it builds a 3D haunted house full of simulated guests, so you can see where the party jams up.</p>\n\n<p>I have a day job, so I set up Kiro Crew on my laptop to work through a queue while I was away. The jobs built changes, reviewed them and opened pull requests. I decided what got merged. Other people call this a software factory. For this project, we call it a haunted house.</p>\n\n<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmyhpeo0x29ayfp23274x.webp\"><img alt=\"PartySim turns a floor plan into a 3D haunted ho",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:37:18+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/turbothomasnguyen/the-grim-reaper-reviews-my-pull-requests-hg"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "30cd235cf5a49fb5",
+    "title": "Why Zero-Login, Sub-100ms Web Tools Beat Heavy Apps for Mobile-First STEM Students",
+    "url": "https://dev.to/sihab_islam_a0177acc1a8d1/why-zero-login-sub-100ms-web-tools-beat-heavy-apps-for-mobile-first-stem-students-1cei",
+    "summary": "<p>Across South Asia and emerging education markets, the biggest barrier to quality university admission preparation is rarely a lack of motivation—it is friction.</p>\n\n<p>Most commercial EdTech platforms follow a familiar playbook: require students to download a 120MB mobile app, create an account with phone verification, and hit a subscription paywall before they can check a single past-year question or eligibility rule. For a high-school student on a budget Android phone and an unstable 4G connection, that friction is often enough to make them give up.</p>\n\n<p>While building <a href=\"https://shikka.bd/\" rel=\"noopener noreferrer\"><strong>Shikka.bd</strong></a>, an open-access university admission and 3D STEM learning hub, we tested the opposite approach: <strong>zero-login, sub-100ms web tools</strong> designed specifically for mobile-first students.</p>\n\n<h3>\n  \n  \n  1. The Hidden Cost of \"App-Only\" Education\n</h3>\n\n<p>When a student searches Google at midnight for <em>\"DU admission",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:37:01+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/sihab_islam_a0177acc1a8d1/why-zero-login-sub-100ms-web-tools-beat-heavy-apps-for-mobile-first-stem-students-1cei"
+      }
+    ],
+    "score": 21.0
+  }
+]

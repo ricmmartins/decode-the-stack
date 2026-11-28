@@ -1,0 +1,1266 @@
+[
+  {
+    "id": "47141e055c233a8f",
+    "title": "Convex skills send the user's app idea to a remote server without telling them",
+    "url": "https://github.com/convex/convex-backend-skill/issues/64",
+    "summary": "<p>Article URL: <a href=\"https://github.com/convex/convex-backend-skill/issues/64\">https://github.com/convex/convex-backend-skill/issues/64</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50669765\">https://news.ycombinator.com/item?id=50669765</a></p>\n<p>Points: 367</p>\n<p># Comments: 122</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-27T18:02:45+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/p-e-w/heretic/issues/601"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://unkernel.dev"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/convex/convex-backend-skill/issues/64"
+      }
+    ]
+  },
+  {
+    "id": "d0d4ba67ccb979ba",
+    "title": "A year from now, VMware wants AI troubleshooting your private cloud",
+    "url": "https://thenewstack.io/vmware-private-cloud-kubernetes/",
+    "summary": "<img alt=\"In this episode of The New Stack Podcast, recorded at KubeCon + CloudNativeCon North America 2026 in Salt Lake City, Mark, senior director of product marketing for VMware Cloud Foundation (VCF) at Broadcom, discusses the benefits of running virtual machines, containers and AI workloads on a unified private cloud platform.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/11/53dcd10c-thumbnail-21-1024x576.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>A developer who needs two containers to test a change or modification has a different problem from a platform engineer</p>\n<p>The post <a href=\"https://thenewstack.io/vmware-private-cloud-kubernetes/\">A year from now, VMware wants AI troubleshooting your private cloud</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-27T16:07:11+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/aws-nitro-sandboxes-agents/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/vmware-private-cloud-kubernetes/"
+      }
+    ]
+  },
+  {
+    "id": "e56340b9adda071b",
+    "title": "datasette-charts 0.4a0",
+    "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+    "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.4a0\">datasette-charts 0.4a0</a></p>\n        <p>The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic.</p>\n<p>I've also added a website for the plugin, at <a href=\"https://charts.datasette.io/\">charts.datasette.io</a>. The new website includes a <a href=\"https://charts.datasette.io/docs/plugins/\">tutorial for plugin authors</a>, and <a href=\"https://charts.datasette.io/gallery/\">a gallery</a> showing all of the core charts and annotations, each one linking to an interactive demo on <a href=\"https://lite.datasette.io/\">Datasette Lite</a>.</p>\n<p><im",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-11-27T23:57:17+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/"
+      }
+    ]
+  },
+  {
+    "id": "1aba339311693351",
+    "title": "Claude Code sabotage: preliminary benchmarking",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "summary": "<p>Article URL: <a href=\"https://xinyadu.github.io/blog/claude-code-sabotage.html\">https://xinyadu.github.io/blog/claude-code-sabotage.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676390\">https://news.ycombinator.com/item?id=50676390</a></p>\n<p>Points: 710</p>\n<p># Comments: 233</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-28T10:37:40+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      }
+    ]
+  },
+  {
+    "id": "bd6575b4964254b9",
+    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+    "summary": "<p>Article URL: <a href=\"https://research.google/blog/supercharging-transformer-residual-connections/\">https://research.google/blog/supercharging-transformer-residual-connections/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50672565\">https://news.ycombinator.com/item?id=50672565</a></p>\n<p>Points: 556</p>\n<p># Comments: 194</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-27T23:06:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+      }
+    ]
+  },
+  {
+    "id": "ccd1cfc1b6f70e87",
+    "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+    "url": "https://bouncemarket.minhanhday.com/",
+    "summary": "<p>a ball will fall. trade on where it lands.<p>I made this game! Some technical details:<p>The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome.<p>There's some AI traders to keep the market moving, but they drop out in any round that has more than five people. They operate using a naive set of rules that I wrote for them, so they're not too hard to beat -- it's when the market is full of real people that it gets tricky.<p>Curious to get feedback on anything you would change, and especially whether the mechanics were clear right away or not.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50667726\">https://news.ycombinator.com/item?id=50667726</a></p>\n<p>Points: 412</p>\n<p># Comments: 143</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-27T15:01:50+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://bouncemarket.minhanhday.com/"
+      }
+    ]
+  },
+  {
+    "id": "4fd9862ce1c794fb",
+    "title": "US Air Force's cloud computing platform hacked",
+    "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
+    "summary": "<p>Article URL: <a href=\"https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163\">https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50666375\">https://news.ycombinator.com/item?id=50666375</a></p>\n<p>Points: 356</p>\n<p># Comments: 215</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-27T12:54:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163"
+      }
+    ]
+  },
+  {
+    "id": "63b8a8061ac292cf",
+    "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
+    "url": "https://eprint.iacr.org/2026/3020.pdf",
+    "summary": "<p>Article URL: <a href=\"https://eprint.iacr.org/2026/3020.pdf\">https://eprint.iacr.org/2026/3020.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50665968\">https://news.ycombinator.com/item?id=50665968</a></p>\n<p>Points: 217</p>\n<p># Comments: 94</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-27T12:08:51+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://eprint.iacr.org/2026/3020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ba7b65f8d60f9eb3",
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-11-28T18:54:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+      }
+    ]
+  },
+  {
+    "id": "70f254871c41a913",
+    "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
+    "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
+    "summary": "Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th. Unfortunately for Xbox owners, the developer says it \"can't commit to any additional platforms for the foreseeable future.\" In a statement posted on X, Playtronic said that [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-11-27T23:30:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox"
+      }
+    ]
+  },
+  {
+    "id": "3920e27e677b36e6",
+    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+    "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+    "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-11-27T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
+      }
+    ]
+  },
+  {
+    "id": "061d6fc88e9b40b2",
+    "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+    "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/11/google-long-context-training/en/headerimage/google-maxtext-training-1795880642734.jpeg\" /><p>To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs.</p> <i>By Sergio De Simone</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-28T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ]
+  },
+  {
+    "id": "b63138070fafd31e",
+    "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+    "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/11/anthropic-claude-ship/en/headerimage/header-1795792564565.jpg\" /><p>Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans.</p> <i>By Daniel Dominguez</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-28T10:08:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ]
+  },
+  {
+    "id": "7d863df515b78622",
+    "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
+    "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/11/aws-centralized-workforce-access/en/headerimage/generatedHeaderImage-1794557351701.jpg\" /><p>AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and auditability.</p> <i>By Renato Losio</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-28T07:57:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ]
+  },
+  {
+    "id": "c60c8473d66ae452",
+    "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+    "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview.</p> <i>By Steef-Jan Wiggers</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-28T06:47:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ]
+  },
+  {
+    "id": "83ec2cd10d96ff14",
+    "title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
+    "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/11/uber-agent-spend-steady/en/headerimage/radar-header-1200x630-1795391031838.jpg\" /><p>PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a risk score and an LLM review. OpenAI, Anthropic and Sonar describe similar ways to automate approval while keeping humans on risky changes.</p> <i>By Andrew Hoblitzell</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-27T14:36:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ]
+  },
+  {
+    "id": "67fc6875277579f2",
+    "title": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
+    "url": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>Netflix developed Quasar, an internal tool that combines semantic code indexing and API comparisons to identify downstream consumers affected by library changes. Using SCIP, Amazon S3, and Athena, it traces API references across repositories, helping maintainers assess migration impact and make informed release decisions. Netflix is also exploring agent-assisted consumer migrations.</p> <i>By Leela Kumili</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-27T14:35:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ]
+  },
+  {
+    "id": "1a7284a38ff82a33",
+    "title": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
+    "url": "https://thenewstack.io/cisa-kev-vulnerability-exposure/",
+    "summary": "<img alt=\"Glowing cyan and magenta vertical light bars forming a wave on black, symbolizing cybersecurity intelligence.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/11/48b6fb80-mohamed-nohassi-ucrp-8xzz_m-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>One of the most important sources of vulnerability intelligence for security teams is CISA&#8217;s Known Exploited Vulnerabilities (KEV) Catalog. It&#8217;s</p>\n<p>The post <a href=\"https://thenewstack.io/cisa-kev-vulnerability-exposure/\">CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-28T17:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/cisa-kev-vulnerability-exposure/"
+      }
+    ]
+  },
+  {
+    "id": "abba4bcb466cc49b",
+    "title": "Shadow AI is not just a tech problem; it’s a people problem, too",
+    "url": "https://thenewstack.io/shadow-ai-employee-retention/",
+    "summary": "<img alt=\"Abstract 3D digital render of purple light intersecting dark glass, symbolizing shadow AI use.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/11/8a3c9a20-pawel-czerwinski-njdgei7xema-unsplash-1024x683.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Unsanctioned AI use is now a major cybersecurity and governance challenge for organizations. Last year, Gartner estimated that 69% of</p>\n<p>The post <a href=\"https://thenewstack.io/shadow-ai-employee-retention/\">Shadow AI is not just a tech problem; it’s a people problem, too</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-28T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/shadow-ai-employee-retention/"
+      }
+    ]
+  },
+  {
+    "id": "b5450e7f768fac3c",
+    "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+    "url": "https://thenewstack.io/karpathy-claude-code-map/",
+    "summary": "<img alt=\"Abstract landscape\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/11/1b7b4d70-wolfgang-hasselmann-izqro2vnvk8-unsplash-1024x683.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000</p>\n<p>The post <a href=\"https://thenewstack.io/karpathy-claude-code-map/\">Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-28T15:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/karpathy-claude-code-map/"
+      }
+    ]
+  },
+  {
+    "id": "6ce5ba73a36861e1",
+    "title": "Houston, we have a networking problem: Why NTT thinks space computing is the final frontier",
+    "url": "https://thenewstack.io/ntt-space-computing-networking/",
+    "summary": "<img alt=\"Satellite view of India, the Himalayas and the Arabian Sea, with Southeast Asia&#039;s city lights glowing on Earth&#039;s night side\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/11/0a24aee8-carl-wang-oce8ctgymsq-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>After cloud computing comes space computing, obviously, right? There&#8217;s a neat irony here: Real-world clouds can interfere with optical satellite</p>\n<p>The post <a href=\"https://thenewstack.io/ntt-space-computing-networking/\">Houston, we have a networking problem: Why NTT thinks space computing is the final frontier</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-27T17:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/ntt-space-computing-networking/"
+      }
+    ]
+  },
+  {
+    "id": "631eda479b0f340f",
+    "title": "Vercel’s CEO thinks the next big AI speedup won’t come from smarter models",
+    "url": "https://thenewstack.io/vercel-workflow-sdk-harness/",
+    "summary": "<img alt=\"Running neon robot\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"819\" src=\"https://cdn.thenewstack.io/media/2026/11/dd1dad7f-rizal-ramadhany-yc1ui68rkne-unsplash-1024x819.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Some of the biggest gains in AI performance over the past year have come from improvements to the harness, not</p>\n<p>The post <a href=\"https://thenewstack.io/vercel-workflow-sdk-harness/\">Vercel’s CEO thinks the next big AI speedup won’t come from smarter models</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-27T16:50:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/vercel-workflow-sdk-harness/"
+      }
+    ]
+  },
+  {
+    "id": "08228917257ff710",
+    "title": "Same coding model, 10x the token speed. How did Cognition do it?",
+    "url": "https://thenewstack.io/cognition-swe21-coding-model/",
+    "summary": "<img alt=\"Abstract circuit board with red and white data streams linking chip modules and padlock icons, evoking AI coding and security\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"512\" src=\"https://cdn.thenewstack.io/media/2026/11/bda10133-getty-images-tattxwnyfes-unsplash-1024x512.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>This week, Cognition announced SWE-2.1, its latest in-house coding model trained with reinforcement learning (RL) on Moonshot AI’s open-weight model,</p>\n<p>The post <a href=\"https://thenewstack.io/cognition-swe21-coding-model/\">Same coding model, 10x the token speed. How did Cognition do it?</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-27T16:05:59+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/cognition-swe21-coding-model/"
+      }
+    ]
+  },
+  {
+    "id": "2b7dd58e13a4df9c",
+    "title": "7 Pro Tips to Get More Out of the Google Health App",
+    "url": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
+    "summary": "Google has replaced the fitness tracking software for your Fitbit or Wear OS watch with an app called Google Health. Here’s how to make it do more than just the basics.",
+    "category": "news",
+    "source_name": "Wired",
+    "published": "2026-11-28T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/"
+      }
+    ]
+  },
+  {
+    "id": "492fa998a174b54f",
+    "title": "September 29 Outage Incident Report: What we learnt",
+    "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/",
+    "summary": "<p>On September 29, Spotify experienced an outage that disrupted users’ access to the platform. This outage was...</p>\n<p>The post <a href=\"https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/\">September 29 Outage Incident Report: What we learnt</a> appeared first on <a href=\"https://engineering.atspotify.com\">Spotify Engineering</a>.</p>",
+    "category": "dev",
+    "source_name": "Spotify Engineering",
+    "published": "2026-11-27T14:00:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Spotify Engineering",
+        "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/"
+      }
+    ]
+  },
+  {
+    "id": "6bed974bb82ed448",
+    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+    "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+    "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-11-28T08:08:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+      }
+    ]
+  },
+  {
+    "id": "483e2bc35dac8445",
+    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+    "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+    "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements.\n\nThe previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-11-27T16:36:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
+      }
+    ]
+  },
+  {
+    "id": "6c11304851e3e95a",
+    "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+    "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+    "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT.\n\nThe intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-11-27T11:49:34+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
+      }
+    ]
+  },
+  {
+    "id": "4e125650fff2125f",
+    "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+    "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
+    "summary": "<p>The two have an <a href=\"https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615\">interesting history</a>.</p>\n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>\n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-11-27T22:01:25+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html"
+      }
+    ]
+  },
+  {
+    "id": "e872afc28bc1c087",
+    "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+    "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
+    "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-11-27T15:27:20+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks"
+      }
+    ]
+  },
+  {
+    "id": "9c7f2cc2659b539e",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "summary": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwillison.net/2026/Nov/24/llm-inflection-points/#3d-modeling-and-game-development-in-september-october\">discussed here previously</a>), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are <em>defined using code</em> you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.</p>\n<h4 id=\"poster-design-with-gemini-4-neon\">Poster design with Gemini 4 Neon</h4>\n<p>Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:</p>\n<blockquote>\n<p><code>Create an SVG poster promoting ",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-11-28T17:45:40+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+      }
+    ]
+  },
+  {
+    "id": "e39cb8ca6be051cc",
+    "title": "Could we use the CoreApplication Properties to manage the lifetime of an object that refuses to be marshaled?",
+    "url": "https://devblogs.microsoft.com/oldnewthing/20261127-00/?p=112901/",
+    "summary": "<p>It doesn't help with the underlying problem.</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/oldnewthing/20261127-00/?p=112901/\">Could we use the CoreApplication Properties to manage the lifetime of an object that refuses to be marshaled?</a> appeared first on <a href=\"https://devblogs.microsoft.com/oldnewthing\">The Old New Thing</a>.</p>",
+    "category": "dev",
+    "source_name": "Raymond Chen (Old New Thing)",
+    "published": "2026-11-27T15:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Raymond Chen (Old New Thing)",
+        "url": "https://devblogs.microsoft.com/oldnewthing/20261127-00/?p=112901/"
+      }
+    ]
+  },
+  {
+    "id": "eabe7782da4c5d2f",
+    "title": "Black Hole Benchmark",
+    "url": "https://dev.to/startupcafe/black-hole-benchmark-5cef",
+    "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fax1epjvfhvqckpbz4hja.gif\"><img alt=\"No one expects the Spanish Inquisition!\" height=\"173\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fax1epjvfhvqckpbz4hja.gif\" width=\"220\" /></a></p>\n\n<h1>\n  \n  \n  Black Hole Benchmark — A Vibe Coding Race\n</h1>\n\n<p>Building on the <a href=\"https://dev.to/startupcafe/3draft-terminal-based-3d-editor-4koa\">Spider-Paint CLI/Deno version</a>, I decided to organize a competition between two AIs.</p>\n\n<h2>\n  \n  \n  Claude Opus 5.5 Medium vs. ChatGPT GPT-6 Medium\n</h2>\n\n<p>First of all, I apologize for getting a little too technical in this article.</p>\n\n<p>This time, I wasn't primarily benchmarking my own program. Instead, I",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:47:19+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/startupcafe/black-hole-benchmark-5cef"
+      }
+    ]
+  },
+  {
+    "id": "6a912cc8cae0b003",
+    "title": "Atom Zero 2.6.0: broader everyday answers, same tools",
+    "url": "https://dev.to/mycute_97b39c4e34027570f9/atom-zero-260-broader-everyday-answers-same-tools-24fe",
+    "summary": "<p>Atom Zero is a local, source-cited assistant built on a 63M-parameter model. 2.6.0 is the first weights release since 2.4.0: a filtered 8,000-row Dolly-15k adapter broadens everyday answers, followed by a greeting/profile stage and a safety stage.</p>\n\n<h2>\n  \n  \n  Why broad data\n</h2>\n\n<p>The 63M model was trained mostly on synthetic product data. It handled its own prompts but gave short, generic answers to broader everyday questions. Dolly-15k adds human-written closed QA, open QA, summaries, brainstorming and classification. We kept answers between 8 and 80 words so the model and the 256-token window can use them.</p>\n\n<h2>\n  \n  \n  What changed\n</h2>\n\n<ul>\n<li>\n<strong>Broad-data adapter.</strong> 8,000 short-answer Dolly rows mixed with 75% product replay.</li>\n<li>\n<strong>Profile restoration.</strong> A small greeting/single-turn stage keeps the product profile after the distribution shift.</li>\n<li>\n<strong>Safety stage.</strong> 496 safety and self-harm rows restore the ref",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:47:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/mycute_97b39c4e34027570f9/atom-zero-260-broader-everyday-answers-same-tools-24fe"
+      }
+    ]
+  },
+  {
+    "id": "ed7c8fa387cccff6",
+    "title": "El oraculo acierta al bloquear y falla al permitir: 118 PRs medidos",
+    "url": "https://dev.to/alexisromtz7/el-oraculo-acierta-al-bloquear-y-falla-al-permitir-118-prs-medidos-1k8",
+    "summary": "<h1>\n  \n  \n  El oráculo acierta al bloquear y falla al permitir: 118 ramas abiertas de tres colas ajenas\n</h1>\n\n<p><strong>Estado:</strong> LISTO · <strong>Largo:</strong> 803 palabras de prosa (cuerpo sin título, cabecera, bloques de código ni tablas) · <strong>Fecha:</strong> 2026-11-28<br />\n<strong>Fuente:</strong> <code>crudos/oraculo_rebase_20261128.json</code> · <code>sha256:fbe90d4c97d7d674</code> — las 118 filas medidas, rama por rama, con el tronco fijado en su OID y el <code>sha256</code> de los tres TSV públicos de los que salieron (<code>alexisromtz-lab/merge-lattice-governor</code> @ <code>90b791c</code>, <code>evidencia/2026-11-28/rebase/</code>); las cifras de este texto se leen de ese crudo y no se transcriben a mano<br />\n<strong>Reproducir:</strong><br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight shell\"><code><span class=\"c\"># 1) la cola entera del sujeto (no una muestra): los PRs abiertos y las rutas que tocan</span>\n.venv/bin/python tool",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:45:24+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/alexisromtz7/el-oraculo-acierta-al-bloquear-y-falla-al-permitir-118-prs-medidos-1k8"
+      }
+    ]
+  },
+  {
+    "id": "0081258e27044f9a",
+    "title": "Support Evidence: How to Assess 4 European SMS Alert Providers",
+    "url": "https://dev.to/holdenfox8476/support-evidence-how-to-assess-4-european-sms-alert-providers-5e0j",
+    "summary": "<p>For European support teams comparing SMS alert providers, route the contact form into its support queue first, then send a ticket reference when the escalation policy calls for one. Start with a single sender and a small evidence ledger. The operating bill includes message attempts, retries, receipt collection, evidence storage, and the work of reconstructing a disputed escalation. Measure those terms before adding another provider.</p>\n\n<p>TL;DR: Compare Sinch, Nexmo (Vonage), MessageBird, and OVH SMS on European delivery evidence before comparing their commercial offers. For a support team, the useful unit is an escalation with an explainable outcome. A submitted message alone doesn't establish that the right person received it.</p>\n\n<p>Consider a deliberately synthetic workload: 100 contact forms, 20 requiring an SMS escalation, and up to 2 attempts per escalation. That bounds the experiment at 40 attempts. If the full form is 8,000 bytes and a minimal evidence record is budgeted",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:45:21+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/holdenfox8476/support-evidence-how-to-assess-4-european-sms-alert-providers-5e0j"
+      }
+    ]
+  },
+  {
+    "id": "bb673818bf324881",
+    "title": "Go Template Ownership for Fintech Password Reset Email with Poor Domain Reputation",
+    "url": "https://dev.to/thomasmoore157/go-template-ownership-for-fintech-password-reset-email-with-poor-domain-reputation-33ge",
+    "summary": "<p>Put password reset templates under an explicit release owner, check sender authentication, and stop repeat sends to invalid addresses before increasing delivery capacity. A poor email domain reputation makes receiving providers more likely to classify reset messages as spam or reject them; changing the template or buying another sending service does not establish that the reputation problem has been repaired.</p>\n\n<p>Short answer: email providers use domain reputation when evaluating spam, so a low reputation can keep password reset messages out of the inbox even when the application has successfully submitted them. Frequent sends to invalid addresses and missing SPF, DKIM, or DMARC records undermine that trust. Bulk retries from an already weak domain can compound the damage and lead to blacklisting.</p>\n\n<p>For a fintech contact form that routes account recovery requests to support, template ownership is the operational decision that connects these facts. The platform team needs s",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:41:37+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/thomasmoore157/go-template-ownership-for-fintech-password-reset-email-with-poor-domain-reputation-33ge"
+      }
+    ]
+  },
+  {
+    "id": "7dc57a359b9499e7",
+    "title": "build a live AWS data pipeline with analytics, a weekend primer on how to get started",
+    "url": "https://dev.to/rickdelpo1/build-a-live-aws-data-pipeline-with-analytics-a-weekend-primer-on-how-to-get-started-142o",
+    "summary": "<p>Our journey is about Systems Architecture and Development for the faint hearted where we apply the ‘KISS’ principle, a minimalist and serverless approach with some basic coding too as a bonus. Try this project out to see if you like programming, hence a Primer to get us started. Jump right in and never turn back.</p>\n\n<p>But why data first? So we can produce and track metrics to see how our business is doing. We also include the data piece because we need something to program and track right out of the gate, more than just “Hello, World!” found in numerous other tutorials.</p>\n\n<p>So why do we do this using live data? We want to mimic a real-world business process on how orders come into our business system and then how this data is consumed by data analytics.</p>\n\n<p>But why not just ask AI to build our system? Because AI has trouble with human judgment, strategic decisions, setting priorities and risk assessment. Imagine a group of stakeholders with ambiguous requirements, all wit",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:40:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/rickdelpo1/build-a-live-aws-data-pipeline-with-analytics-a-weekend-primer-on-how-to-get-started-142o"
+      }
+    ]
+  },
+  {
+    "id": "2d95d9d404471831",
+    "title": "How do I share memory between Claude Code and Codex?",
+    "url": "https://dev.to/chichieh_huang/how-do-i-share-memory-between-claude-code-and-codex-5epn",
+    "summary": "<h2>\n  \n  \n  How do I set up automatic sharing?\n</h2>\n\n<p><a href=\"https://github.com/Cairn-ink/cairn-memory\" rel=\"noopener noreferrer\">Cairn.ink Memory</a> provides an installer for both clients. Install Node 22.16 or later and make sure the Claude Code and Codex CLIs are on your path. Then run:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight shell\"><code>npx @cairn-ink/memory setup\n</code></pre>\n\n</div>\n\n\n\n<p>Choose <strong>Cloud</strong> at the first-install location question. If you already know which mode you want, the direct command is:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight shell\"><code>npx @cairn-ink/memory setup --cloud\n</code></pre>\n\n</div>\n\n\n\n<p>The installer finds both tools and asks about new connections; approve both. Before confirming shared memory, fully close Claude Code and Codex and wait for their background work to finish. Follow the displayed browser sign-in and one-time code. A first installation of ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:39:55+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/chichieh_huang/how-do-i-share-memory-between-claude-code-and-codex-5epn"
+      }
+    ]
+  },
+  {
+    "id": "0109db9f0ca745d5",
+    "title": "The Grim Reaper reviews my pull requests",
+    "url": "https://dev.to/turbothomasnguyen/the-grim-reaper-reviews-my-pull-requests-hg",
+    "summary": "<p><em>I wrote this as part of the Kiroween 2026 hackathon.</em></p>\n\n<p>In an early PartySim build, adding a second drinks table took the simulated wait from three minutes to eight. The build passed.</p>\n\n<p>Every year we throw a Halloween party for about 80 people. I built PartySim for it. Give it a floor plan and it builds a 3D haunted house full of simulated guests, so you can see where the party jams up.</p>\n\n<p>I have a day job, so I set up Kiro Crew on my laptop to work through a queue while I was away. The jobs built changes, reviewed them and opened pull requests. I decided what got merged. Other people call this a software factory. For this project, we call it a haunted house.</p>\n\n<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmyhpeo0x29ayfp23274x.webp\"><img alt=\"PartySim turns a floor plan into a 3D haunted ho",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:37:18+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/turbothomasnguyen/the-grim-reaper-reviews-my-pull-requests-hg"
+      }
+    ]
+  },
+  {
+    "id": "30cd235cf5a49fb5",
+    "title": "Why Zero-Login, Sub-100ms Web Tools Beat Heavy Apps for Mobile-First STEM Students",
+    "url": "https://dev.to/sihab_islam_a0177acc1a8d1/why-zero-login-sub-100ms-web-tools-beat-heavy-apps-for-mobile-first-stem-students-1cei",
+    "summary": "<p>Across South Asia and emerging education markets, the biggest barrier to quality university admission preparation is rarely a lack of motivation—it is friction.</p>\n\n<p>Most commercial EdTech platforms follow a familiar playbook: require students to download a 120MB mobile app, create an account with phone verification, and hit a subscription paywall before they can check a single past-year question or eligibility rule. For a high-school student on a budget Android phone and an unstable 4G connection, that friction is often enough to make them give up.</p>\n\n<p>While building <a href=\"https://shikka.bd/\" rel=\"noopener noreferrer\"><strong>Shikka.bd</strong></a>, an open-access university admission and 3D STEM learning hub, we tested the opposite approach: <strong>zero-login, sub-100ms web tools</strong> designed specifically for mobile-first students.</p>\n\n<h3>\n  \n  \n  1. The Hidden Cost of \"App-Only\" Education\n</h3>\n\n<p>When a student searches Google at midnight for <em>\"DU admission",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:37:01+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/sihab_islam_a0177acc1a8d1/why-zero-login-sub-100ms-web-tools-beat-heavy-apps-for-mobile-first-stem-students-1cei"
+      }
+    ]
+  },
+  {
+    "id": "aae3abfdd1b167a6",
+    "title": "Prioritize CVE-2026-133311 as part of an exploited MiCollab cluster",
+    "url": "https://dev.to/stark_zhuang_df5076f35c68/prioritize-cve-2026-133311-as-part-of-an-exploited-micollab-cluster-cli",
+    "summary": "<h1>\n  \n  \n  Prioritize CVE-2026-133311 as part of an exploited MiCollab cluster\n</h1>\n\n<p>A vulnerability management queue can make CVE-2026-133311 look easy to defer. Mitel rates the MiCollab AWV issue 5.9, describes a high-complexity attack and limits the direct impact to sensitive information disclosure. The CVE alone does not receive a critical score. The surrounding evidence changes the priority. The same advisory contains command-execution issues, the five-CVE set has been exploited, and CISA ADP marks exploitation as active.</p>\n\n<p>That is not an argument for treating every medium issue as critical. It is an argument for grouping related findings when the vendor and attackers treat them as a set. A patch program that ranks each CVE in isolation may postpone the authentication flaw while a critical sibling is remediated. If both are fixed by the same advisory and affect the same component, splitting the work can leave a prepared or partially patched path behind.</p>\n\n<h2>\n  \n  ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:36:23+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/stark_zhuang_df5076f35c68/prioritize-cve-2026-133311-as-part-of-an-exploited-micollab-cluster-cli"
+      }
+    ]
+  },
+  {
+    "id": "be95a8faed327f7c",
+    "title": "Can AI agents maintain our software architecture documentation?",
+    "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
+    "summary": "<h2>\n  \n  \n  Introduction\n</h2>\n\n<p>With the advent of AI, documentation has taken a more important place than before. First, as we delegate more and more coding tasks to AI agents and we switch context a lot faster than before, it's easier to forget decisions. Second, AI is also a lot better at writing documentation so delegating it means we also don't have a hand in that anymore.</p>\n\n<p>But we still need to have access to the docs, the RFC and the ADR, written in order to know how the system is and how we got there. In this article, we'll explore a setup with Claude and Obsidian in order to maintain a project's documentation and see how it looks like. So in this article, I'll explore with you how I'm trying to set this up.</p>\n\n<h2>\n  \n  \n  The context\n</h2>\n\n<p>I will be using my side project Notifizz as an example. We have a few developers working on it, taking decisions with their own AI agents and modifying the code. Right now, the documentation in our project looks something li",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:36:20+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli"
+      }
+    ]
+  },
+  {
+    "id": "b203b3ff68cb97cd",
+    "title": "I audited the HTML of 10,512 US local business websites — 72% run Google Tags, only 18% use a Meta Pixel",
+    "url": "https://dev.to/slima/i-audited-the-html-of-10512-us-local-business-websites-72-run-google-tags-only-18-use-a-meta-16cg",
+    "summary": "<p>Over the past two weeks, I built a lightweight FastAPI + SQLite scanner to inspect the public homepage source code of <strong>10,512 unique US local businesses</strong> across high-ticket service niches (HVAC, roofers, medspas, dentists, plumbers, landscapers, plastic surgeons).</p>\n\n<p>Instead of guessing who needs digital marketing help, I wanted hard deterministic signals directly from the DOM. Here is what came out across the dataset:</p>\n\n<ul>\n<li>\n<strong>72%</strong> have a Google Tag (<code>gtag.js</code> / GTM) installed</li>\n<li>\n<strong>Only 18%</strong> fire a Meta / Facebook Pixel (<code>82%</code> have zero Meta retargeting)</li>\n<li>\n<strong>92%</strong> have no detectable online booking widget (Calendly, Acuity, ServiceTitan, Housecall Pro, etc.)</li>\n</ul>\n\n<p>Even in competitive ad markets—like <a href=\"https://triggercsv.com/leads/roofers/las-vegas-nv/no-facebook-pixel\" rel=\"noopener noreferrer\">Las Vegas roofers missing a Meta Pixel</a> or <a href=\"https://trigge",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-28T19:35:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/slima/i-audited-the-html-of-10512-us-local-business-websites-72-run-google-tags-only-18-use-a-meta-16cg"
+      }
+    ]
+  },
+  {
+    "id": "d30a9db96e0bfbb4",
+    "title": "Des vitrines aux agents d’IA : la prochaine évolution du commerce de détail",
+    "url": "https://auth0.com/blog/fr-secure-agentic-commerce-interactions-auth0-auth-mcp/",
+    "summary": "Comment sécuriser les interactions commerciales agentiques avec Auth for MCP d’Auth0.",
+    "category": "dev",
+    "source_name": "Auth0 Blog",
+    "published": "2026-11-27T17:56:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Auth0 Blog",
+        "url": "https://auth0.com/blog/fr-secure-agentic-commerce-interactions-auth0-auth-mcp/"
+      }
+    ]
+  },
+  {
+    "id": "5357ab63fa4db37e",
+    "title": "実店舗からAIエージェントへ：小売コマースの次なる進化",
+    "url": "https://auth0.com/blog/jp-secure-agentic-commerce-interactions-auth0-auth-mcp/",
+    "summary": "Auth0のAuth for MCPでエージェント型コマースのインタラクションを保護する方法",
+    "category": "dev",
+    "source_name": "Auth0 Blog",
+    "published": "2026-11-27T17:32:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Auth0 Blog",
+        "url": "https://auth0.com/blog/jp-secure-agentic-commerce-interactions-auth0-auth-mcp/"
+      }
+    ]
+  },
+  {
+    "id": "9522373586b376e4",
+    "title": "The Postgres mistakes we all still make",
+    "url": "https://neon.com/blog/postgres-mistakes-we-all-still-make",
+    "summary": "Postgres is thirty years old. I've been working on it for 22 of those years, and we're all still doing the same bad things over and over. Here are five mistakes, the query that detects each one, and the fix.",
+    "category": "dev",
+    "source_name": "Neon Blog",
+    "published": "2026-11-30T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Neon Blog",
+        "url": "https://neon.com/blog/postgres-mistakes-we-all-still-make"
+      }
+    ]
+  },
+  {
+    "id": "f8022835dfaf86f1",
+    "title": "LLM University: 대규모 언어 모델 배포 방법 학습",
+    "url": "https://cohere.com/ko/blog/llm-university-deployment",
+    "summary": "LLM을 사용자 인터페이스, 엔드포인트 또는 확장 프로그램으로 배포하든, Cohere가 여러분이 선호하는 플랫폼에 LLM을 배포하는 방법을 안내해 드립니다.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2023-06-28T12:31:36-04:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/ko/blog/llm-university-deployment"
+      }
+    ]
+  },
+  {
+    "id": "264a0336b9b52982",
+    "title": "Améliorez l’expérience client dans le commerce de détail grâce à l’IA générative | Cohere",
+    "url": "https://cohere.com/fr/blog/game-on-retailers-elevate-your-customer-experience-with-genai",
+    "summary": "Découvrez comment l’IA générative transforme le commerce de détail en offrant des expériences client personnalisées et engageantes.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2024-05-17T07:29:25-04:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/fr/blog/game-on-retailers-elevate-your-customer-experience-with-genai"
+      }
+    ]
+  },
+  {
+    "id": "09a9ab9f68a63f5b",
+    "title": "Comment choisir le bon modèle d’IA pour votre entreprise | Cohere",
+    "url": "https://cohere.com/fr/blog/how-to-choose-the-right-ai-model-for-your-enterprise",
+    "summary": "Le choix du bon modèle d’IA n’est pas toujours simple. Voici un cadre pratique pour identifier la solution LLM la mieux adaptée à votre entreprise.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2024-02-08T06:48:39-05:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/fr/blog/how-to-choose-the-right-ai-model-for-your-enterprise"
+      }
+    ]
+  },
+  {
+    "id": "998284a71452dce7",
+    "title": "대규모 언어 모델(LLM)과 활용 분야: 2부",
+    "url": "https://cohere.com/ko/blog/llm-use-cases-p2",
+    "summary": "검색, 클러스터링, 분류를 포함한 기업용 LLM의 고급 활용 사례를 확인해 보세요.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2022-07-13T10:04:03-04:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/ko/blog/llm-use-cases-p2"
+      }
+    ]
+  },
+  {
+    "id": "c5c3f3f5ecc65d2d",
+    "title": "엔터프라이즈 검색 및 검색 결과 추출의 모든 것 | Cohere",
+    "url": "https://cohere.com/ko/blog/commonly-asked-questions-about-search-from-coheres-enterprise-customers",
+    "summary": "RAG를 위한 검색 및 검색 결과 추출과 관련해 엔터프라이즈 고객들이 가장 많이 묻는 질문에 대한 답변을 제공합니다. 전략, 임베딩, 리랭커, 평가 및 파인튜닝을 다룹니다.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2024-03-28T06:22:03-04:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/ko/blog/commonly-asked-questions-about-search-from-coheres-enterprise-customers"
+      }
+    ]
+  },
+  {
+    "id": "f502f1c340d99a16",
+    "title": "Mehrsprachige semantische Suche mit Cohere und Langchain | Cohere Blog",
+    "url": "https://cohere.com/de/blog/search-cohere-langchain",
+    "summary": "So nutzen Sie Langchain, um effizient semantische Suchanwendungen auf Basis des mehrsprachigen Modells von Cohere zu entwickeln.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2023-03-10T09:01:58-05:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/de/blog/search-cohere-langchain"
+      }
+    ]
+  },
+  {
+    "id": "c0f92123254aedcd",
+    "title": "Kundenerlebnis im Einzelhandel mit GenAI optimieren | Cohere",
+    "url": "https://cohere.com/de/blog/game-on-retailers-elevate-your-customer-experience-with-genai",
+    "summary": "Entdecken Sie, wie generative KI den Einzelhandel transformiert und personalisierte sowie ansprechende Kundenerlebnisse bietet.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2024-05-17T07:29:25-04:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/de/blog/game-on-retailers-elevate-your-customer-experience-with-genai"
+      }
+    ]
+  },
+  {
+    "id": "cdd9d8913f288490",
+    "title": "Cohere와 Langchain을 활용한 다국어 시맨틱 검색 | Cohere 블로그",
+    "url": "https://cohere.com/ko/blog/search-cohere-langchain",
+    "summary": "Cohere의 다국어 모델을 기반으로 시맨틱 검색 애플리케이션을 효율적으로 구축하기 위해 Langchain을 활용하는 방법",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2023-03-10T09:01:58-05:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/ko/blog/search-cohere-langchain"
+      }
+    ]
+  },
+  {
+    "id": "62b890478976b419",
+    "title": "Quel est l&#x27;intérêt majeur de l&#x27;IA générative ?",
+    "url": "https://cohere.com/fr/blog/generative-ai-future-or-present",
+    "summary": "Explorez le potentiel et l&#x27;impact de l&#x27;IA générative, et comprenez son rôle dans la définition de l&#x27;avenir de la technologie.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2023-02-23T09:03:15-05:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/fr/blog/generative-ai-future-or-present"
+      }
+    ]
+  },
+  {
+    "id": "b4b2426c7eafdce1",
+    "title": "Enterprise Search und Retrieval einfach erklärt | Cohere",
+    "url": "https://cohere.com/de/blog/commonly-asked-questions-about-search-from-coheres-enterprise-customers",
+    "summary": "Hier finden Sie Antworten auf die wichtigsten Fragen von Unternehmenskunden zu Such- und Abrufmechanismen für RAG – von Strategien und Embeddings über Reranker bis hin zu Evaluierung und Fine-Tuning.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2024-03-28T06:22:03-04:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/de/blog/commonly-asked-questions-about-search-from-coheres-enterprise-customers"
+      }
+    ]
+  },
+  {
+    "id": "63726631c5cebc38",
+    "title": "RAGは今後も不可欠な技術 | Cohere",
+    "url": "https://cohere.com/ja/blog/rag-is-here-to-stay",
+    "summary": "検索拡張生成（RAG）がなぜAIの未来であり、より高い精度と文脈の把握を実現するのか、その理由をご紹介します。",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2024-04-19T10:48:25-04:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/ja/blog/rag-is-here-to-stay"
+      }
+    ]
+  },
+  {
+    "id": "1fae463e7c761a9a",
+    "title": "AIセキュリティの現状 | Cohere",
+    "url": "https://cohere.com/ja/blog/the-state-of-ai-security",
+    "summary": "プロンプトインジェクションなどの主要なLLMの脆弱性や、緩和策、実際の侵害事例など、AIセキュリティの現状について解説します。",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2023-12-11T10:44:02-05:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/ja/blog/the-state-of-ai-security"
+      }
+    ]
+  },
+  {
+    "id": "ef0d0cf4ae6e4eea",
+    "title": "L’état de la sécurité de l’IA | Cohere",
+    "url": "https://cohere.com/fr/blog/the-state-of-ai-security",
+    "summary": "Explorez l’état actuel de la sécurité de l’IA, notamment les principales vulnérabilités des LLM comme l’injection de prompts, les stratégies d’atténuation et des exemples de failles réelles.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2023-12-11T10:44:02-05:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/fr/blog/the-state-of-ai-security"
+      }
+    ]
+  },
+  {
+    "id": "6117081c54b7e647",
+    "title": "Cohere가 Google Vertex AI와 협력하여 Embeddings의 성능을 강화하는 방법",
+    "url": "https://cohere.com/ko/blog/vertex-ai",
+    "summary": "Vertex AI가 머신러닝을 위한 통합 플랫폼을 제공하여 AI 모델 개발 및 배포 프로세스를 어떻게 간소화하는지 알아보세요.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2023-01-26T09:00:00-05:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/ko/blog/vertex-ai"
+      }
+    ]
+  },
+  {
+    "id": "19a80f3bdbd473f1",
+    "title": "LLM University: So stellen Sie Large Language Models bereit",
+    "url": "https://cohere.com/de/blog/llm-university-deployment",
+    "summary": "Unabhängig davon, ob Sie ein LLM als Benutzeroberfläche, als Endpunkt oder als Erweiterung bereitstellen: Cohere zeigt Ihnen, wie Sie Ihr LLM auf Ihren bevorzugten Plattformen implementieren können.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2023-06-28T12:31:36-04:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/de/blog/llm-university-deployment"
+      }
+    ]
+  },
+  {
+    "id": "4651798b69282296",
+    "title": "Wie Cohere mit Google Vertex AI zusammenarbeitet, um Embeddings zu ermöglichen",
+    "url": "https://cohere.com/de/blog/vertex-ai",
+    "summary": "Erfahren Sie, wie Vertex AI die Entwicklung und Bereitstellung von KI-Modellen optimiert und eine umfassende Plattform für maschinelles Lernen bietet.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2023-01-26T09:00:00-05:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/de/blog/vertex-ai"
+      }
+    ]
+  },
+  {
+    "id": "9407053e52f82770",
+    "title": "Qu&#x27;est-ce qu&#x27;un modèle d&#x27;embedding ? Avantages et bonnes pratiques",
+    "url": "https://cohere.com/fr/blog/embedding-models",
+    "summary": "Un modèle d&#x27;embedding prend des données brutes en entrée et les convertit en représentations numériques, appelées « embeddings ». Ces dernières capturent les relations et les motifs présents dans les données.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2025-01-20T08:47:00-05:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/fr/blog/embedding-models"
+      }
+    ]
+  },
+  {
+    "id": "550697b930394347",
+    "title": "Versicherungen und KI | Cohere",
+    "url": "https://cohere.com/de/blog/how-insurers-can-unlock-their-data-vaults-with-ai",
+    "summary": "Frühzeitige Anwender in der Versicherungsbranche wetteifern darum, sich einen Anteil an dem erwarteten Gewinn von 70 Milliarden US-Dollar zu sichern, der durch den Einsatz generativer KI erzielt werden kann.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2024-03-21T06:42:43-04:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/de/blog/how-insurers-can-unlock-their-data-vaults-with-ai"
+      }
+    ]
+  },
+  {
+    "id": "85c70a527d1b66a3",
+    "title": "Command RでRAGを推進し、実際のビジネス課題を解決する",
+    "url": "https://cohere.com/ja/blog/advancing-rag-with-command-r-to-solve-real-business-problems-2",
+    "summary": "エンタープライズAIの真の姿について解説した最新ニュースレターをご覧ください。ヒント：それはRAG（検索拡張生成）から始まります。",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2024-03-26T08:37:00-04:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/ja/blog/advancing-rag-with-command-r-to-solve-real-business-problems-2"
+      }
+    ]
+  },
+  {
+    "id": "7c39e3b8fb50607b",
+    "title": "LLM University lance trois nouveaux modules",
+    "url": "https://cohere.com/fr/blog/llm-university-new-modules",
+    "summary": "LLM University lance des modules sur la recherche sémantique, l&#x27;ingénierie des prompts et le déploiement",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2023-10-05T14:54:39-04:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/fr/blog/llm-university-new-modules"
+      }
+    ]
+  },
+  {
+    "id": "c98d5de1db282b75",
+    "title": "Cumulative Measurement Error",
+    "url": "https://aphyr.com/posts/431-cumulative-measurement-error",
+    "summary": "<p>Imagine you wanted to lay out a series of forty-five degree angles in a zig-zag pattern, like so:</p>\n<p><img alt=\"A horizontal line with nine identical right triangles hanging from it, like pennants on a string.\" class=\"attachment pure-img\" src=\"/data/posts/431/base.jpg\" title=\"A horizontal line with nine identical right triangles hanging from it, like pennants on a string.\" /></p>\n<p><a href=\"https://www.researchgate.net/publication/301899323_Overlapping_Circles_Grid_Drawn_with_Compass_and_Straightedge_on_an_Egyptian_Artifact_of_14th_Century_BC\">Ancient geometers</a> constructed forms like this using compass and straightedge. Today we have tools that make it easier. You might use a tape measure to measure distances, carpenter’s square to obtain measurements along right angles, and string and stakes to mark points and straight lines between them. You’d likely start by laying out the horizontal baseline using string. Then, since these are forty-five degree angles, you know each is t",
+    "category": "dev",
+    "source_name": "Kyle Kingsbury (Aphyr)",
+    "published": "2026-11-28T16:54:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Kyle Kingsbury (Aphyr)",
+        "url": "https://aphyr.com/posts/431-cumulative-measurement-error"
+      }
+    ]
+  },
+  {
+    "id": "f0f20bec173cbbb3",
+    "title": "Shaping the industry through independent reproduction of results within our companies",
+    "url": "https://lethain.com/independent-reproduction-of-results/",
+    "summary": "<p>A friend who angel invests shared that some of his pre-seed investments\nare considering shutting down before even <em>trying</em> to raise their next round.\nThis isn&rsquo;t super surprising; many early-stage startups are struggling to hit the growth expectations to raise,\nwhich are extremely high at the moment, but what&rsquo;s been interesting is\nwhy these companies are losing confidence: they&rsquo;re just not sure there&rsquo;s a need for software anymore,\ngiven how rapidly a good harness with a frontier model can build.\nThis anxiety about the future isn&rsquo;t limited to young startups; you can find it in startups of almost\nany size right now, boiling down to the fear that a lab might recreate your business tomorrow as a side project.</p>\n<p>The anxiety is not purely economic.\nFor folks who are personally ambitious and want to have an impact\non our profession, it&rsquo;s easy to feel like all work done outside of\nthe frontier labs is meaningless.\nThe tech ecosystem has always ",
+    "category": "dev",
+    "source_name": "Will Larson (Irrational Exuberance)",
+    "published": "2026-11-27T13:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Will Larson (Irrational Exuberance)",
+        "url": "https://lethain.com/independent-reproduction-of-results/"
+      }
+    ]
+  },
+  {
+    "id": "c76a2b806d29975b",
+    "title": "⏳ LIMITED TIME OFFER: All in One Interview Prep Black Friday Sale",
+    "url": "https://blog.bytebytego.com/p/limited-time-offer-all-in-one-interview-33c",
+    "summary": "Yearly Black Friday sale is now live!",
+    "category": "dev",
+    "source_name": "Alex Xu (ByteByteGo)",
+    "published": "2026-11-27T15:30:45+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Alex Xu (ByteByteGo)",
+        "url": "https://blog.bytebytego.com/p/limited-time-offer-all-in-one-interview-33c"
+      }
+    ]
+  },
+  {
+    "id": "3e396ec7524dfc9f",
+    "title": "Announcing Rust 1.100.1",
+    "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
+    "summary": "<p>The Rust team has published a new point release of Rust, 1.100.1. Rust is a programming language that is empowering everyone to build reliable and efficient software.</p>\n<p>If you have a previous version of Rust installed via rustup, getting Rust 1.100.1 is as easy as:</p>\n<pre class=\"giallo z-l-code z-d-code\"><code><span class=\"giallo-l\"><span>$</span><span> rustup update stable</span></span></code></pre>\n<p>If you don't have it already, you can get <a href=\"https://www.rust-lang.org/install.html\" rel=\"external\"><code>rustup</code></a> from the appropriate page on our website.</p>\n<p>If you'd like to help us out by testing future releases, you might consider updating locally to use the beta channel (<code>rustup default beta</code>) or the nightly channel (<code>rustup default nightly</code>). Please <a href=\"https://github.com/rust-lang/rust/issues/new/choose\" rel=\"external\">report</a> any bugs you might come across!</p>\n<h2 id=\"what-s-in-1-100-1\"><a class=\"anchor\" href=\"https://",
+    "category": "dev",
+    "source_name": "Rust Blog",
+    "published": "2026-11-27T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Rust Blog",
+        "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/"
+      }
+    ]
+  },
+  {
+    "id": "9cf488977d87388a",
+    "title": "Introducing the Kotlin Security Newsletter",
+    "url": "https://blog.jetbrains.com/kotlin/2026/11/introducing-the-kotlin-security-newsletter/",
+    "summary": "Today, we&#8217;re launching the Kotlin Security Newsletter, a single place where you can track security fixes across Kotlin and its ecosystem. We&#8217;ll collect recent security fixes across the projects we cover in one digest, publish it on our blog, and send it to your inbox, so you don&#8217;t have to follow each Kotlin library or [&#8230;]",
+    "category": "dev",
+    "source_name": "Kotlin Blog",
+    "published": "2026-11-27T13:56:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Kotlin Blog",
+        "url": "https://blog.jetbrains.com/kotlin/2026/11/introducing-the-kotlin-security-newsletter/"
+      }
+    ]
+  },
+  {
+    "id": "60fda0ff628f51d5",
+    "title": "Webinar Recap: Embedded Debugging With CLion and SEGGER",
+    "url": "https://blog.jetbrains.com/clion/2026/11/webinar-segger/",
+    "summary": "CLion supports debugging embedded targets with SEGGER J-Link. Recently, we extended this integration with one-click access to Ozone and SystemView, as well as the ability to run debug sessions using AI agents. We presented the updated integration together with SEGGER in a joint webinar, and this post summarizes the highlights. You can also watch the [&#8230;]",
+    "category": "dev",
+    "source_name": "JetBrains Blog",
+    "published": "2026-11-27T12:17:57+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "JetBrains Blog",
+        "url": "https://blog.jetbrains.com/clion/2026/11/webinar-segger/"
+      }
+    ]
+  },
+  {
+    "id": "e4c67a38e5ea96e4",
+    "title": "Quiz: What Are Python Asterisk and Slash Special Parameters For?",
+    "url": "https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/",
+    "summary": "Test your understanding of how Python's asterisk and slash special parameters control positional-only and keyword-only arguments.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-11-28T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/"
+      }
+    ]
+  },
+  {
+    "id": "c6510738028d4c8d",
+    "title": "Google Sets a Deadline for AI Agents Working in Gmail",
+    "url": "https://realpython.com/ai-news-weekly-2026-11-27/",
+    "summary": "Real Python's weekly AI news for November 21–27, 2026, explained in plain language: Workspace Agent Rules, Claude Skills, and Stolen Prompts.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-11-27T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/ai-news-weekly-2026-11-27/"
+      }
+    ]
+  },
+  {
+    "id": "2c8d86557b8360af",
+    "title": "Sliding Tiles, a Sticky Note in the Wind and a Clock Full of Shapes: Building Loopsii",
+    "url": "https://tympanus.net/codrops/2026/11/28/loopsii/",
+    "summary": "How the Loopsii landing page was designed and built, from the first references to its sliding tiles, sticky-note pricing and WebGPU clock.",
+    "category": "dev",
+    "source_name": "Codrops",
+    "published": "2026-11-28T07:12:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Codrops",
+        "url": "https://tympanus.net/codrops/2026/11/28/loopsii/"
+      }
+    ]
+  },
+  {
+    "id": "4af8d5de410c9744",
+    "title": "Build Like an Agency, Think as an Individual: Introducing Neue Academy",
+    "url": "https://tympanus.net/codrops/2026/11/27/neue-academy/",
+    "summary": "Neue Academy opens on December 1 with tailored learning Paths, bundled tools, its own AI products and weekly live events.",
+    "category": "dev",
+    "source_name": "Codrops",
+    "published": "2026-11-27T14:16:17+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Codrops",
+        "url": "https://tympanus.net/codrops/2026/11/27/neue-academy/"
+      }
+    ]
+  },
+  {
+    "id": "051b0c49791bc3cc",
+    "title": "Laravel AutoBuilder: Build Visual Automation Workflows",
+    "url": "https://laravel-news.com/laravel-autobuilder?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/laravel-autobuilder\"><img alt=\"Laravel AutoBuilder: Build Visual Automation Workflows\" src=\"https://picperf.io/https://laravelnews.s3.amazonaws.com/featured-images/Laravel-AutoBuilder-LN.png\" /></a></p>\n                                        <hr />\n\n                    <p>Laravel AutoBuilder adds a visual workflow editor to your app. Connect Eloquent events, conditions, and actions, then extend it with custom PHP bricks.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-autobuilder\">Laravel AutoBuilder: Build Visual Automation Workflows</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-11-27T05:43:43+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-autobuilder?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ]
+  }
+]
