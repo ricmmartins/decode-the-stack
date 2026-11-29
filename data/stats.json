@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-11-28T20:07:41.624504+00:00",
+  "updated_at": "2026-11-29T13:23:23.917577+00:00",
   "configured_feeds": 242,
-  "editions_published": 26,
-  "headlines_published": 1259,
+  "editions_published": 27,
+  "headlines_published": 1285,
   "sources_credited": 103,
-  "latest_edition_date": "2026-11-28",
-  "latest_headlines": 50,
+  "latest_edition_date": "2026-11-29",
+  "latest_headlines": 26,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 287
+      "headlines": 299
     },
     {
       "name": "InfoQ",
-      "headlines": 119
+      "headlines": 120
     },
     {
       "name": "The Hacker News",
@@ -21,15 +21,15 @@
     },
     {
       "name": "Hacker News (Best)",
-      "headlines": 84
+      "headlines": 87
     },
     {
       "name": "TechCrunch",
-      "headlines": 75
+      "headlines": 76
     },
     {
       "name": "The New Stack",
-      "headlines": 58
+      "headlines": 59
     },
     {
       "name": "The Verge - Tech",
@@ -37,11 +37,11 @@
     },
     {
       "name": "Simon Willison",
-      "headlines": 41
+      "headlines": 42
     },
     {
       "name": "Lobsters",
-      "headlines": 33
+      "headlines": 38
     },
     {
       "name": "Vercel Blog",
@@ -49,11 +49,11 @@
     },
     {
       "name": "Real Python",
-      "headlines": 28
+      "headlines": 29
     },
     {
       "name": "Wired",
-      "headlines": 26
+      "headlines": 27
     },
     {
       "name": "OpenAI Blog",
@@ -423,7 +423,7 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 932
+      "headlines": 957
     },
     {
       "name": "Security",
@@ -431,7 +431,7 @@
     },
     {
       "name": "AI/ML",
-      "headlines": 73
+      "headlines": 74
     },
     {
       "name": "Cloud",
@@ -572,6 +572,11 @@
       "date": "2026-11-28",
       "headlines": 50,
       "sources": 19
+    },
+    {
+      "date": "2026-11-29",
+      "headlines": 26,
+      "sources": 9
     }
   ]
 }
