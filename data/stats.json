@@ -1,47 +1,47 @@
 {
-  "updated_at": "2026-11-29T13:23:23.917577+00:00",
+  "updated_at": "2026-11-30T13:22:11.503694+00:00",
   "configured_feeds": 242,
-  "editions_published": 27,
-  "headlines_published": 1285,
-  "sources_credited": 103,
-  "latest_edition_date": "2026-11-29",
-  "latest_headlines": 26,
+  "editions_published": 28,
+  "headlines_published": 1335,
+  "sources_credited": 106,
+  "latest_edition_date": "2026-11-30",
+  "latest_headlines": 50,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 299
+      "headlines": 311
     },
     {
       "name": "InfoQ",
-      "headlines": 120
+      "headlines": 121
     },
     {
       "name": "The Hacker News",
-      "headlines": 111
+      "headlines": 115
     },
     {
       "name": "Hacker News (Best)",
-      "headlines": 87
+      "headlines": 98
     },
     {
       "name": "TechCrunch",
-      "headlines": 76
+      "headlines": 78
     },
     {
       "name": "The New Stack",
-      "headlines": 59
+      "headlines": 60
     },
     {
       "name": "The Verge - Tech",
-      "headlines": 44
+      "headlines": 47
     },
     {
       "name": "Simon Willison",
-      "headlines": 42
+      "headlines": 44
     },
     {
       "name": "Lobsters",
-      "headlines": 38
+      "headlines": 39
     },
     {
       "name": "Vercel Blog",
@@ -49,11 +49,15 @@
     },
     {
       "name": "Real Python",
-      "headlines": 29
+      "headlines": 30
     },
     {
       "name": "Wired",
-      "headlines": 27
+      "headlines": 29
+    },
+    {
+      "name": "JetBrains Blog",
+      "headlines": 23
     },
     {
       "name": "OpenAI Blog",
@@ -64,20 +68,16 @@
       "headlines": 21
     },
     {
-      "name": "JetBrains Blog",
-      "headlines": 21
-    },
-    {
       "name": "Schneier on Security",
-      "headlines": 19
+      "headlines": 20
     },
     {
       "name": "The Daily WTF",
-      "headlines": 18
+      "headlines": 19
     },
     {
       "name": "CNCF Blog",
-      "headlines": 14
+      "headlines": 15
     },
     {
       "name": "Cloudflare Blog",
@@ -156,7 +156,19 @@
       "headlines": 4
     },
     {
+      "name": "Hugging Face Blog",
+      "headlines": 4
+    },
+    {
       "name": "Raymond Chen (Old New Thing)",
+      "headlines": 4
+    },
+    {
+      "name": "SRE Weekly",
+      "headlines": 4
+    },
+    {
+      "name": "Troy Hunt",
       "headlines": 4
     },
     {
@@ -188,10 +200,6 @@
       "headlines": 3
     },
     {
-      "name": "Hugging Face Blog",
-      "headlines": 3
-    },
-    {
       "name": "Kyle Kingsbury (Aphyr)",
       "headlines": 3
     },
@@ -205,14 +213,6 @@
     },
     {
       "name": "Spacelift Blog",
-      "headlines": 3
-    },
-    {
-      "name": "SRE Weekly",
-      "headlines": 3
-    },
-    {
-      "name": "Troy Hunt",
       "headlines": 3
     },
     {
@@ -296,6 +296,10 @@
       "headlines": 1
     },
     {
+      "name": "Canva Engineering",
+      "headlines": 1
+    },
+    {
       "name": "Cassidy Williams",
       "headlines": 1
     },
@@ -320,6 +324,10 @@
       "headlines": 1
     },
     {
+      "name": "Eric Elliott",
+      "headlines": 1
+    },
+    {
       "name": "Fastly Blog",
       "headlines": 1
     },
@@ -337,6 +345,10 @@
     },
     {
       "name": "Kotlin Blog",
+      "headlines": 1
+    },
+    {
+      "name": "LINE Engineering",
       "headlines": 1
     },
     {
@@ -423,15 +435,15 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 957
+      "headlines": 996
     },
     {
       "name": "Security",
-      "headlines": 154
+      "headlines": 160
     },
     {
       "name": "AI/ML",
-      "headlines": 74
+      "headlines": 77
     },
     {
       "name": "Cloud",
@@ -439,7 +451,7 @@
     },
     {
       "name": "DevOps & SRE",
-      "headlines": 44
+      "headlines": 46
     }
   ],
   "history": [
@@ -577,6 +589,11 @@
       "date": "2026-11-29",
       "headlines": 26,
       "sources": 9
+    },
+    {
+      "date": "2026-11-30",
+      "headlines": 50,
+      "sources": 21
     }
   ]
 }

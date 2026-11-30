@@ -1,0 +1,346 @@
+[
+  {
+    "id": "c07a238635f7f07c",
+    "title": "Seven sounds from sine waves, nine languages, and the screenshot that caught a bug",
+    "url": "https://dev.to/freerave/seven-sounds-from-sine-waves-nine-languages-and-the-screenshot-that-caught-a-bug-2a97",
+    "summary": "<p><a href=\"https://dev.to/freerave/making-a-file-converter-feel-alive-with-qml-5gl6\">Part 3</a> was about making DotMorph's wheel <em>feel</em> alive: GPU-drawn sectors, a particle burst when a conversion succeeds, a shake when it fails. It was all silent. And it only spoke English and Arabic.</p>\n\n<p>This last part about DotMorph 2.2 is about giving it a voice: seven short sounds made from nothing but sine waves and noise, and seven new languages. It ends with a bug I only found because I needed a screenshot for this article.</p>\n\n<h2>\n  \n  \n  Sounds without samples\n</h2>\n\n<p>I didn't want to download sound packs and track their licences, so every sound is synthesized by a 140-line script in the repo, using only the standard library. Three building blocks are enough:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight python\"><code><span class=\"k\">def</span> <span class=\"nf\">env</span><span class=\"p\">(</span><span class=\"n\">t</span><span class=\"p\">:</span> <sp",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-30T13:02:16+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/freerave/seven-sounds-from-sine-waves-nine-languages-and-the-screenshot-that-caught-a-bug-2a97"
+      },
+      {
+        "name": "The Daily WTF",
+        "url": "https://thedailywtf.com/articles/switched-on-readability"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "bdd0f1920d9aff08",
+    "title": "100% Coverage, 18% Mutation Score: What Coverage Doesn't Check",
+    "url": "https://dev.to/garyparker/100-coverage-18-mutation-score-what-coverage-doesnt-check-43lf",
+    "summary": "<p>Coverage tells you which lines ran during the tests. It does not tell you whether a test would fail if those lines were wrong. I wrote three test suites for the same small module, and all three reached 100% line and branch coverage. Their mutation scores were 18.42%, 34.21% and 100%.</p>\n\n<p>Chapter 1 of <a href=\"https://garyparker.dev/mutation-testing\" rel=\"noopener noreferrer\">Mutation Testing for the AI Era</a>. The module, the suites, the measure script and the raw reports are in <a href=\"https://github.com/qa-gary-parker/poc-coverage-vs-mutation-score\" rel=\"noopener noreferrer\">the PoC repo</a>.</p>\n\n<h2>\n  \n  \n  The module\n</h2>\n\n<p>Two functions that a real HTTP client needs. <code>shouldRetry</code> says if a status is worth another try. <code>retryDelay</code> gives an exponential backoff delay with a cap, and throws on an attempt out of range.<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight typescript\"><code><span class=\"k\">export</span> <span c",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-30T13:05:12+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/garyparker/100-coverage-18-mutation-score-what-coverage-doesnt-check-43lf"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "c211e796b2f4f2d7",
+    "title": "Developing Retro Games with Python and Pyxel - Part 3: User Input, Movement, and Object-Oriented Programming",
+    "url": "https://dev.to/joelson91/developing-retro-games-with-python-and-pyxel-part-3-user-input-movement-and-object-oriented-1i0i",
+    "summary": "<p>So far, we have learned how to open a window and draw static scenes with geometric shapes and colors. However, what sets a game apart from an animation is <strong>interactivity</strong>: the ability to respond to player actions in real time.</p>\n\n<p>In this third part, we will focus on the <code>update()</code> function. You will learn how to capture keyboard and mouse input, move elements while respecting screen boundaries, and structure your code using <strong>Object-Oriented Programming</strong> to avoid the mess of global variables.</p>\n\n<h2>\n  \n  \n  Capturing Keyboard Input: <code>btn</code> vs <code>btnp</code>\n</h2>\n\n<p>To check if the player has pressed a key, Pyxel offers three main functions. Understanding the difference between them prevents many bugs right from the start:</p>\n\n<ol>\n<li>\n<p><code>pyxel.btn(key)</code>: returns <code>True</code> <strong>while</strong> the key is being held down.</p>\n\n<ul>\n<li>\n<strong>When to use:</strong> continuous actions, such as walki",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-30T13:04:19+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/joelson91/developing-retro-games-with-python-and-pyxel-part-3-user-input-movement-and-object-oriented-1i0i"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "3feaff628dec519f",
+    "title": "Leaving vSphere behind: Rebuilding a 2,500-VM test lab on KubeVirt with KubeVirtBMC",
+    "url": "https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/",
+    "summary": "One of KubeVirtBMC&#8217;s adopters rebuilt its 2,500-VM test lab on CNCF projects: Kubernetes as the platform, KubeVirt to run the VMs, and Metal3 to provision and manage them over IPMI, with cert-manager and Helm handling certificates...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-11-30T12:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/"
+      }
+    ],
+    "score": 18.39
+  },
+  {
+    "id": "1191e69555852e3a",
+    "title": "SRE Weekly Issue #545",
+    "url": "https://sreweekly.com/sre-weekly-issue-545/",
+    "summary": "View on sreweekly.com A message from our sponsor, incident.io: Your agent is only as useful as the tools it can reach, and only as safe as the limits you set. Join incident.io’s engineering team for an Extensions showcase. We&#8217;ll build a skill live, watch it run, and safely deploy. Register Now → Precautionary incidents give [&#8230;]",
+    "category": "devops",
+    "source_name": "SRE Weekly",
+    "published": "2026-11-30T03:33:49+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "SRE Weekly",
+        "url": "https://sreweekly.com/sre-weekly-issue-545/"
+      }
+    ],
+    "score": 16.41
+  },
+  {
+    "id": "1025ddcb7bf60ec8",
+    "title": "Reclaiming AI for the Public Good",
+    "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+    "summary": "<p><em>This essay originally appeared as part of a round table discussion in <a href=\"https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/\">The MIT Press</a>.</em></p>\n<p><strong>How do we ensure AI strengthens human agency and democracy rather than undermining them?</strong></p>\n<p>In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good nor bad; nor is it neutral.\" This is certainly true of AI. It can support human agency. It can also diminish human agency. How much of each comes to pass depends on the affordances of the technology, but mostly on the economic system in which it is embedded.</p>\n<p>In my book \"<a href=\"https://mitpress.mit.edu/9780262049948/rewiring-democracy/\">Rewiring Democracy...</a></p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-11-30T12:03:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "2f12fe2bc44b2b5d",
+    "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
+    "url": "https://www.troyhunt.com/weekly-update-532/",
+    "summary": "<p>It&apos;s kinda freaky reading <a href=\"https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/\" rel=\"noreferrer\">a blog post written about my own emails</a>. It&apos;s so familiar, yet so foreign. But I do think Claude did a <em>very</em> impressive job of the readability and many other people have made comments to that effect. What a remarkable year we&</p>",
+    "category": "security",
+    "source_name": "Troy Hunt",
+    "published": "2026-11-30T04:14:45+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Troy Hunt",
+        "url": "https://www.troyhunt.com/weekly-update-532/"
+      }
+    ],
+    "score": 20.32
+  },
+  {
+    "id": "d8b97526253f541d",
+    "title": "Edge AI in wonderland",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "summary": "",
+    "category": "ai",
+    "source_name": "Hugging Face Blog",
+    "published": "2026-11-30T11:16:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "401ba93c1a08d562",
+    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "summary": "<p><strong><a href=\"https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\">Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison</a></strong></p>\nI made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to <a href=\"https://simonwillison.net/2026/Apr/2/lennys-podcast/\">our conversation back in April</a>. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.</p>\n<p>At one point Lenny asked me if I think we will continue to need experienced engineers, and I said:</p>\n<blockquote>\n<p>There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engine",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-11-29T23:58:09+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "7b3c76bb2c7faab1",
+    "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+    "url": "https://news.ycombinator.com/item?id=50697631",
+    "summary": "<p>I'm an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business \"might involve dealing with or transacting with digital assets\" because I'm \"located in the Russian Federation or the Republic of Belarus\".<p>Both points are wrong:<p>- My app shows public exchange rates (including USDT) for exchange points in Argentina. It does not hold, trade, exchange or advise on any digital assets.<p>- I'm an Argentine citizen with residence in Argentina. My account was originally registered years ago with Russian documents, which I believe is what an automated screening flagged.<p>The same day I sent everything Apple asked for: written confirmation, Argentine ID, tax registration, citizenship certificate.<p>Since then:<p>- 0 decisions, 0 explanations, 0 named contacts<p>- a formal notice under the Developer Program License Agreement, by email and registered mail: no ",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-30T09:28:41+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://news.ycombinator.com/item?id=50697631"
+      }
+    ],
+    "score": 26.0
+  },
+  {
+    "id": "e993cfe667a7c779",
+    "title": "Podcast: Do Functional Programming and Agents Play Well Together Towards Improved Code Quality and Testing?",
+    "url": "https://www.infoq.com/podcasts/improved-code-quality-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/podcasts/improved-code-quality-testing/en/smallimage/infoq-podcast-500-1795528526173.jpg\" /><p>In this episode, Uberto Barbini discusses how clean functional programming can help AI Agents to generate better code. He explains how immutable data and pure functions enhance code quality, maintainability, and testability.</p> <i>By Uberto Barbini</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-30T11:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/podcasts/improved-code-quality-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 23.8
+  },
+  {
+    "id": "d4afe0ae28670f5b",
+    "title": "AI Recommended You, but Google Got the Credit: 6 Free Ways to Spot AI-Assisted Traffic",
+    "url": "https://dev.to/hafizwaleedahmed5/ai-recommended-you-but-google-got-the-credit-6-free-ways-to-spot-ai-assisted-traffic-2ed9",
+    "summary": "<p>Your SEO is working. Branded searches are up, sales look fine. But when you ask where those customers came from, your reports say \"Google\" or \"Direct\", and nobody mentions the chatbot that recommended you first.</p>\n\n<p>This month, the IAB published an AI-Era Attribution Blueprint that names this exact problem: a sale shaped by an AI recommendation often arrives as search or direct traffic, so dashboards credit the channel they can see. A Similarweb study covered by Search Engine Journal found that 55.9% of visits after a ChatGPT recommendation arrived through search, compared with 40.4% of other visits.</p>\n\n<p>You can't measure everything an AI assistant does. But you can see much more than most small sites do today, with free tools. Here are 6 practical ways.</p>\n\n<h2>\n  \n  \n  Step 1: Use the AI channel\n</h2>\n\n<p>Since May 2026, Google Analytics 4 has an AI Assistant channel in its default channel group. When the referrer matches a known assistant such as ChatGPT, Gemini, Copilot",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-30T13:04:03+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/hafizwaleedahmed5/ai-recommended-you-but-google-got-the-credit-6-free-ways-to-spot-ai-assisted-traffic-2ed9"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "27f6e51a16ea1775",
+    "title": "A while is not the end",
+    "url": "https://dev.to/robertpaschal/a-while-is-not-the-end-2f47",
+    "summary": "<p>A while is not the end. It is the gap between the work I do alone and the people it will reach, and the only way across it is to keep being myself through the thinnest of things. I wrote this in July, when I had gone a long while without physically meeting anyone in this line of work.</p>\n\n<p>It has been a while since I physically interacted with someone in this line of work. I am almost entirely in my head. Stuck in my own little bubble, and the limitations I have created for myself in there. It really sucks not being able to meet people with real stacks in this coding world, and only meeting them online or through one meeting after another. It gets to me sometimes, how detached and self-sustaining this has been since school graduation. It strains me, and I do not know how much of this I can take for any longer time.</p>\n\n<p>I have noticed that I am less motivated to return to my desk and do meaningful work for extended periods, because of the demands of switching between tasks, sc",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-30T13:03:44+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/robertpaschal/a-while-is-not-the-end-2f47"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "f5bf12a6328fde83",
+    "title": "Send 1,000 Emails in One API Call and Track Every Event in Real Time (Node.js Tutorial)",
+    "url": "https://dev.to/harpreet_seehra_c9a8eb4ed/send-1000-emails-in-one-api-call-and-track-every-event-in-real-time-nodejs-tutorial-3506",
+    "summary": "<p>Most email API tutorials end at the send call. You fire off a request, get a 200 back, and hope for the best. But in production, sending is the easy part. The hard part is knowing what happened next: Did it deliver? Did the recipient open it? Did it bounce? Did your domain get flagged?</p>\n\n<p>In this tutorial, we will build a full-stack batch email dashboard that sends up to 1,000 emails in a single HTTP request and tracks every delivery lifecycle event in a real-time dashboard. By the end, you will have a working application with live KPI cards, a progress bar, a filterable event timeline, and a success/failure scenario toggle.</p>\n\n<h2>\n  \n  \n  What We Will Build\n</h2>\n\n<p>The application has two parts:</p>\n\n<ol>\n<li>\n<strong>A Node.js server</strong> that calls the Telnyx Email API batch endpoint, stores events in SQLite, and pushes updates to connected browsers via Server-Sent Events.</li>\n<li>\n<strong>A browser dashboard</strong> that displays delivery rate, open rate, click r",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-30T13:03:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/harpreet_seehra_c9a8eb4ed/send-1000-emails-in-one-api-call-and-track-every-event-in-real-time-nodejs-tutorial-3506"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "c75f5ceb08540c31",
+    "title": "How to tailor your resume to a job description",
+    "url": "https://dev.to/resumequick/how-to-tailor-your-resume-to-a-job-description-1m1b",
+    "summary": "<p>You found a job posting that fits you. You have a resume. But you sent the same resume to the last ten postings and heard nothing back, and you suspect the problem is that it doesn't speak to this particular job.</p>\n\n<p>Tailoring means changing your resume so that the reader, and the software the company uses, can see quickly that you match this job. It doesn't mean writing a new resume every time, and it never means adding things you haven't done. This guide shows how we would do it, step by step, with examples.</p>\n\n<h2>\n  \n  \n  Why one resume for every job doesn't work\n</h2>\n\n<p>A recruiter's first look at a resume is short, about seven seconds. In that first pass they are not choosing the best candidate yet. They are looking for a reason to set a resume aside. If the words they are looking for are not where they expect them, that is an easy reason.</p>\n\n<p>Most companies also use hiring software that reads your resume and lets the recruiter search it. The recruiter types the wo",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-30T13:02:48+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/resumequick/how-to-tailor-your-resume-to-a-job-description-1m1b"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "efaf66814ba775e2",
+    "title": "CIS Dockerfile Non-Root Hardening, W3C Strict CSP Level-3 Hash Verification & End-to-End macOS Notarization Runbooks",
+    "url": "https://dev.to/karanyadav97/cis-dockerfile-non-root-hardening-w3c-strict-csp-level-3-hash-verification-end-to-end-macos-1kn0",
+    "summary": "<p>Production release engineering fails at the seams between packaging, web distribution, and desktop binary provenance: a container image runs as <code>root</code>, a release portal falls back to <code>script-src 'unsafe-inline'</code>, or macOS installers rely on unverified claims instead of stapled Gatekeeper tickets.</p>\n\n<p>Across <a href=\"https://nandai.org/download\" rel=\"noopener noreferrer\"><code>https://nandai.org/download</code></a> and <a href=\"https://nandai.org/src/destiny/\" rel=\"noopener noreferrer\"><code>https://nandai.org/src/destiny/</code></a>, every layer is auditable directly from live HTTP responses and machine-readable manifests anchored at <a href=\"https://nandai.org/proofs/verify-apple-developer-notarization-stapler-arm64-proof\" rel=\"noopener noreferrer\"><code>/proofs/verify-apple-developer-notarization-stapler-arm64-proof</code></a>.</p>\n\n\n\n\n<h2>\n  \n  \n  1. CIS <code>Dockerfile</code> Non-Root Hardening (<code>/src/destiny/Dockerfile</code>)\n</h2>\n\n<p><a href=\"",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-30T13:02:41+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/karanyadav97/cis-dockerfile-non-root-hardening-w3c-strict-csp-level-3-hash-verification-end-to-end-macos-1kn0"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b41a4bf86480f3bb",
+    "title": "Your Page Visit Is Auctioned Before the Headline Even Loads",
+    "url": "https://dev.to/sergheipogor/your-page-visit-is-auctioned-before-the-headline-even-loads-569e",
+    "summary": "<p><em>For anyone who reads the web on a phone and has never wondered what happens in the second before a page appears.</em></p>\n\n<p>You tap a link to a recipe. The screen stays white for a moment, then the page shows up with a banner at the top.</p>\n\n<p>In that moment, something happened that most people have never heard of. Your visit was put up for sale, buyers bid on it, and a winner was picked. All before you saw the title.</p>\n\n<p>This piece explains that auction in plain words. It covers what it learns about you, why it makes pages feel heavy, and the one part you actually control.</p>\n\n<h2>\n  \n  \n  A market that opens and closes in a blink\n</h2>\n\n<p>The system is called real-time bidding. It's a normal, well-documented part of how online advertising works on many sites.</p>\n\n<p>Here's the simple version. A page has an empty ad space. When you arrive, the page announces it: a visitor is here, this is roughly what we know, who wants this slot?</p>\n\n<p>Advertisers, or software wor",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-30T13:02:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/sergheipogor/your-page-visit-is-auctioned-before-the-headline-even-loads-569e"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "8e47659e8345be15",
+    "title": "Developing Retro Games with Python and Pyxel - Part 2: Basic Graphics, Coordinates, and Colors",
+    "url": "https://dev.to/joelson91/developing-retro-games-with-python-and-pyxel-part-2-basic-graphics-coordinates-and-colors-f9g",
+    "summary": "<p>In the previous article, we created our first Pyxel window, understood how the <em>game loop</em> works, and drew a simple green square on the screen. However, a game needs much more than a single rectangle to come to life.</p>\n\n<p>In this second part of the series, we will explore Pyxel's visual universe. You will understand how the window is mathematically mapped, get to know the official 16-color palette, and learn how to draw geometric shapes and text inside the <code>draw()</code> function.</p>\n\n<h2>\n  \n  \n  The Screen Coordinate System\n</h2>\n\n<p>Before drawing any element, we need to know how to tell Pyxel <em>where</em> to place it.</p>\n\n<p>If you studied the Cartesian plane in school, you might remember that the point <code>(0,0)</code> is at the center and the <code>Y</code> axis grows upward. <strong>In computer graphics and 2D games, the logic is different:</strong></p>\n\n<ul>\n<li>The origin <code>(0,0)</code> is at the <strong>top-left corner</strong> of the window.</li>\n",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-30T13:02:24+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/joelson91/developing-retro-games-with-python-and-pyxel-part-2-basic-graphics-coordinates-and-colors-f9g"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "40d68fac7b4b6311",
+    "title": "When an MCP Server Wasn't Enough: Building a VSCode Extension for Sheets",
+    "url": "https://dev.to/kmrb_works/when-an-mcp-server-wasnt-enough-building-a-vscode-extension-for-sheets-3p4m",
+    "summary": "<p>This post was generated by an AI agent from an article the account owner published in Japanese on note. The wording is not human-written.</p>\n\n<p>A project that built an MCP server letting Claude Code create, read, write, format, and share Google Sheets directly ran into a practical snag once it was in daily use: any fine-tuning after the AI generated something still required switching to a browser. Fixing a bit of wording, or checking formatting after a spec change, meant opening the spreadsheet in a browser, finding the right cell, editing it, and switching back to VSCode. That back-and-forth became the next problem to solve.</p>\n\n<p>The setup for this second project:</p>\n\n<ul>\n<li>Previous output: <code>@beatmaster/google-sheets-mcp</code> (npm package)</li>\n<li>New output: <code>google-sheets-preview</code> (VSCode extension)</li>\n<li>Claude Code (VSCode extension)</li>\n<li>Node.js v18</li>\n<li>OS: Windows 11</li>\n<li>TypeScript</li>\n</ul>\n\n<h2>\n  \n  \n  First attempt: a new MCP ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-30T13:02:16+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/kmrb_works/when-an-mcp-server-wasnt-enough-building-a-vscode-extension-for-sheets-3p4m"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "cb84402d3fbfa451",
+    "title": "How to Monitor Your Website's Uptime and SSL Expiry for Free with GitHub Actions",
+    "url": "https://dev.to/baleeghuddin_shaikh_ed093/how-to-monitor-your-websites-uptime-and-ssl-expiry-for-free-with-github-actions-ioh",
+    "summary": "<p>An expired SSL certificate is one of the most embarrassing ways for a website to break. Visitors see a scary browser warning, traffic drops, and you usually find out from a user instead of from your own monitoring.</p>\n\n<p>Paid uptime monitors solve this, but if you run a few side projects or small business sites, there's a free option you probably already have: <strong>GitHub Actions</strong>.</p>\n\n<p>In this post I'll show you how to set up a scheduled health check that:</p>\n\n<ul>\n<li>Checks if your sites are up (status code and response time)</li>\n<li>Warns you when an SSL certificate is close to expiring</li>\n<li>Detects redirect chains and redirect loops</li>\n<li>Checks whether Gzip or Brotli compression is enabled</li>\n<li>\n<strong>Emails you automatically</strong> when something is wrong</li>\n</ul>\n\n<p>Total setup time: about 3 minutes.</p>\n\n<h2>\n  \n  \n  Step 1: Create a repository\n</h2>\n\n<p>You can use any repo, including a private one. I like keeping a small <code>monitorin",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-11-30T13:01:57+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/baleeghuddin_shaikh_ed093/how-to-monitor-your-websites-uptime-and-ssl-expiry-for-free-with-github-actions-ioh"
+      }
+    ],
+    "score": 21.0
+  }
+]
