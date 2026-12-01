@@ -9,7 +9,7 @@
     <link>https://decodethestack.com/</link>
     <language>en-US</language>
     <description>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 13:22:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:59:56 +0000</lastBuildDate>
     <atom:link href="https://decodethestack.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Decode the Stack</itunes:author>
     <itunes:summary>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</itunes:summary>
@@ -28,6 +28,20 @@
       <title>Decode the Stack</title>
       <link>https://decodethestack.com/</link>
     </image>
+    <item>
+      <title>AI’s next test is operational evidence</title>
+      <description>The strongest thread in this briefing is the move from AI capability claims to operational questions: what agents can access, how their work is reviewed, and what their output costs. Cryptography reporting also demands careful distinctions between…</description>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://decodethestack.com/podcast/audio/2026-12-01.mp3?v=aa18f091c471" length="11341053" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://decodethestack.com/podcast/audio/2026-12-01.mp3</guid>
+      <link>https://decodethestack.com/posts/2026-12-01-daily/</link>
+      <itunes:author>Decode the Stack</itunes:author>
+      <itunes:summary>The strongest thread in this briefing is the move from AI capability claims to operational questions: what agents can access, how their work is reviewed, and what their output costs. Cryptography reporting also demands careful distinctions between…</itunes:summary>
+      <itunes:duration>945</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://decodethestack.com/podcast/chapters/2026-12-01.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>Faster software still needs stronger proof</title>
       <description>Monday’s briefing connects a recurring engineering problem: producing an artifact is not the same as proving that it works, reaches users, or deserves their trust. The supplied reporting spans mutation testing, infrastructure migration, release…</description>

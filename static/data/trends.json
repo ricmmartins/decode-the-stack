@@ -1033,28 +1033,57 @@
         "php": 1,
         "llm": 1
       }
+    },
+    {
+      "date": "2026-12-01",
+      "tags": {
+        "anthropic": 5,
+        "netflix": 1,
+        "microsoft": 3,
+        "vercel": 2,
+        "postgresql": 1,
+        "github": 5,
+        "api": 5,
+        "open-source": 2,
+        "kubernetes": 2,
+        "containers": 1,
+        "gitlab": 1,
+        "claude": 5,
+        "dotnet": 1,
+        "openai": 2,
+        "nvidia": 6,
+        "llm": 4,
+        "java": 1,
+        "kotlin": 1,
+        "golang": 1,
+        "gemini": 2,
+        "deepmind": 1,
+        "google": 1,
+        "nodejs": 1,
+        "laravel": 1
+      }
     }
   ],
   "top_tags": [
     "github",
     "claude",
     "api",
+    "nvidia",
     "open-source",
     "google",
-    "nvidia",
     "python",
     "dotnet",
-    "microsoft",
     "anthropic",
-    "cve",
+    "microsoft",
     "openai",
+    "cve",
     "vercel",
+    "llm",
     "aws",
     "golang",
-    "llm",
     "linux",
     "rust",
     "apple",
-    "laravel"
+    "kubernetes"
   ]
 }

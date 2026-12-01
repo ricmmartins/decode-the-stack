@@ -1,0 +1,370 @@
+[
+  {
+    "id": "2fbdd1f7f46ae1a7",
+    "title": "Post-quantum cryptography is still safe",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+    "category": "dev",
+    "source_name": "Cloudflare Blog",
+    "published": "2026-12-01T01:04:14+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/pq-is-still-safe/"
+      }
+    ],
+    "score": 22.81
+  },
+  {
+    "id": "498e7edde3ae2697",
+    "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+    "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+    "summary": "<p><a href=\"https://www.isikdogan.com/\"><em>Leo Isikdogan</em></a><em>, Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec</em></p><p>Image quality is often reduced to one number: resolution. But in professional media production, more pixels barely scratch the surface. It’s only one dimension of improving an image. Each pixel also needs enough bit depth, dynamic range, and color information to survive compositing, color grading, and HDR finishing.</p><p>GlowNet is an image and video enhancement model that helps us meet those real production needs. It takes compressed, low-fidelity, display-referred SDR media and reconstructs an uncompressed, high-fidelity, scene-referred representation. Using a single workflow, it cleans up compression artifacts, increases bit depth from 8-bit to 16-bit, expands dynamic range and color gamut, and upscales resolution to 4K.</p><p>We h",
+    "category": "dev",
+    "source_name": "Netflix Tech Blog",
+    "published": "2026-11-30T17:01:05+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Netflix Tech Blog",
+        "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "705c9cdcec5fc8da",
+    "title": "Build an AI teammate in Teams: Dev Camp and Guidance Sessions",
+    "url": "https://devblogs.microsoft.com/microsoft365dev/build-an-ai-teammate-in-teams-dev-camp-and-guidance-sessions/",
+    "summary": "<p>Two ways to work with us: code along live from December 9 to 11, or book 30 minutes with a Teams Platform engineer and PM to debug your own agent Most agents start in a one-to-one chat. Moving one into a channel or group chat, where a whole team works, needs extra permissions and a [&#8230;]</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/microsoft365dev/build-an-ai-teammate-in-teams-dev-camp-and-guidance-sessions/\">Build an AI teammate in Teams: Dev Camp and Guidance Sessions</a> appeared first on <a href=\"https://devblogs.microsoft.com/microsoft365dev\">Microsoft 365 Developer Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "Microsoft 365 Developer Blog",
+    "published": "2026-11-30T22:59:48+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Microsoft 365 Developer Blog",
+        "url": "https://devblogs.microsoft.com/microsoft365dev/build-an-ai-teammate-in-teams-dev-camp-and-guidance-sessions/"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "85ea7cf88a3395b8",
+    "title": "Bring your own backend for Vercel Board",
+    "url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+    "summary": "<p>The <a href=\"https://github.com/vercel/board\">Vercel Board</a> SDK and the <code>vercel board </code>command can now plug into a backend you bring. A board on your own backend serves the same API as your team's board in Vercel's API. Postgres is the first backend that ships with the SDK.</p><p>Mount the board on an API route with <code>postgres()</code>. It requires a blob store for files.  <code>vercelBlob()</code> keeps files in a private Vercel Blob store, up to 100 MB each. <code>vercelQueues()</code> runs the board's timers, like scheduled messages, on Vercel Queues.</p><div></div><p>Mount the scheduler in a route of its own, and trigger it from the queue topic:</p><div></div><div></div><p>Install <code>pg</code>, <code>@vercel/blob</code>, and <code>@vercel/queue</code> beside it. <code>postgres()</code> reads <code>DATABASE_URL</code> or <code>POSTGRES_URL</code>, or takes a <code>connectionString</code> or <code>pg</code> pool you pass in. Apply the schema that ships with th",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-11-30T21:03:00+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board"
+      },
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli"
+      },
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks"
+      }
+    ],
+    "score": 27.0
+  },
+  {
+    "id": "2c0a9a89635b1ba6",
+    "title": "Stream a Vercel Sandbox desktop to your browser",
+    "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+    "summary": "<p>You can now stream the desktop of a Vercel Sandbox to your browser with <a href=\"https://github.com/vercel-labs/screen-relay\">screen-relay</a>, an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control it in your browser, or watch your agent control the same desktop with the screen-relay CLI.</p><div></div><p>To try it from your terminal, install and sign in to <a href=\"https://vercel.com/docs/sandbox/cli-reference#installation\">Sandbox CLI</a> 4.12.0 or later.</p><div></div><p>The prebuilt image includes screen-relay and a desktop, so you can start streaming in seconds. The last command prints a viewer link with an access token. Open the full link in your browser. Anyone with it can view and control the desktop, so keep it private.</p><p>Only one viewer or agent can control input at a time. To let your agent take over while you watch, select <b>Release control</b> in the viewer.</p><p>Learn ",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-11-30T05:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser"
+      }
+    ],
+    "score": 14.0
+  },
+  {
+    "id": "4a8e0c3eec33a1a7",
+    "title": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
+    "url": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/",
+    "summary": "Kubernetes has become the standard platform for running business applications, from ecommerce services to cloud-native network functions. Workloads are created, scaled and replaced every few minutes, and every container is a potential entry point for an...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-11-30T21:25:45+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/"
+      }
+    ],
+    "score": 18.56
+  },
+  {
+    "id": "b87195a8df2d3cdc",
+    "title": "How to verify your GitLab Duo Agent Platform sandbox rules",
+    "url": "https://about.gitlab.com/blog/verify-duo-agent-platform-sandbox-rules/",
+    "summary": "<p>AI agents that run code on your behalf raise an obvious question: What can they reach? An agent that can call any domain or write anywhere on the filesystem can leak source code, tokens, or data, or pull in a malicious package, putting your projects and credentials at risk.</p><p><a href=\"https://about.gitlab.com/gitlab-duo-agent-platform/\" rel=\"\">GitLab Duo Agent Platform</a> limits that risk with a remote execution sandbox. The sandbox restricts network and filesystem access for flows that run on a GitLab Runner to a fixed baseline plus the domains you approve.</p><p>In this article, you'll learn which <code>agent-config.yml</code> settings change what the sandbox enforces, and how to test the sandbox with a flow that prints its own evidence.</p><h3 id=\"the-challenge-sandbox-rules-are-easy-to-get-wrong\">The challenge: Sandbox rules are easy to get wrong</h3><p>Top-level group owners (or instance administrators on GitLab Self-Managed) set the baseline, and projects can extend it wi",
+    "category": "devops",
+    "source_name": "GitLab Blog",
+    "published": "2026-11-30T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitLab Blog",
+        "url": "https://about.gitlab.com/blog/verify-duo-agent-platform-sandbox-rules/"
+      }
+    ],
+    "score": 13.0
+  },
+  {
+    "id": "97b6fd543ae986a0",
+    "title": "Will AI Break Cryptography This Week?",
+    "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+    "summary": "<p><a href=\"https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos\">Rumors</a> <a href=\"https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/\">are</a> <a href=\"https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/\">swirling</a> <a href=\"https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings\">about</a> some cryptanalytic breakthrough from one of the AI frontier models.</p>\n<p>Meanwhile, the newly formed <a href=\"https://cirg.org/\">Cryptography Incident Review Group</a> (CIRG) will <a href=\"https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/\">review</a> any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography th",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-11-30T17:45:16+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "832c3e1a896c0775",
+    "title": "The CISO's Evolving Role: From Risk to Resilience",
+    "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+    "summary": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-11-30T20:48:18+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience"
+      }
+    ],
+    "score": 18.2
+  },
+  {
+    "id": "9a6351a8716065b1",
+    "title": "Week Progress",
+    "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+    "summary": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/week-progress\">Week Progress</a></p>\n        <p>Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance.</p>\n<p><img alt=\"Week progress dashboard showing 73.52% complete. A horizontal progress bar, labeled Wed through the following Wed, is filled with a blue-to-purple gradient up to partway through Monday. Four cards below read: Time remaining 1d 20h 29m 02s; Time elapsed 5d 3h 30m 57s; Week started Wed, Nov 25 at 11:00 AM; Week ends Wed, Dec 2 at 11:00 AM.\" src=\"https://static.simonwillison.net/static/2026-11-30/image_crop_1896x888_w1896_q1.0.webp\" /></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/an",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-11-30T19:57:27+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/30/week-progress/"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b73fc90e064bc845",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "category": "ai",
+    "source_name": "OpenAI Blog",
+    "published": "2026-11-30T08:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/business/customer-stories/netomi-2026"
+      }
+    ],
+    "score": 16.41
+  },
+  {
+    "id": "19a90a908ae71e51",
+    "title": "People report Claude sabotages any ML-related projects/tasks",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+    "summary": "<p>Article URL: <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/\">https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50698797\">https://news.ycombinator.com/item?id=50698797</a></p>\n<p>Points: 1032</p>\n<p># Comments: 348</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-30T12:09:28+00:00",
+    "coverage_count": 5,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.crowdgpt.net/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/QuixiAI/nvdriver"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
+      }
+    ],
+    "score": 32.09
+  },
+  {
+    "id": "813d070a8ebdce25",
+    "title": "The bill for agentic AI: Why agent-ready schemas are a cost strategy",
+    "url": "https://thenewstack.io/agent-ready-schemas-cost-strategy/",
+    "summary": "<img alt=\"Minimalist 3D render of concentric orange line waves and translucent green peaks mirrored against a deep purple background, illustrating agentic AI workload variance.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"717\" src=\"https://cdn.thenewstack.io/media/2026/11/88f9baf3-allison-saeng-t-lff4owiz4-unsplash-1024x717.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Nvidia reported a record quarter on November 17, posting $115.8 billion in revenue for its fiscal third quarter, up 103%</p>\n<p>The post <a href=\"https://thenewstack.io/agent-ready-schemas-cost-strategy/\">The bill for agentic AI: Why agent-ready schemas are a cost strategy</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-30T18:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/agent-ready-schemas-cost-strategy/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/five-ai-agent-memory-checks/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "441efb4ed75764e2",
+    "title": "CNCF Accepts KubeRay as a Sandbox Project",
+    "url": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/11/kuberay-cncf-sandbox/en/headerimage/header-1795820232892.jpeg\" /><p>CNCF has accepted KubeRay as a sandbox project, bringing governance of the Kubernetes operator under the foundation. KubeRay manages Ray clusters, batch jobs and serving workloads through Kubernetes resources.</p> <i>By Mark Silvester</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-30T22:51:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 23.51
+  },
+  {
+    "id": "e71a5d641c5bfa1c",
+    "title": "Cryptanalytic result from Anthropic: paper title leaked",
+    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+    "summary": "<p>See also \n<a href=\"https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers\" rel=\"nofollow\">https://www.theguardian.com/technology/2026/nov/30/anthropic...</a><p><a href=\"https://scottaaronson.blog/?p=10405\" rel=\"nofollow\">https://scottaaronson.blog/?p=10405</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50701252\">https://news.ycombinator.com/item?id=50701252</a></p>\n<p>Points: 512</p>\n<p># Comments: 708</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-30T15:41:36+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://twitter.com/justalexoki/status/2127397764250456277"
+      }
+    ],
+    "score": 23.0
+  },
+  {
+    "id": "48ebab56c4dd1847",
+    "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
+    "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, configurable retrieval depth, and provider fallbacks. In production query-intent evaluations, it reduced search costs by more than 98% while maintaining accuracy comparable to native search grounding.</p> <i>By Leela Kumili</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-30T14:55:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "f6b18761e38c4c53",
+    "title": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
+    "url": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/",
+    "summary": "<p>Article URL: <a href=\"https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/\">https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50700582\">https://news.ycombinator.com/item?id=50700582</a></p>\n<p>Points: 306</p>\n<p># Comments: 426</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-30T14:53:22+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/"
+      }
+    ],
+    "score": 21.58
+  },
+  {
+    "id": "81c4752937ee3183",
+    "title": "Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J",
+    "url": "https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/11/java-news-roundup-nov23-2026/en/headerimage/java-news-roundup-image-1796057541963.jpg\" /><p>This week's Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0; a point release of Lottie4J; and introducing the Kotlin Security Newsletter.</p> <i>By Michael Redlich</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-11-30T17:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 21.42
+  },
+  {
+    "id": "98b203720f0d2127",
+    "title": "A 5090 has more transistors than existed on the planet in 1972",
+    "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+    "summary": "<p>Article URL: <a href=\"https://piyh.github.io/transistor-history-vs-flagship-devices/\">https://piyh.github.io/transistor-history-vs-flagship-devices/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50703799\">https://news.ycombinator.com/item?id=50703799</a></p>\n<p>Points: 320</p>\n<p># Comments: 141</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-11-30T18:28:15+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/"
+      }
+    ],
+    "score": 21.28
+  },
+  {
+    "id": "736404d7c75e33b8",
+    "title": "Anthropic found 18,000 security holes in its own systems",
+    "url": "https://thenewstack.io/anthropic-claude-dependency-security/",
+    "summary": "<img alt=\"wack-a-mole\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/11/395f7eb3-hj-project-rtlxx5xfys8-unsplash-1024x683.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Anthropic says it has found and fixed more than 18,000 security issues across its internal systems and is using Claude</p>\n<p>The post <a href=\"https://thenewstack.io/anthropic-claude-dependency-security/\">Anthropic found 18,000 security holes in its own systems</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-11-30T18:14:45+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/anthropic-claude-dependency-security/"
+      }
+    ],
+    "score": 21.0
+  }
+]

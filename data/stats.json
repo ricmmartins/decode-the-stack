@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-11-30T13:22:11.503694+00:00",
+  "updated_at": "2026-12-01T01:59:01.564425+00:00",
   "configured_feeds": 242,
-  "editions_published": 28,
-  "headlines_published": 1335,
+  "editions_published": 29,
+  "headlines_published": 1385,
   "sources_credited": 106,
-  "latest_edition_date": "2026-11-30",
+  "latest_edition_date": "2026-12-01",
   "latest_headlines": 50,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 311
+      "headlines": 323
     },
     {
       "name": "InfoQ",
-      "headlines": 121
+      "headlines": 124
     },
     {
       "name": "The Hacker News",
@@ -21,23 +21,23 @@
     },
     {
       "name": "Hacker News (Best)",
-      "headlines": 98
+      "headlines": 103
     },
     {
       "name": "TechCrunch",
-      "headlines": 78
+      "headlines": 82
     },
     {
       "name": "The New Stack",
-      "headlines": 60
+      "headlines": 65
     },
     {
       "name": "The Verge - Tech",
-      "headlines": 47
+      "headlines": 49
     },
     {
       "name": "Simon Willison",
-      "headlines": 44
+      "headlines": 45
     },
     {
       "name": "Lobsters",
@@ -45,7 +45,7 @@
     },
     {
       "name": "Vercel Blog",
-      "headlines": 33
+      "headlines": 35
     },
     {
       "name": "Real Python",
@@ -61,7 +61,7 @@
     },
     {
       "name": "OpenAI Blog",
-      "headlines": 22
+      "headlines": 23
     },
     {
       "name": "Freek Van der Herten",
@@ -69,7 +69,7 @@
     },
     {
       "name": "Schneier on Security",
-      "headlines": 20
+      "headlines": 21
     },
     {
       "name": "The Daily WTF",
@@ -77,23 +77,23 @@
     },
     {
       "name": "CNCF Blog",
-      "headlines": 15
+      "headlines": 16
     },
     {
       "name": "Cloudflare Blog",
-      "headlines": 13
-    },
-    {
-      "name": "Nvidia Developer Blog",
-      "headlines": 13
+      "headlines": 14
     },
     {
       "name": "Dark Reading",
-      "headlines": 12
+      "headlines": 14
+    },
+    {
+      "name": "Nvidia Developer Blog",
+      "headlines": 14
     },
     {
       "name": "Laravel News",
-      "headlines": 10
+      "headlines": 11
     },
     {
       "name": "Grafana Blog",
@@ -108,15 +108,15 @@
       "headlines": 7
     },
     {
+      "name": "Microsoft 365 Developer Blog",
+      "headlines": 7
+    },
+    {
       "name": "Databricks Engineering",
       "headlines": 6
     },
     {
       "name": "Google Developers Blog",
-      "headlines": 6
-    },
-    {
-      "name": "Microsoft 365 Developer Blog",
       "headlines": 6
     },
     {
@@ -136,6 +136,14 @@
       "headlines": 5
     },
     {
+      "name": "CSS-Tricks",
+      "headlines": 5
+    },
+    {
+      "name": "GitLab Blog",
+      "headlines": 5
+    },
+    {
       "name": "Krebs on Security",
       "headlines": 5
     },
@@ -148,11 +156,7 @@
       "headlines": 5
     },
     {
-      "name": "CSS-Tricks",
-      "headlines": 4
-    },
-    {
-      "name": "GitLab Blog",
+      "name": "GitHub Blog",
       "headlines": 4
     },
     {
@@ -180,6 +184,10 @@
       "headlines": 3
     },
     {
+      "name": "Ars Technica",
+      "headlines": 3
+    },
+    {
       "name": "Cloudinary Blog",
       "headlines": 3
     },
@@ -189,10 +197,6 @@
     },
     {
       "name": "DigitalOcean Blog",
-      "headlines": 3
-    },
-    {
-      "name": "GitHub Blog",
       "headlines": 3
     },
     {
@@ -216,8 +220,8 @@
       "headlines": 3
     },
     {
-      "name": "Ars Technica",
-      "headlines": 2
+      "name": "Visual Studio Blog",
+      "headlines": 3
     },
     {
       "name": "Changelog",
@@ -256,6 +260,14 @@
       "headlines": 2
     },
     {
+      "name": "Netflix Tech Blog",
+      "headlines": 2
+    },
+    {
+      "name": "Node.js Blog",
+      "headlines": 2
+    },
+    {
       "name": "PagerDuty Blog",
       "headlines": 2
     },
@@ -273,10 +285,6 @@
     },
     {
       "name": "Twilio Blog",
-      "headlines": 2
-    },
-    {
-      "name": "Visual Studio Blog",
       "headlines": 2
     },
     {
@@ -364,14 +372,6 @@
       "headlines": 1
     },
     {
-      "name": "Netflix Tech Blog",
-      "headlines": 1
-    },
-    {
-      "name": "Node.js Blog",
-      "headlines": 1
-    },
-    {
       "name": "null program (Chris Wellons)",
       "headlines": 1
     },
@@ -435,23 +435,23 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 996
+      "headlines": 1037
     },
     {
       "name": "Security",
-      "headlines": 160
+      "headlines": 163
     },
     {
       "name": "AI/ML",
-      "headlines": 77
+      "headlines": 79
     },
     {
       "name": "Cloud",
-      "headlines": 53
+      "headlines": 55
     },
     {
       "name": "DevOps & SRE",
-      "headlines": 46
+      "headlines": 48
     }
   ],
   "history": [
@@ -594,6 +594,11 @@
       "date": "2026-11-30",
       "headlines": 50,
       "sources": 21
+    },
+    {
+      "date": "2026-12-01",
+      "headlines": 50,
+      "sources": 23
     }
   ]
 }
