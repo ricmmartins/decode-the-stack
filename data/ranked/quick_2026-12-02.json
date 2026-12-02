@@ -1,0 +1,540 @@
+[
+  {
+    "id": "dfddf3a10b46fd12",
+    "title": "Use the Asterisk Wildcard in Excel Find and Replace",
+    "url": "https://dev.to/hodadak_official/use-the-asterisk-wildcard-in-excel-find-and-replace-4910",
+    "summary": "<p>When the same client name appears in different forms, such as \"Saebom Trading (Co.)\" and \"Saebom Trading\", you can standardize them at once using the asterisk (<code>*</code>) wildcard in Excel Find and Replace. You can also clear text inside parentheses by searching for <code>(*)</code> with an empty replacement box.</p>\n\n<p><strong>TL;DR:</strong> Press <code>Ctrl + H</code>, enter <code>Saebom*</code> in Find what, type the standard name in Replace with, and click Replace All.</p>\n\n<h2>\n  \n  \n  Steps\n</h2>\n\n<ol>\n<li>Press <code>Ctrl + H</code> to open the Find and Replace window.</li>\n<li>Type <code>Saebom*</code> in Find what and <code>Saebom Trading</code> in Replace with.</li>\n<li>Click Replace All.</li>\n</ol>\n\n<h2>\n  \n  \n  What I saw\n</h2>\n\n<p>I tested this in Excel for the web (Korean interface) on an 8-row client table. All 5 cells starting with <code>Saebom</code> changed to <code>Saebom Trading</code>, and a notification confirmed 5 matches were replaced. The other 3 clie",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-02T10:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/hodadak_official/use-the-asterisk-wildcard-in-excel-find-and-replace-4910"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "2fe5c3cddfd2b8aa",
+    "title": "Solved exercise: threads that split a calculation in Python",
+    "url": "https://dev.to/kernel_dev/solved-exercise-threads-that-split-a-calculation-in-python-51fe",
+    "summary": "<p><em>Originally published on <a href=\"https://www.larebelion.com/2026/11/solved-exercise-threads-that-split.html\" rel=\"noopener noreferrer\">larebelion.com</a>.</em></p>\n\n<p>Split sensor readings across Python threads, compute partial summaries and merge them without race conditions or output that depends on thread timing.</p>\n\n<p><a href=\"https://www.larebelion.com/p/exercises.html\" rel=\"noopener noreferrer\">Exam Code</a> <span>Python</span> <span>Operating systems</span> <span>Exam level</span> <span>Tested code</span></p>\n\n<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fstorage.googleapis.com%2Flarebelion-img%2Fmedia%2F0c03203bec51bdf3a55f7d8e19a2d998683614aa5d8c447b9f25287ee0cc613d.png\"><img alt=\"Exam Code: Solved exercise: threads that split a calculation in Python\" height=\"420\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=a",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-02T10:29:50+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/kernel_dev/solved-exercise-threads-that-split-a-calculation-in-python-51fe"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "fd9fd227226e19ad",
+    "title": "Atomic CSS in dx-styles: a build option, and when to use it",
+    "url": "https://dev.to/anber/atomic-css-in-dx-styles-a-build-option-and-when-to-use-it-2b31",
+    "summary": "<p>dx-styles 1.6 added a second output model, and 1.7 makes it cheaper when the page renders. By default a style still becomes one class with all of its declarations. With one build option, <code>output: \"atomic\"</code>, every declaration becomes a shared class of its own, an atom, and every other style that sets the same property to the same value reuses it. You write styles the same way in both models; only the build output changes.</p>\n\n<p>Atomic CSS is not new. StyleX, Panda and Compiled are built around it, and the usual pitch is that the stylesheet stops growing with the size of the application. That holds, but it is only part of the trade: the class names move into your JavaScript, the cascade needs rules of its own, and some styles cannot be expressed at all. Which model fits depends on what your application looks like, so we measured both on <a href=\"https://github.com/dx-styles/benchmarks\" rel=\"noopener noreferrer\">our public benchmark</a> and wrote down where each one wins.<",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-02T10:29:12+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/anber/atomic-css-in-dx-styles-a-build-option-and-when-to-use-it-2b31"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b0299deef40bf824",
+    "title": "Start API Troubleshooting with a Minimal Reproducible Request",
+    "url": "https://dev.to/yuan000/start-api-troubleshooting-with-a-minimal-reproducible-request-5bk9",
+    "summary": "<p>Start by reducing the failing request to the smallest payload that still uses the failing endpoint, authentication method, model family, and response mode, then preserve the HTTP status, complete error body, and trace identifier. A successful diagnosis either produces a specific, reproducible response under controlled conditions or restores the expected result without changing unrelated application behavior.<br />\nThe first step matters because an API failure can arrive as a mixed symptom: the application reports a generic exception, the server returns a status code, and the client may retry several times before the error becomes visible. Separating transport, authentication, route selection, payload validation, capacity, and output handling makes it possible to compare one variable at a time. If the reduced request succeeds while the production request fails, compare the two field by field. If every reduced request fails, move outward through the request boundary in the same order.",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-02T10:27:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/yuan000/start-api-troubleshooting-with-a-minimal-reproducible-request-5bk9"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "3eee478beab424aa",
+    "title": "Context is the new schema: Why shared meaning is an engineering problem now.",
+    "url": "https://thenewstack.io/context-is-new-schema/",
+    "summary": "<img alt=\"Abstract 3D render of intertwined liquid metal strands reflecting red and blue light, representing AI data context.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/ca50c41a-point-normal-w_5207sju24-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>AI agents rarely fail because the data is malformed. They fail because the same word means different things in different</p>\n<p>The post <a href=\"https://thenewstack.io/context-is-new-schema/\">Context is the new schema: Why shared meaning is an engineering problem now.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-01T16:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/context-is-new-schema/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/claude-sabotage-ml-research/"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "aa71f6cfa7a6adfc",
+    "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+    "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+    "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.\n\nCampaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-02T09:26:17+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
+      }
+    ],
+    "score": 19.9
+  },
+  {
+    "id": "a6a236a68335d5a7",
+    "title": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
+    "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes, reviewing pull requests and scheduled codebase hygiene.</p> <i>By Robert Krzaczyński</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-01T19:50:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 19.82
+  },
+  {
+    "id": "5555dbd831f75e10",
+    "title": "Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation",
+    "url": "https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/",
+    "summary": "Stack Overflow Director of Platform Engineering Peter O’Connor sits down with Sagnik Nandy, CTO at Docusign. They dive into how engineering leaders can cut through AI hype with a relentless &quot;so what?&quot; mindset, why PR counts are a flawed metric in the age of AI-assisted coding, and why the best platforms are designed for eventual deprecation rather than permanence.",
+    "category": "dev",
+    "source_name": "Stack Overflow Blog",
+    "published": "2026-12-02T05:40:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Stack Overflow Blog",
+        "url": "https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/"
+      }
+    ],
+    "score": 19.76
+  },
+  {
+    "id": "2d6387f9219bd2db",
+    "title": "Jensen Huang’s congressional gauntlet is just getting started",
+    "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+    "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to his [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-01T22:53:54+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+      }
+    ],
+    "score": 19.6
+  },
+  {
+    "id": "267d9ce0baebd011",
+    "title": "Introducing Sonnet 4.6",
+    "url": "https://www.anthropic.com/news/claude-sonnet-4-6",
+    "summary": "Claude Sonnet 4.6 is a full upgrade of the model’s skills across coding, computer use, long-reasoning, agent planning, knowledge work, and design. ",
+    "category": "ai",
+    "source_name": "Anthropic Blog",
+    "published": "2026-02-17T00:00:00+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Anthropic Blog",
+        "url": "https://www.anthropic.com/news/claude-sonnet-4-5"
+      },
+      {
+        "name": "Anthropic Blog",
+        "url": "https://www.anthropic.com/news/claude-sonnet-5"
+      },
+      {
+        "name": "Anthropic Blog",
+        "url": "https://www.anthropic.com/news/claude-sonnet-4-6"
+      }
+    ],
+    "score": 19.47
+  },
+  {
+    "id": "cba3cf4cfac5f183",
+    "title": "“There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots",
+    "url": "https://thenewstack.io/aws-continuum-agent-security-blindspots/",
+    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"557\" src=\"https://cdn.thenewstack.io/media/2026/12/e89293d1-img_6163-1024x557.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>In mathematics, a continuum is a theory or model that defines and guarantees a gradual transition from one condition to</p>\n<p>The post <a href=\"https://thenewstack.io/aws-continuum-agent-security-blindspots/\">“There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-01T21:27:12+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/aws-continuum-agent-security-blindspots/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "c0ad03dd978f20e3",
+    "title": "Google tried to wall off its coding agent, Antigravity. Developers had other plans.",
+    "url": "https://thenewstack.io/google-antigravity-orchestration-terms/",
+    "summary": "<img alt=\"Man against a brick wall\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"768\" src=\"https://cdn.thenewstack.io/media/2026/12/7caa9234-ubaid-e-alyafizi-f1n95dhtrpg-unsplash-1024x768.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Google has revised its Antigravity terms of service after developers pushed back against restrictions on third-party agent orchestration. Developers can</p>\n<p>The post <a href=\"https://thenewstack.io/google-antigravity-orchestration-terms/\">Google tried to wall off its coding agent, Antigravity. Developers had other plans.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-01T20:58:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/google-antigravity-orchestration-terms/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "9766606cabd76990",
+    "title": "SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear.",
+    "url": "https://thenewstack.io/spacex-cursor-grok-build/",
+    "summary": "<img alt=\"A developer sitting in front of a computer terminal.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"725\" src=\"https://cdn.thenewstack.io/media/2026/12/41803776-greg-daines-rgax9iqpwmy-unsplash-1024x725.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Cursor, one of the most prominent players in AI coding, is no more &#8212; in name, at least. After mounting</p>\n<p>The post <a href=\"https://thenewstack.io/spacex-cursor-grok-build/\">SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-01T20:32:47+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/spacex-cursor-grok-build/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "11afdaada8e1e869",
+    "title": "GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules",
+    "url": "https://thenewstack.io/agents-md-instruction-files/",
+    "summary": "<img alt=\"Robot and human puppet\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"745\" src=\"https://cdn.thenewstack.io/media/2026/12/935c3563-silverfork-studio-eruptagfepi-unsplash-1024x745.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Coding agents are helping rewrite the repository instructions that govern their behavior, raising concerns about how developers review and enforce</p>\n<p>The post <a href=\"https://thenewstack.io/agents-md-instruction-files/\">GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-01T19:12:16+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/agents-md-instruction-files/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "562f2a23b8564a9f",
+    "title": "Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability",
+    "url": "https://thenewstack.io/kubernetes-workload-portability-vmware/",
+    "summary": "<img alt=\"In this episode of The New Stack Podcast, recorded at KubeCon + CloudNativeCon in Salt Lake City, Dilpreet Bindra, senior director of engineering for VMware Cloud Foundation at Broadcom, discusses how industry-wide collaboration is helping make Kubernetes more enterprise-ready.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/11/770bd484-thumbnail-27-1024x576.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>A major airline wanted developers to have the same experience deploying to Amazon EKS in the cloud and to VMware&#8217;s</p>\n<p>The post <a href=\"https://thenewstack.io/kubernetes-workload-portability-vmware/\">Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-01T18:15:52+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/kubernetes-workload-portability-vmware/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "a7da307d14042b39",
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-01T17:45:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+      },
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+      }
+    ],
+    "score": 18.95
+  },
+  {
+    "id": "a2b50b9e1948c217",
+    "title": "Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study",
+    "url": "https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/presentations/red-hat-agentic-ai-sdlc/en/mediumimage/catherine-weeks-medium-1793801383702.jpg\" /><p>Catherine Weeks discusses Red Hat's framework for scaling agentic AI across the SDLC. She shares how engineering teams balance copilots and autonomous AI factories across organizational, team, and individual layers - automating painful bottlenecks like oversized RFEs while using custom eval harnesses, sandboxing, and human-in/on-the-loop controls to ensure speed never compromises software quality.</p> <i>By Catherine Weeks</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-01T11:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "d2e2506b75ba3d39",
+    "title": "A Three-Point Plan for AI Regulation",
+    "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
+    "summary": "<p><em>This essay was written with Nathan E. Sanders, and originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan\">The Guardian</a>.</em></p>\n<p>This month&#8217;s elections demonstrated the American public&#8217;s urgent demand for change. But they also revealed a glaring problem for the Democrats&#8217; policy agenda: they haven&#8217;t presented a compelling plan around AI.</p>\n<p>This is important, because AI isn&#8217;t just a political issue in itself: it&#8217;s also a primary force behind both the <a href=\"https://www.theguardian.com/technology/2026/nov/06/ai-disruption-job-quitting\">economic disruption</a> and <a href=\"https://futurism.com/future-society/ai-billionaires-elections-backfiring\">political corruption</a> that drove so many voters to the polls.</p>\n<p>As AI companies and their boosters tossed around <a href=\"https://www.theguardian.com/us-news/ng-interactive/2026/oct/31/elon-musk-midterms-spending-visualized",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-01T12:02:04+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "708773a1667d66fb",
+    "title": "QCon San Francisco 2026: Kent Beck on Features With Futures",
+    "url": "https://www.infoq.com/news/2026/12/qcon-sf-kent-beck-features/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/qcon-sf-kent-beck-features/en/headerimage/generatedHeaderImage-1796118139911.jpg\" /><p>Kent Beck argued at QCon San Francisco 2026 that AI coding tools consume future development options faster than earlier methods. He distinguished features from \"futures\" and recommended alternating delivery with refactoring. He also said tools should preserve human struggle, flow, and belonging. He offered exercises instead of solutions.</p> <i>By Daniel Curtis</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-01T13:20:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/qcon-sf-kent-beck-features/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 17.99
+  },
+  {
+    "id": "4a4fae584529b515",
+    "title": "Use Merged Pull Requests To Guide AI Reviews",
+    "url": "https://glebbahmutov.com/blog/use-merged-pull-requests/",
+    "summary": "<p>Here is a neat little trick to simplify guiding AI code reviews. In addition to maintaining agent instructions for code reviews, tell the",
+    "category": "dev",
+    "source_name": "Gleb Bahmutov",
+    "published": "2026-12-02T05:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Gleb Bahmutov",
+        "url": "https://glebbahmutov.com/blog/use-merged-pull-requests/"
+      }
+    ],
+    "score": 17.4
+  },
+  {
+    "id": "8cda4f35a5c49c10",
+    "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+    "summary": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-12-02T07:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa"
+      }
+    ],
+    "score": 17.33
+  },
+  {
+    "id": "b85cc5de603e3e86",
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "summary": "<p>Article URL: <a href=\"https://www.requesty.ai/blog/claude-5-minute-prompt-cache\">https://www.requesty.ai/blog/claude-5-minute-prompt-cache</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50717029\">https://news.ycombinator.com/item?id=50717029</a></p>\n<p>Points: 403</p>\n<p># Comments: 174</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-01T16:27:59+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+      }
+    ],
+    "score": 17.18
+  },
+  {
+    "id": "5b9981c33e3c8987",
+    "title": "You can now use Claude by talking to your Apple Watch",
+    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-01T23:25:16+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+      }
+    ],
+    "score": 17.17
+  },
+  {
+    "id": "f2ae8061899a84eb",
+    "title": "AI can find open-source vulnerabilities. Fixing them is another matter.",
+    "url": "https://thenewstack.io/broadcom-ai-vulnerability-remediation/",
+    "summary": "<img alt=\"Motion-blurred orange neon streaks sweeping past glowing blue panels, an abstract take on rapid software patching\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"731\" src=\"https://cdn.thenewstack.io/media/2026/11/0b3f9fe2-josue-sanchez-y1g4mf4z6js-unsplash-1024x731.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Artificial intelligence has made finding software vulnerabilities considerably easier. Fixing them is another matter, as Broadcom discovered when it began</p>\n<p>The post <a href=\"https://thenewstack.io/broadcom-ai-vulnerability-remediation/\">AI can find open-source vulnerabilities. Fixing them is another matter.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-01T15:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/broadcom-ai-vulnerability-remediation/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "a6e0374839c21f31",
+    "title": "Deployment throughput shows where AI coding gains stall",
+    "url": "https://thenewstack.io/deployment-throughput-shows-where-ai-coding-gains-stall/",
+    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"648\" src=\"https://cdn.thenewstack.io/media/2026/12/5d593ecf-beatriz-camaleao-0gioxx3xbwi-unsplash-1024x648.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Despite the introduction and evolution of AI assistants and agents, deployment rates remained flat through 2024 and 2025. However, in</p>\n<p>The post <a href=\"https://thenewstack.io/deployment-throughput-shows-where-ai-coding-gains-stall/\">Deployment throughput shows where AI coding gains stall</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-01T14:44:18+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/deployment-throughput-shows-where-ai-coding-gains-stall/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "bfefe9e8be1a3646",
+    "title": "Runpod can now manage the GPUs you already own",
+    "url": "https://thenewstack.io/runpod-hybrid-cloud-gpus/",
+    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"1024\" src=\"https://cdn.thenewstack.io/media/2026/11/adad4c7e-runpod-billboard-768x1024.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"768\" /><p>Runpod on Tuesday launched Runpod Hybrid Cloud, which brings the GPUs a company already owns or rents under Runpod&#8217;s orchestration</p>\n<p>The post <a href=\"https://thenewstack.io/runpod-hybrid-cloud-gpus/\">Runpod can now manage the GPUs you already own</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-01T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/runpod-hybrid-cloud-gpus/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "8385bfe209c91722",
+    "title": "My team kept hiring for a year. We didn’t hire a single junior engineer.",
+    "url": "https://thenewstack.io/ai-agents-junior-engineers/",
+    "summary": "<img alt=\"Abstract red geometric wireframe structure floating in a dark void, illustrating AI coding verification.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/6dcc238f-aakash-dhage-gxxn-6gq628-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>I&#8217;ve been on the same team for a year. In that time, we&#8217;ve hired steadily and never once brought on</p>\n<p>The post <a href=\"https://thenewstack.io/ai-agents-junior-engineers/\">My team kept hiring for a year. We didn&#8217;t hire a single junior engineer.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-01T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/ai-agents-junior-engineers/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "c43d207f10a1f687",
+    "title": "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands",
+    "url": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/optimizely-malware-attack/en/headerimage/generatedHeaderImage-1795532567991.jpg\" /><p>Some of the world's largest organisations have unknowingly been distributing malware to their website visitors after attackers compromised JavaScript delivered through Optimizely's Web Experimentation platform.</p> <i>By Craig Risi</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-01T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 16.66
+  },
+  {
+    "id": "6ef5242895933d46",
+    "title": "Claude for Life Sciences",
+    "url": "https://www.anthropic.com/news/claude-for-life-sciences",
+    "summary": "Discover how Claude accelerates life sciences research with new scientific connectors, skills, and improved performance for drug discovery and clinical work.",
+    "category": "ai",
+    "source_name": "Anthropic Blog",
+    "published": "2025-10-20T00:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Anthropic Blog",
+        "url": "https://www.anthropic.com/news/claude-for-life-sciences"
+      },
+      {
+        "name": "Anthropic Blog",
+        "url": "https://www.anthropic.com/news/healthcare-life-sciences"
+      }
+    ],
+    "score": 16.57
+  },
+  {
+    "id": "1b12c2833e87b165",
+    "title": "Introducing the Anthropic Cyber Mission",
+    "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
+    "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+    "category": "ai",
+    "source_name": "Anthropic Blog",
+    "published": "2026-10-08T00:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Anthropic Blog",
+        "url": "https://www.anthropic.com/news/anthropic-cyber-mission"
+      },
+      {
+        "name": "Anthropic Blog",
+        "url": "https://www.anthropic.com/news/enterprise-frontier-safeguards"
+      }
+    ],
+    "score": 16.26
+  }
+]

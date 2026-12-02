@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-12-01T01:59:01.564425+00:00",
+  "updated_at": "2026-12-02T10:58:37.135664+00:00",
   "configured_feeds": 242,
-  "editions_published": 29,
-  "headlines_published": 1385,
-  "sources_credited": 106,
-  "latest_edition_date": "2026-12-01",
+  "editions_published": 30,
+  "headlines_published": 1435,
+  "sources_credited": 107,
+  "latest_edition_date": "2026-12-02",
   "latest_headlines": 50,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 323
+      "headlines": 333
     },
     {
       "name": "InfoQ",
-      "headlines": 124
+      "headlines": 129
     },
     {
       "name": "The Hacker News",
-      "headlines": 115
+      "headlines": 117
     },
     {
       "name": "Hacker News (Best)",
-      "headlines": 103
+      "headlines": 105
     },
     {
       "name": "TechCrunch",
-      "headlines": 82
+      "headlines": 85
     },
     {
       "name": "The New Stack",
-      "headlines": 65
+      "headlines": 77
     },
     {
       "name": "The Verge - Tech",
-      "headlines": 49
+      "headlines": 50
     },
     {
       "name": "Simon Willison",
-      "headlines": 45
+      "headlines": 47
     },
     {
       "name": "Lobsters",
-      "headlines": 39
+      "headlines": 40
     },
     {
       "name": "Vercel Blog",
-      "headlines": 35
+      "headlines": 37
     },
     {
       "name": "Real Python",
@@ -53,7 +53,7 @@
     },
     {
       "name": "Wired",
-      "headlines": 29
+      "headlines": 30
     },
     {
       "name": "JetBrains Blog",
@@ -65,11 +65,11 @@
     },
     {
       "name": "Freek Van der Herten",
-      "headlines": 21
+      "headlines": 22
     },
     {
       "name": "Schneier on Security",
-      "headlines": 21
+      "headlines": 22
     },
     {
       "name": "The Daily WTF",
@@ -80,28 +80,28 @@
       "headlines": 16
     },
     {
+      "name": "Dark Reading",
+      "headlines": 15
+    },
+    {
+      "name": "Nvidia Developer Blog",
+      "headlines": 15
+    },
+    {
       "name": "Cloudflare Blog",
       "headlines": 14
     },
     {
-      "name": "Dark Reading",
-      "headlines": 14
-    },
-    {
-      "name": "Nvidia Developer Blog",
-      "headlines": 14
-    },
-    {
       "name": "Laravel News",
+      "headlines": 12
+    },
+    {
+      "name": "Anthropic Blog",
       "headlines": 11
     },
     {
       "name": "Grafana Blog",
       "headlines": 8
-    },
-    {
-      "name": "Anthropic Blog",
-      "headlines": 7
     },
     {
       "name": "Martin Fowler",
@@ -112,6 +112,14 @@
       "headlines": 7
     },
     {
+      "name": "Stack Overflow Blog",
+      "headlines": 7
+    },
+    {
+      "name": "Azure DevOps Blog",
+      "headlines": 6
+    },
+    {
       "name": "Databricks Engineering",
       "headlines": 6
     },
@@ -120,7 +128,7 @@
       "headlines": 6
     },
     {
-      "name": "Stack Overflow Blog",
+      "name": "Risky Business (Podcast)",
       "headlines": 6
     },
     {
@@ -129,10 +137,6 @@
     },
     {
       "name": "Azure Blog",
-      "headlines": 5
-    },
-    {
-      "name": "Azure DevOps Blog",
       "headlines": 5
     },
     {
@@ -152,7 +156,7 @@
       "headlines": 5
     },
     {
-      "name": "Risky Business (Podcast)",
+      "name": "Zapier Engineering",
       "headlines": 5
     },
     {
@@ -173,10 +177,6 @@
     },
     {
       "name": "Troy Hunt",
-      "headlines": 4
-    },
-    {
-      "name": "Zapier Engineering",
       "headlines": 4
     },
     {
@@ -201,6 +201,10 @@
     },
     {
       "name": "Grab Tech",
+      "headlines": 3
+    },
+    {
+      "name": "Kubernetes Blog",
       "headlines": 3
     },
     {
@@ -245,10 +249,6 @@
     },
     {
       "name": "Google AI Blog",
-      "headlines": 2
-    },
-    {
-      "name": "Kubernetes Blog",
       "headlines": 2
     },
     {
@@ -344,6 +344,10 @@
       "headlines": 1
     },
     {
+      "name": "Gleb Bahmutov",
+      "headlines": 1
+    },
+    {
       "name": "Heroku Engineering",
       "headlines": 1
     },
@@ -435,23 +439,23 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1037
+      "headlines": 1072
     },
     {
       "name": "Security",
-      "headlines": 163
+      "headlines": 168
     },
     {
       "name": "AI/ML",
-      "headlines": 79
+      "headlines": 85
     },
     {
       "name": "Cloud",
-      "headlines": 55
+      "headlines": 57
     },
     {
       "name": "DevOps & SRE",
-      "headlines": 48
+      "headlines": 50
     }
   ],
   "history": [
@@ -597,6 +601,11 @@
     },
     {
       "date": "2026-12-01",
+      "headlines": 50,
+      "sources": 23
+    },
+    {
+      "date": "2026-12-02",
       "headlines": 50,
       "sources": 23
     }

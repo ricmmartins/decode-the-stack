@@ -9,7 +9,7 @@
     <link>https://decodethestack.com/</link>
     <language>en-US</language>
     <description>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 01:59:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:59:27 +0000</lastBuildDate>
     <atom:link href="https://decodethestack.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Decode the Stack</itunes:author>
     <itunes:summary>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</itunes:summary>
@@ -28,6 +28,20 @@
       <title>Decode the Stack</title>
       <link>https://decodethestack.com/</link>
     </image>
+    <item>
+      <title>Faster agents put engineering controls in focus</title>
+      <description>Wednesday’s briefing connects faster software production with the infrastructure, diagnostics, and controls needed to make it useful. Alongside new agent-oriented platforms, the reporting highlights practical constraints: resource contention, privileged CI…</description>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://decodethestack.com/podcast/audio/2026-12-02.mp3?v=6945c48f26b4" length="11351397" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://decodethestack.com/podcast/audio/2026-12-02.mp3</guid>
+      <link>https://decodethestack.com/posts/2026-12-02-daily/</link>
+      <itunes:author>Decode the Stack</itunes:author>
+      <itunes:summary>Wednesday’s briefing connects faster software production with the infrastructure, diagnostics, and controls needed to make it useful. Alongside new agent-oriented platforms, the reporting highlights practical constraints: resource contention, privileged CI…</itunes:summary>
+      <itunes:duration>946</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://decodethestack.com/podcast/chapters/2026-12-02.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>AI’s next test is operational evidence</title>
       <description>The strongest thread in this briefing is the move from AI capability claims to operational questions: what agents can access, how their work is reviewed, and what their output costs. Cryptography reporting also demands careful distinctions between…</description>
