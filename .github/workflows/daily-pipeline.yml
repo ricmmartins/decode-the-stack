@@ -1,0 +1,88 @@
+name: Daily Pipeline — Ingest, Synthesize & Publish
+
+on:
+  schedule:
+    # Primary: daily at 13:00 UTC
+    - cron: '0 13 * * *'
+    # Backup: 13:45 UTC in case the primary doesn't fire
+    - cron: '45 13 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Force regeneration even if the edition exists'
+        type: boolean
+        default: false
+      edition_date:
+        description: 'Optional recovery edition date (YYYY-MM-DD, not in the future)'
+        type: string
+        default: ''
+
+concurrency:
+  group: daily-pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+  COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null 2>&1
+          pip install -r pipeline/requirements.txt
+
+      - name: Install Copilot CLI
+        run: npm install --global @github/copilot@1.0.105
+
+      - name: Run full pipeline
+        working-directory: pipeline
+        env:
+          FORCE: ${{ inputs.force || false }}
+          EDITION_DATE: ${{ inputs.edition_date || '' }}
+        run: |
+          set -euo pipefail
+          args=()
+          if [ "$FORCE" = "true" ]; then
+            args+=(--force)
+          fi
+          if [ -n "$EDITION_DATE" ]; then
+            python - <<'PY'
+          import os
+          from datetime import date, datetime, timezone
+          value = os.environ["EDITION_DATE"]
+          parsed = date.fromisoformat(value)
+          if parsed.isoformat() != value or parsed > datetime.now(timezone.utc).date():
+              raise SystemExit("edition_date must be YYYY-MM-DD and cannot be in the future.")
+          PY
+            args+=(--date "$EDITION_DATE")
+          fi
+          python run_pipeline.py "${args[@]}"
+
+      - name: Commit new edition
+        run: |
+          set -euo pipefail
+          git config user.name "Decode the Stack Bot"
+          git config user.email "bot@decodethestack.com"
+          for dir in content data static; do
+            [ -d "$dir" ] && git add "$dir"
+          done
+          git diff --staged --quiet && echo "No changes to commit" && exit 0
+          git commit -m "Publish English daily edition — $(date +%Y-%m-%d)"
+          git pull --rebase
+          git push
