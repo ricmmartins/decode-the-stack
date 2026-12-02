@@ -336,7 +336,7 @@ Pedro: Let us look at the engineering trade-offs."""
 
         with tempfile.TemporaryDirectory() as directory:
             with (
-                patch.dict("os.environ", {"OPENAI_KEY": "test-key"}),
+                patch.dict("os.environ", {"OPENAI_KEY": "test-key", "TTS_PROVIDER": "openai"}),
                 patch.object(podcast, "_synthesize_openai_segments", side_effect=partial_openai),
                 patch.object(podcast, "_synthesize_edge_segments", side_effect=complete_edge),
                 patch.object(podcast, "_assemble_audio", side_effect=lambda segments, path: (
@@ -349,7 +349,7 @@ Pedro: Let us look at the engineering trade-offs."""
     def test_failed_tts_never_assembles_partial_episode(self):
         with tempfile.TemporaryDirectory() as directory:
             with (
-                patch.dict("os.environ", {"OPENAI_KEY": "test-key"}),
+                patch.dict("os.environ", {"OPENAI_KEY": "test-key", "TTS_PROVIDER": "openai"}),
                 patch.object(podcast, "_synthesize_openai_segments", return_value=False),
                 patch.object(podcast, "_synthesize_edge_segments", return_value=False),
                 patch.object(podcast, "_assemble_audio") as assemble,
