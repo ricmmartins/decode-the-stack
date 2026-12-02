@@ -64,7 +64,7 @@ class PostGenerationTests(unittest.TestCase):
             audio = root / "static/podcast/audio/2026-11-02.mp3"
             audio.parent.mkdir(parents=True)
             audio.write_bytes(b"ID3-test-audio")
-            def editor(system, user, label):
+            def editor(system, user, label, **kwargs):
                 if label == "Humanizer editorial review":
                     return user
                 return json.dumps(dict(
