@@ -1,4 +1,9 @@
-"""Contextual English synthesis with explicit Copilot or legacy API selection."""
+"""Contextual English synthesis.
+
+Free LLM providers run first (Groq, then Gemini) with the Copilot CLI as
+the last fallback. Paid OpenAI/Azure providers run only when named in
+LLM_PROVIDER_ORDER. LLM_PROVIDER=copilot keeps the strict Copilot-only mode.
+"""
 
 import json
 import os
@@ -7,7 +12,7 @@ import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from copilot_client import _call_copilot
+from copilot_client import CopilotError, _call_copilot
 
 PROJECT_DIR = Path(__file__).parent.parent
 DATA_RANKED_DIR = PROJECT_DIR / "data" / "ranked"
@@ -173,12 +178,16 @@ def _call_groq(system_prompt, user_prompt, label="", max_tokens=6000, temperatur
     if not api_key:
         return None
 
+    model = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b")
+    # Groq's free tier limits tokens per minute; cap output tokens so a
+    # single request stays under that ceiling.
+    max_tokens = min(max_tokens, int(os.environ.get("GROQ_MAX_TOKENS", "2500")))
     client = OpenAI(api_key=api_key, base_url="https://api.groq.com/openai/v1")
 
-    print(f"[AI] [{label}] Sending to Groq (Llama 3.3 70B)...")
+    print(f"[AI] [{label}] Sending to Groq ({model})...")
     try:
         response = client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model=model,
             messages=[
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt},
@@ -232,18 +241,87 @@ def _call_azure_openai(system_prompt, user_prompt, label="", max_tokens=6000, te
         return None
 
 
-def _call_llm(system_prompt, user_prompt, label="", max_tokens=6000, temperature=0.7):
-    """Use the selected text provider, with no API fallback from Copilot."""
+def _call_gemini(system_prompt, user_prompt, label="", max_tokens=6000, temperature=0.7):
+    """Single Gemini API call through Google's OpenAI-compatible endpoint."""
+    from openai import OpenAI
+
+    api_key = os.environ.get("GEMINI_API_KEY")
+    if not api_key:
+        return None
+
+    model = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
+    client = OpenAI(
+        api_key=api_key,
+        base_url="https://generativelanguage.googleapis.com/v1beta/openai/",
+    )
+
+    print(f"[AI] [{label}] Sending to Gemini ({model})...")
+    try:
+        response = client.chat.completions.create(
+            model=model,
+            messages=[
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": user_prompt},
+            ],
+            temperature=temperature,
+            max_tokens=max_tokens,
+        )
+        content = response.choices[0].message.content
+        if not content or not content.strip():
+            print(f"[WARN]  [{label}] Gemini returned empty content")
+            return None
+        usage = getattr(response, "usage", None)
+        tokens = getattr(usage, "total_tokens", 0)
+        print(f"[OK] [{label}] Gemini complete ({len(content)} chars, {tokens} tokens)")
+        return content.strip()
+    except Exception as e:
+        print(f"[WARN]  [{label}] Gemini error: {e}")
+        return None
+
+
+def _call_copilot_provider(system_prompt, user_prompt, label="", max_tokens=6000, temperature=0.7):
+    """Copilot CLI as a fallback provider; failures fall through as None."""
+    if not os.environ.get("COPILOT_GITHUB_TOKEN"):
+        return None
+    print(f"[AI] [{label}] Sending to Copilot CLI...")
+    try:
+        content = _call_copilot(system_prompt, user_prompt)
+    except CopilotError as e:
+        print(f"[WARN]  [{label}] Copilot error: {e}")
+        return None
+    if not content or not content.strip():
+        print(f"[WARN]  [{label}] Copilot returned empty content")
+        return None
+    print(f"[OK] [{label}] Copilot complete ({len(content)} chars)")
+    return content
+
+
+def _provider_order(provider_order=None):
+    raw_order = provider_order
+    if raw_order is None:
+        raw_order = os.environ.get("LLM_PROVIDER_ORDER", "groq,copilot")
+    if isinstance(raw_order, str):
+        names = [name.strip().lower() for name in raw_order.split(",")]
+    else:
+        names = [str(name).strip().lower() for name in raw_order]
+    aliases = {"azure_openai": "azure", "azure-openai": "azure"}
+    return [aliases.get(name, name) for name in names if name]
+
+
+def _call_llm(system_prompt, user_prompt, label="", max_tokens=6000, temperature=0.7, provider_order=None):
+    """Try providers in free-first order unless LLM_PROVIDER_ORDER says otherwise."""
     provider = os.environ.get("LLM_PROVIDER", "auto").strip().lower()
     if provider == "copilot":
         print(f"[AI] [{label}] Using authenticated Copilot CLI text provider.")
         return _call_copilot(system_prompt, user_prompt)
     if provider != "auto":
         raise ValueError(f"Unsupported LLM_PROVIDER: {provider!r}; use copilot or auto.")
-    providers = [
-        ("OpenAI", bool(os.environ.get("OPENAI_KEY")), _call_openai),
-        ("Groq", bool(os.environ.get("GROQ_API_KEY")), _call_groq),
-        (
+    providers = {
+        "groq": ("Groq", bool(os.environ.get("GROQ_API_KEY")), _call_groq),
+        "gemini": ("Gemini", bool(os.environ.get("GEMINI_API_KEY")), _call_gemini),
+        "copilot": ("Copilot", bool(os.environ.get("COPILOT_GITHUB_TOKEN")), _call_copilot_provider),
+        "openai": ("OpenAI", bool(os.environ.get("OPENAI_KEY")), _call_openai),
+        "azure": (
             "Azure OpenAI",
             bool(
                 os.environ.get("AZURE_OPENAI_API_KEY")
@@ -251,22 +329,33 @@ def _call_llm(system_prompt, user_prompt, label="", max_tokens=6000, temperature
             ),
             _call_azure_openai,
         ),
-    ]
+    }
 
     configured = False
-    for name, is_configured, call_provider in providers:
+    for provider_name in _provider_order(provider_order):
+        provider = providers.get(provider_name)
+        if provider is None:
+            continue
+        name, is_configured, call_provider = provider
         if not is_configured:
             continue
         configured = True
-        content = call_provider(
-            system_prompt,
-            user_prompt,
-            label,
-            max_tokens=max_tokens,
-            temperature=temperature,
-        )
-        if content:
-            return content
+        # Gemini's free tier returns transient 503s under load; retry it a
+        # few times before falling through to the next provider.
+        attempts = 3 if provider_name == "gemini" else 1
+        content = None
+        for attempt in range(attempts):
+            content = call_provider(
+                system_prompt,
+                user_prompt,
+                label,
+                max_tokens=max_tokens,
+                temperature=temperature,
+            )
+            if content:
+                return content
+            if attempt < attempts - 1:
+                time.sleep(15 * (attempt + 1))
         print(f"[WARN]  [{label}] {name} failed; trying next configured provider...")
 
     if not configured:
