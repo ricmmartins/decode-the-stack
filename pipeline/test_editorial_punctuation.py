@@ -35,7 +35,7 @@ class EditorialPunctuationTests(unittest.TestCase):
         self.assertFalse(has_editorial_dashes(output))
 
     def test_final_review_rejects_reintroduced_dash(self):
-        def editor(system, user, label):
+        def editor(system, user, label, **kwargs):
             if label == "Humanizer editorial review":
                 return user.replace("Acme released", "Acme released \u2014")
             return successful_editor(system, user, label)
