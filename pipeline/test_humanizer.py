@@ -35,7 +35,7 @@ VERDICT = dict(facts_preserved=True, names_preserved=True,
                attribution_preserved=True, no_new_claims=True)
 
 
-def successful_editor(system, user, label):
+def successful_editor(system, user, label, **kwargs):
     if label == "Humanizer editorial review":
         return user.replace("Acme released", "Acme shipped")
     return json.dumps(VERDICT)
