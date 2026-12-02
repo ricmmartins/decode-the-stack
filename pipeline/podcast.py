@@ -1128,8 +1128,8 @@ def _assemble_audio(segments, output_path):
 def text_to_speech(script, output_path):
     """Synthesize with the explicit provider and atomically publish mixed audio."""
     provider = os.environ.get("TTS_PROVIDER", "auto").strip().lower()
-    if provider not in {"pocket", "edge", "auto"}:
-        raise ValueError("TTS_PROVIDER must be pocket, edge, or auto.")
+    if provider not in {"pocket", "edge", "openai", "auto"}:
+        raise ValueError("TTS_PROVIDER must be pocket, edge, openai, or auto.")
     _validate_dialogue(script)
 
     try:
@@ -1169,7 +1169,7 @@ def text_to_speech(script, output_path):
         else:
             print("[INFO]  OPENAI_KEY is absent; using Edge TTS fallback")
 
-        if not success and provider == "auto":
+        if not success and provider in {"auto", "openai"}:
             success = _synthesize_edge_segments(segments, tmp_dir)
 
         if not success or not _assemble_audio(segments, pending_output):
