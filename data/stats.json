@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-02T10:58:37.135664+00:00",
+  "updated_at": "2026-12-03T14:12:26.254276+00:00",
   "configured_feeds": 242,
-  "editions_published": 30,
-  "headlines_published": 1435,
-  "sources_credited": 107,
-  "latest_edition_date": "2026-12-02",
-  "latest_headlines": 50,
+  "editions_published": 31,
+  "headlines_published": 1447,
+  "sources_credited": 108,
+  "latest_edition_date": "2026-12-03",
+  "latest_headlines": 12,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 333
+      "headlines": 339
     },
     {
       "name": "InfoQ",
@@ -45,7 +45,7 @@
     },
     {
       "name": "Vercel Blog",
-      "headlines": 37
+      "headlines": 39
     },
     {
       "name": "Real Python",
@@ -73,7 +73,7 @@
     },
     {
       "name": "The Daily WTF",
-      "headlines": 19
+      "headlines": 20
     },
     {
       "name": "CNCF Blog",
@@ -132,6 +132,10 @@
       "headlines": 6
     },
     {
+      "name": "Zapier Engineering",
+      "headlines": 6
+    },
+    {
       "name": "AWS Blog",
       "headlines": 5
     },
@@ -153,10 +157,6 @@
     },
     {
       "name": "LangChain Blog",
-      "headlines": 5
-    },
-    {
-      "name": "Zapier Engineering",
       "headlines": 5
     },
     {
@@ -249,6 +249,10 @@
     },
     {
       "name": "Google AI Blog",
+      "headlines": 2
+    },
+    {
+      "name": "Kotlin Blog",
       "headlines": 2
     },
     {
@@ -356,10 +360,6 @@
       "headlines": 1
     },
     {
-      "name": "Kotlin Blog",
-      "headlines": 1
-    },
-    {
       "name": "LINE Engineering",
       "headlines": 1
     },
@@ -404,6 +404,10 @@
       "headlines": 1
     },
     {
+      "name": "Skyscanner Engineering",
+      "headlines": 1
+    },
+    {
       "name": "Spotify Engineering",
       "headlines": 1
     },
@@ -439,7 +443,7 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1072
+      "headlines": 1081
     },
     {
       "name": "Security",
@@ -451,7 +455,7 @@
     },
     {
       "name": "Cloud",
-      "headlines": 57
+      "headlines": 59
     },
     {
       "name": "DevOps & SRE",
@@ -459,11 +463,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-02",
-      "headlines": 41,
-      "sources": 23
-    },
     {
       "date": "2026-11-03",
       "headlines": 50,
@@ -608,6 +607,11 @@
       "date": "2026-12-02",
       "headlines": 50,
       "sources": 23
+    },
+    {
+      "date": "2026-12-03",
+      "headlines": 12,
+      "sources": 6
     }
   ]
 }

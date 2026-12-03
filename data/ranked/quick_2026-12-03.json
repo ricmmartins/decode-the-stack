@@ -1,0 +1,528 @@
+[
+  {
+    "id": "739ac9cdec2ab989",
+    "title": "Before You Run docker system prune, Read the RECLAIMABLE Column.",
+    "url": "https://dev.to/bashsnippets/before-you-run-docker-system-prune-read-the-reclaimable-column-351j",
+    "summary": "<p>The usual advice for a full disk on a Docker host is <code>docker system prune -a</code>, and it usually arrives before anyone has looked. So I looked first, on my own laptop, which runs a dozen long-lived containers. Docker 28.5.2, measured on 2026-09-28:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight plaintext\"><code>TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE\nImages          15        14        10.51GB   170.3MB (1%)\nContainers      15        12        74.49MB   94.31kB (0%)\nLocal Volumes   4         3         1.838GB   40.37MB (2%)\nBuild Cache     0         0         0B        0B\n</code></pre>\n\n</div>\n\n\n\n<p>About 12.4 GB on disk, about 210 MB of it reclaimable. Fourteen of the fifteen images are in use, nothing is built on this machine so there is no build cache, and pruning everything would give back less than 2 % of what Docker holds. Docker is not what is filling this disk. <code>prune -a</code> here would mostly buy a long re-pull t",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-03T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/bashsnippets/before-you-run-docker-system-prune-read-the-reclaimable-column-351j"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "de059d2362421db0",
+    "title": "A blueberry that can’t type: demoing voice food logging in 16 seconds",
+    "url": "https://dev.to/apoorvdarshan/a-blueberry-that-cant-type-demoing-voice-food-logging-in-16-seconds-579h",
+    "summary": "<p>Typing a meal into a food diary is the step people skip. For the second short about <a href=\"https://www.fud-ai.app/\" rel=\"noopener noreferrer\">Fud AI</a>, my open-source food diary, I wanted to show the alternative without narrating a settings screen. So a blueberry in oversized gloves tries to type breakfast into a phone, fails, and the granola says the obvious thing: just say it out loud.</p>\n\n<p>  \n  \n</p>\n\n<h3>\n  \n  \n  Three beats, one real screen\n</h3>\n\n<p>The clip is 16 seconds and has three parts:</p>\n\n<ol>\n<li>\n<strong>The problem, as a gag.</strong> The blueberry jabs at a keyboard and gives up. No app on screen yet.</li>\n<li>\n<strong>The feature, for real.</strong> The middle is an actual Fud AI screen recording. Live Voice hears \"Log two eggs and a latte for breakfast\", answers \"Logged: 290 calories, 20 grams of protein\", and the saved entry appears.</li>\n<li>\n<strong>The punchline.</strong> Both characters are outraged that the eggs got logged and they didn't.</li>\n</ol",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-03T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/apoorvdarshan/a-blueberry-that-cant-type-demoing-voice-food-logging-in-16-seconds-579h"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "7a8fc33901ce23d5",
+    "title": "Deploy an Express API to AWS Lambda with AWS SAM (Step by Step)",
+    "url": "https://dev.to/sahinur/deploy-an-express-api-to-aws-lambda-with-aws-sam-step-by-step-ibg",
+    "summary": "<p>You already have an Express API, and you want to run it on <strong>AWS Lambda</strong> without rewriting every route. In this guide, we'll deploy an existing Express app to Lambda behind an <strong>API Gateway HTTP API</strong>, using <strong>AWS SAM</strong> (Serverless Application Model) for infrastructure as code.</p>\n\n<p>By the end, you'll have a public HTTPS endpoint, local testing, logs, and a one-command cleanup.</p>\n\n<p>In an earlier post, I wrote about <a href=\"https://dev.to/sahinur/migrating-a-nodejs-endpoint-to-aws-lambda-what-i-would-watch-for-448j\">what to watch for when migrating a Node.js endpoint to Lambda</a>. This is the hands-on version.</p>\n\n<h2>\n  \n  \n  What we're building\n</h2>\n\n\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight plaintext\"><code>Client\n  │  HTTPS\n  ▼\nAPI Gateway (HTTP API)\n  │  every path and method\n  ▼\nAWS Lambda (Node.js 24)\n  │\n  ▼\nExpress app (unchanged routes)\n</code></pre>\n\n</div>\n\n\n\n<p>The key piece is <a href=\"https://gi",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-03T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/sahinur/deploy-an-express-api-to-aws-lambda-with-aws-sam-step-by-step-ibg"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "fc5dde3992323999",
+    "title": "How to Reduce GitHub Copilot Costs: Choose the Right Model",
+    "url": "https://dev.to/stackcurio/how-to-reduce-github-copilot-costs-choose-the-right-model-31oj",
+    "summary": "<h2>\n  \n  \n  Key Takeaways\n</h2>\n\n<ul>\n<li>Some AI models in GitHub Copilot are considerably more expensive to use than others.</li>\n<li>Many everyday coding tasks don't require the most powerful or expensive model.</li>\n<li>Choosing the right model for each task could significantly reduce your GitHub Copilot costs.</li>\n</ul>\n\n<p>Some AI models available in GitHub Copilot cost 100 times more per token than others. Yet it's easy to select a model and continue using it throughout the working day, regardless of the task.</p>\n\n<p>Could being more deliberate about model selection help reduce your GitHub Copilot costs?</p>\n\n<h2>\n  \n  \n  Understanding GitHub Copilot costs\n</h2>\n\n<p>Under GitHub Copilot's usage-based billing, each subscription includes an allowance of AI credits. Once you've exhausted that allowance, additional credits cost $0.01 each, subject to your billing settings.</p>\n\n<p>Credit consumption depends on the model you select and the number of tokens processed. Think of toke",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-03T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/stackcurio/how-to-reduce-github-copilot-costs-choose-the-right-model-31oj"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "5786c672a412a6a7",
+    "title": "The 6 best to do list apps in 2027",
+    "url": "https://zapier.com/blog/best-todo-list-apps",
+    "summary": "There are tons of different to-do list apps. Trying them all would be a massive task, and I know because I did it. (And have the checked-off to-dos to prove it.) Why are there so many apps for something easily done with sticky notes or any other scrap of paper? Because managing tasks is an intensely—even irrationally—personal thing. People will reject anything that doesn't feel right. That's a good instinct, but it makes it hard to find the right app for you.  To that end, I've been hard at work",
+    "category": "dev",
+    "source_name": "Zapier Engineering",
+    "published": "2026-12-03T13:29:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Zapier Engineering",
+        "url": "https://zapier.com/blog/best-todo-list-apps"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "d01941b5fd525eb3",
+    "title": "Making Skyscanner more accessible: every critical fix merged in three hours",
+    "url": "https://medium.com/@SkyscannerEng/making-skyscanner-more-accessible-every-critical-fix-merged-in-three-hours-ef4fe2f5e3ca?source=rss-401f3b3c958f------2",
+    "summary": "<p>An accessibility audit finds the barriers but the real challenge is getting them fixed.</p><p>Our latest audit identified 55 defects across Skyscanner’s web Flight Search and Booking results pages. Previous audits suggested a backlog that size could take roughly 9 months to clear. We wanted to move faster. With 55 draft pull requests prepared by an agent-assisted workflow, engineers merged every critical fix within 3 hours of a focused review session.</p><p>Here’s how we built it, and where human judgement made the difference.</p><h3>The constraint was volume</h3><p>In Skyscanner, we take accessibility seriously — we want our products to be accessible to all travellers, including travellers with disabilities. We run an accessibility audit every year alongside internal and external feedback. Thanks to our Disabled Testing Panel and the engineering efforts, we triage them appropriately to ensure the high quality bar.</p><p>The findings are repeated though: missing labels, low-contrast",
+    "category": "dev",
+    "source_name": "Skyscanner Engineering",
+    "published": "2026-12-03T09:26:36+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Skyscanner Engineering",
+        "url": "https://medium.com/@SkyscannerEng/making-skyscanner-more-accessible-every-critical-fix-merged-in-three-hours-ef4fe2f5e3ca?source=rss-401f3b3c958f------2"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "6891c6cba122d405",
+    "title": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
+    "url": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/",
+    "summary": "Flo Clinic will initially offer care for perimenopause, with plans to expand into other areas of reproductive, hormonal, and overall health in the coming months.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-03T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/"
+      }
+    ],
+    "score": 20.61
+  },
+  {
+    "id": "4ea7d4e27fafec10",
+    "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
+    "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+    "summary": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-03T11:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/"
+      }
+    ],
+    "score": 20.3
+  },
+  {
+    "id": "bbe784a602b3975e",
+    "title": "What EDB and Altinity want to make boring about AI databases",
+    "url": "https://thenewstack.io/edb-altinity-postgres-clickhouse-kubecon/",
+    "summary": "<img alt=\"In this episode of The New Stack Podcast, recorded at KubeCon + CloudNativeCon 2026 in Salt Lake City, Frederic Lardinois speaks with Robert Hodges, senior vice president of real-time analytics at EDB, and Todd Hodges, chief architect at EDB, about the company’s recent acquisition of Altinity and its vision for unifying PostgreSQL and ClickHouse capabilities.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/11/d8d1a221-thumbnail-21-copy-1024x576.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>An AI agent can help a developer build a dashboard in an afternoon. The database behind it still has to</p>\n<p>The post <a href=\"https://thenewstack.io/edb-altinity-postgres-clickhouse-kubecon/\">What EDB and Altinity want to make boring about AI databases</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-02T17:25:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/cncf-tech-radar-2026/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/edb-altinity-postgres-clickhouse-kubecon/"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "8778c6c13995744b",
+    "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+    "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+    "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover.\n\nAttackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale.\n\nEven organizations using phishing-resistant MFA can",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-03T12:34:55+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html"
+      }
+    ],
+    "score": 19.98
+  },
+  {
+    "id": "0be0330f52a07a0a",
+    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+    "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+    "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials.\n\n\"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-03T08:56:46+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+      }
+    ],
+    "score": 19.98
+  },
+  {
+    "id": "433731bc63967b7c",
+    "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+    "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+    "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.\n\nThe vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0.\n\n\"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-03T06:44:42+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+      },
+      {
+        "name": "JetBrains Blog",
+        "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/"
+      }
+    ],
+    "score": 19.95
+  },
+  {
+    "id": "a4c9fde0a20052f4",
+    "title": "Patches Take Weeks, Here's What to Do Until Then",
+    "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+    "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.\n\nToday, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-03T12:03:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
+      }
+    ],
+    "score": 19.95
+  },
+  {
+    "id": "86e01cc94d4338d9",
+    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+    "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+    "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.\n\nThe flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-03T09:33:45+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+      }
+    ],
+    "score": 19.94
+  },
+  {
+    "id": "10e62fc8392d3515",
+    "title": "Phactorial: Render LaTeX Math to SVG and PNG in PHP",
+    "url": "https://laravel-news.com/phactorial-php-math-latex-svg?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/phactorial-php-math-latex-svg\"><img alt=\"Phactorial: Render LaTeX Math to SVG and PNG in PHP\" src=\"https://picperf.io/https://laravelnews.s3.amazonaws.com/featured-images/Phactorial-LN.png\" /></a></p>\n                                        <hr />\n\n                    <p>Phactorial turns LaTeX and MathML into SVG, PNG, MathML, and Word equations in plain PHP, with Markdown, Blade, and mail examples for Laravel apps.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/phactorial-php-math-latex-svg\">Phactorial: Render LaTeX Math to SVG and PNG in PHP</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-12-01T23:43:08+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-13-45-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-cli?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/phactorial-php-math-latex-svg?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "d2c5c66aa3742066",
+    "title": "Forecasting AI in Software Development: What the Results Show",
+    "url": "https://blog.jetbrains.com/research/2026/12/forecasting-ai-swe/",
+    "summary": "When we talk about the future of AI in software development, we often ask what models will be able to do next. But what will developers be willing to let them do? Being able to complete a task does not necessarily mean developers are ready to hand it over. We explored both questions in AI [&#8230;]",
+    "category": "dev",
+    "source_name": "JetBrains Blog",
+    "published": "2026-12-03T10:27:20+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "JetBrains Blog",
+        "url": "https://blog.jetbrains.com/research/2026/12/forecasting-ai-swe/"
+      }
+    ],
+    "score": 18.99
+  },
+  {
+    "id": "488cf92378d65797",
+    "title": "Nvidia partners with SpaceX to launch datacenters into space",
+    "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+    "summary": "<p>Article URL: <a href=\"https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880\">https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50730556\">https://news.ycombinator.com/item?id=50730556</a></p>\n<p>Points: 509</p>\n<p># Comments: 1449</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-02T15:41:51+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+      }
+    ],
+    "score": 18.37
+  },
+  {
+    "id": "ad48a729d63d2291",
+    "title": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
+    "url": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/aws-context-ga/en/headerimage/generatedHeaderImage-1796232010020.jpg\" /><p>AWS has made AWS Context generally available, a service that builds a shared context graph of how an organization’s data, terms, and rules relate so agents can query that map instead of relying only on hand-written prompts and skills. According to AWS, creating and storing those graphs for eligible first-party database and analytics services carries no additional charge.</p> <i>By Robert Krzaczyński</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-02T18:14:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "ada85608a1d9d5ea",
+    "title": "e2e: Runs Agent Test Steps Through Your Own Claude Code or Codex Login over ACP",
+    "url": "https://www.infoq.com/news/2026/12/e2e-agent-tests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/e2e-agent-tests/en/headerimage/generatedHeaderImage-1796216550846.jpg\" /><p>e2e, the open-source agentic testing framework formerly called TesterArmy, released version 0.23. It lets developers run agent-driven test steps through existing Claude Code or Codex subscriptions via the Agent Client Protocol. The release also adds BrowserStack real-device support, an e2e doctor preflight command, and MCP test execution. It includes several breaking changes.</p> <i>By Daniel Curtis</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-02T15:59:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/e2e-agent-tests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "2971858d8f2e1dbc",
+    "title": "Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets",
+    "url": "https://www.infoq.com/news/2026/12/uber-generalized-ads-marketplace/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/uber-generalized-ads-marketplace/en/headerimage/generatedHeaderImage-1795668995541.jpg\" /><p>Uber has redesigned its ads marketplace for formats, supply sources, and buying models across Eats, Rider, and offsite channels. The architecture separates supply, orchestration, and demand providers, using AdSpec and request extensions to keep product context out of the core marketplace. Uber adds provider failure isolation and separate production fleets while retaining a shared codebase.</p> <i>By Leela Kumili</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-02T14:53:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/uber-generalized-ads-marketplace/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "5a4a5aab26b485e2",
+    "title": "Lawmakers Probe Data Security at ID Verification Firms",
+    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
+    "category": "security",
+    "source_name": "Krebs on Security",
+    "published": "2026-12-02T15:17:48+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Krebs on Security",
+        "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "77a936c9e33d83a2",
+    "title": "Cleanup in the Breakroom",
+    "url": "https://thedailywtf.com/articles/cleanup-in-the-breakroom",
+    "summary": "<p><strong>Janet</strong> works for a smallish accounting firm, and that means that she's got the unenviable massively parallel hat situation. Janet whips up simple custom software to streamline operations, writes loads of scripts, and does network and desktop support. From time to time, she's even been called upon to unclog toilets and mail the boss's Christmas cards out.</p>\n<p>One day, while Janet was in the break room, she overheard some of the staff discussing a morning talk show they'd watched.</p>\n<p>\"Keyboards are apparently filthy,\" one of the accountants said. \"Just loaded with bacteria.\"</p>\n<p>\"Makes sense,\" another replied, \"I mean, your hands are over it all day.\"</p>\n<p>\"Yeah, and Steve eats over his! It's gotta be the most disgusting object in the building next to a toilet!\"</p>\n<p>Everyone had a good laugh at Steve's expense.</p>\n<p>Janet made a mental note to make sure there was plenty of canned air in inventory, along with some wipes, and didn't think about it beyond",
+    "category": "dev",
+    "source_name": "The Daily WTF",
+    "published": "2026-12-03T06:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Daily WTF",
+        "url": "https://thedailywtf.com/articles/cleanup-in-the-breakroom"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "344a7ea09aa024cc",
+    "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+    "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+    "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
+    "category": "news",
+    "source_name": "Wired",
+    "published": "2026-12-03T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/"
+      }
+    ],
+    "score": 17.97
+  },
+  {
+    "id": "07643e74d0a74844",
+    "title": "Quiz: Python itertools By Example",
+    "url": "https://realpython.com/quizzes/python-itertools/",
+    "summary": "Test your understanding of Python's itertools module by working with batched(), combinations(), accumulate(), groupby(), and other iterator tools.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-03T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/python-itertools/"
+      }
+    ],
+    "score": 17.46
+  },
+  {
+    "id": "95798108427a985f",
+    "title": "How do you build securely when AI is writing more of the code?",
+    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "summary": "<p>AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.</p>\n<p>The post <a href=\"https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/\">How do you build securely when AI is writing more of the code?</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "GitHub Engineering",
+    "published": "2026-12-02T18:30:34+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitHub Engineering",
+        "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"
+      }
+    ],
+    "score": 17.45
+  },
+  {
+    "id": "a5e24be2357993fa",
+    "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+    "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-12-03T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms"
+      }
+    ],
+    "score": 17.45
+  },
+  {
+    "id": "a7f35436f391c84d",
+    "title": "Building a Procedural & Organic Texture Shader with Three.js and TSL",
+    "url": "https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/",
+    "summary": "How the ink shader behind the Propagande portfolio is built in TSL on WebGPU, from drifting Voronoi shapes to hatching, grain and gradient maps.",
+    "category": "dev",
+    "source_name": "Codrops",
+    "published": "2026-12-03T11:13:49+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Codrops",
+        "url": "https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/"
+      }
+    ],
+    "score": 17.44
+  },
+  {
+    "id": "486f6f9f085e9872",
+    "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+    "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+    "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+    "category": "news",
+    "source_name": "Wired",
+    "published": "2026-12-03T10:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/"
+      }
+    ],
+    "score": 17.36
+  },
+  {
+    "id": "3edc47daed05d44a",
+    "title": "Datadog State of Java Report",
+    "url": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>Datadog, a leading observability company, have released a detailed report on the state of the Java ecosystem. The report is based on directly observed data about how Java is actually being used. This makes it far more accurate than self-reported data, and allows us to have higher confidence in some very interesting trends.</p> <i>By Ben Evans</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-02T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 17.28
+  },
+  {
+    "id": "fc1b8778fb56fa01",
+    "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+    "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+    "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-03T05:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/"
+      }
+    ],
+    "score": 17.12
+  }
+]
