@@ -1,0 +1,378 @@
+[
+  {
+    "id": "d7489a900070eaa2",
+    "title": "The art of sending less: reducing mobile API payloads without breaking clients",
+    "url": "https://engineering.grab.com/art-of-sending-less",
+    "summary": "<h2 id=\"introduction\">Introduction</h2>\n\n<p>We handle a lot of traffic, so we keep looking for ways to make our systems more efficient. One question led us to look closer at our application programming interface (API) responses: how much data were we sending more than once?</p>\n\n<p>In some merchant-menu responses, multiple items shared the same size choices and add-ons, but we repeated those options under each item. Gzip reduced the bytes sent over the network, yet Android and iOS clients still had to parse each copy after decompression.</p>\n\n<p>Could we send those shared options once while preserving the response model our mobile business logic depends on? What would that change do to the traffic we handle?</p>\n\n<h2 id=\"problem-statement\">Problem statement</h2>\n\n<p>To see where payload reduction could have the greatest impact, we examined production traffic. Response sizes followed a long-tailed distribution: most requests were small, while a much smaller group of large responses cons",
+    "category": "dev",
+    "source_name": "Grab Tech",
+    "published": "2026-12-05T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Grab Tech",
+        "url": "https://engineering.grab.com/art-of-sending-less"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "cd51e7d6d182e65b",
+    "title": "NonoDB in practice #6: the 2 a.m. price change — incident forensics with document versioning",
+    "url": "https://dev.to/gendus/nonodb-in-practice-6-the-2-am-price-change-incident-forensics-with-document-versioning-2leh",
+    "summary": "<p>At 02:14 the checkout total for every EU customer drops by 19%. By 02:31<br />\nsupport has three refund requests and nobody knows why. The on-call engineer<br />\nhas application logs, a metrics dashboard, and a database where the current<br />\nvalues are already wrong.</p>\n\n<p>The question is not \"what is the current price?\". It is:</p>\n\n<ul>\n<li>what was the price at 02:10,</li>\n<li>what changed at 02:14,</li>\n<li>which other documents changed in the same window,</li>\n<li>and can we prove the rollback fixed exactly the damage?</li>\n</ul>\n\n<p>Application logs rarely answer this. A log line says <code>price updated</code>, not<br />\n<code>price was 129.00, now 104.49</code>. Backups answer the first question only if you<br />\nrestore them somewhere, and they give you one snapshot, not a timeline.</p>\n\n<p>This is the problem document versioning solves. Instead of an audit table with<br />\ntriggers and a CDC pipeline, a history-enabled collection records every insert,<br />\nupdate, and",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-04T08:12:49+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/gendus/nonodb-in-practice-6-the-2-am-price-change-incident-forensics-with-document-versioning-2leh"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "4f93c4dcf525686c",
+    "title": "Voice-agent orchestration without speculative side effects",
+    "url": "https://dev.to/iamdgarcia/voice-agent-orchestration-without-speculative-side-effects-4661",
+    "summary": "<h1>\n  \n  \n  Voice-agent orchestration without speculative side effects\n</h1>\n\n<p>A caller asks for an appointment on Tuesday, adds “afternoons only”, then changes the day to Thursday. A fast answer based on Tuesday's availability is still the wrong answer.</p>\n\n<p>The useful question is not just whether work can start earlier. It is which work can start, which evidence survives a correction, and what lets the agent report an operation as completed.</p>\n\n<p>This is a design walkthrough, not an executable controller or a latency benchmark. The appointment is a fictional example. The boundary here excludes booking, sending and other business writes from speculative work. External reads still have effects: they can disclose data, consume quotas and incur costs.</p>\n\n<h2>\n  \n  \n  Start with three separate boundaries\n</h2>\n\n<p>Local preparation can identify a likely intent or assemble candidate arguments. Those candidates are not authority to call a tool.</p>\n\n<p>An external lookup needs it",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-04T08:12:38+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/iamdgarcia/voice-agent-orchestration-without-speculative-side-effects-4661"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b94099a136321565",
+    "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+    "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+    "summary": "<p>Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue.</p>\n<p>The post <a href=\"https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/\">From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026</a> appeared first on <a href=\"https://azure.microsoft.com/en-us/blog\">Microsoft Azure Blog</a>.</p>",
+    "category": "cloud",
+    "source_name": "Azure Blog",
+    "published": "2026-12-02T17:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Azure Blog",
+        "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "763706fe2a24db06",
+    "title": "Vercel CDN adds cache bypass rules for frameworks",
+    "url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+    "summary": "<p>Frameworks can now add <code>afterCacheBypass</code> rules that serve or bypass a cached page based on headers from the request, the cached response, or both. </p><p>Bypass rules are set through the <a href=\"https://vercel.com/docs/build-output-api\">Build Output API</a>, which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, routing, and caching.</p><div></div><p>Vercel checks the rules in order. If a rule matches, Vercel bypasses the cache and invokes the function, and the response is served with <code>x-vercel-cache: BYPASS</code>. If no rule matches, Vercel serves the cached page. Rules apply only to prerendered pages, not API routes or server-rendered pages.</p><p><a href=\"https://nextjs.org/\">Next.js</a> is the first framework to use these rules. Previously, on partially prerendered pages, Next.js bypassed the cache for every request from <a href=\"https://nextjs.org/docs/app/api-reference/config/next-config-js/htmlLimitedBots\">HTML",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-03T18:08:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "10582a889706b95c",
+    "title": "Save the date: GrafanaCON 2027 is coming to New York City in April!",
+    "url": "https://grafana.com/blog/save-the-date-grafanacon-2027-is-coming-to-new-york-city-in-april-/",
+    "summary": "<p>New York is the city that never sleeps, which makes it a fitting home for a community that&#039;s always on call. GrafanaCON 2027 is coming to New York City, <strong>April 27-29, 2027</strong>.</p><p>Join us at Convene Brookfield Place in Lower Manhattan for our flagship community conference, where you can discover what&#039;s new, what’s next, and what&#039;s possible in open source observability for the AI era. Come together with observability practitioners, experts, and contributors to tackle hard questions and shape the next chapter in AI and open source.</p><p>Registration for GrafanaCON 2027 will open in early 2027, but you can <a href=\"/events/grafanacon/?pg=blog&amp;plcmt=body-txt\">sign up now</a> to get early access to tickets and special pricing.</p><h2>What to expect at GrafanaCON 2027</h2><p><strong>The latest news in open source. </strong>Find out how Grafana 14 is redefining visualizations and monitoring, plus the latest updates in Loki, Mimir, Tempo, Pyroscope, and th",
+    "category": "devops",
+    "source_name": "Grafana Blog",
+    "published": "2026-12-03T19:36:44+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Grafana Blog",
+        "url": "https://grafana.com/blog/save-the-date-grafanacon-2027-is-coming-to-new-york-city-in-april-/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "b5a34a95943798a9",
+    "title": "GitLab named a Leader in The Forrester Wave: DevOps Platforms, Q4 2026",
+    "url": "https://about.gitlab.com/blog/gitlab-forrester-devops-wave-2026/",
+    "summary": "<p>GitLab has been named a Leader in The Forrester Wave™: DevOps Platforms, Q4 2026, receiving the highest possible scores in the criteria we believe critical to scaling AI-assisted software delivery, including security capabilities, policy and governance, deployment capabilities, and source control, build automation and CI.</p><blockquote><p><strong>“GitLab is a smart choice for enterprises focusing on consolidation, especially when agentic development is central and the platform team owns most application build and deploy processes.”</strong> - Forrester Wave™: DevOps Platforms, Q4 2026</p></blockquote><p><img alt=\"Forrester Wave graph showing GitLab as a Leader\" src=\"https://res.cloudinary.com/about-gitlab-com/image/upload/v1796310931/npe1xh19xqfkj9ahtvtd.png\" /></p><blockquote><p><a href=\"https://about.gitlab.com/resources/forrester-wave-devops-platform/\" rel=\"\"><strong>Download the report</strong></a></p></blockquote><p>GitLab also received the highest score in the Strategy catego",
+    "category": "devops",
+    "source_name": "GitLab Blog",
+    "published": "2026-12-03T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitLab Blog",
+        "url": "https://about.gitlab.com/blog/gitlab-forrester-devops-wave-2026/"
+      }
+    ],
+    "score": 13.0
+  },
+  {
+    "id": "f477a5c8ec463198",
+    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.\n\nThe technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.\n\nZimbra released version 10.1.22 the same day, but the",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-04T07:26:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+      }
+    ],
+    "score": 19.97
+  },
+  {
+    "id": "fc046ff05277f3fb",
+    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-04T04:19:14+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+      }
+    ],
+    "score": 19.95
+  },
+  {
+    "id": "33e0a4db1c53d54d",
+    "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+    "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+    "summary": "LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to pursue. Learn more.",
+    "category": "ai",
+    "source_name": "LangChain Blog",
+    "published": "2026-12-04T02:38:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "LangChain Blog",
+        "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine"
+      }
+    ],
+    "score": 18.17
+  },
+  {
+    "id": "6845847daa748ef5",
+    "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+    "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+    "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=i3dfR7xm3iI\">Creating tables and data entry in Datasette (Datasette Advent Day 3)</a></strong></p>\nToday's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (<a href=\"https://docs.datasette.io/en/latest/changelog.html#label-templates-and-setting-a-table-s-label-column\">added in Datasette 1.0a47</a>), so that when that table is included in a relationship Datasette knows which columns to use to summarize it.</p>\n<p> </p>\n\n<p>In this video I used this <code>uvx</code> command to launch Datasette without needing to first install it:</p>\n<pre><code>uvx --pre datasette sightings.db --create --root\n</code></pre>\n<p>The <code>--pre</code> gets me the latest Datasette alpha, <code>--create</code> causes it to create that <code>sightings.db</code> database if it does not yet exi",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-03T23:59:21+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "62c4726d08b410a1",
+    "title": "9 big moments from Jensen Huang’s hearing",
+    "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+    "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-03T21:47:18+00:00",
+    "coverage_count": 5,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+      }
+    ],
+    "score": 28.65
+  },
+  {
+    "id": "bee7c46899fc703d",
+    "title": "What Anthropic, Nvidia, and Reflection look for in a trustworthy AI model",
+    "url": "https://thenewstack.io/can-you-trust-an-ai-model/",
+    "summary": "<img alt=\"Glowing orange and red geometric diamond shapes nested symmetrically on a dark background in an abstract digital design\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/12/289e4b88-martin-martz-7elyu7jeewo-unsplash-1024x683.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Early on Monday morning, at AWS re:Invent, AI executives asked each other, &#8220;What makes a model trustworthy?&#8221; It&#8217;s a good</p>\n<p>The post <a href=\"https://thenewstack.io/can-you-trust-an-ai-model/\">What Anthropic, Nvidia, and Reflection look for in a trustworthy AI model</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-03T14:30:00+00:00",
+    "coverage_count": 4,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/vercel-mcp-inference-tools/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/ai-database-breaking-points/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/webflow-agent-code-review/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/can-you-trust-an-ai-model/"
+      }
+    ],
+    "score": 28.0
+  },
+  {
+    "id": "2a5b9102d793adc6",
+    "title": "Post-quantum key exchange in Tailscale v1.106",
+    "url": "https://tailscale.com/blog/pqc-key-exchange",
+    "summary": "<p>Article URL: <a href=\"https://tailscale.com/blog/pqc-key-exchange\">https://tailscale.com/blog/pqc-key-exchange</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50750276\">https://news.ycombinator.com/item?id=50750276</a></p>\n<p>Points: 400</p>\n<p># Comments: 69</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-03T18:29:02+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://tailscale.com/blog/pqc-key-exchange"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/pihedy/laravel-cobol"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+      }
+    ],
+    "score": 24.89
+  },
+  {
+    "id": "9e135327842b3f64",
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "summary": "<p>Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.<p>Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.<p>Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50754860\">https://news.ycombinator.com/item?id=50754860</a></p>\n<p>Points: 452</p>\n<p># Comments: 243</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-04T00:55:48+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://drawsolve.com/blog/building-with-ai"
+      }
+    ],
+    "score": 23.0
+  },
+  {
+    "id": "c4cb2ae5f2b91c36",
+    "title": "Fixing Mobile CSS Grid Overlay Clipping, Lazy <audio> Previews & Dual-Balance Pre-Checks in Vanilla JS",
+    "url": "https://dev.to/jack_song_638b02c614b3d97/fixing-mobile-css-grid-overlay-clipping-lazy-previews-dual-balance-pre-checks-in-vanilla-3a0f",
+    "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4bsubnb4b27sksmcfgnw.png\"><img alt=\"Digitaler Adventskalender – 24 digitale Türchen kostenlos online erstellen\" height=\"420\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4bsubnb4b27sksmcfgnw.png\" width=\"800\" /></a></p>\n\n<p>Shipping interactive holiday web tools comes with an unforgiving constraint: most visitors open shared links on narrow <code>375px</code> mobile screens, tap audio samples inline, and bail immediately if clicking a button triggers a 4-second spinner that ends in a <code>401</code>.</p>\n\n<p>While auditing and updating <strong><a href=\"https://digitaleradventskalender.com/\" rel=\"noopener noreferrer\">Digital",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-04T08:12:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/jack_song_638b02c614b3d97/fixing-mobile-css-grid-overlay-clipping-lazy-previews-dual-balance-pre-checks-in-vanilla-3a0f"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "fb0d34f68dfbfec7",
+    "title": "When the 1974 Plat Meets Today's Terrain: Rebuilding Alder Ridge Lot by Lot",
+    "url": "https://dev.to/generatebuild/when-the-1974-plat-meets-todays-terrain-rebuilding-alder-ridge-lot-by-lot-kj8",
+    "summary": "<p>A subdivision plat is a legal document. It is not a terrain model, and after fifty years it is barely a description of the ground. Alder Ridge is a good example: fifty-eight lots recorded in 1974, eleven houses built, and an upper street graded to eighteen percent that was never paved. I spent two weeks rebuilding the site from the terrain up, and the plat lost every argument.</p>\n\n<h2>\n  \n  \n  The Inputs Were Older Than Me\n</h2>\n\n<p>What I had: a scanned 1974 plat, county GIS parcels, aerial imagery, and eleven houses with addresses. What I didn't have: a current survey, a drainage report, or any record of where the original cuts actually landed. The first decision was to treat the terrain as the source of truth and the plat as intent.</p>\n\n<h2>\n  \n  \n  Step 1: Export the Terrain Before Trusting the Plat\n</h2>\n\n<p>I drew a polygon around the forty-one acres in TopoExport and exported the contours. Overlaying them on the plat took an afternoon and produced the first real finding: se",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-04T08:12:13+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/generatebuild/when-the-1974-plat-meets-todays-terrain-rebuilding-alder-ridge-lot-by-lot-kj8"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "02f9db0f0f921300",
+    "title": "Customer Discovery for Foodtech Startups: A Practical Step-by-Step Blueprint",
+    "url": "https://dev.to/padmavathi_supriyapilyan/customer-discovery-for-foodtech-startups-a-practical-step-by-step-blueprint-55g8",
+    "summary": "<p><strong>Customer Discovery for Foodtech Startups: A Practical Step-by-Step Blueprint</strong><br />\nThe National Science Foundation's Innovation Corps program asks each team to complete at least 100 interviews with potential customers and other stakeholders in seven weeks, at a minimum of 15 hours a week per team member. That's a program for deep-tech researchers, not a rule for every startup. It does show how seriously rigorous customer discovery is taken when real money is at stake. Most food founders do ten friendly chats and call it done.<br />\nFood makes the shortcut costly. Shoppers say one thing and buy another. The Good Food Institute found that more than half of US adults find plant-based meat appealing and are at least somewhat likely to eat it, yet the average plant-based meat household bought the category about once a month in 2025. If you'd asked those shoppers whether they liked the idea, you'd have heard yes. The buying data tells a different story. </p>\n\n<p>This guid",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-04T08:12:13+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/padmavathi_supriyapilyan/customer-discovery-for-foodtech-startups-a-practical-step-by-step-blueprint-55g8"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "7f49adb13801d2ec",
+    "title": "Why Does My Sony Xperia Stop the Camera App With the Screen Off? STAMINA Mode, Prefer Battery Time and Unrestricted Battery Use",
+    "url": "https://dev.to/superfunicular/why-does-my-sony-xperia-stop-the-camera-app-with-the-screen-off-stamina-mode-prefer-battery-time-196i",
+    "summary": "<p>A Sony Xperia you no longer carry can make a good home or shop security camera. Sony's software is closer to plain Android than most brands, so there are fewer hidden switches to find. But there is one Sony feature that matters a lot for a camera phone: <strong>STAMINA mode</strong>. Depending on its level and on how old your phone's Android version is, it can stop a background camera app with the screen off.</p>\n\n<p>This guide goes through the Sony settings one by one, in plain English, using Sony's own Xperia Help Guides and the dontkillmyapp.com Sony page. It ends with a short test plan. Nothing here needs a cloud account, a subscription or an internet plan.</p>\n\n<h2>\n  \n  \n  Why does my Sony Xperia stop the camera app with the screen off?\n</h2>\n\n<p><strong>Usually because of STAMINA mode, not because of the camera app.</strong> On recent Xperia phones, STAMINA mode is Sony's name for Android's Battery Saver. At its default level it behaves close to normal Android, but the strong",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-04T08:12:09+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/superfunicular/why-does-my-sony-xperia-stop-the-camera-app-with-the-screen-off-stamina-mode-prefer-battery-time-196i"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "9fcd5e2dd1f6bd09",
+    "title": "Starter Guide: End-to-End End-to-End Testing on a Live Website in C# with Reqnroll",
+    "url": "https://dev.to/stevsharp/starter-guide-end-to-end-end-to-end-testing-on-a-live-website-in-c-with-reqnroll-4kee",
+    "summary": "<p>If you are starting fresh with end-to-end (E2E) testing in .NET against a <strong>live online website</strong>, <strong>Reqnroll + Playwright</strong> is a practical, modern starting point. Reqnroll lets you write readable Gherkin scenarios and bind them to C#, while Playwright automates real browsers with built-in auto-waiting and <code>async/await</code> support.</p>\n\n<p>In this starter tutorial, we will walk through a brief history of C# browser testing, set up a minimal project, run a scenario against a live page (using the W3Schools HTML Forms page as an example), and cover locators and trade-offs.</p>\n\n\n\n\n<h2>\n  \n  \n  A Short History of E2E Testing in C Sharp\n</h2>\n\n<ul>\n<li>\n<strong>2006 – 2010 — WatiN and Early Browser Automation:</strong> Early .NET browser automation started with tools like <strong>WatiN</strong>, driving Internet Explorer via COM on Windows. It proved automated UI testing worked, though cross-browser and modern web app support were limited.</li>\n<li>\n<str",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-04T08:11:47+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/stevsharp/starter-guide-end-to-end-end-to-end-testing-on-a-live-website-in-c-with-reqnroll-4kee"
+      }
+    ],
+    "score": 21.0
+  }
+]

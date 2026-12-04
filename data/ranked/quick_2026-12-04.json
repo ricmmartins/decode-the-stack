@@ -1,0 +1,516 @@
+[
+  {
+    "id": "2e73ea4bcaa84259",
+    "title": "Lyrics to Song AI – A lyrics-first way to turn your own words into a song",
+    "url": "https://dev.to/kiya_9f522edbda6056a89237/lyrics-to-song-ai-a-lyrics-first-way-to-turn-your-own-words-into-a-song-22am",
+    "summary": "<p>I built Lyrics to Song AI, a lyrics-first AI music creation product for songwriters, lyric writers, poets, and personal creators. You start with your own lyrics, continue into AI song generation, and keep creations in a private library. You can also convert supported audio into MIDI for further editing.</p>\n\n<p>Most AI music tools start from a prompt. Here your own words are the starting point. Each generation can return two different candidates, so you can compare which melody and arrangement fit the lyrics better. There are also free tools beyond song generation, including Audio to MIDI and a browser-based MIDI editor.</p>\n\n<p><a href=\"https://lyricstosongai.org\" rel=\"noopener noreferrer\">Try Lyrics to Song AI</a></p>\n\n<p>I would love feedback on whether starting from the lyrics, rather than from a style prompt, makes it easier to get a song that matches the mood you wrote.</p>",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-04T08:11:46+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/kiya_9f522edbda6056a89237/lyrics-to-song-ai-a-lyrics-first-way-to-turn-your-own-words-into-a-song-22am"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "6bb14fcb358fab83",
+    "title": "Anyone can call themselves CCBot. Here's the 30-line check that tells the real one apart",
+    "url": "https://dev.to/tommy2970/anyone-can-call-themselves-ccbot-heres-the-30-line-check-that-tells-the-real-one-apart-2icp",
+    "summary": "<p>A user agent is a string. Anyone can type it.</p>\n\n<p>On my site, 610 requests have said \"I'm CCBot\", Common Crawl's crawler, since the logs began (counted 3 December 2026). Only 358 of them actually were. The other 252 came from 44 addresses that have nothing to do with Common Crawl, and they weren't crawling: they were asking for <code>/.bash_profile</code>, <code>/docker-compose.yaml</code>, <code>/proc/self/cmdline</code>. That's a scanner wearing a crawler's badge, hoping you whitelisted the badge.</p>\n\n<p>If your analytics, your firewall rules or your \"AI bots visited us\" chart trust the user agent, you're counting those 252 as Common Crawl.</p>\n\n<h3>\n  \n  \n  I asked Common Crawl how they want it checked\n</h3>\n\n<p>I wrote to them on 2 December with the numbers. An engineer answered the same day:</p>\n\n<blockquote>\n<p>\"Sadly, many instances of CCBot impersonation have been observed for quite some time. Yes, you can use RDNS to verify whether a request comes from the real CCBot. ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-04T08:11:38+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/tommy2970/anyone-can-call-themselves-ccbot-heres-the-30-line-check-that-tells-the-real-one-apart-2icp"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "043fbed8d2d734cc",
+    "title": "Rebuilding DeepSeek Chat with SolidJS — and putting ew-solid-ui through the wringer",
+    "url": "https://dev.to/eveningwater/rebuilding-deepseek-chat-with-solidjs-and-putting-ew-solid-ui-through-the-wringer-1o1d",
+    "summary": "<h1>\n  \n  \n  Rebuilding DeepSeek Chat with SolidJS — and putting ew-solid-ui through the wringer\n</h1>\n\n<h2>\n  \n  \n  I. Why I built it\n</h2>\n\n<p>By the time ew-solid-ui reached 0.0.9 it had docs, examples, and a green test suite, which sounds reassuring until you remember what those things actually prove. A button on its own page. A modal on another page. A select on a third. Everything evenly spaced, everything well behaved. Of course nothing breaks.</p>\n\n<p>Storybook is not where a component library gets tested. A real product is: a select inside a modal, a button hanging off the right edge of an input, streamed text arriving every few dozen milliseconds, the theme flipping, a phone keyboard eating half the viewport. That's the exam.</p>\n\n<p>So I went looking for a real project to throw at it. Another admin dashboard was pointless — those pages are mostly tables, and tables don't stress anything. In the end I picked DeepSeek's chat demo.</p>\n\n<p>The reasoning was practical. It's dens",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-04T08:11:33+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/eveningwater/rebuilding-deepseek-chat-with-solidjs-and-putting-ew-solid-ui-through-the-wringer-1o1d"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "7c72c319f4ca4dd8",
+    "title": "Vibe Coding: Why Lists, Tables and Diagrams Make Your LLM Better (and What Happens Under the Hood)",
+    "url": "https://dev.to/exodu5/vibe-coding-why-lists-tables-and-diagrams-make-your-llm-better-and-what-happens-under-the-hood-2bef",
+    "summary": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<ul>\n<li>Prose forces the LLM to guess your rules. Structure makes them explicit.</li>\n<li>Lists for rules, tables for mappings, Mermaid for flows.</li>\n<li>Measurable effect: up to 40% variation depending on format for GPT-3.5 (He et al., 2024).</li>\n<li>But no format wins everywhere. Test on your own model.</li>\n<li>Info buried in the middle of a long prompt often gets ignored.</li>\n<li>A diagram hands over the graph ready-made: the model translates instead of inferring.</li>\n</ul>\n\n\n\n\n<p>You've probably been there while <strong>vibe coding</strong>: you write a detailed 15-line paragraph describing a feature, hit Enter… and the LLM forgets the security rule you mentioned in the middle, invents a JSON field that doesn't exist, and breaks an edge case that seemed obvious.</p>\n\n<p>The usual reflex is to blame the model. In reality, the problem often comes from the <strong>format of the input</strong>.</p>\n\n<p>Structuring your prompts with bullet lists, tables ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-04T08:11:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/exodu5/vibe-coding-why-lists-tables-and-diagrams-make-your-llm-better-and-what-happens-under-the-hood-2bef"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "6610745d5ee61621",
+    "title": "Friend Advent Calendar – A free 24-door online advent calendar friends fill from their phones",
+    "url": "https://dev.to/kiya_9f522edbda6056a89237/friend-advent-calendar-a-free-24-door-online-advent-calendar-friends-fill-from-their-phones-53em",
+    "summary": "<p>I built Friend Advent Calendar, a free online 24-door advent calendar maker for friends. Friends seal secret Christmas notes from their phones, and the owner unwraps one door each morning from December 1 to 24. There is no app and no signup.</p>\n\n<p>Future doors remain sealed on the server until each December morning, and the calendar is cleaned up automatically on February 1. Friends can open a door on their phone, pick a Christmas stamp sticker, and seal a note. The owner uses a private owner link to read that day's unlocked note.</p>\n\n<p><a href=\"https://friendadventcalendar.net\" rel=\"noopener noreferrer\">Open Friend Advent Calendar</a></p>\n\n<p>I would love feedback on the phone flow for filling a door, and on whether server-side date locking feels trustworthy when the notes are meant to stay secret until that morning.</p>",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-04T08:11:16+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/kiya_9f522edbda6056a89237/friend-advent-calendar-a-free-24-door-online-advent-calendar-friends-fill-from-their-phones-53em"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b0e08cbc93ed6e3b",
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+    "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.\n\nAs part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-04T07:08:57+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+      }
+    ],
+    "score": 19.91
+  },
+  {
+    "id": "e5ee4dc8fa982fba",
+    "title": "Devframe: a Framework-Neutral Foundation for Pluggable DevTools",
+    "url": "https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/devframe-dev-tools/en/headerimage/generatedHeaderImage-1796320000139.jpg\" /><p>Anthony Fu has introduced Devframe, a framework-neutral foundation for defining a devtool once and delivering it through adapters such as a CLI, Vite DevTools plugin, MCP server, or static report. Vite DevTools and Nuxt DevTools v4 build on it. RPC functions stay private to coding agents unless exposed. Devframe v1.0 is MIT-licensed.</p> <i>By Daniel Curtis</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-03T18:44:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 19.87
+  },
+  {
+    "id": "f6f4804b2b09516e",
+    "title": "Escaping the \"large language molasses\" of the agentic web",
+    "url": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
+    "summary": "Ryan chats with Dr. Robert “Bobby” Blumofe, CTO at Akamai, about preventing the agentic web from slowing down into large language molasses; why distributing inference across the core, edge, and device requires more than just GPUs; and why we need to design agentic experiences that don&#x27;t trap humans in babysitting loops.",
+    "category": "dev",
+    "source_name": "Stack Overflow Blog",
+    "published": "2026-12-04T08:40:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Stack Overflow Blog",
+        "url": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/"
+      }
+    ],
+    "score": 19.26
+  },
+  {
+    "id": "6f9b9d1710a0e379",
+    "title": "“I love boring software.” An Amazon EKS veteran makes the case for Kubernetes",
+    "url": "https://thenewstack.io/eks-kubernetes-ai-agents/",
+    "summary": "<img alt=\"In this episode of The New Stack Podcast, recorded at KubeCon + CloudNativeCon 2026 in Salt Lake City, Frederic Lardinois speaks with Jesse Butler, principal product manager for Amazon Elastic Kubernetes Service (EKS) at AWS, about the evolving role of Kubernetes in supporting AI agents.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/1a2fc7c8-thumbnail-29-1024x576.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Jesse Butler has been to about 10 KubeCons, by his count. He still likes seeing how many hands go up</p>\n<p>The post <a href=\"https://thenewstack.io/eks-kubernetes-ai-agents/\">“I love boring software.” An Amazon EKS veteran makes the case for Kubernetes</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-03T17:54:51+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/eks-kubernetes-ai-agents/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "9f1c56b07f3310b3",
+    "title": "Nvidia’s next Nemotron models are built for coding agents that never clock out",
+    "url": "https://thenewstack.io/nvidia-nemotron-4-models/",
+    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/03/96089bb1-nvidia-nemotron-coalition-image-nvidia-gtc26-1024x576.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Nvidia’s Nemotron 4 Super arrives in early 2027 for long-running coding agents. Here’s what it promises, what the leaks said, and what went into building it. </p>\n<p>The post <a href=\"https://thenewstack.io/nvidia-nemotron-4-models/\">Nvidia&#8217;s next Nemotron models are built for coding agents that never clock out</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-03T17:32:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/nvidia-nemotron-4-models/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "71f4c9b4dbd02fa2",
+    "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+    "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/nvidia-mokka-dsx-air-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"nvidia-mokka-dsx-air\" width=\"768\" />Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most...",
+    "category": "dev",
+    "source_name": "Nvidia Developer Blog",
+    "published": "2026-12-03T17:56:44+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Nvidia Developer Blog",
+        "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/"
+      },
+      {
+        "name": "Nvidia Developer Blog",
+        "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/"
+      }
+    ],
+    "score": 18.33
+  },
+  {
+    "id": "62879664b9b10bae",
+    "title": "HTML widgets in Teams: give your agent a canvas, not just a reply",
+    "url": "https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply/",
+    "summary": "<p>Most agents still answer in prose. That suits a quick fact, but not the jobs where people need to compare options, test an assumption or act on a result. Those tasks need something people can interact with, not just read. HTML widgets, now in public preview, let your agent build that inside a Teams conversation, [&#8230;]</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply/\">HTML widgets in Teams: give your agent a canvas, not just a reply</a> appeared first on <a href=\"https://devblogs.microsoft.com/microsoft365dev\">Microsoft 365 Developer Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "Microsoft 365 Developer Blog",
+    "published": "2026-12-03T23:38:43+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Microsoft 365 Developer Blog",
+        "url": "https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "028220a309382017",
+    "title": "A weird little terminal emulator",
+    "url": "https://drewdevault.com/blog/A-weird-little-terminal/",
+    "summary": "<p>Rex is a new (non-free) terminal emulator from Superlogical, the brainchild of Mitchell Hashimoto, author of Ghostty. Rex is designed mainly for users who are all in on vibe coding. <a href=\"https://www.superlogical.com/vision\">The all-star team behind the project</a> is a tightly woven web of weirdos with lots of money and shitty politics in and around FOSS.</p><p>Hashimoto dipped into his well of peers, colleagues, and collaborators to fill out the staff and investors of Superlogical, and he keeps weird friends. The team of four is composed of veterans of Hashicorp (Hashimoto) and Vercel (Guillermo Rauch). Two of the team also work at Poolside AI, a startup which courts the <a href=\"https://en.globes.co.il/en/article-poolside-ai-targets-israels-defense-sector-1001529271\">Israeli Defense Forces</a> as customers, who are infamously conducting a genocide in Palestine.</p><p>Guillermo Rauch, CEO of Vercel, is listed as one of Superlogical’s investors. Mitchell Hashimoto also serves on",
+    "category": "dev",
+    "source_name": "Drew DeVault",
+    "published": "2026-12-04T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Drew DeVault",
+        "url": "https://drewdevault.com/blog/A-weird-little-terminal/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "3ae082b0e4ff494b",
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-03T22:22:38+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+      }
+    ],
+    "score": 17.47
+  },
+  {
+    "id": "9d775c772d7cab83",
+    "title": "Inference startup Baseten raises $3B at $30B valuation",
+    "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+    "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-03T23:49:46+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+      }
+    ],
+    "score": 17.18
+  },
+  {
+    "id": "ebb7b32b964b8336",
+    "title": "Rumors of the encryption AI apocalypse keep coming",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-03T22:59:14+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+      }
+    ],
+    "score": 16.44
+  },
+  {
+    "id": "61a9f7299646b0a6",
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-03T16:40:08+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+      }
+    ],
+    "score": 16.37
+  },
+  {
+    "id": "a504c034c5a41400",
+    "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+    "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+    "category": "dev",
+    "source_name": "Pragmatic Engineer",
+    "published": "2026-12-03T17:20:57+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Pragmatic Engineer",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150"
+      }
+    ],
+    "score": 16.34
+  },
+  {
+    "id": "2d344daac0eb7b52",
+    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+    "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+    "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-03T15:48:02+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+      }
+    ],
+    "score": 16.21
+  },
+  {
+    "id": "5b4596f0aaf137d1",
+    "title": "Congress to Jensen: Seriously?",
+    "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+    "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the first few [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-03T21:36:56+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing"
+      }
+    ],
+    "score": 16.2
+  },
+  {
+    "id": "ce67a96f7a705eeb",
+    "title": "Silicon Valley, is this your king?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-03T23:15:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+      }
+    ],
+    "score": 16.15
+  },
+  {
+    "id": "cc39465e2e330208",
+    "title": "Catch token misuse with Agent Anomaly Detection",
+    "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+    "summary": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statistical and LLM-based analysis pipeline separates intent from total token volume. Evaluation on simulated document-review traffic demonstrated recall increasing from 29% to 76% and precision reaching 98% with zero false positives on heavy, honest workflows.",
+    "category": "dev",
+    "source_name": "Google Developers Blog",
+    "published": null,
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Google Developers Blog",
+        "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "61e6bad11c617c69",
+    "title": "Make your next learning decision count with Pluralsight",
+    "url": "https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight/",
+    "summary": "<p>Last week, at VSLive! in Orlando, I spoke with dozens of Visual Studio subscribers who are working to more effectively position themselves and their learning investments in the midst of a rapidly changing industry.   I heard one thing that particularly stood out while I was there: Prioritizing which skills to improve next can be [&#8230;]</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight/\">Make your next learning decision count with Pluralsight </a> appeared first on <a href=\"https://devblogs.microsoft.com/visualstudio\">Visual Studio Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "Visual Studio Blog",
+    "published": "2026-12-03T20:00:14+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Visual Studio Blog",
+        "url": "https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "7120c2d71c55fc7d",
+    "title": "datasette-graphql 3.1a0",
+    "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+    "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.1a0\">datasette-graphql 3.1a0</a></p>\n        <p>The most notable features in this release for the Datasette GraphQL API endpoint plugin:</p>\n<ul>\n<li>GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. <a href=\"https://github.com/simonw/datasette-graphql/issues/97\">#97</a></li>\n<li>Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. <a href=\"https://github.com/simonw/datasette-graphql/pull/106\">#106</a></li>\n<li>GraphiQL now sends queries to the correct endpoint when Datasette is running with a <code>base_url</code>, including in <a href=\"https://lite.datasette.io/\">Datasette Lite</a>. <a href=\"https://github.com/simonw/datasette-graphql/pull/106\">#106</a></li>\n<li>Now requires Datasette 1.0a47 or later.</li>\n</ul>\n<p>Getting GraphiQL working with Datasette Lite was worth",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-03T19:04:57+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "852e857c3d9fd713",
+    "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+    "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+    "summary": "<img alt=\"Animation comparing red scan points of the Stanford bunny with a reconstructed surface colored by estimated uncertainty.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"338\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/cuda-tile-simt-stanford-bunny-featured.gif\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"CUDA Tile and SIMT surface reconstruction\" width=\"600\" />NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result....",
+    "category": "dev",
+    "source_name": "Nvidia Developer Blog",
+    "published": "2026-12-03T18:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Nvidia Developer Blog",
+        "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "d19634480c334108",
+    "title": "Bringing Google Antigravity to Your Eclipse IDE!",
+    "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+    "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like the Compare editor and terminal command buffers to support Java, C/C++, and cloud backend workflows. Developers can leverage intelligent agent orchestration and background sandboxes while maintaining strict workspace trust controls and protecting uncommitted changes.",
+    "category": "dev",
+    "source_name": "Google Developers Blog",
+    "published": null,
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Google Developers Blog",
+        "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/"
+      }
+    ],
+    "score": 15.84
+  },
+  {
+    "id": "e36c0cd91f62a44b",
+    "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+    "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+    "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+    "category": "news",
+    "source_name": "Ars Technica",
+    "published": "2026-12-03T19:28:02+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
+      }
+    ],
+    "score": 15.82
+  },
+  {
+    "id": "2069973c659c2e5e",
+    "title": "translate3d()",
+    "url": "https://css-tricks.com/almanac/functions/t/translate3d/",
+    "summary": "<p>The <code>translate3d()</code> transform function moves an element in a three-dimensional space along the x, y, and z axes.</p>\n<hr />\n<p><small><a href=\"https://css-tricks.com/almanac/functions/t/translate3d/\" rel=\"nofollow\">translate3d()</a> originally handwritten and published with love on <a href=\"https://css-tricks.com\" rel=\"nofollow\">CSS-Tricks</a>. You should really <a href=\"https://css-tricks.com/newsletters/\">get the newsletter</a> as well.</p>",
+    "category": "dev",
+    "source_name": "CSS-Tricks",
+    "published": "2026-12-03T16:26:16+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CSS-Tricks",
+        "url": "https://css-tricks.com/almanac/functions/t/translate3d/"
+      }
+    ],
+    "score": 15.6
+  },
+  {
+    "id": "b77f3f83288b7706",
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-03T19:59:55+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+      }
+    ],
+    "score": 15.04
+  },
+  {
+    "id": "934bf22e98c64224",
+    "title": "Securing internet commerce with post-quantum cryptography (PQC)",
+    "url": "https://stripe.com/blog/pqc",
+    "summary": "To balance the urgency of PQC migration with the reliability Stripe users expect, we’re accelerating our rollout of PQC support over the coming weeks. Stripe expects to support post-quantum key exchange algorithms for compatible clients across our customer-facing dashboard and API by December 31, 2026.",
+    "category": "dev",
+    "source_name": "Stripe Engineering",
+    "published": "2026-12-03T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Stripe Engineering",
+        "url": "https://stripe.com/blog/pqc"
+      }
+    ],
+    "score": 15.03
+  }
+]

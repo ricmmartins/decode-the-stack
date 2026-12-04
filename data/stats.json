@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-03T14:12:26.254276+00:00",
+  "updated_at": "2026-12-04T08:28:19.591592+00:00",
   "configured_feeds": 242,
-  "editions_published": 31,
-  "headlines_published": 1447,
+  "editions_published": 32,
+  "headlines_published": 1454,
   "sources_credited": 108,
-  "latest_edition_date": "2026-12-03",
-  "latest_headlines": 12,
+  "latest_edition_date": "2026-12-04",
+  "latest_headlines": 7,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 339
+      "headlines": 345
     },
     {
       "name": "InfoQ",
@@ -164,6 +164,10 @@
       "headlines": 4
     },
     {
+      "name": "Grab Tech",
+      "headlines": 4
+    },
+    {
       "name": "Hugging Face Blog",
       "headlines": 4
     },
@@ -197,10 +201,6 @@
     },
     {
       "name": "DigitalOcean Blog",
-      "headlines": 3
-    },
-    {
-      "name": "Grab Tech",
       "headlines": 3
     },
     {
@@ -443,7 +443,7 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1081
+      "headlines": 1088
     },
     {
       "name": "Security",
@@ -463,11 +463,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-03",
-      "headlines": 50,
-      "sources": 24
-    },
     {
       "date": "2026-11-04",
       "headlines": 50,
@@ -612,6 +607,11 @@
       "date": "2026-12-03",
       "headlines": 12,
       "sources": 6
+    },
+    {
+      "date": "2026-12-04",
+      "headlines": 7,
+      "sources": 2
     }
   ]
 }

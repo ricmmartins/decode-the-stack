@@ -9,7 +9,7 @@
     <link>https://decodethestack.com/</link>
     <language>en-US</language>
     <description>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 14:13:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:29:01 +0000</lastBuildDate>
     <atom:link href="https://decodethestack.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Decode the Stack</itunes:author>
     <itunes:summary>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</itunes:summary>
@@ -28,6 +28,20 @@
       <title>Decode the Stack</title>
       <link>https://decodethestack.com/</link>
     </image>
+    <item>
+      <title>Efficiency, Security, and AI Shape Tech Moves on Friday</title>
+      <description>The day’s reporting converges on three strategic fronts: teams are tightening data‑transfer costs at scale, attackers are exploiting lingering flaws in critical infrastructure, and AI‑driven tooling is maturing from experimental to production‑grade.…</description>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://decodethestack.com/podcast/audio/2026-12-04.mp3?v=e0a0f81f00d9" length="10585278" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://decodethestack.com/podcast/audio/2026-12-04.mp3</guid>
+      <link>https://decodethestack.com/posts/2026-12-04-daily/</link>
+      <itunes:author>Decode the Stack</itunes:author>
+      <itunes:summary>The day’s reporting converges on three strategic fronts: teams are tightening data‑transfer costs at scale, attackers are exploiting lingering flaws in critical infrastructure, and AI‑driven tooling is maturing from experimental to production‑grade.…</itunes:summary>
+      <itunes:duration>882</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://decodethestack.com/podcast/chapters/2026-12-04.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>AI agents, cloud speed‑ups and post‑quantum alerts shape Thursday</title>
       <description>The day’s most resonant threads revolve around the rapid integration of generative‑AI agents into everyday tooling, a series of performance‑focused updates from Vercel, and a renewed urgency around cryptographic hardening as the NSA and industry leaders…</description>
