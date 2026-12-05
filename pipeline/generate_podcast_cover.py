@@ -19,7 +19,7 @@ def generate() -> Path:
     draw = ImageDraw.Draw(image)
 
     def stroke(points: list[tuple[int, int]], color: str) -> None:
-        width = 126
+        width = 144
         coordinates = [(600 + x * 9, 280 + y * 9) for x, y in points]
         draw.line(coordinates, fill=color, width=width, joint="curve")
         for x, y in coordinates:
@@ -31,9 +31,10 @@ def generate() -> Path:
         font = ImageFont.truetype(str(FONT_DIR / face), size)
         draw.text((1500, y), value, font=font, anchor="mt", fill=color)
 
-    stroke([(38, 42), (74, 42), (122, 100), (162, 100)], CYAN)
-    stroke([(38, 100), (162, 100)], LIME)
-    stroke([(38, 158), (74, 158), (122, 100), (162, 100)], LIME)
+    # Prompt mark: two outer paths and a middle path form ">" and a lime cursor follows.
+    stroke([(46, 50), (108, 100), (46, 150)], CYAN)
+    stroke([(58, 100), (108, 100)], CYAN)
+    stroke([(127, 136), (159, 136)], LIME)
     text("DECODE", 1930, 290, WHITE)
     text("THE STACK", 2240, 290, WHITE)
     text("THE DAILY TECH BRIEFING", 2690, 78, CYAN, bold=False)

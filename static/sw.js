@@ -1,4 +1,4 @@
-const CACHE_NAME = "decode-the-stack-v1";
+const CACHE_NAME = "decode-the-stack-v2";
 const PRECACHE = ["/", "/manifest.json", "/images/brand-mark.svg"];
 
 self.addEventListener("install", (event) => {
