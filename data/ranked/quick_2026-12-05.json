@@ -1,0 +1,512 @@
+[
+  {
+    "id": "91125aacb09dcc2a",
+    "title": "Software Engineer to Project Manager: What Actually Changed",
+    "url": "https://dev.to/anas_abdullah/software-engineer-to-project-manager-what-actually-changed-2h7b",
+    "summary": "<p>Most articles about moving from software engineering to project management are written as lists of tips. This one is different: it's what the move actually looked like for me, from someone who still writes code and still remembers what it felt like to be on the other side of the status meeting.</p>\n\n<p>If you're a developer wondering whether project management is for you, or you've just made the switch and feel a little lost, this is for you.</p>\n\n<h2>\n  \n  \n  How I got here\n</h2>\n\n<p>I started learning to code in 2018. Most of my early work was practice projects and helping other students with their final year projects. That taught me something I didn't notice at the time: I enjoyed understanding what someone actually needed, then making sure it got built and worked.</p>\n\n<p>Around the same time I covered the basics of machine learning, and in 2020 I joined the Google Developer Student Club (now called Google Developer Groups on Campus), where I learned Flutter to run workshops for",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-05T13:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/anas_abdullah/software-engineer-to-project-manager-what-actually-changed-2h7b"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "c4d44eeb91a992a1",
+    "title": "A scoreboard that survives refresh, and three real localStorage traps",
+    "url": "https://dev.to/no_momo/a-scoreboard-that-survives-refresh-and-three-real-localstorage-traps-3nii",
+    "summary": "<p>The scoreboard is pure client state, but users refresh by accident, and mobile OSes kill background tabs. Without persistence, a 7:5 game vanishes on refresh.</p>\n\n<p>My first instinct was \"one line of localStorage, done.\" Then I found three traps:</p>\n\n<h3>\n  \n  \n  Trap 1: Safari private mode\n</h3>\n\n<p><code>localStorage.setItem</code> throws <code>QuotaExceededError</code> in private mode. Not because the quota is full — because the mode disables storage entirely. You must try/catch:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight javascript\"><code><span class=\"kd\">function</span> <span class=\"nf\">save</span><span class=\"p\">(</span><span class=\"n\">state</span><span class=\"p\">)</span> <span class=\"p\">{</span>\n  <span class=\"k\">try</span> <span class=\"p\">{</span>\n    <span class=\"n\">localStorage</span><span class=\"p\">.</span><span class=\"nf\">setItem</span><span class=\"p\">(</span><span class=\"s1\">'swg:score'</span><span class=\"p\">,</span> <span class=\"nb\">",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-05T13:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/no_momo/a-scoreboard-that-survives-refresh-and-three-real-localstorage-traps-3nii"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "4c18d15f18f374a6",
+    "title": "Do Not Touch This Function",
+    "url": "https://dev.to/aheadkit/do-not-touch-this-function-20o7",
+    "summary": "<p><em>Story #18 in \"The Unspoken Code\" — believable fiction, archetypal, never real life.</em></p>\n\n\n\n\n<p>\"Don't touch <code>reconcile_ledger</code>.\"</p>\n\n<p>Lena had been on the team for eleven days. She was reading through the billing module, trying to understand how a refund flowed from a button click to a bank statement, and she had stopped on a function with a comment above it in capitals: DO NOT TOUCH. R. She asked the obvious question in the team channel, which was who R was, and what would happen if somebody did.</p>\n\n<p>Three people answered within a minute. None of them answered the question.</p>\n\n<p>\"Yeah, don't touch that one,\" said Marcus.</p>\n\n<p>\"Seriously,\" said Ana. \"Leave it alone.\"</p>\n\n<p>\"R knew what he was doing,\" said Tom, who had been there four years and had never met R.</p>\n\n<p>Lena did what new people do when the room goes quiet like that. She nodded in the channel, typed a thumbs-up, and opened the function anyway, because reading is not touching, and nobo",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-05T13:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/aheadkit/do-not-touch-this-function-20o7"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "188424ad6cdec370",
+    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-05T11:17:01+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+      }
+    ],
+    "score": 19.91
+  },
+  {
+    "id": "0228d78bd8b563d4",
+    "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+    "summary": "<p>The two have an <a href=\"https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615\">interesting history</a>.</p>\n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>\n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-04T22:03:12+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html"
+      }
+    ],
+    "score": 19.36
+  },
+  {
+    "id": "377e9aad58be8e1b",
+    "title": "Java Annotated Monthly – December 2026",
+    "url": "https://blog.jetbrains.com/idea/2026/12/java-annotated-monthly-december-2026/",
+    "summary": "November kept the Java world on its toes, with a security scare that had everyone patching, a fresh IntelliJ IDEA release, more JDK 28 news, new tutorials, Kotlin updates, and plenty of AI experiments. We&#8217;ve gathered the best of it in one place, so you can skip the scrolling and get straight to the good [&#8230;]",
+    "category": "dev",
+    "source_name": "JetBrains Blog",
+    "published": "2026-12-05T08:07:44+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "JetBrains Blog",
+        "url": "https://blog.jetbrains.com/idea/2026/12/java-annotated-monthly-december-2026/"
+      }
+    ],
+    "score": 19.2
+  },
+  {
+    "id": "19c84d671abfb4af",
+    "title": "Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect",
+    "url": "https://thenewstack.io/rex-terminal-coding-agents/",
+    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"349\" src=\"https://cdn.thenewstack.io/media/2018/03/8fa2e419-laptop.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"650\" /><p>Superlogical, whose founders include HashiCorp co-founder and Ghostty creator Mitchell Hashimoto, opened Rex to the public on Thursday after two</p>\n<p>The post <a href=\"https://thenewstack.io/rex-terminal-coding-agents/\">Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-04T20:28:55+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/rex-terminal-coding-agents/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "4397c319bad552a9",
+    "title": "Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers",
+    "url": "https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/firefox-159-scroll-animations/en/headerimage/generatedHeaderImage-1796381098592.jpg\" /><p>Firefox 159, released 27 October 2026, enables CSS scroll-driven animations by default. The feature is now supported in all major browsers and has reached Baseline. It ties animations to scroll position or element visibility without JavaScript. Firefox requires a non-zero animation-duration, and native animations do not cover advanced uses such as pinning.</p> <i>By Daniel Curtis</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-04T15:41:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "6c78c04c76fec269",
+    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+    "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+    "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+    "category": "news",
+    "source_name": "Wired",
+    "published": "2026-12-05T13:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "7f3c04e2b36d9f04",
+    "title": "Quiz: Emacs: The Best Python Editor?",
+    "url": "https://realpython.com/quizzes/emacs-the-best-python-editor/",
+    "summary": "Test your knowledge of Emacs for Python, from buffers and the init file to running, debugging, and committing your code without leaving the editor.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-05T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/emacs-the-best-python-editor/"
+      }
+    ],
+    "score": 17.47
+  },
+  {
+    "id": "ea075d8bfa300eed",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-05T01:29:08+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+      }
+    ],
+    "score": 17.05
+  },
+  {
+    "id": "5f639e89305b1d6d",
+    "title": "Presentation: The Hidden Power of Boring Problems",
+    "url": "https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/presentations/engineering-career-compounding-fundamentals/en/mediumimage/yinka-omole-medium-1793800767217.jpg\" /><p>Yinka Omole discusses why predictions of programming's demise miss the mark. Drawing lessons from Postgres, WhatsApp, and Netscape, he explains how senior engineers and architects can leverage innovation tokens, resist hype-driven rewrites, and invest in durable problem layers - like state machines and idempotency - that compound career leverage and technical resilience across shifting paradigms.</p> <i>By Yinka Omole</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-04T08:20:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "95c9b64fa6d07b7c",
+    "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+    "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/en/headerimage/generatedHeaderImage-1795956570083.jpg\" /><p>Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ignite 2025 preview. The release adds in-database AI functions and hybrid search, while a serverless Fabric HorizonDB enters preview and several operational features remain missing.</p> <i>By Steef-Jan Wiggers</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-04T08:13:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "b38e9bf0a3e0b7ad",
+    "title": "Claude Code will now summarize your session at 400K tokens instead of 1M",
+    "url": "https://thenewstack.io/claude-code-400k-autocompact/",
+    "summary": "<img alt=\"A screenshot of the Claude Code landing page\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/93baf8e0-screenshot-tool-20261204201039-1024x576.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Claude Code now auto-compacts long sessions at 400K tokens instead of 1M. Anthropic believes this will help longer sessions but lets you switch back.</p>\n<p>The post <a href=\"https://thenewstack.io/claude-code-400k-autocompact/\">Claude Code will now summarize your session at 400K tokens instead of 1M</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-04T14:37:36+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/claude-code-400k-autocompact/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "a8334110026d9a7e",
+    "title": "Google just gave Antigravity a voice. Here’s why developers will now talk to their codebase.",
+    "url": "https://thenewstack.io/gemini-live-voice-coding/",
+    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/12/6e0ef66c-yugudesign-dej7i4xyi3y-unsplash-1024x683.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Google&#8217;s Gemini Audio Team announced Gemini 4 Live and Gemini 4 Live Translate on Wednesday. The technology is designed to</p>\n<p>The post <a href=\"https://thenewstack.io/gemini-live-voice-coding/\">Google just gave Antigravity a voice. Here&#8217;s why developers will now talk to their codebase. </a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-04T13:59:21+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/gemini-live-voice-coding/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "3cfbd39fa7c87786",
+    "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+    "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+    "summary": "<p>SØPHIA is an Android app that <a href=\"https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth\">detects</a> undercover police cars by their electromagnetic broadcasting:</p>\n<blockquote><p>More details from the dev:</p>\n<p>&#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.&#8221;</p>\n<p>&#8220;A signal or manufacturer match is context, not proof of who owns a device or what it’s being used for. SØPHIA does not read private messages or pinpoint a transmitter’s location.?</p>\n<p>For spotting police cars, this could be a great companion to a radar detector. A modern police car is loaded with electronics: body cams, dash cams, in-car routers, laptops, fleet telematics, and all the docks and gateways that tie it together. Plenty of that gear is constantly annou",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-04T12:02:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "4b5c93e41fa2c8f7",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-80325 (CVSS score: 9.3)",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-05T05:51:09+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+      }
+    ],
+    "score": 16.98
+  },
+  {
+    "id": "fff0c79b59371155",
+    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.\n\nThe spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-05T05:55:22+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+      }
+    ],
+    "score": 16.9
+  },
+  {
+    "id": "0c23fde0b105e740",
+    "title": "Economics",
+    "url": "https://www.anthropic.com/research/team/economics",
+    "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+    "category": "ai",
+    "source_name": "Anthropic Blog",
+    "published": "2026-12-04T21:26:47.998000+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Anthropic Blog",
+        "url": "https://www.anthropic.com/research/team/economics"
+      }
+    ],
+    "score": 16.26
+  },
+  {
+    "id": "a3c5ebc197b358d0",
+    "title": "AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder",
+    "url": "https://thenewstack.io/aws-strands-stash-context/",
+    "summary": "<img alt=\"An illustration of a computer screen with folders on it.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"768\" src=\"https://cdn.thenewstack.io/media/2026/12/cd75125c-bekeen-co-gbthzioybp8-unsplash-1024x768.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>An AI agent might need just a handful of lines from a document or database to complete a task, yet</p>\n<p>The post <a href=\"https://thenewstack.io/aws-strands-stash-context/\">AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-04T10:49:08+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/aws-strands-stash-context/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "e439a3bb2b3fde43",
+    "title": "Post-quantum certificate changes coming to Microsoft Edge",
+    "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+    "summary": "<p>Recent developments, including the <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">U.S. National Security Agency’</p>\n<p>The post <a href=\"https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/\">Post-quantum certificate changes coming to Microsoft Edge</a> appeared first on <a href=\"https://blogs.windows.com/msedgedev\">Microsoft Edge Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "Microsoft Edge Dev Blog",
+    "published": "2026-12-05T00:00:16+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Microsoft Edge Dev Blog",
+        "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "263b81d521d3d69b",
+    "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
+    "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/aws-greenlight-agents/en/headerimage/generatedHeaderImage-1796312480405.jpg\" /><p>AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outside the agent.</p> <i>By Daniel Dominguez</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-04T10:33:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 15.43
+  },
+  {
+    "id": "6cd9825fc2fa2fa0",
+    "title": "CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development",
+    "url": "https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/circleci-ai-testing/en/headerimage/generatedHeaderImage-1795533154450.jpg\" /><p>CircleCI is expanding its Smarter Testing capabilities to help engineering teams reduce CI/CD pipeline times and compute costs as AI coding agents increase the volume of code being produced.</p> <i>By Craig Risi</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-04T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 15.4
+  },
+  {
+    "id": "d845c9ef1582d52d",
+    "title": "Yo is back to remind us of a time when the internet was fun",
+    "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+    "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-04T22:22:13+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+      }
+    ],
+    "score": 15.15
+  },
+  {
+    "id": "84a02ea6c92523a7",
+    "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+    "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+    "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-04T20:51:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+      }
+    ],
+    "score": 15.09
+  },
+  {
+    "id": "43709797f3e806ee",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-04T22:07:35+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+      }
+    ],
+    "score": 14.94
+  },
+  {
+    "id": "cbc15922c78220cd",
+    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+    "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+    "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-04T22:57:28+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+      }
+    ],
+    "score": 14.72
+  },
+  {
+    "id": "1d84e94e14eb4929",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "category": "ai",
+    "source_name": "OpenAI Blog",
+    "published": "2026-12-04T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/expanding-ai-access-california-government"
+      }
+    ],
+    "score": 14.58
+  },
+  {
+    "id": "1ae94dd21b57c5f6",
+    "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+    "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+    "summary": "<p>Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations. By treating engagement history as an indexed set [...]</p>\n<p><a class=\"btn btn-secondary understrap-read-more-link\" href=\"https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/\">Read More...</a></p>\n<p>The post <a href=\"https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/\">Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling</a> appeared first on <a href=\"https://engineering.fb.com\">Engineering at Meta</a>.</p>",
+    "category": "dev",
+    "source_name": "Meta Engineering",
+    "published": "2026-12-04T18:56:54+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Meta Engineering",
+        "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
+      }
+    ],
+    "score": 14.0
+  },
+  {
+    "id": "82cb39145b165cc8",
+    "title": "DigitalOcean Secrets Manager is now generally available: Manage credentials for your agents and applications in one place",
+    "url": "https://www.digitalocean.com/blog/secrets-manager-now-generally-available",
+    "summary": "<p>An agent may need to call a tool thousands of times. Does it ever need to see the secret? If that secret lives in the agent’s environment, a compromised dependency, a prompt injection hidden in an email or web page, or an unexpected tool call can expose it. When that happens, you may not know who used it. A leaked secret can remain usable long after the agent’s work is done. DigitalOcean Secrets Manager is now generally available to eligible customers in supported regions, giving you one place to manage the credentials your agents and applications use.</p>\n<p>In DigitalOcean Managed Agents, your agent can use a connected tool without receiving its secret. When you connect the tool, the credential for that connection is stored in Secrets Manager, and Managed Agents uses it to authenticate permitted calls outside the agent’s sandbox. Learn more about <a href=\"/blog/how-digitalocean-manages-credentials-for-autonomous-agents\">how DigitalOcean manages credentials for autonomous agents</a",
+    "category": "dev",
+    "source_name": "DigitalOcean Blog",
+    "published": "2026-12-04T16:11:04+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "DigitalOcean Blog",
+        "url": "https://www.digitalocean.com/blog/secrets-manager-now-generally-available"
+      }
+    ],
+    "score": 14.0
+  }
+]
