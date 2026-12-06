@@ -1,0 +1,354 @@
+[
+  {
+    "id": "3dddae9e1713f8d8",
+    "title": "Approval is not payment: how to let an AI agent shop without handing it your card",
+    "url": "https://dev.to/said_zeghidi/approval-is-not-payment-how-to-let-an-ai-agent-shop-without-handing-it-your-card-8jj",
+    "summary": "<p>AI agents can already browse, compare and prepare a purchase. The hard part is the last step: who says \"yes\", and who actually pays?</p>\n\n<p>I'm building VotexPay, an approval and completion layer for agent-initiated purchases. Agents browse and prepare, humans approve, pay and confirm. Here is how it works and how to connect an agent via MCP.</p>\n\n<h2>\n  \n  \n  The problem\n</h2>\n\n<p>If you give an agent a card number, you are trusting its prompt. Prompts get injected, pages lie, and agents guess. I wanted a flow where the agent never has to be trusted with the decision or the card.</p>\n\n<h2>\n  \n  \n  The flow: four steps\n</h2>\n\n<ol>\n<li>\n<strong>Agent requests.</strong> With a scoped API key, the agent creates a purchase with the merchant URL, amount and item description.</li>\n<li>\n<strong>You approve.</strong> The agent gets a one-time handoff link (/pay/{token}). Approving needs step-up authentication, so the decision stays with the account holder.</li>\n<li>\n<strong>You pay.</stron",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-06T20:51:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/said_zeghidi/approval-is-not-payment-how-to-let-an-ai-agent-shop-without-handing-it-your-card-8jj"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "6d17f784f64fc31e",
+    "title": "How to Convert Word to PowerPoint Without Turning Every Paragraph Into a Bullet",
+    "url": "https://dev.to/jay_flyppt/how-to-convert-word-to-powerpoint-without-turning-every-paragraph-into-a-bullet-160c",
+    "summary": "<p>If you need to convert Word to PowerPoint, the fastest route is usually not the right one. PowerPoint can import a Word outline, copy and paste works in a pinch, and AI tools can read a whole document and hand back slides. All of these work. The trouble is that a Word document and a slide deck are built for different jobs, and most bad conversions happen because the document's structure gets carried over unchanged.</p>\n\n<p>This guide walks through what actually has to change when a document becomes a deck, how to do it manually, where AI tools help, and where they still need you to check their work.</p>\n\n<h2>\n  \n  \n  Why a straight conversion goes wrong\n</h2>\n\n<p>A Word document is written to be read. It can carry long paragraphs, nested qualifications, footnotes, and tables with twelve columns, because the reader controls the pace. A slide is shown to people who are also listening to you. They get a few seconds per idea.</p>\n\n<p>So when a converter maps one heading to one slide and",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-06T20:51:12+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/jay_flyppt/how-to-convert-word-to-powerpoint-without-turning-every-paragraph-into-a-bullet-160c"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "50477115d7244ff2",
+    "title": "Part 1: Elasticsearch DR the Hard Way: Hourly Snapshots, NAS Replication, and a Huge Lag",
+    "url": "https://dev.to/pranay_raavi/part-1-elasticsearch-dr-the-hard-way-hourly-snapshots-nas-replication-and-a-huge-lag-3mdg",
+    "summary": "<p>A few years back, Elasticsearch disaster recovery worked like this: two datacenters, an active cluster and a passive one, each with their data nodes and masters, serving an application that loaded and searched a handful of index families. There was no cross-cluster replication. The passive site was kept current by snapshots, filesystem replication, and cron.<br />\nThis series covers what I learned taking that setup from snapshot-based DR to two-way replication, including the parts no tutorial warns you about. Part 1 starts where I started.</p>\n\n<h2>\n  \n  \n  How the snapshot pipeline worked\n</h2>\n\n<ol>\n<li>\n<strong>Snapshot on the primary, hourly.</strong> A Curator job took one snapshot per index prefix into a shared-filesystem repository. The repository was an NFS export from a NAS, mounted on every node at the same path and allowed through <code>path.repo</code>.</li>\n<li>\n<strong>Replicate the NAS, not the cluster.</strong> The NAS took periodic ZFS snapshots of that dataset and ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-06T20:50:48+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/pranay_raavi/part-1-elasticsearch-dr-the-hard-way-hourly-snapshots-nas-replication-and-a-huge-lag-3mdg"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "7195b0e97f6c3d00",
+    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.\n\n\"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-05T18:12:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+      }
+    ],
+    "score": 11.96
+  },
+  {
+    "id": "de4fa6c1a67a1ce3",
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\n\nThe campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-05T17:28:53+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+      }
+    ],
+    "score": 11.94
+  },
+  {
+    "id": "f5d22bf5c12b59f0",
+    "title": "Quoting Joint statement from OpenAI and Anthropic",
+    "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+    "summary": "<blockquote cite=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\"><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]</p>\n<p>We strongly support the <a href=\"https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\">government’s call⁠</a> to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to <a href=\"https://github.com/anthropics/formal-math/tree/main/lattices\">Anthropic’s recent papers on lattice cryptography⁠</a>.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://op",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-05T18:13:53+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      },
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "58ac842ba89b3b0e",
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</a></strong></p>\nA video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p>\n<p>This demo also shows Datasette Agent's integration with <a href=\"https://charts.datasette.io/\">Datasette Charts</a>, including asking the agent to add annotations to a chart to explain a gap in the visualized data.</p>\n<p>I recorded the video using the <a href=\"https://agent.datasette.io/\">agent.datasette.io</a> preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.</p>\n<p> </p>\n\n<p>I've also updated the <a href=\"https://datasette.io/\">datasette.io</a> homepage to show the advent calendar:</p>\n<p><img alt=\"The homepage now shows a grid of days, wi",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-05T23:57:34+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "2fd3ae8b5e5bda1f",
+    "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
+    "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/aws-reinvent-2026-highlights/en/headerimage/generatedHeaderImage-1796584375670.jpg\" /><p>The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads.</p> <i>By Renato Losio</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-06T20:07:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 24.63
+  },
+  {
+    "id": "bcf7aaf288b72ef1",
+    "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "summary": "<p>Article URL: <a href=\"https://hy.tencent.ai/research/hymath?langVersion=en\">https://hy.tencent.ai/research/hymath?langVersion=en</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50784883\">https://news.ycombinator.com/item?id=50784883</a></p>\n<p>Points: 610</p>\n<p># Comments: 231</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-06T16:04:41+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+      }
+    ],
+    "score": 24.08
+  },
+  {
+    "id": "c997355b655e954e",
+    "title": "Camille Fournier: Your optimization won’t matter if downstream systems can’t keep up",
+    "url": "https://thenewstack.io/camille-fournier-system-context/",
+    "summary": "<img alt=\"Abstract dark digital light waves refracting through vertical ripples, illustrating system scaling and downstream bottlenecks.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/3d86490b-mohamed-nohassi-1yoik-upyhm-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Camille Fournier, author of The Manager&#8217;s Path and Platform Engineering, opened her Monster Scale Summit keynote earlier this year with</p>\n<p>The post <a href=\"https://thenewstack.io/camille-fournier-system-context/\">Camille Fournier: Your optimization won’t matter if downstream systems can’t keep up</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-06T15:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/camille-fournier-system-context/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "b27b2bd9a35a4344",
+    "title": "LLM UI Smells and How to Avoid Them",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "summary": "<p>Article URL: <a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50783703\">https://news.ycombinator.com/item?id=50783703</a></p>\n<p>Points: 470</p>\n<p># Comments: 214</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-06T13:36:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+      }
+    ],
+    "score": 21.28
+  },
+  {
+    "id": "670aae70dae86472",
+    "title": "How a 48‑Hour Press Conference Became a 2‑Second Search Engine",
+    "url": "https://dev.to/amrithesh_dev/how-a-48-hour-press-conference-became-a-2-second-search-engine-34be",
+    "summary": "<p><strong>Programmatic Multimodal Memory Turns Long‑Video Archives Into Instant‑Query Engines</strong>  </p>\n\n\n\n\n<h3>\n  \n  \n  A One‑Sentence Hook That Makes You Sit Up\n</h3>\n\n<p><em>What if a 48‑hour presidential press conference could be searched like a spreadsheet, delivering exact timestamps in under three seconds?</em>  </p>\n\n\n\n\n<h2>\n  \n  \n  Lead\n</h2>\n\n<blockquote>\n<p>“The 24‑hour news feed from October 12‑13 2026 contains 3 720 minutes of raw footage, yet a fact‑checker retrieved the exact clip about the candidate’s climate pledge in <strong>2.9 seconds</strong>.”  </p>\n</blockquote>\n\n<p>A Chicago newsroom just proved that a <strong>48‑hour live‑stream</strong> can be interrogated with a few lines of Python—no massive GPU farms, no opaque embeddings. By feeding the stream into the newly released <strong>Programmatic Multimodal Memory (PMM)</strong> model, journalists now write a short script and receive a timestamped answer instantly.  </p>\n\n<p>PMM flips the conventional video‑u",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-06T20:50:36+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/amrithesh_dev/how-a-48-hour-press-conference-became-a-2-second-search-engine-34be"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "add49600c086855c",
+    "title": "Ashraf Magdy (ghs): the no-results page is the most useful page on my site",
+    "url": "https://dev.to/ahmed_magdy_2e6e5e00cc694/ashraf-magdy-ghs-the-no-results-page-is-the-most-useful-page-on-my-site-4910",
+    "summary": "<p>Ashraf Magdy (ghs) — AshMovis Developer</p>\n\n<p>I used to treat the \"no results\" page as an error state. Now I treat it as the most useful page on the site.</p>\n\n<p>When someone searches AshMovis for a film and finds nothing, one of three things happened: they misspelled it, the title is not in the database yet, or they searched in the wrong language. Each of the three needs a different response, and a blank page answers none of them.</p>\n\n<p>So the page does three small things. It shows the closest titles after normalizing the Arabic spelling. It offers the same search in English when the query looks Latin. And it logs the failed query, without any user data, so I can see which titles people want that I do not have.</p>\n\n<p>The log is the part that paid off. Within a week it showed me that people were searching for older Egyptian films far more than I expected, and that changed what I imported next.</p>\n\n<p>A failed search is a free survey of what your visitors need. Read it.</p>\n\n",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-06T20:48:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ahmed_magdy_2e6e5e00cc694/ashraf-magdy-ghs-the-no-results-page-is-the-most-useful-page-on-my-site-4910"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "0048a91aeb0e83a9",
+    "title": "Workflow orchestration in Go: four engines behind one plugin layer - and when a Redis queue is all you need",
+    "url": "https://dev.to/tx7do/workflow-orchestration-in-go-four-engines-behind-one-plugin-layer-and-when-a-redis-queue-is-all-2l2c",
+    "summary": "<p>Part 23 of the <a href=\"https://dev.to/tx7do/one-go-stack-20-products-the-building-block-architecture-behind-gowind-4d5\">GoWind series</a>, and the last stop on the framework internals tour (<a href=\"https://dev.to/tx7do/one-yaml-file-is-your-architecture-assembling-a-production-grade-go-microservice-from-config-alone-3bb7\">YAML assembly</a> → <a href=\"https://dev.to/tx7do/write-a-custom-middleware-plugin-for-a-500-line-go-framework-complete-walkthrough-33i0\">custom plugins</a> → <a href=\"https://dev.to/tx7do/adding-ai-to-your-go-service-three-plugin-paths-openai-langchaingo-eino-with-yaml-config-3cd1\">AI plugins</a> → this).</p>\n\n<p>\"Add workflow orchestration\" is where Go backends usually pick a religion early and pay for it late. The <code>go-wind-plugins</code> workflow layer takes a different position: <strong>support four engines behind one plugin boundary, and make the lightweight case explicitly lightweight.</strong></p>\n\n<h2>\n  \n  \n  The four engines\n</h2>\n\n<div class=\"tabl",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-06T20:48:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/tx7do/workflow-orchestration-in-go-four-engines-behind-one-plugin-layer-and-when-a-redis-queue-is-all-2l2c"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "4492e0a1b3a26136",
+    "title": "An IoT platform where alerts carry their own evidence: video clips, zero-credential onboarding, debuggable rules",
+    "url": "https://dev.to/tx7do/an-iot-platform-where-alerts-carry-their-own-evidence-video-clips-zero-credential-onboarding-2d3a",
+    "summary": "<p>Part 22 of the <a href=\"https://dev.to/tx7do/one-go-stack-20-products-the-building-block-architecture-behind-gowind-4d5\">GoWind series</a>. IoT project delivery usually means stitching device management, video, time-series storage, rules, and dashboards from separate products. <strong><a href=\"https://www.gowind.cloud/en/iot/intro.html\" rel=\"noopener noreferrer\">GoWind IoT</a></strong> is a device management and analytics platform covering the whole delivery chain — device access, video surveillance, telemetry, rule engine, alerts, OTA, and dashboards — closed-source commercial, multi-tenant, delivered on-premise so data stays in the customer's environment.</p>\n\n<p>The pitch to integrators: \"unified device access, unified data governance, unified business orchestration\", compressing delivery from months to weeks.</p>\n\n<h2>\n  \n  \n  Zero-credential device onboarding\n</h2>\n\n<p>Field installers don't pre-provision keys: devices power on with <strong>zero credentials</strong> and registe",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-06T20:48:02+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/tx7do/an-iot-platform-where-alerts-carry-their-own-evidence-video-clips-zero-credential-onboarding-2d3a"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "26fe3bd6d0a33bc0",
+    "title": "An AI education platform where the forgetting curve runs the schedule: SM-2 adaptive review in production",
+    "url": "https://dev.to/tx7do/an-ai-education-platform-where-the-forgetting-curve-runs-the-schedule-sm-2-adaptive-review-in-3bcj",
+    "summary": "<p>Part 21 of the <a href=\"https://dev.to/tx7do/one-go-stack-20-products-the-building-block-architecture-behind-gowind-4d5\">GoWind series</a>. Most online-practice tools solve one step — \"doing problems\": the student finishes, the system scores, end of story. <strong><a href=\"https://www.gowind.cloud/en/edu/intro.html\" rel=\"noopener noreferrer\">GoWind Edu</a></strong> is built around everything that happens <em>after</em> the practice session: grading, wrong questions, review scheduling, homework chasing, and learning analytics — with an AI tutor present at every step. Closed-source commercial, delivered <strong>on-premise for schools and institutions</strong> (teaching data stays in the school's own server room).</p>\n\n<h2>\n  \n  \n  The loop, step by step\n</h2>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th>Step</th>\n<th>What the platform does</th>\n<th>The AI tutor's role</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Practice</td>\n<td>smart practice selects by weak knowledge poin",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-06T20:47:33+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/tx7do/an-ai-education-platform-where-the-forgetting-curve-runs-the-schedule-sm-2-adaptive-review-in-3bcj"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b418a65eef71bac9",
+    "title": "A quant research workbench in Go: realistic backtesting, portfolio strategies, and AI through the whole loop",
+    "url": "https://dev.to/tx7do/a-quant-research-workbench-in-go-realistic-backtesting-portfolio-strategies-and-ai-through-the-5b1h",
+    "summary": "<p>Part 20 of the <a href=\"https://dev.to/tx7do/one-go-stack-20-products-the-building-block-architecture-behind-gowind-4d5\">GoWind series</a>. Quant research tooling is usually scattered: one terminal for data, a notebook for research, a homegrown backtester, a spreadsheet for review — and none of them trust each other's numbers. <strong><a href=\"https://www.gowind.cloud/en/quant/intro.html\" rel=\"noopener noreferrer\">GoWind Quant</a></strong> is a research platform covering the full workflow — <strong>market data → smart screening → strategy research → backtesting → paper trading</strong> — as one workspace, with AI assistance threaded through every stage.</p>\n\n<p>It's the third product in the family's \"decision radar\" paradigm, alongside the <a href=\"https://dev.to/tx7do/is-ai-recommending-your-product-a-product-selection-radar-for-export-teams-with-backtested-4g5a\">trade radar</a> and the <a href=\"https://dev.to/tx7do/should-you-build-that-game-25-data-sources-six-signals-and-surviva",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-06T20:47:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/tx7do/a-quant-research-workbench-in-go-realistic-backtesting-portfolio-strategies-and-ai-through-the-5b1h"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "cfc08571011edfd1",
+    "title": "¿Cero consumo o un contador que dejó de informar?",
+    "url": "https://dev.to/zhao_mingfei_8d86042f64c2/cero-consumo-o-un-contador-que-dejo-de-informar-2c7n",
+    "summary": "<p>Un panel puede mostrar el número cero durante horas. Para interpretarlo hacen falta el identificador del contador, el campo que se muestra, su unidad y la hora de la medición. Una tarjeta que solo conserva el último número oculta una diferencia importante para la persona de guardia.</p>\n\n<h2>\n  \n  \n  Lee primero la tarjeta\n</h2>\n\n<p>Distingue el caudal instantáneo del volumen acumulado. Un caudal tiene una unidad de volumen por tiempo. Antes de calcular consumo, comprueba el significado del campo si la interfaz muestra únicamente una unidad de volumen.</p>\n\n<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftanp8rqyvfre3dyuubs7.webp\"><img alt=\"Hora de actualización, caudal y total de la tarjeta del contador\" height=\"385\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-06T20:47:04+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/zhao_mingfei_8d86042f64c2/cero-consumo-o-un-contador-que-dejo-de-informar-2c7n"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "5923c7e5ecc5bd03",
+    "title": "An open-source TikTok-style short-video starter in Go + Flutter: the loop is the hard part, so it ships complete",
+    "url": "https://dev.to/tx7do/an-open-source-tiktok-style-short-video-starter-in-go-flutter-the-loop-is-the-hard-part-so-it-13c8",
+    "summary": "<p>Part 19 of the <a href=\"https://dev.to/tx7do/one-go-stack-20-products-the-building-block-architecture-behind-gowind-4d5\">GoWind series</a>. Building a TikTok clone is a classic demo — and a classic trap. The feed swiping is a weekend; the <strong>loop</strong> (upload → moderation → distribution → interaction → operations) is the product. <strong><a href=\"https://github.com/tx7do/go-wind-shortplay\" rel=\"noopener noreferrer\">GoWind ShortPlay</a></strong> is an open-source (MIT) short-video/short-drama community starter that ships the whole loop as one deployable MVP — vertical-swipe immersive feed, publishing with a moderation state machine, comments/danmaku/DMs, creator analytics, and a complete back office.</p>\n\n<h2>\n  \n  \n  What \"the loop is complete\" means concretely\n</h2>\n\n<p><strong>Upload to takedown, with a state machine.</strong> Chunked upload with resumable transfers, FFmpeg auto-extracted covers, a draft box, and the full lifecycle — <strong>draft → review → published / r",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-06T20:46:37+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/tx7do/an-open-source-tiktok-style-short-video-starter-in-go-flutter-the-loop-is-the-hard-part-so-it-13c8"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b7656ec28e14dbe9",
+    "title": "KPF-432 v1.5.0: 8-Axis PQC Resilience Radar, Deterministic Claim Hygiene (--audit-claim) & Evolutionary License Continuum (Apache-2.0)",
+    "url": "https://dev.to/omnisavalon/kpf-432-v150-8-axis-pqc-resilience-radar-deterministic-claim-hygiene-audit-claim--1480",
+    "summary": "<p>With post-quantum transition timelines accelerating toward <strong>H1 2027</strong>, security teams face two real-world blind spots beyond cipher choice itself:</p>\n\n<ol>\n<li>\n<strong>Hype vs. verifiable engineering facts</strong> in cryptography news, vendor announcements, and READMEs.</li>\n<li>\n<strong>License &amp; provenance drift</strong> between <code>LICENSE</code> terms, <code>pyproject.toml</code> / <code>CITATION.cff</code> metadata, and attribution files.</li>\n</ol>\n\n<p><strong><a href=\"https://github.com/OMNISAVALON/kpf432-pqc-shield/releases/tag/v1.5.0\" rel=\"noopener noreferrer\">KPF-432 v1.5.0</a></strong> (<code>kpf432-shield</code> on PyPI, zero external Python dependencies) upgrades its Holistic Resilience Radar from 6 to <strong>8 axes</strong> to audit both.</p>\n\n\n\n\n<h3>\n  \n  \n  What's New in <code>v1.5.0</code>\n</h3>\n\n<h4>\n  \n  \n  1. Axis 7 — <code>provenance_and_license_integrity</code>\n</h4>\n\n<p>Audits repository ownership and manifest alignment across <code>LIC",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-06T20:46:05+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/omnisavalon/kpf-432-v150-8-axis-pqc-resilience-radar-deterministic-claim-hygiene-audit-claim--1480"
+      }
+    ],
+    "score": 21.0
+  }
+]

@@ -1,43 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-05",
-      "tags": {
-        "aws": 2,
-        "php": 2,
-        "cve": 3,
-        "slack": 1,
-        "python": 4,
-        "api": 3,
-        "azure": 2,
-        "microsoft": 1,
-        "openai": 3,
-        "linux": 1,
-        "claude": 3,
-        "anthropic": 2,
-        "kubernetes": 1,
-        "open-source": 2,
-        "zero-trust": 1,
-        "observability": 2,
-        "llm": 1,
-        "golang": 3,
-        "github": 2,
-        "docker": 1,
-        "gcp": 1,
-        "serverless": 1,
-        "laravel": 1,
-        "copilot": 1,
-        "google": 1,
-        "apple": 3,
-        "dotnet": 1,
-        "rust": 1,
-        "java": 2,
-        "kotlin": 1,
-        "nvidia": 1,
-        "zero-day": 1
-      }
-    },
-    {
       "date": "2026-11-06",
       "tags": {
         "copilot": 1,
@@ -1119,6 +1082,35 @@
         "meta": 1,
         "digitalocean": 1
       }
+    },
+    {
+      "date": "2026-12-06",
+      "tags": {
+        "api": 2,
+        "elasticsearch": 1,
+        "openai": 3,
+        "anthropic": 5,
+        "github": 8,
+        "sqlite": 1,
+        "aws": 2,
+        "open-source": 2,
+        "platform-engineering": 1,
+        "llm": 1,
+        "python": 10,
+        "golang": 5,
+        "redis": 1,
+        "microservices": 1,
+        "intel": 2,
+        "azure": 1,
+        "microsoft": 2,
+        "nvidia": 3,
+        "claude": 3,
+        "linux": 1,
+        "rust": 1,
+        "chatgpt": 1,
+        "dotnet": 1,
+        "mistral": 1
+      }
     }
   ],
   "top_tags": [
@@ -1126,21 +1118,21 @@
     "api",
     "claude",
     "nvidia",
+    "python",
     "google",
     "open-source",
-    "python",
     "dotnet",
     "microsoft",
     "anthropic",
     "aws",
     "vercel",
-    "cve",
     "openai",
     "llm",
+    "cve",
     "golang",
     "apple",
     "rust",
     "linux",
-    "kubernetes"
+    "gemini"
   ]
 }

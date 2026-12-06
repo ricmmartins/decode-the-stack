@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-05T13:29:04.228949+00:00",
+  "updated_at": "2026-12-06T21:07:53.919358+00:00",
   "configured_feeds": 242,
-  "editions_published": 33,
-  "headlines_published": 1504,
+  "editions_published": 34,
+  "headlines_published": 1524,
   "sources_credited": 108,
-  "latest_edition_date": "2026-12-05",
-  "latest_headlines": 50,
+  "latest_edition_date": "2026-12-06",
+  "latest_headlines": 20,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 356
+      "headlines": 359
     },
     {
       "name": "InfoQ",
-      "headlines": 136
+      "headlines": 137
     },
     {
       "name": "The Hacker News",
@@ -21,19 +21,19 @@
     },
     {
       "name": "Hacker News (Best)",
-      "headlines": 105
+      "headlines": 109
     },
     {
       "name": "TechCrunch",
-      "headlines": 89
+      "headlines": 91
     },
     {
       "name": "The New Stack",
-      "headlines": 82
+      "headlines": 84
     },
     {
       "name": "The Verge - Tech",
-      "headlines": 51
+      "headlines": 52
     },
     {
       "name": "Simon Willison",
@@ -41,7 +41,7 @@
     },
     {
       "name": "Lobsters",
-      "headlines": 41
+      "headlines": 43
     },
     {
       "name": "Vercel Blog",
@@ -104,11 +104,11 @@
       "headlines": 8
     },
     {
-      "name": "GitLab Blog",
-      "headlines": 7
+      "name": "Martin Fowler",
+      "headlines": 8
     },
     {
-      "name": "Martin Fowler",
+      "name": "GitLab Blog",
       "headlines": 7
     },
     {
@@ -228,6 +228,10 @@
       "headlines": 3
     },
     {
+      "name": "Will Larson (Irrational Exuberance)",
+      "headlines": 3
+    },
+    {
       "name": "Changelog",
       "headlines": 2
     },
@@ -288,6 +292,10 @@
       "headlines": 2
     },
     {
+      "name": "Swyx (Shawn Wang)",
+      "headlines": 2
+    },
+    {
       "name": "Thorsten Ball",
       "headlines": 2
     },
@@ -297,10 +305,6 @@
     },
     {
       "name": "Twilio Blog",
-      "headlines": 2
-    },
-    {
-      "name": "Will Larson (Irrational Exuberance)",
       "headlines": 2
     },
     {
@@ -416,10 +420,6 @@
       "headlines": 1
     },
     {
-      "name": "Swyx (Shawn Wang)",
-      "headlines": 1
-    },
-    {
       "name": "Thoughtbot Blog",
       "headlines": 1
     },
@@ -443,7 +443,7 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1123
+      "headlines": 1141
     },
     {
       "name": "Security",
@@ -463,11 +463,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-05",
-      "headlines": 50,
-      "sources": 23
-    },
     {
       "date": "2026-11-06",
       "headlines": 50,
@@ -612,6 +607,11 @@
       "date": "2026-12-05",
       "headlines": 50,
       "sources": 19
+    },
+    {
+      "date": "2026-12-06",
+      "headlines": 20,
+      "sources": 10
     }
   ]
 }

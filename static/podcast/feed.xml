@@ -9,7 +9,7 @@
     <link>https://decodethestack.com/</link>
     <language>en-US</language>
     <description>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 13:29:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:08:47 +0000</lastBuildDate>
     <atom:link href="https://decodethestack.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Decode the Stack</itunes:author>
     <itunes:summary>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</itunes:summary>
@@ -28,6 +28,20 @@
       <title>Decode the Stack</title>
       <link>https://decodethestack.com/</link>
     </image>
+    <item>
+      <title>AI, Security, and DevOps Trends on Dec 6, 2026</title>
+      <description>The day’s reporting highlights a surge of AI‑driven tooling: from agents that can shop on your behalf to multimodal search engines: while security teams grapple with newly‑exposed cryptographic flaws and autonomous threat actors. At the same time,…</description>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://decodethestack.com/podcast/audio/2026-12-06.mp3?v=a28cdffcd378" length="10655808" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://decodethestack.com/podcast/audio/2026-12-06.mp3</guid>
+      <link>https://decodethestack.com/posts/2026-12-06-daily/</link>
+      <itunes:author>Decode the Stack</itunes:author>
+      <itunes:summary>The day’s reporting highlights a surge of AI‑driven tooling: from agents that can shop on your behalf to multimodal search engines: while security teams grapple with newly‑exposed cryptographic flaws and autonomous threat actors. At the same time,…</itunes:summary>
+      <itunes:duration>888</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://decodethestack.com/podcast/chapters/2026-12-06.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>Automation expands; operational control becomes the test</title>
       <description>This Saturday’s briefing connects agentic automation with the infrastructure needed to keep it predictable: scheduling, persistent state, governed inference, and security maintenance. The supplied reporting also highlights practical development…</description>
