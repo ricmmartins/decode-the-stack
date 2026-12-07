@@ -1,0 +1,346 @@
+[
+  {
+    "id": "651491d8def052d7",
+    "title": "SyncBackup: 32-Byte Surgical State Sync Saving 99.9% Data & Battery (PyPI + MCP)",
+    "url": "https://dev.to/syncbackup/syncbackup-32-byte-surgical-state-sync-saving-999-data-battery-pypi-mcp-4g2n",
+    "summary": "<p>Modern apps and AI agents waste huge amounts of internet bandwidth and battery re-uploading entire JSON files or heavy database rows just to update a single number or state.</p>\n\n<p>I built <strong>SyncBackup</strong> — a surgical state synchronization and instant backup engine that transmits <strong>only 32 bytes</strong> per update with O(1) latency.</p>\n\n<h3>\n  \n  \n  ⚡ Quick Start (Python / PyPI)\n</h3>\n\n<p>Install the official client in one command:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight shell\"><code>pip install syncbackup-client\n</code></pre>\n\n</div>\n\n\n\n\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight python\"><code><span class=\"k\">from</span> <span class=\"n\">syncbackup_client</span> <span class=\"k\">import</span> <span class=\"nc\">SyncBackupClient</span>\n\n<span class=\"n\">client</span> <span class=\"o\">=</span> <span class=\"nc\">SyncBackupClient</span><span class=\"p\">(</span><span class=\"p\">)</span>\n<span class=\"n\">client</span><s",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-07T13:09:15+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/syncbackup/syncbackup-32-byte-surgical-state-sync-saving-999-data-battery-pypi-mcp-4g2n"
+      },
+      {
+        "name": "The Daily WTF",
+        "url": "https://thedailywtf.com/articles/two-turns-around-the-block"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "edd9955afa142d96",
+    "title": "6 small data tools I shipped on Apify in a week (and what I learned)",
+    "url": "https://dev.to/etem_ylmazolu_edf9cbfdc/6-small-data-tools-i-shipped-on-apify-in-a-week-and-what-i-learned-4mop",
+    "summary": "<p>I wanted to see if small, focused data tools can find users on the Apify Store, so I built six in a week. Each one does one job and remembers its previous run, so it can report <strong>what changed</strong>, not just a snapshot.</p>\n\n<h2>\n  \n  \n  The tools\n</h2>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th>Tool</th>\n<th>What it does</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><a href=\"https://apify.com/ensariano/shopify-checkout-guard\" rel=\"noopener noreferrer\">Shopify Checkout Guard</a></td>\n<td>Lists every third-party script a Shopify store loads, flags look-alike domains and checkout redirects</td>\n</tr>\n<tr>\n<td><a href=\"https://apify.com/ensariano/ai-model-price-tracker\" rel=\"noopener noreferrer\">AI Model Tracker</a></td>\n<td>450+ LLM API prices per 1M tokens, new models, price changes</td>\n</tr>\n<tr>\n<td><a href=\"https://apify.com/ensariano/mcp-server-directory\" rel=\"noopener noreferrer\">MCP Server Directory</a></td>\n<td>The official MCP registry as one clean table<",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-07T13:10:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/etem_ylmazolu_edf9cbfdc/6-small-data-tools-i-shipped-on-apify-in-a-week-and-what-i-learned-4mop"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "949e3274fd3f4557",
+    "title": "Checking what hiring software actually reads from your resume PDF",
+    "url": "https://dev.to/kirinvale/checking-what-hiring-software-actually-reads-from-your-resume-pdf-130l",
+    "summary": "<p>Most hiring systems (Workday, Greenhouse, Lever, iCIMS and the rest) don't look at your resume the way you do. They pull the text out of the PDF, try to split it into fields like name, job title, company and dates, and that text is what recruiters search and often what fills in the application form. If it comes out scrambled, the nice layout doesn't help much.</p>\n\n<p>If you're reading this on DEV you can check it yourself in a few minutes, with tools you probably already have.</p>\n\n<h2>\n  \n  \n  1. pull the text out roughly the same way\n</h2>\n\n<p>On a Mac <code>brew install poppler</code>, on Ubuntu <code>sudo apt install poppler-utils</code>. Then:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight shell\"><code>pdftotext resume.pdf - <span class=\"o\">|</span> less\n</code></pre>\n\n</div>\n\n\n\n<p>Read it top to bottom like a parser would. What I look for:</p>\n\n<ul>\n<li>is your name on the first line or close to it, with email and phone there as plain text</li>\n<l",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-07T13:10:05+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/kirinvale/checking-what-hiring-software-actually-reads-from-your-resume-pdf-130l"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "19787bd6c1398090",
+    "title": "Vercel Drains can now deliver logs, traces, and analytics to Amazon S3",
+    "url": "https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3",
+    "summary": "<p><a href=\"https://vercel.com/docs/drains\">Vercel Drains</a> can now deliver all seven of its data types directly to <a href=\"https://vercel.com/docs/drains/s3\">Amazon S3</a> without an additional forwarder. Previously, only Audit Logs supported S3 as a destination.</p><p>The seven data types are:</p><ul><li><p><a href=\"https://vercel.com/docs/drains/reference/logs\">Logs</a> and <a href=\"https://vercel.com/docs/drains/reference/traces\">Traces</a></p></li><li><p><a href=\"https://vercel.com/docs/drains/reference/analytics\">Web Analytics events</a> and <a href=\"https://vercel.com/docs/drains/reference/speed-insights\">Speed Insights datapoints</a></p></li><li><p><a href=\"https://vercel.com/docs/ai-gateway/observability-and-spend/trace-drains\">AI Gateway traces</a> of model requests</p></li><li><p>Connect events</p></li><li><p><a href=\"https://vercel.com/docs/drains/reference/audit-logs\">Audit Logs</a></p></li></ul><p>The setup is keyless: Vercel sends data to your S3 bucket by assuming a ",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-04T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3"
+      }
+    ],
+    "score": 13.0
+  },
+  {
+    "id": "271349192e4e9b27",
+    "title": "Choosing a vendor-neutral AI coding harness",
+    "url": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/",
+    "summary": "AI coding agents are quickly becoming part of the maintainer toolchain. For many developers, the question is no longer whether to use an agent, but which coding harness to choose. A coding harness connects an AI...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-12-07T12:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/"
+      }
+    ],
+    "score": 18.14
+  },
+  {
+    "id": "ffddb2f4fe46ba8d",
+    "title": "SRE Weekly Issue #546",
+    "url": "https://sreweekly.com/sre-weekly-issue-546/",
+    "summary": "View on sreweekly.com A message from our sponsor, JAMS Software: Atlassian ends Opsgenie support on April 5, 2027. Run JAMS Incident Management next to Opsgenie and confirm every page lands before you switch: voice, SMS, push, email, Slack, and Teams escalation until someone acknowledges every feature free for 14 days, no credit card ☞ Start [&#8230;]",
+    "category": "devops",
+    "source_name": "SRE Weekly",
+    "published": "2026-12-07T04:58:33+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "SRE Weekly",
+        "url": "https://sreweekly.com/sre-weekly-issue-546/"
+      }
+    ],
+    "score": 16.53
+  },
+  {
+    "id": "84bb0a3da22faf3b",
+    "title": "Privacy Violations in LLMs",
+    "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+    "summary": "<p>Turns out LLMs regularly <a href=\"https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks\">violate privacy</a>:</p>\n<blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.</p>\n<p>Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:...</p></blockquote>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-07T12:03:20+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "7af948928429eaad",
+    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.\n\nTargets of the spear-phishing attacks primarily include government entities, telecommunications",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-07T08:28:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
+      }
+    ],
+    "score": 19.97
+  },
+  {
+    "id": "ef5b985754218589",
+    "title": "LLM UI Smells & How to Avoid Them",
+    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+    "summary": "<p><strong><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI Smells &amp; How to Avoid Them</a></strong></p>\nEveryone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", <a href=\"https://tools.simonwillison.net/llm-cliche-highlighter\">etc</a>. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.</p>\n<p>Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in <a href=\"https://tools.simonwillison.net/\">my own experiments</a>:</p>\n<ul>\n<li><strong>Monospace \"Eyebrows\" &amp; Tactical Furniture</strong> - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section.</li>\n<li><strong>Context Leakage in Copy &amp; Headers</strong> where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <code>&lt",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-07T05:33:18+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "bd835de9472c2117",
+    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+    "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+    "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=nOL3aDkAjZg\">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</a></strong></p>\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.</p>\n<p>In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.</p>\n<p>Read more about the plugin in the <a href=\"https://github.com/datasette/datasette-apps\">datasette-apps README</a>.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-apps\">datasette-apps</a></p>",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-06T21:40:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "8f0f95beadf78b6c",
+    "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+    "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/en/headerimage/generatedHeaderImage-1796558753343.jpg\" /><p>AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback to any of the last 50 deployments, while practitioners question its pause-at-limit model and lock-in.</p> <i>By Steef-Jan Wiggers</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-07T07:51:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "ee480d35f946523c",
+    "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+    "url": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/google-a2ui-1/en/headerimage/generatedHeaderImage-1796402454925.jpg\" /><p>Google released version 1.0 of A2UI, an open protocol that lets AI agents return interactive interfaces instead of text. It adds bidirectional function calls, mixed component catalogs, and built-in accessibility. Renderers exist for React, Angular, Lit, Flutter and SwiftUI. Critics raise security concerns, and the Python SDK lacks helpers for the new calls.</p> <i>By Daniel Curtis</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-07T06:39:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "765e8ddebea05c31",
+    "title": "QR Code Scam: A Sticker That Steals Your Login",
+    "url": "https://dev.to/cdsecuritylab/qr-code-scam-a-sticker-that-steals-your-login-c91",
+    "summary": "<p>  \n  \n</p>\n\n<p>You park, you see a sign that says \"Scan to pay\", you scan the QR code with your phone. A few minutes later your Microsoft account is no longer yours.</p>\n\n<h2>\n  \n  \n  The sticker\n</h2>\n\n<p>The QR code you scanned was a sticker pasted over the real one. Anyone can print a sticker and walk past a parking meter, a restaurant table or a poster.</p>\n\n<h2>\n  \n  \n  The page\n</h2>\n\n<p>The code opens a sign-in page that looks exactly right: the logo, the colours, the \"Sign in\" box. It is a copy, built to collect what you type.</p>\n\n<h2>\n  \n  \n  What you type\n</h2>\n\n<p>You type your email and your password. They go straight to the attacker, who signs in to your real account, often within seconds.</p>\n\n<h2>\n  \n  \n  The trick: the hidden address\n</h2>\n\n<p>On a phone, the browser shows only a short piece of the web address, or none at all after the page loads. On a laptop you might notice a strange domain. On a phone, you usually cannot. That is why QR phishing, also called <str",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-07T13:09:22+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/cdsecuritylab/qr-code-scam-a-sticker-that-steals-your-login-c91"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "0433e76dadd09150",
+    "title": "A free uptime monitor on a Cloudflare Worker, with Telegram alerts",
+    "url": "https://dev.to/kubmeta/a-free-uptime-monitor-on-a-cloudflare-worker-with-telegram-alerts-5d39",
+    "summary": "<p>We run n8n and a few other internal services on one machine with Docker Compose, published through Cloudflare Tunnel, with an encrypted offsite backup to Cloudflare R2 every night (<a href=\"https://kubmeta.com/blog/n8n-backups-r2/\" rel=\"noopener noreferrer\">how we set that up</a>). That raises two questions we want answered without looking: is the machine still serving, and did last night's backup actually arrive?</p>\n\n<p>A monitor on the same machine dies with it, so the check has to run somewhere else. Paid uptime services do this well, but for a handful of checks we wanted something free, described in Terraform next to the rest of our infrastructure, and able to check one thing a ping cannot: the age of a backup.</p>\n\n<p>The result is a Cloudflare Worker of about a hundred lines. A cron trigger runs it every 5 minutes, KV keeps its state between runs, an R2 binding lets it see the backup bucket, and a Telegram bot delivers the alerts.</p>\n\n<h2>\n  \n  \n  What it checks\n</h2>\n\n<p><s",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-07T13:09:20+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/kubmeta/a-free-uptime-monitor-on-a-cloudflare-worker-with-telegram-alerts-5d39"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "0de482acbee27920",
+    "title": "An AI tarot API in 8 languages, plus Korean Saju and I Ching data",
+    "url": "https://dev.to/lydiatree/an-ai-tarot-api-in-8-languages-plus-korean-saju-and-i-ching-data-45m8",
+    "summary": "<p>I run a few small divination apps: a multilingual tarot app, an I Ching app and a Korean Saju (Four Pillars) analyzer. Every one of them needed the same building blocks, so I pulled them out into a single public API. You can now use it on RapidAPI, with a free tier.</p>\n\n<h2>\n  \n  \n  What's in it\n</h2>\n\n<p><strong>Tarot readings in 8 languages.</strong> Pick a spread, optionally ask a question, and get back a structured reading: summary, detailed interpretation, advice and keywords. English, Korean, Japanese, Chinese, Vietnamese, Spanish, French and Hindi are supported. Ten spreads are available, from a one-card daily draw to a Celtic Cross and a 12-card yearly spread. You can send your own cards or let the server draw them.</p>\n\n<p><strong>Korean Saju (Four Pillars of Destiny).</strong> Turn a birth date and time into the four pillars and Five Elements counts, hidden stems, Ten Gods, yearly and monthly luck and ten 10-year luck cycles. Lunar birth dates and leap months work too. So",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-07T13:08:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/lydiatree/an-ai-tarot-api-in-8-languages-plus-korean-saju-and-i-ching-data-45m8"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b1e2b6b0bd49322d",
+    "title": "One context, one IP: getting Playwright proxy sessions right in Python",
+    "url": "https://dev.to/ludaxproxy/one-context-one-ip-getting-playwright-proxy-sessions-right-in-python-2n9k",
+    "summary": "<blockquote>\n<p><strong>Disclosure:</strong> we're the team behind LudaxProxy, a residential proxy service, so the examples use our gateway and session syntax. The pattern itself (one context plus one sticky token per job) works with any provider that supports sticky sessions. Swap in your own provider's host and password format.</p>\n</blockquote>\n\n<p>A Playwright scraper we were debugging had a bug that looked like this: open one context, log in, go to page 2, and get logged out. The cookies were still there. What changed was the IP address.</p>\n\n<p>We had assumed that <strong>one browser context means one IP</strong>. It doesn't. A Playwright context keeps cookies and storage together. It has no control over which exit IP the proxy network gives each new connection. A single page load opens many connections (document, scripts, XHR), and without a sticky session the proxy is free to send them out through different IPs.</p>\n\n<p>This post covers the fix: pair <strong>one context</strong",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-07T13:07:49+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ludaxproxy/one-context-one-ip-getting-playwright-proxy-sessions-right-in-python-2n9k"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "380a774a81accaaa",
+    "title": "What redb.Core can do: every capability on one page",
+    "url": "https://dev.to/rinat_kozin/what-redbcore-can-do-every-capability-on-one-page-2kaa",
+    "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbg5ow96ygjcb02u36oa.png\"><img alt=\"redb.Core\" height=\"420\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbg5ow96ygjcb02u36oa.png\" width=\"800\" /></a></p>\n\n<p><em>Disclosure: I am the author of redb. It is free and open source under Apache 2.0, and this post contains no affiliate links.</em></p>\n\n<p>We put everything redb can do on one page: <a href=\"https://redbase.app/capabilities/redb\" rel=\"noopener noreferrer\">redbase.app/capabilities/redb</a>. It is not an overview but a catalogue: methods, options, defaults, and what works on one database only.</p>\n\n<p>In short, what redb is: a library for .NET 10 and 11 that stores ty",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-07T13:07:46+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/rinat_kozin/what-redbcore-can-do-every-capability-on-one-page-2kaa"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "d1300aa6bc1247e1",
+    "title": "Make a good-looking GIF from a video with ffmpeg palettegen",
+    "url": "https://dev.to/dannewton/make-a-good-looking-gif-from-a-video-with-ffmpeg-palettegen-1i33",
+    "summary": "<p>The simplest way to make a GIF from a video with ffmpeg gives poor results: banded colours, noise, and a big file. A two-step method with a custom palette fixes most of that. This article shows both.</p>\n\n<h2>\n  \n  \n  The naive way\n</h2>\n\n\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight shell\"><code>ffmpeg -i clip.mp4 out.gif\n</code></pre>\n\n</div>\n\n\n\n<p>A GIF can use only 256 colours per frame. ffmpeg picks a generic palette, and photos and gradients look rough.</p>\n\n<h2>\n  \n  \n  The better way: generate a palette\n</h2>\n\n<p>First, analyse the clip and build the best 256 colours for it. Then use that palette when writing the GIF.<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight shell\"><code>ffmpeg -i clip.mp4 -vf <span class=\"s2\">\"fps=12,scale=480:-1:flags=lanczos,palettegen\"</span> palette.png\nffmpeg -i clip.mp4 -i palette.png \\\n  -lavfi <span class=\"s2\">\"fps=12,scale=480:-1:flags=lanczos[x];[x][1:v]paletteuse\"</span> out.gif\n</code></pre>",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-07T13:07:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/dannewton/make-a-good-looking-gif-from-a-video-with-ffmpeg-palettegen-1i33"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "a628400d1bc698f2",
+    "title": "A local-first clip pipeline: save, cut, transcribe and style subtitles without uploading a byte",
+    "url": "https://dev.to/linkguardtools/a-local-first-clip-pipeline-save-cut-transcribe-and-style-subtitles-without-uploading-a-byte-2233",
+    "summary": "<p>Every subtitle job starts the same way: a link, a rough time range, and \"the same clip, with captions\". The browser tools that do this do it well, and every one of them wants the file first — one upload to save the clip, another to transcribe it, a third to tidy the subtitle file. Three queues, three billing meters, and a transcript that comes back not quite the words that were spoken.</p>\n\n<p>This post is about the other arrangement: three desktop apps that do the same work while the files stay on the machine. <strong>ClipDeck</strong> saves and cuts a YouTube or X clip, <strong>KoeNote</strong> transcribes audio offline and writes SRT plus a mechanical set of meeting minutes, and <strong>SubStyle</strong> tidies a subtitle file without touching its timing. I wrote all three, and this is the part worth reading: the decisions that turned out to matter, the places where the obvious implementation is wrong, and what I could not verify without a real desktop.</p>\n\n<h2>\n  \n  \n  What \"lo",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-07T13:06:26+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/linkguardtools/a-local-first-clip-pipeline-save-cut-transcribe-and-style-subtitles-without-uploading-a-byte-2233"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "d5d011130c6e00bb",
+    "title": "How to Monitor Production Read-Only After Deployment",
+    "url": "https://dev.to/orca_forge/how-to-monitor-production-read-only-after-deployment-790",
+    "summary": "<blockquote>\n<p>📝 Originally published (in Japanese) at <a href=\"https://forge.workstyle.tech/blog/read-only-production-watcher/?utm_source=devto&amp;utm_medium=crosspost&amp;utm_campaign=read-only-production-watcher\" rel=\"noopener noreferrer\">forge.workstyle.tech</a>.</p>\n</blockquote>\n\n<p>TL;DR: Keep the monitor to read-only operations and reporting so it cannot change production. Check 5xx errors, Tracebacks, and per-pod restart counts during the 30 minutes after deployment. Stop early on anomalies and report observed facts separately from possible causes.</p>\n\n<h2>\n  \n  \n  TL;DR\n</h2>\n\n<p>In production monitoring, failing to define permitted actions and evaluation criteria can lead to unintended changes, missed issues, and false alarms. Keep the monitoring role limited to read-only checks and reporting. After deployment, review errors and restart counts for each pod for 30 minutes. If anything looks wrong, stop monitoring early and notify the responsible person with supporting evid",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-07T13:06:13+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/orca_forge/how-to-monitor-production-read-only-after-deployment-790"
+      }
+    ],
+    "score": 21.0
+  }
+]

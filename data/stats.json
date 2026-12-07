@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-12-06T21:07:53.919358+00:00",
+  "updated_at": "2026-12-07T13:28:49.265729+00:00",
   "configured_feeds": 242,
-  "editions_published": 34,
-  "headlines_published": 1524,
-  "sources_credited": 108,
-  "latest_edition_date": "2026-12-06",
-  "latest_headlines": 20,
+  "editions_published": 35,
+  "headlines_published": 1563,
+  "sources_credited": 110,
+  "latest_edition_date": "2026-12-07",
+  "latest_headlines": 39,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 359
+      "headlines": 371
     },
     {
       "name": "InfoQ",
-      "headlines": 137
+      "headlines": 139
     },
     {
       "name": "The Hacker News",
-      "headlines": 122
+      "headlines": 126
     },
     {
       "name": "Hacker News (Best)",
-      "headlines": 109
+      "headlines": 112
     },
     {
       "name": "TechCrunch",
-      "headlines": 91
+      "headlines": 93
     },
     {
       "name": "The New Stack",
@@ -37,7 +37,7 @@
     },
     {
       "name": "Simon Willison",
-      "headlines": 49
+      "headlines": 51
     },
     {
       "name": "Lobsters",
@@ -45,26 +45,26 @@
     },
     {
       "name": "Vercel Blog",
-      "headlines": 41
+      "headlines": 42
     },
     {
       "name": "Real Python",
-      "headlines": 31
+      "headlines": 32
     },
     {
       "name": "Wired",
-      "headlines": 31
+      "headlines": 32
     },
     {
       "name": "JetBrains Blog",
-      "headlines": 24
-    },
-    {
-      "name": "OpenAI Blog",
-      "headlines": 24
+      "headlines": 27
     },
     {
       "name": "Schneier on Security",
+      "headlines": 25
+    },
+    {
+      "name": "OpenAI Blog",
       "headlines": 24
     },
     {
@@ -73,11 +73,11 @@
     },
     {
       "name": "The Daily WTF",
-      "headlines": 20
+      "headlines": 21
     },
     {
       "name": "CNCF Blog",
-      "headlines": 16
+      "headlines": 17
     },
     {
       "name": "Dark Reading",
@@ -132,6 +132,10 @@
       "headlines": 6
     },
     {
+      "name": "LangChain Blog",
+      "headlines": 6
+    },
+    {
       "name": "Risky Business (Podcast)",
       "headlines": 6
     },
@@ -156,7 +160,7 @@
       "headlines": 5
     },
     {
-      "name": "LangChain Blog",
+      "name": "SRE Weekly",
       "headlines": 5
     },
     {
@@ -177,10 +181,6 @@
     },
     {
       "name": "Raymond Chen (Old New Thing)",
-      "headlines": 4
-    },
-    {
-      "name": "SRE Weekly",
       "headlines": 4
     },
     {
@@ -300,6 +300,10 @@
       "headlines": 2
     },
     {
+      "name": "TLDR",
+      "headlines": 2
+    },
+    {
       "name": "Tumblr Engineering",
       "headlines": 2
     },
@@ -333,6 +337,10 @@
     },
     {
       "name": "Confluent Blog",
+      "headlines": 1
+    },
+    {
+      "name": "Dave Cheney",
       "headlines": 1
     },
     {
@@ -424,7 +432,7 @@
       "headlines": 1
     },
     {
-      "name": "TLDR",
+      "name": "Trivago Tech",
       "headlines": 1
     },
     {
@@ -443,31 +451,26 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1141
+      "headlines": 1168
     },
     {
       "name": "Security",
-      "headlines": 175
+      "headlines": 180
     },
     {
       "name": "AI/ML",
-      "headlines": 89
+      "headlines": 92
     },
     {
       "name": "Cloud",
-      "headlines": 61
+      "headlines": 62
     },
     {
       "name": "DevOps & SRE",
-      "headlines": 52
+      "headlines": 54
     }
   ],
   "history": [
-    {
-      "date": "2026-11-06",
-      "headlines": 50,
-      "sources": 25
-    },
     {
       "date": "2026-11-07",
       "headlines": 50,
@@ -612,6 +615,11 @@
       "date": "2026-12-06",
       "headlines": 20,
       "sources": 10
+    },
+    {
+      "date": "2026-12-07",
+      "headlines": 39,
+      "sources": 18
     }
   ]
 }
