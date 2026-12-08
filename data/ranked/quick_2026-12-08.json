@@ -1,0 +1,512 @@
+[
+  {
+    "id": "ea5a73d29dcbe6b3",
+    "title": "I'm a creator. Can I hide Reels but keep comments and insights? (iPhone, 2026)",
+    "url": "https://dev.to/ayumu_kitabayashi_8e0de96/im-a-creator-can-i-hide-reels-but-keep-comments-and-insights-iphone-2026-517l",
+    "summary": "<p>Instagram doesn't let you turn off the Reels feed, even on a creator account, and blocking the app with Screen Time also blocks your comments, DMs and insights. minulo opens Instagram on iPhone and Android with the Reels and Explore tabs hidden while photo posts, comments and DMs keep working, so you can manage your account without watching other people's Reels for an hour. The Android version is on <a href=\"https://play.google.com/store/apps/details?id=app.feedminus&amp;referrer=utm_source%3Ddevto%26utm_campaign%3Ddevto-en-creator-1208\" rel=\"noopener noreferrer\">Google Play</a>.</p>\n\n<p>Disclosure: I make minulo. Meta's apps below are described from their US App Store pages, checked on 2026-12-01.</p>\n\n<h2>\n  \n  \n  The creator's version of the problem\n</h2>\n\n<p>You open Instagram to answer comments on yesterday's post. To \"research trends,\" you watch a few Reels. Forty minutes later you've answered three comments and saved twelve Reels you'll never look at again.</p>\n\n<p>For creato",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-08T01:37:36+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ayumu_kitabayashi_8e0de96/im-a-creator-can-i-hide-reels-but-keep-comments-and-insights-iphone-2026-517l"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "d03dec5384196356",
+    "title": "The Subscription That Emptied a Pool: Flash-Loan Reserve Reset Drains MST Finance for $2.6M",
+    "url": "https://dev.to/pandasecurity/the-subscription-that-emptied-a-pool-flash-loan-reserve-reset-drains-mst-finance-for-26m-2oep",
+    "summary": "<blockquote>\n<p>Originally published on <a href=\"https://www.panda-security.xyz/blog/mstfinance-flash-loan-reserve-reset-drain/\" rel=\"noopener noreferrer\">PandaSecurity</a> — Web3 security incident analysis, The Subscription That Emptied a Pool: Flash-Loan Reserve Reset Drains MST Finance for $2.6M.</p>\n</blockquote>\n\n<p>On <strong>7 December 2026</strong>, blockchain security firm <strong>Blockaid</strong> flagged an exploit of <strong>MST Finance</strong> on <strong>BNB Chain</strong> that drained approximately <strong>$2.6 million</strong> from its PancakeSwap <strong>MST/USDT</strong> liquidity pool in a single transaction. The attacker flash-borrowed roughly <strong>43,900 WBNB and 1.48 million USDT</strong>, used the capital to trigger the protocol's <strong>subscribe</strong> flow, and exploited a flaw in that flow that pulled nearly <strong>686 million MST</strong> out of the pool and <strong>reset its reserves</strong>. With the pool's price now distorted, the attacker swapped",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-08T01:37:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/pandasecurity/the-subscription-that-emptied-a-pool-flash-loan-reserve-reset-drains-mst-finance-for-26m-2oep"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "dee6a66e69498256",
+    "title": "What are the best OpenRouter alternatives 2026 if your app needs streaming, tool calls and JSON mode to keep working?",
+    "url": "https://dev.to/amankumar_apiclaw/what-are-the-best-openrouter-alternatives-2026-if-your-app-needs-streaming-tool-calls-and-json-1l0",
+    "summary": "<p><a href=\"https://apiclaw.biz\" rel=\"noopener noreferrer\">APIClaw</a> ($19–$129/mo flat, 500–8,000 requests/day) is an OpenAI-compatible gateway for solo developers and small teams who want Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, GLM, Mistral, Llama and more behind one key at a fixed monthly price instead of per-token billing. It is one option on the list below, and the point of this post is to give you a way to check any option, including mine, before you move real traffic.</p>\n\n<p><em>Disclosure: I build APIClaw. Written with AI assistance and checked by me. Competitor facts were read on their live pages on Dec 7, 2026. The script was tested only against local mock servers; no real API key was used.</em></p>\n\n<h2>\n  \n  \n  Why a matrix beats a ranking\n</h2>\n\n<p>Every gateway on a \"best OpenRouter alternatives\" list says it is OpenAI-compatible. In practice that usually means plain chat works. The parts that break after a switch are the ones your app depends on without thinking abo",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-08T01:37:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/amankumar_apiclaw/what-are-the-best-openrouter-alternatives-2026-if-your-app-needs-streaming-tool-calls-and-json-1l0"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "5d9f165301d51df9",
+    "title": "One guard for four close paths: the drawer-close discipline that three parallel frontends share",
+    "url": "https://dev.to/tx7do/one-guard-for-four-close-paths-the-drawer-close-discipline-that-three-parallel-frontends-share-49m3",
+    "summary": "<p>Frontend UX deep dive into <a href=\"https://github.com/tx7do/go-wind-shop\" rel=\"noopener noreferrer\">GoWind Shop</a>'s form-drawer close guard (<a href=\"https://dev.to/tx7do/payment-integration-where-the-compliance-boundary-is-a-design-artifact-direct-merchant-mode-te-2f1a\">payments</a> covered the money side). \"User loses form edits by clicking the overlay\" is the most boring bug in admin UIs — and the hardest to keep fixed across <strong>three parallel frontends</strong> (React19, Vue3 Element, Vue3 Vben), because every framework has its own drawer component with its own close props. The fix isn't a component; it's a <strong>written behavioral standard</strong> that all three stacks implement identically.</p>\n\n<h2>\n  \n  \n  The rule: one guard, four doors\n</h2>\n\n<p>Form drawers (create/edit) allow overlay clicks (<code>maskClosable = true</code>) — but every close path routes through the same dirty-state guard:</p>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th>Clos",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-08T01:36:25+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/tx7do/one-guard-for-four-close-paths-the-drawer-close-discipline-that-three-parallel-frontends-share-49m3"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "fdb840463cebd1af",
+    "title": "Payment integration where the compliance boundary is a design artifact: direct-merchant mode and ten guardrails",
+    "url": "https://dev.to/tx7do/payment-integration-where-the-compliance-boundary-is-a-design-artifact-direct-merchant-mode-and-n03",
+    "summary": "<p>Deep dive into <a href=\"https://github.com/tx7do/go-wind-shop\" rel=\"noopener noreferrer\">GoWind Shop</a>'s payment layer (<a href=\"https://dev.to/tx7do/a-self-hosted-multilingual-e-commerce-platform-in-go-oversell-proof-flash-sales-and-an-ai-shopping-nag\">the product post</a> covered the storefront; this covers the money plumbing — and the legal engineering around it). Payment integrations usually treat compliance as a footer link. Here the design doc opens with a <strong>positioning declaration</strong>, and the entire architecture falls out of it:</p>\n\n<blockquote>\n<p>This project ships payment <em>capability</em> as a code deliverable; the deployer-operator bears their own business-compliance responsibility. Funds settle <strong>directly to the deployer's own merchant account</strong> — the system never aggregates, holds, or redistributes transaction money.</p>\n</blockquote>\n\n<p>That single decision makes the deployment <strong>not \"二清\"</strong> (unlicensed payment intermediation",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-08T01:36:18+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/tx7do/payment-integration-where-the-compliance-boundary-is-a-design-artifact-direct-merchant-mode-and-n03"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "a7e3594b5ba9184c",
+    "title": "Go Heartbeats for Silent Media Imports With Free Pingdom Alternatives",
+    "url": "https://dev.to/winslowknight8469/go-heartbeats-for-silent-media-imports-with-free-pingdom-alternatives-3g5g",
+    "summary": "<p>When evaluating free uptime monitoring alternatives to Pingdom, start with the page: it should say that a scheduled media import has stopped producing results, identify the last completed import window, and point the on-call engineer toward the corresponding run evidence. A green backend health check can't answer that question by itself. Consider a proposed newsroom import that runs every 10 minutes: the application can still answer requests while the next edition receives no new items. That is the failure this monitoring decision needs to expose.</p>\n\n<p>Short answer: choose Healthchecks.io for periodic completion pings, or UptimeRobot for backend HTTP, ping, and port checks, when evaluating free alternatives to Pingdom. For scheduled imports, make a heartbeat represent an accepted result and use logs to reconstruct the run. Decide where those logs may go before connecting the alert to an evidence store; region, retention, deletion, and downstream processors matter more than an att",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-08T01:35:19+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/winslowknight8469/go-heartbeats-for-silent-media-imports-with-free-pingdom-alternatives-3g5g"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "772f585ee458c70b",
+    "title": "What number is this if the voicemail was silent, or the line held only background noise? Logging audible residue in Python",
+    "url": "https://dev.to/whocallmeuknotes/what-number-is-this-if-the-voicemail-was-silent-or-the-line-held-only-background-noise-logging-2l7",
+    "summary": "<p>Some calls leave nothing to go on except what could be heard: a voicemail with no words, a ring that stopped once voicemail picked up, office noise behind a line where nobody spoke. What number is this, then, and what can be written down without guessing? One practical answer is to file the audible residue as its own field, separate from the display and separate from who you think rang.</p>\n\n<p><strong>About this post:</strong> This article was commissioned and paid for by whocallme.co.uk, with AI tools assisting the draft. It draws on anonymous notes from seven number pages. These were not calls to me, and no number holder is identified.</p>\n\n<h2>\n  \n  \n  What an audible-residue log records\n</h2>\n\n<p>The log below stores four things for each note: the display as written, where the sound was heard (a voicemail, a live answer, a missed-call record, or unknown), a residue class, and whether a long digit run in the note had to be masked. The residue classes are:</p>\n\n<ul>\n<li>\n<code>si",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-08T01:34:49+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/whocallmeuknotes/what-number-is-this-if-the-voicemail-was-silent-or-the-line-held-only-background-noise-logging-2l7"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "5be3f7d5932b417f",
+    "title": "What 15 Years of Coffee Machine Displays Taught Me About Embedded HMI Selection",
+    "url": "https://dev.to/stone_module/what-15-years-of-coffee-machine-displays-taught-me-about-embedded-hmi-selection-5af6",
+    "summary": "<p>Most embedded display articles begin with a datasheet. This one begins with a failure.</p>\n\n<p>A few years into building coffee machine HMIs, I watched a capacitive touchscreen pass every lab test and then develop “ghost touches” on a café floor within weeks. The panel was fast, sharp, and premium-feeling. It was also sitting next to a steam wand. Moisture on the glass changed the input behaviour—not enough to break the screen, but enough to make the machine unpredictable. The fix was not a firmware patch. It was better front sealing, surface coating, and an IP65 rating. That experience reshaped how I evaluate every display decision: <strong>the lab is not the field, and the field always wins.</strong></p>\n\n<p>If you are building a coffee machine HMI, here is what actually matters from an embedded engineering standpoint.</p>\n\n<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-08T01:32:23+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/stone_module/what-15-years-of-coffee-machine-displays-taught-me-about-embedded-hmi-selection-5af6"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "150d16dbfdee272b",
+    "title": "Has this Bitcoin address already revealed its public key? A dependency-free Node.js check",
+    "url": "https://dev.to/nefiswap/has-this-bitcoin-address-already-revealed-its-public-key-a-dependency-free-nodejs-check-39be",
+    "summary": "<p>On December 3, nine Bitcoin developers posted a <a href=\"https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166\" rel=\"noopener noreferrer\">joint statement</a> on Delving Bitcoin making post-quantum signatures their top priority, with draft proposals due by the end of January 2027. On December 7 Antoine Poinsot posted the group's <a href=\"https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338\" rel=\"noopener noreferrer\">design</a>: a new output type that commits to a Merkle tree of scripts, signed with SHRINCS (hash-based) or P-521, and no secp256k1. The same day <a href=\"https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy\" rel=\"noopener noreferrer\">Cointelegraph reported</a> Galaxy Research's count of bitcoin held at addresses with publicly visible keys, down 3.7% in a week to below 7 million BTC.</p>\n\n<p>Counts like Galaxy's rest on a question you can ask of any single address: is its public key on ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-08T01:32:17+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/nefiswap/has-this-bitcoin-address-already-revealed-its-public-key-a-dependency-free-nodejs-check-39be"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "2449b2292417a444",
+    "title": "Why you keep looking away from the camera (and the 30-second fix)",
+    "url": "https://dev.to/irfan_sadidhrubo_17015b7/why-you-keep-looking-away-from-the-camera-and-the-30-second-fix-gm9",
+    "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3nu7hipusws5bvj8qn0m.jpg\"><img alt=\" \" height=\"447\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3nu7hipusws5bvj8qn0m.jpg\" width=\"800\" /></a></p>\n\n<p>Watch any talking-head video made by someone reading notes, and you will see the same thing. Their eyes drop. Just for a second, down and to the side, then back. The words are fine. The eyes give it away, and the video feels a little less honest than the person making it.</p>\n\n<p>The script and the camera sit in different places. When your script sits on a second screen, or on paper below the camera, your eyes have to travel to read it, and your face tells the viewer exactly w",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-08T01:31:52+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/irfan_sadidhrubo_17015b7/why-you-keep-looking-away-from-the-camera-and-the-30-second-fix-gm9"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "0305ef5513fdf8b6",
+    "title": "Using the Open Service Directory CLI to test a support connection",
+    "url": "https://zendesk.engineering/using-the-open-service-directory-cli-to-test-a-support-connection-aece74830a09?source=rss----a88376ea904a---4",
+    "summary": "<p><em>Part 3 of 3: For platform engineers checking a support integration and developers adding OSD to an AI assistant.</em></p><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*6_3S1JLsSu_SjwLVNAxzmQ.png\" /></figure><p>If you operate a registry or expose a brand’s support service, you need to see what an AI assistant receives: can it find the intended entry, check the brand’s endorsement, and reach the service? If you’re building the AI assistant, those are the steps your client code needs to handle.</p><p>The Open Service Directory (OSD) command-line interface, or CLI, lets you exercise that integration before writing a client around it. You can send the search request with curl, but checking the returned entry also involves fetching the brand’s manifest, comparing the entries, and following the service’s connection information. The CLI exposes those steps as commands you can inspect and repeat.</p><p>We’ll continue with CoolFlow, the fictional brand from Parts 1 an",
+    "category": "dev",
+    "source_name": "Zendesk Engineering",
+    "published": "2026-12-07T22:01:42+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Zendesk Engineering",
+        "url": "https://zendesk.engineering/using-the-open-service-directory-cli-to-test-a-support-connection-aece74830a09?source=rss----a88376ea904a---4"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "6b7bbcf8f79a6a4e",
+    "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+    "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+    "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-07T19:56:22+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/"
+      }
+    ],
+    "score": 20.38
+  },
+  {
+    "id": "497e6d0e5c376765",
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-07T21:23:35+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+      }
+    ],
+    "score": 20.32
+  },
+  {
+    "id": "0289218cfa9dc6b8",
+    "title": "Critical Vulnerability Chain in TeamViewer Clients",
+    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "summary": "<p>Article URL: <a href=\"https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/\">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50793983\">https://news.ycombinator.com/item?id=50793983</a></p>\n<p>Points: 521</p>\n<p># Comments: 143</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-07T11:35:17+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+      }
+    ],
+    "score": 19.74
+  },
+  {
+    "id": "217142886c6a880e",
+    "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+    "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+    "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-07T17:00:03+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/"
+      }
+    ],
+    "score": 18.31
+  },
+  {
+    "id": "7165f365bfd03daa",
+    "title": "Meta Is Contributing Velox to the Linux Foundation",
+    "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+    "summary": "<p>Today, we’re announcing that Velox, Meta’s open-source unified execution engine, is being released to the Linux Foundation. Under the Linux Foundation, Velox will have the resources and neutrality required to continue fostering its open source community, and advocating for its long-term development.  We are also announcing the intent to launch the Velox Foundation, a vendor-neutral [...]</p>\n<p><a class=\"btn btn-secondary understrap-read-more-link\" href=\"https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/\">Read More...</a></p>\n<p>The post <a href=\"https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/\">Meta Is Contributing Velox to the Linux Foundation</a> appeared first on <a href=\"https://engineering.fb.com\">Engineering at Meta</a>.</p>",
+    "category": "dev",
+    "source_name": "Meta Engineering",
+    "published": "2026-12-07T17:06:43+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Meta Engineering",
+        "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "b169a29110eb7dd9",
+    "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+    "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+    "summary": "<p>We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first four months, ASEA contributed to about two-thirds of the capacity efficiency target for our ads inference service and helped one [...]</p>\n<p><a class=\"btn btn-secondary understrap-read-more-link\" href=\"https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/\">Read More...</a></p>\n<p>The post <a href=\"https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/\">From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta</a> appeared first on <a href=\"https://engineering.fb.com\">Engineering at Meta</a>.</p>",
+    "category": "dev",
+    "source_name": "Meta Engineering",
+    "published": "2026-12-07T17:00:57+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Meta Engineering",
+        "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "c826b648743314af",
+    "title": "★ Integers can have methods in Rust",
+    "url": "https://freek.dev/3258-integers-can-have-methods-in-rust",
+    "summary": "<p>A few days ago, we launched <a href=\"https://dots.spatie.be\">dots.spatie.be</a>, a shared pixel canvas where everyone draws on the same 1,000 by 1,000 board in real time. It's built with <a href=\"https://laravel.com/rust\">Laravel for Rust</a>, and I wrote about <a href=\"https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust\">how I built it</a> in an earlier post. I didn't write the Rust code by hand. An AI agent generated most of it, and I steered.</p>\n<p>Since then, I've been reading through that generated code to really understand what's going on. I've been writing PHP for most of my career. Reading Rust isn't a problem for me, but every now and then I'm surprised by what's possible in it. This bit made me stop:</p>\n<pre><code class=\"language-rust\">ticks.<span class=\"hl-type\">every</span>(\n    <span class=\"hl-number\">5</span>.<span class=\"hl-type\">seconds</span>(),\n    <span class=\"hl-keyword\">async</span> |canvas: <span class=\"hl-type\">Inject</span>&lt;<span class",
+    "category": "dev",
+    "source_name": "Freek Van der Herten",
+    "published": "2026-12-07T15:34:36+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Freek Van der Herten",
+        "url": "https://freek.dev/3258-integers-can-have-methods-in-rust"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "c0ca7dc1c8521b9e",
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-07T15:47:33+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+      }
+    ],
+    "score": 17.94
+  },
+  {
+    "id": "5f181011f7757b1f",
+    "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+    "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+    "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-07T18:37:57+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
+      }
+    ],
+    "score": 17.72
+  },
+  {
+    "id": "e151c2d615c74297",
+    "title": "Let’s Create random() CSS Shapes",
+    "url": "https://css-tricks.com/random-css-shapes/",
+    "summary": "<p>In case you missed it, we got a new <code>random()</code>! Follow along to master this new CSS feature while creating cool shapes!</p>\n<hr />\n<p><small><a href=\"https://css-tricks.com/random-css-shapes/\" rel=\"nofollow\">Let’s Create random() CSS Shapes</a> originally handwritten and published with love on <a href=\"https://css-tricks.com\" rel=\"nofollow\">CSS-Tricks</a>. You should really <a href=\"https://css-tricks.com/newsletters/\">get the newsletter</a> as well.</p>",
+    "category": "dev",
+    "source_name": "CSS-Tricks",
+    "published": "2026-12-07T15:08:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CSS-Tricks",
+        "url": "https://css-tricks.com/random-css-shapes/"
+      }
+    ],
+    "score": 17.72
+  },
+  {
+    "id": "59c6a5928df43a03",
+    "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
+    "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+    "summary": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls.",
+    "category": "news",
+    "source_name": "Wired",
+    "published": "2026-12-08T00:15:08+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/"
+      }
+    ],
+    "score": 17.58
+  },
+  {
+    "id": "3943868660e2246f",
+    "title": "Add semantic search to Jellyfin with the .NET AI stack",
+    "url": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/",
+    "summary": "<p>Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin.</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/\">Add semantic search to Jellyfin with the .NET AI stack</a> appeared first on <a href=\"https://devblogs.microsoft.com/dotnet\">.NET Blog</a>.</p>",
+    "category": "dev",
+    "source_name": ".NET Blog",
+    "published": "2026-12-07T18:05:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/"
+      }
+    ],
+    "score": 17.16
+  },
+  {
+    "id": "043f15bf59523b34",
+    "title": "FreeCAD 26.3 released, moving to three releases a year",
+    "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+    "summary": "<p>Article URL: <a href=\"https://github.com/FreeCAD/FreeCAD/releases/tag/26.3\">https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50790663\">https://news.ycombinator.com/item?id=50790663</a></p>\n<p>Points: 318</p>\n<p># Comments: 214</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-07T03:31:52+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
+      }
+    ],
+    "score": 17.08
+  },
+  {
+    "id": "d02104c9414023e9",
+    "title": "Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly",
+    "url": "https://kerkour.com/rust-fast-cryptography",
+    "summary": "<p><a href=\"https://lobste.rs/s/2rjlel/modern_cryptography_is_fast_so_you_have_no\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-07T20:22:45+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://kerkour.com/rust-fast-cryptography"
+      }
+    ],
+    "score": 16.99
+  },
+  {
+    "id": "39d8aeef1893170a",
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "summary": "<p><a href=\"https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-08T00:14:13+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+      }
+    ],
+    "score": 16.99
+  },
+  {
+    "id": "ff9f0990a4a5c0ba",
+    "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+    "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+    "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news.\n\nWhat's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-07T16:12:42+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+      }
+    ],
+    "score": 16.98
+  },
+  {
+    "id": "1b455d2fba2301e4",
+    "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
+    "url": "https://agus.red/writeups/tcp-port-hijack/",
+    "summary": "<p><a href=\"https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-07T22:03:33+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://agus.red/writeups/tcp-port-hijack/"
+      }
+    ],
+    "score": 16.95
+  },
+  {
+    "id": "56e3a826a2d9656b",
+    "title": "How to Stop Generic Type Explosion in Rust",
+    "url": "https://edvong.com/stop-generic-type-explosion/",
+    "summary": "<p><a href=\"https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-07T20:28:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://edvong.com/stop-generic-type-explosion/"
+      }
+    ],
+    "score": 16.93
+  },
+  {
+    "id": "3710758c2688a557",
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\"\n\nAccording to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-07T17:50:04+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+      }
+    ],
+    "score": 16.93
+  }
+]

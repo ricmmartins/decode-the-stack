@@ -1,0 +1,370 @@
+[
+  {
+    "id": "e3bd8034d1e1ed52",
+    "title": "UK Government Tenders Data in 2026: Find a Tender API, Contracts Finder API, or a Ready-Made Tool?",
+    "url": "https://dev.to/justaduck_246c07523b5cd0d/uk-government-tenders-data-in-2026-find-a-tender-api-contracts-finder-api-or-a-ready-made-tool-5967",
+    "summary": "<blockquote>\n<p>Disclosure: I built one of the Apify Actors compared below (justaduck/uk-government-tenders).</p>\n</blockquote>\n\n<p>If you need UK public sector tenders as data, there are two official sources and a handful of ready-made tools on top of them. This post compares them on what actually matters when you build a tender feed: which notices you get, how you filter, and what it costs per 1,000 notices.</p>\n\n<h2>\n  \n  \n  The two official sources\n</h2>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th></th>\n<th>Find a Tender (FTS)</th>\n<th>Contracts Finder (CF)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>What it covers</td>\n<td>Main UK service under the Procurement Act 2023 (higher-value notices)</td>\n<td>Lower-value notices in England</td>\n</tr>\n<tr>\n<td>Format</td>\n<td>OCDS JSON</td>\n<td>OCDS JSON (search) and daily CSV</td>\n</tr>\n<tr>\n<td>API key</td>\n<td>Not needed for reading published notices</td>\n<td>Not needed</td>\n</tr>\n<tr>\n<td>Docs</td>\n<td>find-tender.service.go",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-08T01:33:53+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/justaduck_246c07523b5cd0d/uk-government-tenders-data-in-2026-find-a-tender-api-contracts-finder-api-or-a-ready-made-tool-5967"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/aivideogt/let-claude-code-or-cursor-make-ai-videos-a-remote-mcp-server-in-2-minutes-5589"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "f5cce63d8ee9c2d9",
+    "title": "Fuse for Laravel Rust and Laravel Go: Circuit Breakers for Queue Jobs",
+    "url": "https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs\"><img alt=\"Fuse for Laravel Rust and Laravel Go: Circuit Breakers for Queue Jobs\" src=\"https://picperf.io/https://laravelnews.s3.amazonaws.com/featured-images/fuse-rust-go-thumbnail.png\" /></a></p>\n                                        <hr />\n\n                    <p>Fuse, the circuit breaker for Laravel queue jobs, now runs on Laravel Rust and Laravel Go. When an API goes down, the circuit opens and your queue keeps moving.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs\">Fuse for Laravel Rust and Laravel Go: Circuit Breakers for Queue Jobs</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this ",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-12-07T13:34:25+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/php-stdnum?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-cloud-rails-django-go-node?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "b1057dcbcd7e1e43",
+    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+    "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+    "summary": "<p><em>By </em><a href=\"https://www.linkedin.com/in/colintgray/\"><em>Colin Gray</em></a><em>, </em><a href=\"https://www.linkedin.com/in/qianwei-shen-a6889320/\"><em>Qianwei Shen</em></a><em>, </em><a href=\"https://www.linkedin.com/in/yan278/\"><em>Yan Yang</em></a></p><h3>Opening Scene</h3><p>The Netflix Ads tier is a large and growing platform for advertisers, reaching over <a href=\"https://variety.com/2026/tv/news/netflix-claims-ad-tier-reaches-250-million-viewers-1236746219/\">250 million</a> monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on key outcomes like brand awareness, purchase intent, online engagement, and conversion.</p><p>Measuring ad effectiveness is a long-standing challenge in the industry: state-of-the-art non-experimental methods are <a href=\"https://arxiv.org/abs/2201.07055",
+    "category": "dev",
+    "source_name": "Netflix Tech Blog",
+    "published": "2026-12-07T17:01:02+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Netflix Tech Blog",
+        "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "80485af8b93f9984",
+    "title": "Workflow SDK adds durable rate limits",
+    "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+    "summary": "<p>The <a href=\"https://workflow-sdk.dev/docs\">Workflow SDK</a> now has <code>experimental_rateLimit()</code>, which lets you control how often your workflows call an API, a model provider, or anything else you put behind a key. Every run in a project and environment shares the key's limit, so a thousand runs started at once stay under it instead of all firing together.</p><p>The most common use case is keeping your calls to an API under that API's own rate limit. Call <code>experimental_rateLimit()</code> in a workflow before the step that makes the call. A call whose slot is free resolves at once.</p><div></div><p>With <code>limit: 60</code> and <code>period: \"1m\"</code>, calls on a key go ahead at most one per second, across every run that uses the key.</p><p>A call that must wait suspends the run until its slot, the same way <code>sleep()</code> does, so a long wait uses no compute. Calls in parallel each take their own slot.</p><div></div><p>With <code>limit: 10</code> and <code>p",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-08T01:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "44b9a56de110f316",
+    "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+    "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+    "summary": "<p>You can now stream the desktop of a <a href=\"https://vercel.com/docs/sandbox\">Vercel Sandbox</a> to your browser or chat client with <a href=\"https://github.com/vercel-labs/screen-relay\">screen-relay</a>, an open-source tool from Vercel Labs. </p><p>Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control the remote desktop from your computer, watch your agent control it with the screen-relay CLI, or work alongside your agent in the sandbox. </p><div></div><h2>Stream a Sandbox desktop to your browser</h2><p>Install the <a href=\"https://vercel.com/docs/sandbox/sdk/cli#installation\">Sandbox CLI</a> 4.12.0 or later and sign in with <code>sandbox login</code>. Then create a sandbox from the prebuilt screen-relay image:</p><div></div><p>Start the sandbox's desktop. The command prints a viewer link with an access token:</p><div></div><p>The image includes screen-relay and a desktop, so it starts in seconds. Open the full viewer link i",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-07T05:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client"
+      }
+    ],
+    "score": 14.0
+  },
+  {
+    "id": "eb9ee09b53a8e3dd",
+    "title": "How to use Docker Sandboxes with Zed and Claude Code",
+    "url": "https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/",
+    "summary": "Run Claude Code in Zed inside Docker Sandboxes. Connect the sandbox over ACP so the agent builds and runs containers in a microVM, away from your host Docker.",
+    "category": "devops",
+    "source_name": "Docker Blog",
+    "published": "2026-12-07T17:09:52+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Docker Blog",
+        "url": "https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/"
+      }
+    ],
+    "score": 14.58
+  },
+  {
+    "id": "d96083b7d53a2a3b",
+    "title": "What the HashiCorp CI incident means for Pulumi users",
+    "url": "https://www.pulumi.com/blog/hashicorp-ci-security-incident-pulumi/",
+    "summary": "<img src=\"https://www.pulumi.com/images/generated/blog/hashicorp-ci-security-incident-pulumi/index.png\" />\n<p>On December 7, HashiCorp published <a href=\"https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844\">security bulletin HCSEC-2026-64</a> about malicious activity it detected in its CI systems on December 5. The ongoing investigation covers credentials used to build, sign, and publish HashiCorp software, including several widely used Terraform providers. HashiCorp states it hasn&rsquo;t yet found evidence of a compromised release, but as a precaution, it&rsquo;s recommending that all Terraform users pin their Terraform provider versions and hold off on automated upgrades while it rotates credentials.</p>\n<p>Since many people use Pulumi alongside Terraform or have recently migrated from it, we wanted to share a quick rundown of how this news may or may not affect Pulumi users.</p>\n<h2 id=\"summary\">Summary</h2>\n<ul>\n<li>If you use officia",
+    "category": "devops",
+    "source_name": "Pulumi Blog",
+    "published": "2026-12-07T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Pulumi Blog",
+        "url": "https://www.pulumi.com/blog/hashicorp-ci-security-incident-pulumi/"
+      }
+    ],
+    "score": 13.0
+  },
+  {
+    "id": "6665cdacdfb18656",
+    "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+    "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+    "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-12-07T21:35:47+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures"
+      }
+    ],
+    "score": 17.54
+  },
+  {
+    "id": "db637a406e0276a5",
+    "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+    "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+    "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-12-07T22:53:21+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
+      }
+    ],
+    "score": 17.19
+  },
+  {
+    "id": "32614e45b700bad7",
+    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+    "url": "https://simonwillison.net/2026/Dec/7/llm/",
+    "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=Sseapp4W3yk\">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></strong></p>\nI've expanded the scope of my <a href=\"https://datasette.io/advent\">advent calendar series</a> to include other projects in the wider Datasette ecosystem, so today's video is about <a href=\"https://llm.datasette.io/\">LLM</a>.</p>\n<p>I demonstrate the two biggest features to land in LLM this year, both <a href=\"https://llm.datasette.io/en/stable/changelog.html#openai-responses-api-and-reasoning\">from LLM 0.32 in August</a>.</p>\n<p>The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well.</p>\n<p>The second is the <a href=\"https://llm.datasette.io/en/stable/other-models.html#run-against-an-endpoint-without-configuring-it\">llm openai endpoint</a> command, which can be. used to run pr",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-07T23:57:32+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/7/llm/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "3c371dff221fa381",
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "summary": "<p>Cohere <a href=\"https://cohere.com/blog/transcribe-2\">released their new Transcribe 2 family</a> of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.</p>\n<p>The new models score well on <a href=\"https://huggingface.co/spaces/hf-audio/open_asr_leaderboard\">the Hugging Face OpenASR leaderboard</a>. The <a href=\"https://huggingface.co/CohereLabs/cohere-transcribe-2.0/tree/main\">full model</a> is 4.32GB while <a href=\"https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/tree/main\">the Nano model</a> is just 933MB. Cohere are running <a href=\"https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0\">a live demo here</a>.</p>\n\n<p>I read about the new models on my phone this morning, and since I have <a href=\"https://code.claude.com/docs/en/remote-control\">Claude Code Remote Control</a> ",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-07T21:46:56+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "51ffb9503c665efa",
+    "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+    "url": "https://news.ycombinator.com/item?id=50795410",
+    "summary": "<p>This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach.<p>According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses.<p>What caught my attention was this statement regarding DoorDash's disclosure:<p>DoorDash advised that they had shut down the unauthorised access and had \"directly notified affected users as required\".<p>I've searched my email history and found no such notification from DoorDash.<p>Curious how many others on HN received their first notification of this breach from HIBP rather than DoorDash itself.<p>Also curious how much legal latitude companies have in determining which affected users qualify for direct notification under the \"as required\" language.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50795410\">https://news.ycombinator.com/item?id=50795410</a></p>\n<p>Points: 517</p>\n<p># Comments: 151</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-07T14:06:55+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://news.ycombinator.com/item?id=50795410"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+      }
+    ],
+    "score": 26.0
+  },
+  {
+    "id": "bfbe4b2020971d65",
+    "title": "So all software is free as in money now?",
+    "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+    "summary": "<p>Article URL: <a href=\"https://matduggan.com/so-all-software-is-free-as-in-money-now/\">https://matduggan.com/so-all-software-is-free-as-in-money-now/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50792816\">https://news.ycombinator.com/item?id=50792816</a></p>\n<p>Points: 496</p>\n<p># Comments: 410</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-07T08:43:46+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.materia-ui.com/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://wasmdroid.dev/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/"
+      }
+    ],
+    "score": 25.28
+  },
+  {
+    "id": "1cd5064951239888",
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "summary": "<p><a href=\"https://agus.red/writeups/tcp-port-hijack/\" rel=\"nofollow\">https://agus.red/writeups/tcp-port-hijack/</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50800677\">https://news.ycombinator.com/item?id=50800677</a></p>\n<p>Points: 365</p>\n<p># Comments: 77</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-07T21:06:26+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+      }
+    ],
+    "score": 23.96
+  },
+  {
+    "id": "db72bf7fb2edd5ce",
+    "title": "Thank You HN: Six Years of Mathematics",
+    "url": "https://news.ycombinator.com/item?id=50798828",
+    "summary": "<p>Six years ago, the HN comment <a href=\"https://news.ycombinator.com/item?id=22407624\">https://news.ycombinator.com/item?id=22407624</a> inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree.<p>One module led to another and earlier this year I completed my Master's in Mathematics with Distinction.<p>I've written a blog post about my experience over these six years, including a very high-level overview of the topics I studied:<p><a href=\"https://susam.net/msc-maths.html\" rel=\"nofollow\">https://susam.net/msc-maths.html</a><p>Thank you, HN, and in particular @EliRivers, whose comment got me started on what turned out to be a very rewarding six-year hobby project!</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50798828\">https://news.ycombina",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-07T18:46:09+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://news.ycombinator.com/item?id=50798828"
+      }
+    ],
+    "score": 23.0
+  },
+  {
+    "id": "60a0e91c4273aded",
+    "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
+    "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>OpenAI details ChatGPT Ads, combining a custom LLM orchestrator, semantic retrieval, and a separate auction service to select ads based on conversational context. The architecture separates advertising from response generation, letting ChatGPT deliver answers independently when ad serving is unavailable or slow. The platform reached a $1 billion annualized revenue run rate in under 200 days.</p> <i>By Leela Kumili</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-07T14:31:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "8c185aae7b0b678f",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "summary": "<p>Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/\">Copilot Fusion: #1 among coding agents, at one-third the cost</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "GitHub Engineering",
+    "published": "2026-12-07T16:54:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitHub Engineering",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      }
+    ],
+    "score": 21.68
+  },
+  {
+    "id": "83fc3bc2491e95dd",
+    "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+    "url": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/java-news-roundup-nov30-2026/en/headerimage/java-news-roundup-image-1796656908133.jpg\" /><p>This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster, JBang and Apache Camel; and the beta release of Open Liberty 26.0.0.12.</p> <i>By Michael Redlich</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-07T15:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 21.39
+  },
+  {
+    "id": "b4b83a2bce575bba",
+    "title": "JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag",
+    "url": "https://www.infoq.com/news/2026/12/jep-546-jdk-28/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/jep-546-jdk-28/en/headerimage/generatedHeaderImage-1796589673429.jpg\" /><p>JEP 546 adds opt-in adaptive heap sizing to ZGC in JDK 28. With -XX:+ZAdaptiveHeapSizing, the collector sizes the heap itself within nearly all of physical memory, tunable via -XX:ZGCIntensity. It supplies the 2 MB initial heap behind JEP 545's startup gains.</p> <i>By A N M Bazlur Rahman</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-07T15:35:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/jep-546-jdk-28/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 21.13
+  },
+  {
+    "id": "5461e4a8c495b083",
+    "title": "How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments",
+    "url": "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4",
+    "summary": "<p>Zehao Xu | Sr Data Scientist; Kevin O’Sullivan | Staff Data Scientist; Attila Dobi | Sr. Staff Data Scientist; Aravindh Manickavasagam | Staff Technical Program Manager; Tony Paek | Manager II; Data Scientist</p><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*095I5O967eB3wwY3uMFhSQ.png\" /></figure><p><strong><em>By calibrating once with labels we already produce and reusing that calibration across experiments, Pinterest can measure content prevalence daily across hundreds of experiment arms and global segments without adding labeling cost.</em></strong></p><h3>Why Prevalence Has to Scale</h3><p>Pinterest tracks the prevalence of impressions across several content attributes e.g., Adult Content, Self‑harm, Graphic Violence, to monitor the health of the platform. Our prevalence pipeline is described in detail in an earlier post, <a href=\"https://medium.com/pinterest-engineering/how-pinterest-built-a-real-time-radar-for-violative-content-using-ai-d5a108e02ac2\">How P",
+    "category": "dev",
+    "source_name": "Pinterest Engineering",
+    "published": "2026-12-07T20:01:01+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Pinterest Engineering",
+        "url": "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4"
+      }
+    ],
+    "score": 21.0
+  }
+]

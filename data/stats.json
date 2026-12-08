@@ -1,58 +1,58 @@
 {
-  "updated_at": "2026-12-07T13:28:49.265729+00:00",
+  "updated_at": "2026-12-08T02:05:53.330201+00:00",
   "configured_feeds": 242,
-  "editions_published": 35,
-  "headlines_published": 1563,
-  "sources_credited": 110,
-  "latest_edition_date": "2026-12-07",
-  "latest_headlines": 39,
+  "editions_published": 36,
+  "headlines_published": 1613,
+  "sources_credited": 112,
+  "latest_edition_date": "2026-12-08",
+  "latest_headlines": 50,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 371
+      "headlines": 382
     },
     {
       "name": "InfoQ",
-      "headlines": 139
+      "headlines": 142
     },
     {
       "name": "The Hacker News",
-      "headlines": 126
+      "headlines": 128
     },
     {
       "name": "Hacker News (Best)",
-      "headlines": 112
+      "headlines": 118
     },
     {
       "name": "TechCrunch",
-      "headlines": 93
+      "headlines": 99
     },
     {
       "name": "The New Stack",
       "headlines": 84
     },
     {
+      "name": "Simon Willison",
+      "headlines": 53
+    },
+    {
       "name": "The Verge - Tech",
       "headlines": 52
     },
     {
-      "name": "Simon Willison",
-      "headlines": 51
-    },
-    {
       "name": "Lobsters",
-      "headlines": 43
+      "headlines": 47
     },
     {
       "name": "Vercel Blog",
-      "headlines": 42
-    },
-    {
-      "name": "Real Python",
-      "headlines": 32
+      "headlines": 44
     },
     {
       "name": "Wired",
+      "headlines": 33
+    },
+    {
+      "name": "Real Python",
       "headlines": 32
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "name": "Freek Van der Herten",
-      "headlines": 22
+      "headlines": 23
     },
     {
       "name": "The Daily WTF",
@@ -81,7 +81,7 @@
     },
     {
       "name": "Dark Reading",
-      "headlines": 15
+      "headlines": 17
     },
     {
       "name": "Nvidia Developer Blog",
@@ -92,11 +92,11 @@
       "headlines": 14
     },
     {
-      "name": "Anthropic Blog",
-      "headlines": 12
+      "name": "Laravel News",
+      "headlines": 13
     },
     {
-      "name": "Laravel News",
+      "name": "Anthropic Blog",
       "headlines": 12
     },
     {
@@ -121,6 +121,10 @@
     },
     {
       "name": "Azure DevOps Blog",
+      "headlines": 6
+    },
+    {
+      "name": "CSS-Tricks",
       "headlines": 6
     },
     {
@@ -152,10 +156,6 @@
       "headlines": 5
     },
     {
-      "name": "CSS-Tricks",
-      "headlines": 5
-    },
-    {
       "name": "Krebs on Security",
       "headlines": 5
     },
@@ -177,6 +177,14 @@
     },
     {
       "name": "Hugging Face Blog",
+      "headlines": 4
+    },
+    {
+      "name": "Meta Engineering",
+      "headlines": 4
+    },
+    {
+      "name": "Pulumi Blog",
       "headlines": 4
     },
     {
@@ -204,6 +212,10 @@
       "headlines": 3
     },
     {
+      "name": "GitHub Engineering",
+      "headlines": 3
+    },
+    {
       "name": "Kubernetes Blog",
       "headlines": 3
     },
@@ -212,7 +224,7 @@
       "headlines": 3
     },
     {
-      "name": "Pulumi Blog",
+      "name": "Netflix Tech Blog",
       "headlines": 3
     },
     {
@@ -232,6 +244,10 @@
       "headlines": 3
     },
     {
+      "name": "Zendesk Engineering",
+      "headlines": 3
+    },
+    {
       "name": "Changelog",
       "headlines": 2
     },
@@ -241,10 +257,6 @@
     },
     {
       "name": "Codrops",
-      "headlines": 2
-    },
-    {
-      "name": "GitHub Engineering",
       "headlines": 2
     },
     {
@@ -264,10 +276,6 @@
       "headlines": 2
     },
     {
-      "name": "Meta Engineering",
-      "headlines": 2
-    },
-    {
       "name": "Microsoft DevBlogs",
       "headlines": 2
     },
@@ -276,15 +284,15 @@
       "headlines": 2
     },
     {
-      "name": "Netflix Tech Blog",
-      "headlines": 2
-    },
-    {
       "name": "Node.js Blog",
       "headlines": 2
     },
     {
       "name": "PagerDuty Blog",
+      "headlines": 2
+    },
+    {
+      "name": "Pinterest Engineering",
       "headlines": 2
     },
     {
@@ -312,8 +320,8 @@
       "headlines": 2
     },
     {
-      "name": "Zendesk Engineering",
-      "headlines": 2
+      "name": ".NET Blog",
+      "headlines": 1
     },
     {
       "name": "Airbnb Engineering",
@@ -345,6 +353,10 @@
     },
     {
       "name": "David Walsh Blog",
+      "headlines": 1
+    },
+    {
+      "name": "Docker Blog",
       "headlines": 1
     },
     {
@@ -389,10 +401,6 @@
     },
     {
       "name": "null program (Chris Wellons)",
-      "headlines": 1
-    },
-    {
-      "name": "Pinterest Engineering",
       "headlines": 1
     },
     {
@@ -451,31 +459,26 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1168
+      "headlines": 1208
     },
     {
       "name": "Security",
-      "headlines": 180
+      "headlines": 184
     },
     {
       "name": "AI/ML",
-      "headlines": 92
+      "headlines": 94
     },
     {
       "name": "Cloud",
-      "headlines": 62
+      "headlines": 64
     },
     {
       "name": "DevOps & SRE",
-      "headlines": 54
+      "headlines": 56
     }
   ],
   "history": [
-    {
-      "date": "2026-11-07",
-      "headlines": 50,
-      "sources": 25
-    },
     {
       "date": "2026-11-08",
       "headlines": 41,
@@ -620,6 +623,11 @@
       "date": "2026-12-07",
       "headlines": 39,
       "sources": 18
+    },
+    {
+      "date": "2026-12-08",
+      "headlines": 50,
+      "sources": 21
     }
   ]
 }
