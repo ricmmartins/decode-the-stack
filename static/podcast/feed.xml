@@ -9,7 +9,7 @@
     <link>https://decodethestack.com/</link>
     <language>en-US</language>
     <description>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 02:06:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:34:04 +0000</lastBuildDate>
     <atom:link href="https://decodethestack.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Decode the Stack</itunes:author>
     <itunes:summary>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</itunes:summary>
@@ -28,6 +28,20 @@
       <title>Decode the Stack</title>
       <link>https://decodethestack.com/</link>
     </image>
+    <item>
+      <title>AI, security, and DevOps converge on faster, safer software</title>
+      <description>Today’s announcements show a clear push toward automation that both speeds up development: through AI‑driven tools and massive‑scale simulations: and hardens the supply chain, from repository defaults to runtime isolation. At the same time, cloud platforms…</description>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://decodethestack.com/podcast/audio/2026-12-09.mp3?v=ff38a55fa76b" length="10717248" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://decodethestack.com/podcast/audio/2026-12-09.mp3</guid>
+      <link>https://decodethestack.com/posts/2026-12-09-daily/</link>
+      <itunes:author>Decode the Stack</itunes:author>
+      <itunes:summary>Today’s announcements show a clear push toward automation that both speeds up development: through AI‑driven tools and massive‑scale simulations: and hardens the supply chain, from repository defaults to runtime isolation. At the same time, cloud platforms…</itunes:summary>
+      <itunes:duration>893</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://decodethestack.com/podcast/chapters/2026-12-09.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>Automation advances; trust still needs engineering</title>
       <description>Software teams are gaining more ways to automate model selection, workflow pacing, and runtime tuning, but the strongest reports also expose the limits of automation without measurement and containment. This Tuesday’s briefing connects those developments…</description>

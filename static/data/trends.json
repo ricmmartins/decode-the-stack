@@ -1,35 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-08",
-      "tags": {
-        "claude": 5,
-        "llama": 1,
-        "golang": 2,
-        "vercel": 2,
-        "github": 3,
-        "javascript": 1,
-        "api": 3,
-        "deepseek": 1,
-        "serverless": 2,
-        "linux": 3,
-        "aws": 2,
-        "gcp": 1,
-        "google": 1,
-        "cloudflare": 1,
-        "open-source": 2,
-        "rust": 3,
-        "meta": 1,
-        "python": 6,
-        "nginx": 1,
-        "cve": 1,
-        "apple": 1,
-        "docker": 1,
-        "containers": 1,
-        "nvidia": 2
-      }
-    },
-    {
       "date": "2026-11-09",
       "tags": {
         "javascript": 2,
@@ -1111,6 +1082,44 @@
         "cve": 1,
         "mfa": 1
       }
+    },
+    {
+      "date": "2026-12-09",
+      "tags": {
+        "github": 5,
+        "nvidia": 4,
+        "cloudflare": 2,
+        "vercel": 2,
+        "llm": 2,
+        "kubernetes": 1,
+        "api": 5,
+        "python": 1,
+        "golang": 1,
+        "apple": 1,
+        "hugging-face": 1,
+        "dotnet": 4,
+        "wasm": 1,
+        "gemini": 3,
+        "deepmind": 2,
+        "google": 8,
+        "kotlin": 1,
+        "zero-day": 1,
+        "claude": 4,
+        "aws": 2,
+        "containers": 1,
+        "gcp": 1,
+        "meta": 2,
+        "azure": 1,
+        "microsoft": 3,
+        "linux": 1,
+        "anthropic": 3,
+        "terraform": 1,
+        "github-actions": 1,
+        "iac": 1,
+        "openai": 1,
+        "cve": 1,
+        "observability": 1
+      }
     }
   ],
   "top_tags": [
@@ -1118,21 +1127,21 @@
     "api",
     "claude",
     "nvidia",
-    "python",
     "google",
     "open-source",
+    "python",
     "dotnet",
     "microsoft",
     "anthropic",
-    "golang",
-    "aws",
     "openai",
+    "aws",
     "vercel",
-    "cve",
+    "golang",
     "llm",
+    "cve",
     "rust",
-    "linux",
     "apple",
+    "gemini",
     "meta"
   ]
 }

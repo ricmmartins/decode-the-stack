@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-08T02:05:53.330201+00:00",
+  "updated_at": "2026-12-09T00:33:00.710220+00:00",
   "configured_feeds": 242,
-  "editions_published": 36,
-  "headlines_published": 1613,
+  "editions_published": 37,
+  "headlines_published": 1625,
   "sources_credited": 112,
-  "latest_edition_date": "2026-12-08",
-  "latest_headlines": 50,
+  "latest_edition_date": "2026-12-09",
+  "latest_headlines": 12,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 382
+      "headlines": 383
     },
     {
       "name": "InfoQ",
@@ -21,7 +21,7 @@
     },
     {
       "name": "Hacker News (Best)",
-      "headlines": 118
+      "headlines": 119
     },
     {
       "name": "TechCrunch",
@@ -29,11 +29,11 @@
     },
     {
       "name": "The New Stack",
-      "headlines": 84
+      "headlines": 89
     },
     {
       "name": "Simon Willison",
-      "headlines": 53
+      "headlines": 54
     },
     {
       "name": "The Verge - Tech",
@@ -45,7 +45,7 @@
     },
     {
       "name": "Vercel Blog",
-      "headlines": 44
+      "headlines": 45
     },
     {
       "name": "Wired",
@@ -85,11 +85,11 @@
     },
     {
       "name": "Nvidia Developer Blog",
-      "headlines": 15
+      "headlines": 16
     },
     {
       "name": "Cloudflare Blog",
-      "headlines": 14
+      "headlines": 15
     },
     {
       "name": "Laravel News",
@@ -172,6 +172,10 @@
       "headlines": 4
     },
     {
+      "name": "GitHub Engineering",
+      "headlines": 4
+    },
+    {
       "name": "Grab Tech",
       "headlines": 4
     },
@@ -209,10 +213,6 @@
     },
     {
       "name": "DeepMind Blog",
-      "headlines": 3
-    },
-    {
-      "name": "GitHub Engineering",
       "headlines": 3
     },
     {
@@ -459,7 +459,7 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1208
+      "headlines": 1218
     },
     {
       "name": "Security",
@@ -467,11 +467,11 @@
     },
     {
       "name": "AI/ML",
-      "headlines": 94
+      "headlines": 95
     },
     {
       "name": "Cloud",
-      "headlines": 64
+      "headlines": 65
     },
     {
       "name": "DevOps & SRE",
@@ -479,11 +479,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-08",
-      "headlines": 41,
-      "sources": 15
-    },
     {
       "date": "2026-11-09",
       "headlines": 50,
@@ -628,6 +623,11 @@
       "date": "2026-12-08",
       "headlines": 50,
       "sources": 21
+    },
+    {
+      "date": "2026-12-09",
+      "headlines": 12,
+      "sources": 8
     }
   ]
 }
