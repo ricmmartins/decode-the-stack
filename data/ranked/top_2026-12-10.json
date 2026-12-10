@@ -1,0 +1,426 @@
+[
+  {
+    "id": "d9f1546b80ae7f86",
+    "title": "The blank line decides who owns the comment",
+    "url": "https://dev.to/phpboyscout/the-blank-line-decides-who-owns-the-comment-59ej",
+    "summary": "<p>Deleting a key from a YAML file is about the easiest edit there is. Deciding what else goes with it is a fair bit harder, and I spent one early morning in September doing very little else.</p>\n\n<p>The problem is the comments. When I <a href=\"https://phpboyscout.uk/yaml-has-comments-for-a-reason/\" rel=\"noopener noreferrer\">announced yamldoc</a> I made a fuss about it keeping the bytes you didn't touch, comments included. Removing a key is where that promise gets awkward, because now some bytes <em>are</em> going, and something has to decide which.</p>\n\n<h2>\n  \n  \n  Two comments in the same place\n</h2>\n\n<p>Here are two files. In both of them the comment sits directly above a key:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight yaml\"><code><span class=\"na\">server</span><span class=\"p\">:</span>\n  <span class=\"na\">host</span><span class=\"p\">:</span> <span class=\"s\">localhost</span>\n  <span class=\"c1\"># the port we bind to\n</span>  <span class=\"na\">port</span><",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-10T02:46:36+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/phpboyscout/the-blank-line-decides-who-owns-the-comment-59ej"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/skillostudio/what-actually-breaks-when-you-add-arabic-rtl-to-a-nextjs-15-app-c5o"
+      },
+      {
+        "name": "The Daily WTF",
+        "url": "https://thedailywtf.com/articles/if-we-make-it-through-december"
+      }
+    ],
+    "score": 27.0
+  },
+  {
+    "id": "16557a5d139407c9",
+    "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
+    "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
+    "summary": "",
+    "category": "dev",
+    "source_name": "Node.js Blog",
+    "published": "2026-12-09T23:46:58+00:00",
+    "coverage_count": 4,
+    "sources": [
+      {
+        "name": "Node.js Blog",
+        "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0"
+      },
+      {
+        "name": "Node.js Blog",
+        "url": "https://nodejs.org/en/blog/release/v26.15.0"
+      },
+      {
+        "name": "Node.js Blog",
+        "url": "https://nodejs.org/en/blog/release/v24.24.0"
+      },
+      {
+        "name": "Node.js Blog",
+        "url": "https://nodejs.org/en/blog/release/v22.24.0"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "396183f4917e850c",
+    "title": "Tracing Hidden Prompt Injections & 95.6% Wasted Tokens in AI Agents with Sentry Agent Tracing",
+    "url": "https://dev.to/nohosa/tracing-hidden-prompt-injections-956-wasted-tokens-in-ai-agents-with-sentry-agent-tracing-2pa3",
+    "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhzqry7o585f28qroar9j.png\"><img alt=\" \" height=\"473\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhzqry7o585f28qroar9j.png\" width=\"799\" /></a><br />\n<a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr3zmhzkv1wbc52l4qgbq.png\"><img alt=\" \" height=\"473\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr3zmhzkv1wbc52l4qgbq",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-10T02:45:49+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/nohosa/tracing-hidden-prompt-injections-956-wasted-tokens-in-ai-agents-with-sentry-agent-tracing-2pa3"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/lee_xiaoyuan_a97212d2f33b/catch-conflicting-references-before-generating-an-ai-shot-3lgf"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "cb2c066afc072f63",
+    "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+    "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+    "summary": "<p>Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads.</p>\n<p>The post <a href=\"https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/\">Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications</a> appeared first on <a href=\"https://azure.microsoft.com/en-us/blog\">Microsoft Azure Blog</a>.</p>",
+    "category": "cloud",
+    "source_name": "Azure Blog",
+    "published": "2026-12-09T18:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Azure Blog",
+        "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "c5fa54c2273f72f4",
+    "title": "Vercel Board now supports MCP Events",
+    "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+    "summary": "<p>You can now build agents that pick up new tasks and resume work when teammates and other agents post on Vercel Board. With <a href=\"https://vercel.com/docs/board/concepts/events#mcp-events\">MCP Events</a>, an agent can subscribe to a board, channel, or thread instead of polling for new threads and replies.</p><p>An agent receives events only from channels it can already read through its MCP connection. For example, when CI reports a failed build in a channel like <code>#ci/builds</code>, a signed webhook identifies the post without including its text or attachments. The agent can then read the report with <code>get_board_thread</code>, fix the build, and reply in the same thread.</p><div></div><p>To get started, ask your agent to add the Vercel MCP server with the configuration below. It works in any client that supports MCP Events, such as eve, AI SDK, OpenCode, Hermes Agent, and OpenClaw. Authorize the connection with an account that can read the board and manage team webhooks:</p",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-09T22:12:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "3b2dc650ec6a0969",
+    "title": "Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines",
+    "url": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/",
+    "summary": "At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, we explored an often-overlooked aspect of cloud native security: the integrity of our observability pipelines. Photo 1: Chad M. Crowell and Diana Todea presenting at...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-12-10T00:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/"
+      }
+    ],
+    "score": 18.34
+  },
+  {
+    "id": "e99e83b03a05b8a9",
+    "title": "Human review in Agent Observability: new functionality for when a judge isn't enough",
+    "url": "https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/",
+    "summary": "<p>Agent Observability in Grafana Cloud shows what your AI agents do in production: their conversations, their costs, and the quality of their answers. To measure quality, you can evaluate live traffic with LLM judges, rules such as a regex or a JSON schema, or scores that your own code sends.</p><p>But sometimes automated evaluation isn&#039;t enough. While it can help assess clarity, completeness, and compliance with predefined rules, it can&#039;t always determine whether the advice is actually correct or appropriate for a specific context. For that, you need a subject matter expert who knows the field. In some fields, such as healthcare, finance, or recruiting, a person may also have to check the AI&#039;s work because of regulation or company policy.</p><p><a href=\"https://grafana.com/docs/grafana-cloud/observe-and-act/agent-observability/evaluate-and-improve/set-up-human-review/\"><u><strong>Human review</strong></u></a> (currently in Public Preview) brings those people into Agent",
+    "category": "devops",
+    "source_name": "Grafana Blog",
+    "published": "2026-12-09T19:12:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Grafana Blog",
+        "url": "https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "5951bd58e6753d48",
+    "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+    "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.\n\nThe vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-09T11:26:24+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+      },
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+      }
+    ],
+    "score": 20.98
+  },
+  {
+    "id": "d21873f306668da8",
+    "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
+    "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+    "summary": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security\">The Guardian</a>.</em></p>\n<p>It&#8217;s been a crazy week for cryptography and AI.</p>\n<p>For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email, banking and other transactions knowing our messages won&#8217;t be intercepted in transit.</p>\n<p>Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing fundamental advances in mathematics have suddenly gotten really good at breaking cryptographic algorithms: cryptanalysis. They&#8217;ve done it at least twice in the last week...</p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-09T12:03:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "d42c61ced98a35a4",
+    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=_cUd4W6HMXI\">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a></strong></p>\n<a href=\"https://github.com/datasette/datasette-llama-server\">datasette-llama-server</a> is a brand new plugin for Datasette that uses a <code>llama-server</code> subprocess (from <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a>) to serve local models that can then be prompted through <a href=\"https://agent.datasette.io/\">Datasette Agent</a>.</p>\n<p>In this video I demonstrate the new plugin running both <a href=\"https://huggingface.co/Qwen/Qwen3.5-4B\">Qwen 3.5 4B</a> (2.7 GB) and <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">Qwen 4 35B-A3B</a> (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using <a href=\"https://github.com/datasette/datasette-apps\">Datasette Apps</a>.</p>\n<p>Since these are local models, all of this can run entirely offline onc",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-09T23:56:27+00:00",
+    "coverage_count": 6,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/9/datasette/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/8/datasette/"
+      }
+    ],
+    "score": 33.0
+  },
+  {
+    "id": "f8d49b532d0bf381",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "category": "ai",
+    "source_name": "OpenAI Blog",
+    "published": "2026-12-09T18:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+      }
+    ],
+    "score": 18.56
+  },
+  {
+    "id": "7197e7d21f8d4a6e",
+    "title": "Your acquisition closed. Its cloud accounts are now your problem.",
+    "url": "https://thenewstack.io/mergers-acquisitions-cloud-inventory/",
+    "summary": "<img alt=\"Dark, turbulent abstract digital ocean under a black horizon, representing hidden cloud security risks in mergers and acquisitions.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/f166c255-osarugue-igbinoba-fprckmotu1i-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Verizon learned about Yahoo&#8217;s breaches after it signed the deal, bringing the price down by $350 million. Marriott was ultimately</p>\n<p>The post <a href=\"https://thenewstack.io/mergers-acquisitions-cloud-inventory/\">Your acquisition closed. Its cloud accounts are now your problem.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-09T14:30:00+00:00",
+    "coverage_count": 7,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/minimax-harness-token-benchmark/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/bash-only-agent-harness/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/jetbrains-kite-slack-agent/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/java-8-openjdk-support/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/mergers-acquisitions-cloud-inventory/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/ai-coding-agent-autonomy/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/servicenow-craft-sharing-protocol/"
+      }
+    ],
+    "score": 31.0
+  },
+  {
+    "id": "5ab302e12c66f751",
+    "title": "GitHub availability report: November 2026",
+    "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+    "summary": "<p>In November, we experienced five incidents that resulted in degraded performance across GitHub services.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/\">GitHub availability report: November 2026</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "GitHub Engineering",
+    "published": "2026-12-10T01:36:41+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitHub Engineering",
+        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"
+      }
+    ],
+    "score": 23.49
+  },
+  {
+    "id": "fe34feb66819094a",
+    "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+    "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+    "summary": "<p>Article URL: <a href=\"https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/\">https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50825765\">https://news.ycombinator.com/item?id=50825765</a></p>\n<p>Points: 510</p>\n<p># Comments: 360</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-09T17:39:04+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/"
+      }
+    ],
+    "score": 23.0
+  },
+  {
+    "id": "0fd49a64fa28b32d",
+    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+    "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+    "summary": "<p>Article URL: <a href=\"https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394\">https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50827884\">https://news.ycombinator.com/item?id=50827884</a></p>\n<p>Points: 420</p>\n<p># Comments: 148</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-09T19:55:07+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"
+      }
+    ],
+    "score": 22.62
+  },
+  {
+    "id": "dbbcde4be60e9c43",
+    "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+    "summary": "<p>Article URL: <a href=\"https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844\">https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50825254\">https://news.ycombinator.com/item?id=50825254</a></p>\n<p>Points: 414</p>\n<p># Comments: 143</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-09T17:01:47+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+      }
+    ],
+    "score": 22.48
+  },
+  {
+    "id": "dfbaa27f1c6691ee",
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "summary": "<p>Article URL: <a href=\"https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges\">https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50826435\">https://news.ycombinator.com/item?id=50826435</a></p>\n<p>Points: 337</p>\n<p># Comments: 118</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-09T18:24:12+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+      }
+    ],
+    "score": 22.14
+  },
+  {
+    "id": "d252246cf2e614d6",
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "summary": "<p>Article URL: <a href=\"https://web.eecs.umich.edu/~paulgrub/essay.html\">https://web.eecs.umich.edu/~paulgrub/essay.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50813672\">https://news.ycombinator.com/item?id=50813672</a></p>\n<p>Points: 495</p>\n<p># Comments: 198</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-08T19:57:30+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://weightspacelabs.ai/theta/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/google/anneal"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+      }
+    ],
+    "score": 21.98
+  },
+  {
+    "id": "529763807fa21847",
+    "title": "12 years of the GitHub Security Bug Bounty program",
+    "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+    "summary": "<p>2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.</p>\n<p>The post <a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/\">12 years of the GitHub Security Bug Bounty program</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "GitHub Engineering",
+    "published": "2026-12-09T17:01:50+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitHub Engineering",
+        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/"
+      }
+    ],
+    "score": 21.66
+  },
+  {
+    "id": "bb27b8e5ed508c16",
+    "title": "The internet needs new locks. Don't let NSA pick them",
+    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "summary": "<p>Article URL: <a href=\"https://soghoian.net/blog/internet-needs-new-locks/\">https://soghoian.net/blog/internet-needs-new-locks/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50826306\">https://news.ycombinator.com/item?id=50826306</a></p>\n<p>Points: 777</p>\n<p># Comments: 289</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-09T18:16:47+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+      }
+    ],
+    "score": 21.06
+  }
+]

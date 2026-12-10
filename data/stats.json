@@ -1,43 +1,43 @@
 {
-  "updated_at": "2026-12-09T00:33:00.710220+00:00",
+  "updated_at": "2026-12-10T03:06:12.665521+00:00",
   "configured_feeds": 242,
-  "editions_published": 37,
-  "headlines_published": 1625,
+  "editions_published": 38,
+  "headlines_published": 1675,
   "sources_credited": 112,
-  "latest_edition_date": "2026-12-09",
-  "latest_headlines": 12,
+  "latest_edition_date": "2026-12-10",
+  "latest_headlines": 50,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 383
+      "headlines": 393
     },
     {
       "name": "InfoQ",
-      "headlines": 142
+      "headlines": 148
     },
     {
       "name": "The Hacker News",
-      "headlines": 128
+      "headlines": 129
     },
     {
       "name": "Hacker News (Best)",
-      "headlines": 119
+      "headlines": 125
     },
     {
       "name": "TechCrunch",
-      "headlines": 99
+      "headlines": 109
     },
     {
       "name": "The New Stack",
-      "headlines": 89
+      "headlines": 90
     },
     {
       "name": "Simon Willison",
-      "headlines": 54
+      "headlines": 55
     },
     {
       "name": "The Verge - Tech",
-      "headlines": 52
+      "headlines": 53
     },
     {
       "name": "Lobsters",
@@ -45,7 +45,7 @@
     },
     {
       "name": "Vercel Blog",
-      "headlines": 45
+      "headlines": 46
     },
     {
       "name": "Wired",
@@ -60,12 +60,12 @@
       "headlines": 27
     },
     {
-      "name": "Schneier on Security",
-      "headlines": 25
+      "name": "OpenAI Blog",
+      "headlines": 26
     },
     {
-      "name": "OpenAI Blog",
-      "headlines": 24
+      "name": "Schneier on Security",
+      "headlines": 26
     },
     {
       "name": "Freek Van der Herten",
@@ -73,23 +73,23 @@
     },
     {
       "name": "The Daily WTF",
-      "headlines": 21
+      "headlines": 22
     },
     {
       "name": "CNCF Blog",
-      "headlines": 17
+      "headlines": 18
     },
     {
       "name": "Dark Reading",
-      "headlines": 17
+      "headlines": 18
+    },
+    {
+      "name": "Cloudflare Blog",
+      "headlines": 16
     },
     {
       "name": "Nvidia Developer Blog",
       "headlines": 16
-    },
-    {
-      "name": "Cloudflare Blog",
-      "headlines": 15
     },
     {
       "name": "Laravel News",
@@ -101,11 +101,15 @@
     },
     {
       "name": "Grafana Blog",
-      "headlines": 8
+      "headlines": 9
     },
     {
       "name": "Martin Fowler",
       "headlines": 8
+    },
+    {
+      "name": "GitHub Engineering",
+      "headlines": 7
     },
     {
       "name": "GitLab Blog",
@@ -118,6 +122,10 @@
     {
       "name": "Stack Overflow Blog",
       "headlines": 7
+    },
+    {
+      "name": "Azure Blog",
+      "headlines": 6
     },
     {
       "name": "Azure DevOps Blog",
@@ -152,10 +160,6 @@
       "headlines": 5
     },
     {
-      "name": "Azure Blog",
-      "headlines": 5
-    },
-    {
       "name": "Krebs on Security",
       "headlines": 5
     },
@@ -169,10 +173,6 @@
     },
     {
       "name": "GitHub Blog",
-      "headlines": 4
-    },
-    {
-      "name": "GitHub Engineering",
       "headlines": 4
     },
     {
@@ -216,6 +216,10 @@
       "headlines": 3
     },
     {
+      "name": "Google AI Blog",
+      "headlines": 3
+    },
+    {
       "name": "Kubernetes Blog",
       "headlines": 3
     },
@@ -225,6 +229,14 @@
     },
     {
       "name": "Netflix Tech Blog",
+      "headlines": 3
+    },
+    {
+      "name": "Node.js Blog",
+      "headlines": 3
+    },
+    {
+      "name": "Pragmatic Engineer",
       "headlines": 3
     },
     {
@@ -264,10 +276,6 @@
       "headlines": 2
     },
     {
-      "name": "Google AI Blog",
-      "headlines": 2
-    },
-    {
       "name": "Kotlin Blog",
       "headlines": 2
     },
@@ -284,19 +292,11 @@
       "headlines": 2
     },
     {
-      "name": "Node.js Blog",
-      "headlines": 2
-    },
-    {
       "name": "PagerDuty Blog",
       "headlines": 2
     },
     {
       "name": "Pinterest Engineering",
-      "headlines": 2
-    },
-    {
-      "name": "Pragmatic Engineer",
       "headlines": 2
     },
     {
@@ -459,31 +459,26 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1218
+      "headlines": 1258
     },
     {
       "name": "Security",
-      "headlines": 184
+      "headlines": 186
     },
     {
       "name": "AI/ML",
-      "headlines": 95
+      "headlines": 99
     },
     {
       "name": "Cloud",
-      "headlines": 65
+      "headlines": 67
     },
     {
       "name": "DevOps & SRE",
-      "headlines": 56
+      "headlines": 58
     }
   ],
   "history": [
-    {
-      "date": "2026-11-09",
-      "headlines": 50,
-      "sources": 20
-    },
     {
       "date": "2026-11-11",
       "headlines": 50,
@@ -628,6 +623,11 @@
       "date": "2026-12-09",
       "headlines": 12,
       "sources": 8
+    },
+    {
+      "date": "2026-12-10",
+      "headlines": 50,
+      "sources": 21
     }
   ]
 }

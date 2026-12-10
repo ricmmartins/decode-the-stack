@@ -9,7 +9,7 @@
     <link>https://decodethestack.com/</link>
     <language>en-US</language>
     <description>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 00:34:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:07:25 +0000</lastBuildDate>
     <atom:link href="https://decodethestack.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Decode the Stack</itunes:author>
     <itunes:summary>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</itunes:summary>
@@ -28,6 +28,20 @@
       <title>Decode the Stack</title>
       <link>https://decodethestack.com/</link>
     </image>
+    <item>
+      <title>AI adoption puts trust and control under pressure</title>
+      <description>AI infrastructure is expanding, but the harder questions increasingly concern who controls its inputs, evaluates its outputs, and secures the systems around it. Thursday’s briefing connects those operational challenges with fast-moving vulnerability…</description>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://decodethestack.com/podcast/audio/2026-12-10.mp3?v=5064a64c8ac9" length="11492145" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://decodethestack.com/podcast/audio/2026-12-10.mp3</guid>
+      <link>https://decodethestack.com/posts/2026-12-10-daily/</link>
+      <itunes:author>Decode the Stack</itunes:author>
+      <itunes:summary>AI infrastructure is expanding, but the harder questions increasingly concern who controls its inputs, evaluates its outputs, and secures the systems around it. Thursday’s briefing connects those operational challenges with fast-moving vulnerability…</itunes:summary>
+      <itunes:duration>958</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://decodethestack.com/podcast/chapters/2026-12-10.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>AI, security, and DevOps converge on faster, safer software</title>
       <description>Today’s announcements show a clear push toward automation that both speeds up development: through AI‑driven tools and massive‑scale simulations: and hardens the supply chain, from repository defaults to runtime isolation. At the same time, cloud platforms…</description>

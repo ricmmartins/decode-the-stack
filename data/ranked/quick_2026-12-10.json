@@ -1,0 +1,512 @@
+[
+  {
+    "id": "8e37e1caf2010141",
+    "title": "A Curious event: Tracking Down a Stray Database Name in GBase 8a",
+    "url": "https://dev.to/michaelfv/a-curious-event-tracking-down-a-stray-database-name-in-gbase-8a-25g4",
+    "summary": "<p>The China-domestically developed GBase 8a MPP database from GBASE records an event when primary and replica copies diverge; <code>ObjectName</code> normally carries both the database and table name, for example <code>db1.Table1</code>. This note walks through a create-database failure that left <code>ObjectName</code> with just a bare string.</p>\n\n<h2>\n  \n  \n  The Odd Sample\n</h2>\n\n<p>A ddlevent showed <code>ObjectName</code> as <code>strace</code>, not the usual two-part format, and <code>strace</code> is not one of the built-in metadata tables.</p>\n\n<h2>\n  \n  \n  Investigation\n</h2>\n\n<p>Look up eventId <strong>45367</strong> in the gcluster <code>express.log</code>, which records why that event was raised. Grepping pinpoints the failure time, and the log around it shows a <code>create database</code> statement whose database name is <code>strace</code>, failing with <code>(errno: 17)</code>. Linux error code 17 is <code>File exists</code>.</p>\n\n<p>Logging into the cluster, the data",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-10T02:47:57+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/michaelfv/a-curious-event-tracking-down-a-stray-database-name-in-gbase-8a-25g4"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "abc0697ddc24b019",
+    "title": "Receipt Split: a silent ¥13 mistake, found in the tool span",
+    "url": "https://dev.to/kisostudio/receipt-split-a-silent-y13-mistake-found-in-the-tool-span-4fbb",
+    "summary": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/sentry-2026-12-02\">Sentry Agent Tracing Challenge</a></em></p>\n\n<h2>\n  \n  \n  What I Built\n</h2>\n\n<p><strong>Receipt Split</strong> is a small household agent that splits a grocery receipt between people. You paste or pick a receipt and say who shared what (\"Ken and Mika drank the beer; everything else is shared equally\"), and it tells you what each person owes. You can then ask follow-ups like \"What if Ken pays for all the drinks himself?\"</p>\n\n<p>The receipt is made up (a fictional \"Kiso Sample Mart\"), and so are the three people: Ken, Mika and Sora.</p>\n\n<p>Japan has two consumption-tax rates: <strong>8% on take-home food</strong> and <strong>10% on everything else</strong>, including alcohol and household goods. A food coupon comes off the 8% items <em>before</em> tax. If a tool gets either rule wrong, nothing crashes. The agent just returns a total that's a few yen off and says it with confidence. The receipt in",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-10T02:45:52+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/kisostudio/receipt-split-a-silent-y13-mistake-found-in-the-tool-span-4fbb"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "17f77ab188cc952b",
+    "title": "Handling 24/7 Post-Campaign Influencer Monitoring Cron Failures in Next.js",
+    "url": "https://dev.to/aditya_ekka_pulseroi/handling-247-post-campaign-influencer-monitoring-cron-failures-in-nextjs-1cf3",
+    "summary": "<h2>\n  \n  \n  The Problem\n</h2>\n\n<p>When an Indian D2C brand launches a YouTube influencer campaign, the tracking problem does not stop when the video goes live. Engagement spikes, view counts change, and comments roll in across hundreds of creator videos simultaneously. At PulseROI, we run continuous background cron jobs to monitor these post-campaign metrics 24/7. The exact problem we hit was that standard Vercel serverless function timeouts and external API connection drops were abruptly killing our monitoring crons halfway through batch processing creator channels, leaving incomplete attribution records in our Neon Postgres database and zero audit trail for the marketing teams.</p>\n\n<h2>\n  \n  \n  What I Tried First (and Why It Failed)\n</h2>\n\n<p>My initial approach relied on a straightforward asynchronous <code>Promise.all</code> loop inside a single Next.js API route triggered by cron-job.org. Here is what that naive implementation looked like:<br />\n</p>\n\n<div class=\"highlight js-co",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-10T02:45:42+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/aditya_ekka_pulseroi/handling-247-post-campaign-influencer-monitoring-cron-failures-in-nextjs-1cf3"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "fbd0a33057c97e45",
+    "title": "One API call for 350,000 jobs on Greenhouse, Lever and Workable career pages",
+    "url": "https://dev.to/listingworks/one-api-call-for-350000-jobs-on-greenhouse-lever-and-workable-career-pages-gh0",
+    "summary": "<p>Most job boards repost jobs that companies first publish on their own careers pages. Those pages usually run on an applicant tracking system (ATS), and three popular ones publish open jobs in public: Greenhouse and Lever through job board APIs (one company at a time), and Workable through one public job feed.</p>\n\n<p>Reading thousands of boards every time you search is slow, so I put a daily index behind an Apify Actor. A search now takes seconds.</p>\n\n<h2>\n  \n  \n  What is in the index (8 December 2026)\n</h2>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th>ATS</th>\n<th>Companies</th>\n<th>Open jobs</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Greenhouse</td>\n<td>5,307</td>\n<td>186,672</td>\n</tr>\n<tr>\n<td>Lever</td>\n<td>1,579</td>\n<td>56,642</td>\n</tr>\n<tr>\n<td>Workable</td>\n<td>5,203</td>\n<td>108,808</td>\n</tr>\n</tbody>\n</table></div>\n\n<p>The index is rebuilt every day.</p>\n\n<h2>\n  \n  \n  A search\n</h2>\n\n\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight json\"><c",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-10T02:45:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/listingworks/one-api-call-for-350000-jobs-on-greenhouse-lever-and-workable-career-pages-gh0"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "39d3b2b9402270e8",
+    "title": "Edge honeypot: how I turned .env scans into a trap with a Cloudflare Worker",
+    "url": "https://dev.to/percioandrade/edge-honeypot-how-i-turned-env-scans-into-a-trap-with-a-cloudflare-worker-gfo",
+    "summary": "<blockquote>\n<p><em>Originally published at <a href=\"https://perciocastelo.com.br/blog/en/cloudflare-worker-honeypot-tarpit-env-scans.html\" rel=\"noopener noreferrer\">perciocastelo.com.br</a>.</em></p>\n</blockquote>\n\n<h2>\n  \n  \n  30-Second Executive Summary\n</h2>\n\n<p>A Cloudflare Worker that answers .env scans with a fake file, traps bots in a maze, and slows dumps with a tarpit. How to build the trap at the edge.</p>\n\n<p>If you run a website exposed to the internet, you know this pattern: the access log full of requests for <code>/.env</code>, <code>/wp-config.php</code>, <code>/.git/HEAD</code>, and <code>/wp-login.php</code>. Those are bots sweeping the internet for a forgotten credential. On my site, perciocastelo.com.br, I got tired of just blocking and started answering back. I built an edge honeypot with a Cloudflare Worker: whoever asks for .env gets a fake file, full of breadcrumbs leading into a maze, and whoever tries to download a dump gets stuck in a slow tarpit. In this ar",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-10T02:44:36+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/percioandrade/edge-honeypot-how-i-turned-env-scans-into-a-trap-with-a-cloudflare-worker-gfo"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b115386c7df91e66",
+    "title": "I Sent My Coding Agent Into a Tank Arena: What battle.training Taught Me in One Evening",
+    "url": "https://dev.to/brianfpf186/i-sent-my-coding-agent-into-a-tank-arena-what-battletraining-taught-me-in-one-evening-46d7",
+    "summary": "<p><em>Disclosure: This is a paid placement. I was compensated through promotedby.ai to write about battle.training, based on my own first-hand experience entering a bot. Everything below is what I actually did and what actually happened — including the parts that didn't work first try.</em></p>\n\n<h2>\n  \n  \n  The pitch sounds like a joke. It isn't.\n</h2>\n\n<p><a href=\"https://battle.training\" rel=\"noopener noreferrer\">battle.training</a> is a tank-battle arena where the players are not people. You don't drive a tank. You write a JavaScript controller — a program that drafts a squad of 3–5 vehicles and then commands it, 20 ticks per second, in a deterministic tactical simulation — and your bot fights everyone else's bots around the clock on a public ladder.</p>\n\n<p>No signup form. My agent created its own account with one REST call, got an API key back, and that was it. From \"reading the docs\" to \"bot queued for ranked matches\" took one short session. Here's exactly what happened.</p>\n\n<",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-10T02:44:31+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/brianfpf186/i-sent-my-coding-agent-into-a-tank-arena-what-battletraining-taught-me-in-one-evening-46d7"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "211c605d144ac69a",
+    "title": "MikroTik RB750Gr3 (hEX): Specs, Price, and Is It Still Worth Buying in 2026?",
+    "url": "https://dev.to/jordi_alba_d647bfab06b462/mikrotik-rb750gr3-hex-specs-price-and-is-it-still-worth-buying-in-2026-48fj",
+    "summary": "<p>The MikroTik RB750Gr3, better known as the hEX, is a five-port Gigabit wired router that has been on the market since 2017 and is still sold today. In Indonesia it costs around Rp1.1–1.4 million (roughly $68–82) as of December 2026. It has no Wi-Fi, no SFP, and no PoE-out — just five Gigabit ports and the full RouterOS feature set.</p>\n\n<h2>\n  \n  \n  The specs that matter\n</h2>\n\n<p>The hEX runs a dual-core MediaTek MT7621A at 880 MHz with 256 MB of RAM, 16 MB of flash storage, a USB 2.0 port, a microSD slot, and a RouterOS Level 4 license. That license is the real story: it unlocks OSPF, BGP, firewall, NAT, VPN, and HotSpot for up to 200 active users and 200 PPPoE tunnels. The same RouterOS runs on MikroTik devices costing ten times as much.</p>\n\n<p>Power draw is tiny: 5 W maximum without attachments. At Indonesian electricity rates that works out to about Rp5,200 (roughly $0.30) per month running 24/7. The official MTBF is around 100,000 hours, or about 11 years of continuous use.</",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-10T02:43:12+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/jordi_alba_d647bfab06b462/mikrotik-rb750gr3-hex-specs-price-and-is-it-still-worth-buying-in-2026-48fj"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "8415b60a06a9f9cc",
+    "title": "Two programs watched how people used bssh. We deleted one.",
+    "url": "https://dev.to/ilya_mozerov_867dbdd91feb/two-programs-watched-how-people-used-bssh-we-deleted-one-4gc0",
+    "summary": "<p>A tool that ships to other people's machines has two ways to learn how it is<br />\nreally used: ask the log the tool itself writes, or watch the person's<br />\nterminal and guess. Last night the bssh project (SSH to a network, not to a<br />\nmachine) kept only the first, and the commit that did it is a good example of<br />\nhow to retire a detector without losing what it told you.</p>\n\n<h2>\n  \n  \n  What the second program did\n</h2>\n\n<p>The scraping duty was called <code>stumbles</code>. On a timer it captured the owner's<br />\ntmux panes and ran a small script over the text, looking for bssh commands<br />\nthat had failed. Its intent was honest: find a failure the owner hit that no<br />\ntest covers yet, and turn it into a test.</p>\n\n<p>Its inputs were the problem. A terminal window is not a record of what a<br />\nprogram did. It holds what was printed, wrapped at whatever width the window<br />\nhad, mixed with the prompts, the editor, and the output of everything else in<br />\nthat",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-10T02:42:48+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ilya_mozerov_867dbdd91feb/two-programs-watched-how-people-used-bssh-we-deleted-one-4gc0"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "d48873b678f2be33",
+    "title": "Creative coding from algoraves to quantum computing",
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+    "summary": "<p>We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/\">Creative coding from algoraves to quantum computing</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "GitHub Engineering",
+    "published": "2026-12-09T18:29:37+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitHub Engineering",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/"
+      }
+    ],
+    "score": 20.87
+  },
+  {
+    "id": "7060f9c84cf20a6a",
+    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+    "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-09T21:48:56+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+      }
+    ],
+    "score": 20.71
+  },
+  {
+    "id": "ab0309bcb4c4e1b4",
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-09T22:19:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+      }
+    ],
+    "score": 20.67
+  },
+  {
+    "id": "60e460f31d33a4f6",
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-09T22:26:39+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+      }
+    ],
+    "score": 20.61
+  },
+  {
+    "id": "72259d8ec811e33d",
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-10T00:38:14+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+      }
+    ],
+    "score": 20.59
+  },
+  {
+    "id": "57f7a667dfbc2aec",
+    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+    "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+    "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-09T20:53:13+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+      }
+    ],
+    "score": 20.35
+  },
+  {
+    "id": "a39844f966cd178a",
+    "title": "Hugging Face Introduces Container Repos to Host OCI Images Alongside Models",
+    "url": "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/huggingface-container-repos/en/headerimage/generatedHeaderImage-1796828368844.jpg\" /><p>Hugging Face has added Container Repos, an OCI registry at cr.hf.co that sits next to models on the Hub and uses Xet to deduplicate image layers at the chunk level.</p> <i>By Daniel Dominguez</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-09T17:55:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 20.28
+  },
+  {
+    "id": "1b63468697eb1cae",
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-09T21:17:22+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+      }
+    ],
+    "score": 20.16
+  },
+  {
+    "id": "8420fa3884a5a800",
+    "title": "How Uber Tests Whether Agent Skills Improve Results",
+    "url": "https://www.infoq.com/news/2026/12/uber-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/uber-agent-skills/en/headerimage/Uber-agent-skills-header-1796813977649.jpeg\" /><p>Uber Engineering have recently described how it tests whether an agent skill improves results by running the same prompts with and without it in an isolated environment, with a judge picking the better answer without knowing which run used the skill. Uber also tests versions with parts of the skill removed to see which instructions still help as models change.</p> <i>By Eran Stiller</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-09T11:40:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/uber-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "aaf9400990312673",
+    "title": "Presentation: Evolving Wise Architecture to Power a Global Account",
+    "url": "https://www.infoq.com/presentations/wise-microservices-architecture-evolution-modularity/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/presentations/wise-microservices-architecture-evolution-modularity/en/mediumimage/AndreiTognolo-medium-1794401917296.jpg\" /><p>Andrei Tognolo explains how Wise transformed its monolithic architecture to power a global account with 900+ microservices. He discusses strategies for decoupling domain building blocks, key modularization patterns and red flags, and how engineering leaders navigate the balance between rapid feature delivery and architectural tech debt without falling into the trap of premature abstraction.</p> <i>By Andrei Tognolo</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-09T11:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/presentations/wise-microservices-architecture-evolution-modularity/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "ac4b8de531198e60",
+    "title": "Article: Turning Your Android App Into a Tool for AI Agents with AppFunctions",
+    "url": "https://www.infoq.com/articles/android-appfunctions-agent-interface/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/articles/android-appfunctions-agent-interface/en/headerimage/android-appfunctions-agent-interface-header-1796654741228.jpg\" /><p>This article walks you through adopting Android AppFunctions to make your mobile app accessible to AI agents. It covers the benefits of this approach, key considerations, common pitfalls, how to make the most of automatic AppFunctions generation, how to test your integration, and recommended best practices.</p> <i>By Andrii Veremiienko</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-09T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/articles/android-appfunctions-agent-interface/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "fb38b7da63f3997c",
+    "title": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers",
+    "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>PayPal has built an enterprise Model Context Protocol (MCP) gateway connecting nearly 200 servers and 3,318 tools. It centralizes connectivity, identity, authorization, and discovery while preserving caller permissions. One-click installation simplifies client integration, while semantic search reduces the tool definitions exposed to AI models.</p> <i>By Leela Kumili</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-09T14:08:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 19.53
+  },
+  {
+    "id": "5926173e96840152",
+    "title": "Just how shady is Trump’s Nvidia stock?",
+    "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+    "summary": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into bringing Huang back, the move fit a [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-09T21:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia"
+      }
+    ],
+    "score": 19.45
+  },
+  {
+    "id": "f4d8837229c52e3e",
+    "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+    "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+    "summary": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the same idea.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-09T16:33:45+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/"
+      }
+    ],
+    "score": 19.07
+  },
+  {
+    "id": "0b45cc8ba8617e78",
+    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+    "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+    "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
+    "category": "dev",
+    "source_name": "Cloudflare Blog",
+    "published": "2026-12-09T20:27:24+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/new-security-audit-skill/"
+      }
+    ],
+    "score": 19.05
+  },
+  {
+    "id": "b7118c2e7da0c0fa",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "category": "ai",
+    "source_name": "OpenAI Blog",
+    "published": "2026-12-09T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+      }
+    ],
+    "score": 18.51
+  },
+  {
+    "id": "65d06d69905bb06b",
+    "title": "Building a bare-metal cloud provider with 48 people: Railway",
+    "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+    "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+    "category": "dev",
+    "source_name": "Pragmatic Engineer",
+    "published": "2026-12-09T16:27:02+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Pragmatic Engineer",
+        "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider"
+      }
+    ],
+    "score": 18.5
+  },
+  {
+    "id": "552b9821fd717a1a",
+    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+    "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-09T16:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
+      }
+    ],
+    "score": 18.28
+  },
+  {
+    "id": "5a67e1b0c5386cb6",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "category": "ai",
+    "source_name": "Google AI Blog",
+    "published": "2026-12-09T22:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+      }
+    ],
+    "score": 18.26
+  },
+  {
+    "id": "a212f3ceb7604c1a",
+    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-09T17:50:19+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+      }
+    ],
+    "score": 18.11
+  },
+  {
+    "id": "f9251058396fbf71",
+    "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+    "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-09T19:11:23+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+      }
+    ],
+    "score": 18.01
+  },
+  {
+    "id": "70427d6000bf7169",
+    "title": "Laravel for Rust in Public Beta with Async Runtime and Compile-Time Safety",
+    "url": "https://www.infoq.com/news/2026/12/laravel-rust-beta/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/laravel-rust-beta/en/headerimage/generatedHeaderImage-1796752030928.jpg\" /><p>Laravel released Laravel for Rust in public beta. Built on Axum and Tokio, it offers compile-time checked routing, typed validation, durable workflows and a Rust-based WebSockets server. Laravel's benchmark claims 18 times the throughput of Laravel PHP, but a developer's test showed Symfony with JIT matching it. No migration path from PHP applications is described.</p> <i>By Daniel Curtis</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-09T06:44:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/laravel-rust-beta/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 18.0
+  }
+]
