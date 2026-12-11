@@ -9,7 +9,7 @@
     <link>https://decodethestack.com/</link>
     <language>en-US</language>
     <description>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 03:07:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:05:53 +0000</lastBuildDate>
     <atom:link href="https://decodethestack.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Decode the Stack</itunes:author>
     <itunes:summary>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</itunes:summary>
@@ -28,6 +28,20 @@
       <title>Decode the Stack</title>
       <link>https://decodethestack.com/</link>
     </image>
+    <item>
+      <title>Faster automation puts verification in the spotlight</title>
+      <description>Friday’s briefing connects easier software creation with a harder question: how to establish that the result is useful, correct, and safe. Agent infrastructure and observability announcements make that tension explicit, while deployment updates, practical…</description>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://decodethestack.com/podcast/audio/2026-12-11.mp3?v=f6c903495055" length="11745115" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://decodethestack.com/podcast/audio/2026-12-11.mp3</guid>
+      <link>https://decodethestack.com/posts/2026-12-11-daily/</link>
+      <itunes:author>Decode the Stack</itunes:author>
+      <itunes:summary>Friday’s briefing connects easier software creation with a harder question: how to establish that the result is useful, correct, and safe. Agent infrastructure and observability announcements make that tension explicit, while deployment updates, practical…</itunes:summary>
+      <itunes:duration>979</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://decodethestack.com/podcast/chapters/2026-12-11.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>AI adoption puts trust and control under pressure</title>
       <description>AI infrastructure is expanding, but the harder questions increasingly concern who controls its inputs, evaluates its outputs, and secures the systems around it. Thursday’s briefing connects those operational challenges with fast-moving vulnerability…</description>

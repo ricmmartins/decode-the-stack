@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-10T03:06:12.665521+00:00",
+  "updated_at": "2026-12-11T06:05:07.425662+00:00",
   "configured_feeds": 242,
-  "editions_published": 38,
-  "headlines_published": 1675,
+  "editions_published": 39,
+  "headlines_published": 1725,
   "sources_credited": 112,
-  "latest_edition_date": "2026-12-10",
+  "latest_edition_date": "2026-12-11",
   "latest_headlines": 50,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 393
+      "headlines": 405
     },
     {
       "name": "InfoQ",
-      "headlines": 148
+      "headlines": 152
     },
     {
       "name": "The Hacker News",
-      "headlines": 129
+      "headlines": 132
     },
     {
       "name": "Hacker News (Best)",
-      "headlines": 125
+      "headlines": 127
     },
     {
       "name": "TechCrunch",
-      "headlines": 109
+      "headlines": 114
     },
     {
       "name": "The New Stack",
-      "headlines": 90
+      "headlines": 96
     },
     {
       "name": "Simon Willison",
-      "headlines": 55
+      "headlines": 56
     },
     {
       "name": "The Verge - Tech",
-      "headlines": 53
+      "headlines": 55
     },
     {
       "name": "Lobsters",
-      "headlines": 47
+      "headlines": 48
     },
     {
       "name": "Vercel Blog",
-      "headlines": 46
+      "headlines": 47
     },
     {
       "name": "Wired",
-      "headlines": 33
+      "headlines": 34
     },
     {
       "name": "Real Python",
@@ -60,11 +60,11 @@
       "headlines": 27
     },
     {
-      "name": "OpenAI Blog",
-      "headlines": 26
+      "name": "Schneier on Security",
+      "headlines": 27
     },
     {
-      "name": "Schneier on Security",
+      "name": "OpenAI Blog",
       "headlines": 26
     },
     {
@@ -85,7 +85,7 @@
     },
     {
       "name": "Cloudflare Blog",
-      "headlines": 16
+      "headlines": 17
     },
     {
       "name": "Nvidia Developer Blog",
@@ -93,7 +93,7 @@
     },
     {
       "name": "Laravel News",
-      "headlines": 13
+      "headlines": 14
     },
     {
       "name": "Anthropic Blog",
@@ -101,22 +101,22 @@
     },
     {
       "name": "Grafana Blog",
-      "headlines": 9
+      "headlines": 11
+    },
+    {
+      "name": "GitHub Engineering",
+      "headlines": 8
     },
     {
       "name": "Martin Fowler",
       "headlines": 8
     },
     {
-      "name": "GitHub Engineering",
-      "headlines": 7
+      "name": "Microsoft 365 Developer Blog",
+      "headlines": 8
     },
     {
       "name": "GitLab Blog",
-      "headlines": 7
-    },
-    {
-      "name": "Microsoft 365 Developer Blog",
       "headlines": 7
     },
     {
@@ -160,12 +160,24 @@
       "headlines": 5
     },
     {
+      "name": "Hugging Face Blog",
+      "headlines": 5
+    },
+    {
       "name": "Krebs on Security",
+      "headlines": 5
+    },
+    {
+      "name": "Meta Engineering",
       "headlines": 5
     },
     {
       "name": "SRE Weekly",
       "headlines": 5
+    },
+    {
+      "name": "Ars Technica",
+      "headlines": 4
     },
     {
       "name": "DigitalOcean Blog",
@@ -176,15 +188,11 @@
       "headlines": 4
     },
     {
+      "name": "Google AI Blog",
+      "headlines": 4
+    },
+    {
       "name": "Grab Tech",
-      "headlines": 4
-    },
-    {
-      "name": "Hugging Face Blog",
-      "headlines": 4
-    },
-    {
-      "name": "Meta Engineering",
       "headlines": 4
     },
     {
@@ -200,11 +208,11 @@
       "headlines": 4
     },
     {
-      "name": "Alex Xu (ByteByteGo)",
-      "headlines": 3
+      "name": "Visual Studio Blog",
+      "headlines": 4
     },
     {
-      "name": "Ars Technica",
+      "name": "Alex Xu (ByteByteGo)",
       "headlines": 3
     },
     {
@@ -213,10 +221,6 @@
     },
     {
       "name": "DeepMind Blog",
-      "headlines": 3
-    },
-    {
-      "name": "Google AI Blog",
       "headlines": 3
     },
     {
@@ -248,7 +252,7 @@
       "headlines": 3
     },
     {
-      "name": "Visual Studio Blog",
+      "name": "TLDR",
       "headlines": 3
     },
     {
@@ -276,6 +280,10 @@
       "headlines": 2
     },
     {
+      "name": "Heroku Engineering",
+      "headlines": 2
+    },
+    {
       "name": "Kotlin Blog",
       "headlines": 2
     },
@@ -300,15 +308,15 @@
       "headlines": 2
     },
     {
+      "name": "Render Blog",
+      "headlines": 2
+    },
+    {
       "name": "Swyx (Shawn Wang)",
       "headlines": 2
     },
     {
       "name": "Thorsten Ball",
-      "headlines": 2
-    },
-    {
-      "name": "TLDR",
       "headlines": 2
     },
     {
@@ -384,10 +392,6 @@
       "headlines": 1
     },
     {
-      "name": "Heroku Engineering",
-      "headlines": 1
-    },
-    {
       "name": "HubSpot Product & Engineering",
       "headlines": 1
     },
@@ -413,10 +417,6 @@
     },
     {
       "name": "Reddit Engineering",
-      "headlines": 1
-    },
-    {
-      "name": "Render Blog",
       "headlines": 1
     },
     {
@@ -459,31 +459,26 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1258
+      "headlines": 1298
     },
     {
       "name": "Security",
-      "headlines": 186
+      "headlines": 190
     },
     {
       "name": "AI/ML",
-      "headlines": 99
+      "headlines": 101
     },
     {
       "name": "Cloud",
-      "headlines": 67
+      "headlines": 69
     },
     {
       "name": "DevOps & SRE",
-      "headlines": 58
+      "headlines": 60
     }
   ],
   "history": [
-    {
-      "date": "2026-11-11",
-      "headlines": 50,
-      "sources": 27
-    },
     {
       "date": "2026-11-12",
       "headlines": 50,
@@ -628,6 +623,11 @@
       "date": "2026-12-10",
       "headlines": 50,
       "sources": 21
+    },
+    {
+      "date": "2026-12-11",
+      "headlines": 50,
+      "sources": 25
     }
   ]
 }

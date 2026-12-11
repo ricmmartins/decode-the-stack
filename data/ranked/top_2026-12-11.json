@@ -1,0 +1,422 @@
+[
+  {
+    "id": "37e0d248aa097806",
+    "title": "Strapi Tutorial: A Content API Without a Custom Backend",
+    "url": "https://dev.to/practicaldevblog/strapi-tutorial-a-content-api-without-a-custom-backend-1c47",
+    "summary": "<p>Originally published at <a href=\"https://practicaldevblog.blogspot.com/2026/12/strapi-content-api-tutorial.html\" rel=\"noopener noreferrer\">https://practicaldevblog.blogspot.com/2026/12/strapi-content-api-tutorial.html</a></p>\n\n<h2>\n  \n  \n  When the content outgrows the code\n</h2>\n\n<p>A cooking site starts with recipes hard-coded into the frontend. That works for a week. Then the recipe writer wants to change one, and the change means editing code, rebuilding, and deploying. The content is trapped in the codebase, and every typo fix needs a developer.</p>\n\n<p>A headless CMS breaks that trap. The content lives in a database with an admin panel for editors, and the frontend reads it through an API. Strapi is the open-source version of that idea, built on Node.js, and it generates the API from the content types you define. This post runs a real Strapi app on a SQLite file, creates recipes through its REST API with curl, and shows the errors along the way.</p>\n\n<h2>\n  \n  \n  Strapi or Dir",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-11T05:37:27+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/practicaldevblog/strapi-tutorial-a-content-api-without-a-custom-backend-1c47"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "4c5064e46df825ec",
+    "title": "Guideline 4.2 Minimum Functionality: Fix a Wrapper Rejection",
+    "url": "https://dev.to/extensionbooster/guideline-42-minimum-functionality-fix-a-wrapper-rejection-c7m",
+    "summary": "<p><em>Originally published on <a href=\"https://extensionbooster.net/blog/app-store-guideline-4-2-minimum-functionality/?ref=devto\" rel=\"noopener noreferrer\">ExtensionBooster</a>.</em></p>\n\n<p>Guideline 4.2 minimum functionality is the rule behind most \"your app is just a website\" rejections on the App Store. If you ship a web view in a native shell, this post shows how reviewers read the rule, how to check your own app, and what to add before you resubmit.</p>\n\n<h2>\n  \n  \n  What the rule actually says\n</h2>\n\n<p>Apple's wording is qualitative: an app should offer features, content and UI that lift it above a repackaged website. There is no feature count and no pass threshold. A few sub-rules are worth knowing by number:</p>\n\n<ul>\n<li>\n<strong>4.2.2:</strong> apart from catalogs, apps shouldn't mainly be marketing, ads, web clippings, content aggregators or link collections.</li>\n<li>\n<strong>4.2.3:</strong> the app should work without installing another app, and a large first-launch do",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-11T05:37:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/extensionbooster/guideline-42-minimum-functionality-fix-a-wrapper-rejection-c7m"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "d89a465ea596ecb5",
+    "title": "Why AI Video Generators Still Need an Editor",
+    "url": "https://dev.to/vasanikrish/why-ai-video-generators-still-need-an-editor-3b43",
+    "summary": "<p>AI video generators can make a clip in seconds. That speed is real, and it is also the reason the output still needs an editor.</p>\n\n<p>A generator follows a prompt, not a goal</p>\n\n<ul>\n<li>It does not know what the viewer should do next</li>\n<li>The message, the audience, and the call to action still come from a person</li>\n</ul>\n\n<p>The first draft is usually generic</p>\n\n<ul>\n<li>Same pacing, same look, same safe choices in every video</li>\n<li>An editor shapes the draft until it sounds like the product, not the tool</li>\n</ul>\n\n<p>An editor cuts what does not serve the message</p>\n\n<ul>\n<li>Most generated footage runs longer than it needs to</li>\n<li>Removing the weak half of a clip is what makes the strong half land</li>\n</ul>\n\n<p>Sound is where generated video feels thinnest</p>\n\n<ul>\n<li>Music, pauses, and room tone still need a human ear</li>\n<li>A clean sound bed makes generated footage feel finished</li>\n</ul>\n\n<p>Brand fit is a judgment call</p>\n\n<ul>\n<li>Colours, tone, ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-11T05:36:09+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/vasanikrish/why-ai-video-generators-still-need-an-editor-3b43"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "00b46a03141a068b",
+    "title": "How to turn your LinkedIn analytics into a year in review",
+    "url": "https://render.com/blog/how-to-turn-your-linkedin-analytics-into-a-year-in-review",
+    "summary": "Create your LinkedIn year in review with Wrapped for LinkedIn. Turn your analytics into a shareable recap of impressions, new followers, top posts, and badges.",
+    "category": "cloud",
+    "source_name": "Render Blog",
+    "published": "2026-12-10T18:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Render Blog",
+        "url": "https://render.com/blog/how-to-turn-your-linkedin-analytics-into-a-year-in-review"
+      }
+    ],
+    "score": 14.59
+  },
+  {
+    "id": "e0b7802b428419df",
+    "title": "GitHub SHA-256 repositories are now supported on Vercel",
+    "url": "https://vercel.com/changelog/github-sha-256-repositories-are-now-supported-on-vercel",
+    "summary": "<p>Vercel now supports deploying <a href=\"https://vercel.com/docs/git\">GitHub repositories</a> that use the SHA-256 object format, with no additional configuration.</p><p>SHA-256 is a more secure alternative to SHA-1 for identifying Git objects such as commits and files. You can choose SHA-256 when creating a new repository on GitHub, and the format is fixed once the repository is created.</p><p>Support is available on all plans. Read <a href=\"https://github.blog/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/\">GitHub’s public preview announcement</a> for details on creating a SHA-256 repository, and our <a href=\"https://vercel.com/docs/git#deploying-a-git-repository\">Git deployment documentation</a> to get started on Vercel.</p>\n          <p class=\"more\">\n            <a href=\"https://vercel.com/changelog/github-sha-256-repositories-are-now-supported-on-vercel\">Read more</a>\n          </p>",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-10T04:48:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/github-sha-256-repositories-are-now-supported-on-vercel"
+      }
+    ],
+    "score": 13.0
+  },
+  {
+    "id": "11a6586a8737f98c",
+    "title": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
+    "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+    "summary": "<p><em>LGTM, meet your model.</em></p><p>Whether you&#039;re building a dashboard or investigating an incident, sometimes the hard part is knowing where to begin. But in today&#039;s AI era, you shouldn&#039;t have to dig around to understand which services are involved or what telemetry is available. That&#039;s why we built an open model that works with any agent to explore your open source Grafana environment so you can find and use those relevant signals more efficiently.</p><p>Today, we’re releasing <a href=\"https://huggingface.co/grafanalabs/o11y-1-flash\"><u>Grafana O11y-1 Flash</u></a>, an open weight, purpose-built observability model. A fine-tune of <a href=\"https://huggingface.co/Qwen/Qwen3.8-27B\"><u>Qwen3.8-27B</u></a>, Grafana O11y-1 Flash is built on an existing 27-billion-parameter open weight vision-language model, adapted to help observability agents build dashboards, write queries, and investigate incidents on your own infrastructure.</p><p>The fine-tuned weights (the ",
+    "category": "devops",
+    "source_name": "Grafana Blog",
+    "published": "2026-12-10T16:54:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Grafana Blog",
+        "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "f7a656f5537d4daf",
+    "title": "Introducing Grafana Gavel-1: a decision model for observing your AI agents in Grafana Cloud and beyond",
+    "url": "https://grafana.com/blog/introducing-gavel-1/",
+    "summary": "<p>Traditional system failures are often hard to miss, with floods of alerts and a cascade of user complaints. But that&#039;s not always the case with AI agents, which can confidently churn out bad responses without ever throwing an error. It&#039;s that quiet failure mode that presents a new challenge, one that requires specialized tooling to give you greater confidence in your agentic workloads.</p><p>With <a href=\"https://grafana.com/products/cloud/agent-observability/\"><u>Agent Observability</u></a> in Grafana Cloud, you can already use online evaluations to catch these types of failures, relying on a decision model to read each live session and say whether the agent did what the user asked. Online evals have been a valuable resource for our users, but we&#039;re making them even better at determining the accuracy of your agents. </p><p>Today, we&#039;re introducing <a href=\"https://grafana.com/docs/grafana-cloud/observe-and-act/agent-observability/evaluate-and-improve/judge-task-",
+    "category": "devops",
+    "source_name": "Grafana Blog",
+    "published": "2026-12-10T16:54:05+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Grafana Blog",
+        "url": "https://grafana.com/blog/introducing-gavel-1/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "d63c077c1ded34a8",
+    "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+    "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence.\n\n\"Successful exploitation requires an affected application to use ASP.NET Forms",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-11T05:03:54+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+      }
+    ],
+    "score": 19.89
+  },
+  {
+    "id": "32ba3c1943f1e5ad",
+    "title": "Character.ai Wants to Sell Its Personal Data",
+    "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+    "summary": "<p>The company Character.ai, now in bankruptcy proceedings, wants to <a href=\"https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664\">sell</a> millions of chat transcripts. A coalition of state attorneys general are suing to block the sale.</p>\n<p>This is not the first time we&#8217;ve seen data as a valuable asset in a bankruptcy proceeding.</p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-10T12:03:43+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html"
+      }
+    ],
+    "score": 18.96
+  },
+  {
+    "id": "2563fb58b7e674d4",
+    "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+    "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=cHWTj4e5B2Q\">sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</a></strong></p>\nI added database migrations to <a href=\"https://sqlite-utils.datasette.io/en/stable/changelog.html#v4-0\">sqlite-utils in version 4</a> in July, then today I extended them to add CLI commands for creating new migrations in <a href=\"https://sqlite-utils.datasette.io/en/stable/changelog.html#v4-3\">version 4.3</a>. Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a <code>migrations.py</code> file that can then be applied to other copies of the same database. Here's <a href=\"https://sqlite-utils.datasette.io/en/stable/migrations.html#migrations-record\">the relevant documentation</a>.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/schema-migrations\">schema-migrations</a>, <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-10T23:29:13+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "99442cc7d2952184",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\" />Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+    "category": "ai",
+    "source_name": "Google AI Blog",
+    "published": "2026-12-10T17:00:00+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+      },
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+      },
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+      }
+    ],
+    "score": 19.56
+  },
+  {
+    "id": "5e9aa941d293aa36",
+    "title": "Why Fivetran thinks your AI agents need a dictionary",
+    "url": "https://thenewstack.io/anjan-kundavaram-fivetran-interview/",
+    "summary": "<img alt=\"In this episode of The New Stack Podcast, recorded at AWS re:Invent in Las Vegas, Nick Lucchesi speaks with Anjan Kundavaram, chief product officer of Fivetran, about how the merger of Fivetran and dbt Labs is creating an open data infrastructure foundation for analytics and AI agents.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/bccb739d-thumbnail-33-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>An AI agent can generate a beautiful business dashboard in about 10 seconds. Whether the numbers on that dashboard bear</p>\n<p>The post <a href=\"https://thenewstack.io/anjan-kundavaram-fivetran-interview/\">Why Fivetran thinks your AI agents need a dictionary</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-10T19:04:38+00:00",
+    "coverage_count": 10,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/anjan-kundavaram-fivetran-interview/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/tensorwave-netbox-gpu-infrastructure/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/grafana-observability-ai-models/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/ai-agent-search-economics/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/mintlify-autopilot-docs-agents/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/claude-code-bun-aot/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/own-the-code-agents-write/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/ai-agents-outpacing-testing/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/yugabyte-postgres-ai-agents/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/proton-lumo-code-privacy/"
+      }
+    ],
+    "score": 33.0
+  },
+  {
+    "id": "6ae5e226aa36b370",
+    "title": ".NET Framework flaw lets unauthenticated attackers run code",
+    "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+    "summary": "<p>Article URL: <a href=\"https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce\">https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50828804\">https://news.ycombinator.com/item?id=50828804</a></p>\n<p>Points: 338</p>\n<p># Comments: 136</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-09T21:03:04+00:00",
+    "coverage_count": 8,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://maccus.fr/en/deepseek-ipo-250-billion/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/QwenLM/Qwen-SVG"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/tiann/iDroid"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/facebookresearch/universal-brain"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://olo-desktop.com/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
+      },
+      {
+        "name": "TLDR",
+        "url": "https://tldr.tech/tech/2026-12-10"
+      }
+    ],
+    "score": 28.44
+  },
+  {
+    "id": "968b0ae5abbffd1b",
+    "title": "Gemini Transcribe 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50841026\">https://news.ycombinator.com/item?id=50841026</a></p>\n<p>Points: 469</p>\n<p># Comments: 255</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-10T17:17:34+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      },
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+      }
+    ],
+    "score": 22.88
+  },
+  {
+    "id": "71c33443b6413519",
+    "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
+    "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/anthropic-agent-harnesses/en/headerimage/generatedHeaderImage-1796924865388.jpg\" /><p>Anthropic has released \"Unhobbling Agent Harnesses,\". It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can now check their work and handle longer tasks. The post highlights anti-patterns that increase costs without improving accuracy and includes matching prompt-audit and harness-audit commands for Claude Code.</p> <i>By Robert Krzaczyński</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-10T17:59:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "33ac6a9434068a34",
+    "title": "Cloudflare now creates 500,000 Git repositories a day — and AI agents are driving the surge",
+    "url": "https://thenewstack.io/cloudflare-artifacts-git-repos/",
+    "summary": "<img alt=\"Individual buildings connected by a larger network\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"588\" src=\"https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Git repositories tend to stick around for years, but some of the platforms built around AI coding agents are creating</p>\n<p>The post <a href=\"https://thenewstack.io/cloudflare-artifacts-git-repos/\">Cloudflare now creates 500,000 Git repositories a day — and AI agents are driving the surge</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-10T20:50:59+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/cloudflare-artifacts-git-repos/"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "52cc0fef297b1462",
+    "title": "Amazon ECR Public: One registry for free and premium container content",
+    "url": "https://thenewstack.io/ecr-public-premium-repositories/",
+    "summary": "<img alt=\"Abstract 3D render of orange and coral tiles stacked in shifting layers, evoking modular container image layers\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/35016755-osarugue-igbinoba-kzrjuttxvpa-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Developers rely on container images from third-party software publishers throughout the application development lifecycle. Teams need access to trusted container</p>\n<p>The post <a href=\"https://thenewstack.io/ecr-public-premium-repositories/\">Amazon ECR Public: One registry for free and premium container content</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-10T17:50:21+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/ecr-public-premium-repositories/"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "eaecabe2c7ab7d91",
+    "title": "SWR Tutorial: React Data Fetching Without the Spinners",
+    "url": "https://dev.to/practicaldevblog/swr-tutorial-react-data-fetching-without-the-spinners-42km",
+    "summary": "<p>Originally published at <a href=\"https://practicaldevblog.blogspot.com/2026/12/swr-react-data-fetching-tutorial.html\" rel=\"noopener noreferrer\">https://practicaldevblog.blogspot.com/2026/12/swr-react-data-fetching-tutorial.html</a></p>\n\n<h2>\n  \n  \n  The spinner that never left\n</h2>\n\n<p>Every React app that talks to an API ends up with the same three lines of state: a loading flag, an error slot, and the data itself. You write them for the first screen, then copy them into the next three, and soon you have four slightly different versions of the same bug. The user sees a spinner that never leaves, or a list that flashes empty every time they switch tabs. SWR is a small React library from Vercel that takes those three lines away: you give it a key and a fetcher, and it hands back data, error, and a loading flag that already agree.</p>\n\n<h2>\n  \n  \n  What SWR actually does\n</h2>\n\n<p>SWR stands for stale-while-revalidate, which is also the whole idea. The first time a component asks for",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-11T05:35:49+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/practicaldevblog/swr-tutorial-react-data-fetching-without-the-spinners-42km"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "d847dd9cf7f9e4fc",
+    "title": "Inside 36k-Star context-mode (881 Files): 99.4% Byte Claim vs 25%–38% Real Dollar Savings",
+    "url": "https://dev.to/tomtoptomtop/inside-36k-star-context-mode-881-files-994-byte-claim-vs-25-38-real-dollar-savings-5dba",
+    "summary": "<p>Every developer feed this week has been sharing <strong><code>mksglu/context-mode</code></strong>. The repo now sits at <strong>36k GitHub stars, 2.5k forks, and 1.1M npm downloads</strong>. Its README opens with a loud hook: shrink tool output from <code>315 KB</code> down to <code>5.4 KB</code>, cutting context bloat by <strong>98% to 99.4%</strong> in Claude Code, Codex, and Gemini CLI.</p>\n\n<p>Whenever a context plugin promises a 98% cut, two practical questions come up right away:</p>\n\n<ol>\n<li>Does trimming 98% of raw tool bytes actually drop your monthly API invoice by anything close to 98%?</li>\n<li>The README repeats the word <strong>sandbox</strong> everywhere. Does it actually isolate code from your host machine?</li>\n</ol>\n\n<p>I shallow-cloned <strong><code>mksglu/context-mode</code> <code>v2.2.12</code></strong> (commit <code>46924fa</code>, pushed December 11, 2026; <strong><code>881</code> files, <code>27.80 MB</code></strong>). Then I read its constants, hook policy ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-11T05:35:40+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/tomtoptomtop/inside-36k-star-context-mode-881-files-994-byte-claim-vs-25-38-real-dollar-savings-5dba"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "f960a9640646e8a7",
+    "title": "Merge intervals for coding interviews, explained",
+    "url": "https://dev.to/gowthampotureddi/merge-intervals-for-coding-interviews-explained-51g3",
+    "summary": "<h2>\n  \n  \n  Merge intervals for coding interviews, explained\n</h2>\n\n<p>You are given a list of intervals — meeting times, booked ranges, version windows — and asked to combine the ones that touch into a clean, non-overlapping set. The brute-force instinct is to compare every interval against every other one, merging pairs as you find overlaps, and it works, but it is O(n²) and it fights you: a merge can create a new overlap with an interval you already passed, so you end up looping until nothing changes. <strong>Merge intervals</strong> is the pattern that makes the mess disappear. You <strong>sort the intervals by start time</strong>, then sweep left to right keeping one \"current\" merged interval; each new interval either overlaps it — in which case you stretch its end — or it does not, in which case you close the current one and open a new one. Sorting is what guarantees that once you move past an interval, nothing later can reach back and overlap it, so a single pass is enough.</p>",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-11T05:35:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/gowthampotureddi/merge-intervals-for-coding-interviews-explained-51g3"
+      }
+    ],
+    "score": 21.0
+  }
+]

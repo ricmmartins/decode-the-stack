@@ -1,0 +1,528 @@
+[
+  {
+    "id": "2977b0e5c97308c1",
+    "title": "TypeORM Tutorial: SQL in TypeScript Without the Strings",
+    "url": "https://dev.to/practicaldevblog/typeorm-tutorial-sql-in-typescript-without-the-strings-6bj",
+    "summary": "<p>Originally published at <a href=\"https://practicaldevblog.blogspot.com/2026/12/typeorm-typescript-sql-tutorial.html\" rel=\"noopener noreferrer\">https://practicaldevblog.blogspot.com/2026/12/typeorm-typescript-sql-tutorial.html</a></p>\n\n<h2>\n  \n  \n  The typo that only shows up at runtime\n</h2>\n\n<p>A SQL string is a promise the compiler cannot check. Write SELECT title FROM bokks and TypeScript stays quiet, the tests that never touch that query stay green, and the mistake waits for the reader who opens that page. That failure mode eats whole afternoons: the query is built from template pieces, a column was renamed last week, and nothing in the codebase points at the broken string. TypeORM exists to move that failure earlier, into the type checker. You describe tables as classes, write queries against those classes, and a renamed column becomes a compile error instead of a surprise at runtime. This post builds a small lending library with it, on SQLite, and shows where it still bites.</",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-11T05:33:53+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/practicaldevblog/typeorm-tutorial-sql-in-typescript-without-the-strings-6bj"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "168b662db8b23d34",
+    "title": "How to Add /llms.txt, /.well-known/agent-commerce.json, and Direct Base USDC Checkout to a Static Storefront",
+    "url": "https://dev.to/ledgerandloom/how-to-add-llmstxt-well-knownagent-commercejson-and-direct-base-usdc-checkout-to-a-static-2fhp",
+    "summary": "<p>Most e-commerce sites still force AI agents to scrape bloated React DOMs, fight cookie banners, and fail at checkout.</p>\n\n<p>When I built <strong><a href=\"https://ledger-and-loom.vercel.app/\" rel=\"noopener noreferrer\">Ledger &amp; Loom</a></strong> (38 SKUs spanning 18 US/CA dropship desk/supply kits, 7 zero-subscription offline Python/HTML desktop utilities, and 8 automated 2027 financial workbooks), I wanted any autonomous coding or procurement agent to discover, quote, pay, and verify fulfillment with <strong>zero SDK bloat and zero API keys</strong>.</p>\n\n<p>Everything below is live in production right now, and the zero-dependency Python client is MIT-licensed on GitHub: <strong><a href=\"https://github.com/alexcarney460-hue/ledger-and-loom-agent-commerce\" rel=\"noopener noreferrer\">alexcarney460-hue/ledger-and-loom-agent-commerce</a></strong>.</p>\n\n\n\n\n<h2>\n  \n  \n  1. Expose 4 Machine-Readable Discovery Files at Static Routes\n</h2>\n\n<p>A static site build can emit all four discov",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-11T05:33:51+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ledgerandloom/how-to-add-llmstxt-well-knownagent-commercejson-and-direct-base-usdc-checkout-to-a-static-2fhp"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "ecd6f30aaa179c6b",
+    "title": "I Checked the 555 Number Range Every US Test Suite Gets Wrong",
+    "url": "https://dev.to/qinjiexu2/i-checked-the-555-number-range-every-us-test-suite-gets-wrong-2imp",
+    "summary": "<h1>\n  \n  \n  I Checked the 555 Number Range Every US Test Suite Gets Wrong\n</h1>\n\n<p>By Jerry Thomas — a QA engineer who writes about test data, form validation, and the small format details that break checkout flows.</p>\n\n<p>Last week I audited the phone validation on three checkout forms I maintain. All three accepted <code>555-1234</code> and rejected <code>555-0100</code>. That is backwards — and it is a good example of why \"fake phone number\" is not a specification.</p>\n\n<h2>\n  \n  \n  The actual reserved range\n</h2>\n\n<p>The only officially reserved fictional US numbers live in the NANPA <strong>555-0100 through 555-0199</strong> block. NANPA publishes this range specifically for film, television, and testing. I pulled the reference directly from nanpa.com/numbering/555-line-numbers before changing a single regex.</p>\n\n<p>What I found in our test suites:</p>\n\n<ul>\n<li>Two suites generated <code>555-01xx</code> correctly but paired them with area codes that do not exist.</li>\n<li>One",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-11T05:33:46+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/qinjiexu2/i-checked-the-555-number-range-every-us-test-suite-gets-wrong-2imp"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "783c7477c3fdf042",
+    "title": "My AI agents work like a 2015 dev team, and that's the point",
+    "url": "https://dev.to/rafalpienkowski/my-ai-agents-work-like-a-2015-dev-team-and-thats-the-point-4jp2",
+    "summary": "<h2>\n  \n  \n  Introduction\n</h2>\n\n<p>Today my free iPhone weather app: <strong><a href=\"https://apps.apple.com/app/id6838388566\" rel=\"noopener noreferrer\">Meteogram</a></strong>, is available in the App Store in the European Union and in the US. The EU storefronts have had it since 9 December, the US storefront since 25 November, and version 1.1 went live on 11 December. The first commit is dated 1 November 2026. So, roughly five weeks from an empty repository to two releases.</p>\n\n<p>The app was a means to an end from the very beginning. I built Meteogram mainly as a playground for my experiments with a feature and software factory. I wanted a real product with a real App Store release, not a toy demo, to find out how far a pipeline of agents can go. I picked a weather app because I like weather charts, and I can judge the result myself.</p>\n\n<p>So I want to tell you about the thing that built it. I designed a \"software factory\" for Claude Code: a fixed flow of agents that takes a user",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-11T05:33:38+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/rafalpienkowski/my-ai-agents-work-like-a-2015-dev-team-and-thats-the-point-4jp2"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "01eb905c626a7a33",
+    "title": "Antigravity vs Claude Code: I Ran 18 Tests and My First Result Was Wrong",
+    "url": "https://dev.to/vladimir_beskorovainyi/antigravity-vs-claude-code-i-ran-18-tests-and-my-first-result-was-wrong-3ci9",
+    "summary": "<p><em>I gave Google's Antigravity CLI and Claude Code the same three coding tasks, three runs each, with the same permissions and tests neither agent could see. My first attempt showed a clear winner. It was wrong: the difference came from my setup, not from the agents. With the same permissions they handled the tasks the same way, and the differences left were speed and habits.</em></p>\n\n<p>Most comparisons of Antigravity and Claude Code list features side by side. I wanted to see what each agent does with the same request. So I wrote a small Python project, gave both agents the same three tasks in the same words, and checked the results with tests that neither agent could see.</p>\n\n<p>My first attempt produced a clear story: on a feature request one agent made the output match my example and the other did not. Then I fixed my setup and ran everything again, three times per task. The story disappeared. That mistake is the most useful part of this article, so it gets its own section.<",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-11T05:33:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/vladimir_beskorovainyi/antigravity-vs-claude-code-i-ran-18-tests-and-my-first-result-was-wrong-3ci9"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "0f5f392d85850b1b",
+    "title": "Union-Find (disjoint sets) for coding interviews, explained",
+    "url": "https://dev.to/gowthampotureddi/union-find-disjoint-sets-for-coding-interviews-explained-92e",
+    "summary": "<h2>\n  \n  \n  Union-Find (disjoint sets) for coding interviews, explained\n</h2>\n\n<p>You are handed a list of edges and asked a deceptively small question: are these two nodes in the same group? Do it the obvious way — run a traversal from one node and see if you reach the other — and the second the interviewer says \"now the edges keep arriving, answer after each one,\" your O(V+E) search per query collapses. This is the shape <strong>union find</strong> was built for: a <strong>disjoint set</strong> data structure that keeps a collection of elements partitioned into groups and answers \"same group?\" and \"merge these two groups\" in almost constant time, no re-traversal required. People call it union-find after its two operations, or <strong>DSU</strong> (disjoint set union) after the structure; the <strong>dsu algorithm</strong> is the same idea either way.</p>\n\n<p>The pattern earns its place because a whole family of interview questions is really \"track connectivity as it changes\" in disg",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-11T05:32:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/gowthampotureddi/union-find-disjoint-sets-for-coding-interviews-explained-92e"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "42b754699e494566",
+    "title": "Update on the May 2026 GitHub security incident",
+    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "summary": "<p>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.</p>\n<p>The post <a href=\"https://blog.github.com/security/update-on-the-may-2026-github-security-incident/\">Update on the May 2026 GitHub security incident</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "GitHub Engineering",
+    "published": "2026-12-10T22:01:44+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitHub Engineering",
+        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+      }
+    ],
+    "score": 20.63
+  },
+  {
+    "id": "b22110e196a93024",
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-11T00:55:42+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+      }
+    ],
+    "score": 20.55
+  },
+  {
+    "id": "8fd7efd33d1d9227",
+    "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
+    "url": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/en/headerimage/header-1796767694696.jpeg\" /><p>LinkedIn has described its self-managed Kubernetes platform across more than 500,000 bare-metal servers. Its workload-aware maintenance protocol coordinates node disruption with application availability.</p> <i>By Mark Silvester</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-10T20:10:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 20.55
+  },
+  {
+    "id": "1e4d138fe9ad9227",
+    "title": "Rust Tokio Mutex vs Std Mutex: It's not about performance",
+    "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+    "summary": "<p><a href=\"https://lobste.rs/s/fkkro7/rust_tokio_mutex_vs_std_mutex_it_s_not_about\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-10T19:08:39+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://www.benjoffe.com/fast-hebrew-date"
+      },
+      {
+        "name": "Lobsters",
+        "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex"
+      },
+      {
+        "name": "Lobsters",
+        "url": "https://blog.phoenixrd.com/post-quantum-mls/"
+      }
+    ],
+    "score": 20.01
+  },
+  {
+    "id": "29423a60479f27d2",
+    "title": "Preact 11 Reaches Stable with Finalised Migration Path and Expanded preact/compat Surface",
+    "url": "https://www.infoq.com/news/2026/12/preact-11-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/preact-11-stable/en/headerimage/generatedHeaderImage-1796898947791.jpg\" /><p>Preact 11 reached stable release on 29 September 2026, with Hydration 2.0, default ref forwarding, and ESM-only bundling. Breaking changes include higher browser baselines, a TypeScript 5.1 minimum, removal of CommonJS and UMD bundles, a stricter useRef signature, and deferred useEffect cleanup. The compat layer adds use() and useEffectEvent(). An upgrade guide covers migration.</p> <i>By Daniel Curtis</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-10T13:25:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/preact-11-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "57b48a95dc8b5695",
+    "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+    "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+    "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+    "category": "dev",
+    "source_name": "Cloudflare Blog",
+    "published": "2026-12-10T14:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/"
+      },
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+      }
+    ],
+    "score": 19.82
+  },
+  {
+    "id": "105b0b1257a0e8d4",
+    "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+    "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+    "summary": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly half a minute to clap and shout, he added a call to action: He asked [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-11T02:57:18+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards"
+      }
+    ],
+    "score": 19.13
+  },
+  {
+    "id": "46bb318811d31271",
+    "title": "Laravel PHP's dimensions Rule Now Rejects SVG Uploads by Default",
+    "url": "https://laravel-news.com/laravel-dimensions-rule-svg?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/laravel-dimensions-rule-svg\"><img alt=\"Laravel PHP&#039;s dimensions Rule Now Rejects SVG Uploads by Default\" src=\"https://picperf.io/https://laravelnews.s3.amazonaws.com/featured-images/laravel-dimensions-rule-svg-featured.png\" /></a></p>\n                                        <hr />\n\n                    <p>Laravel&#039;s dimensions validation rule no longer passes SVG uploads unless another rule allows SVG. See which rules allow it and what to check when you upgrade.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-dimensions-rule-svg\">Laravel PHP&#039;s dimensions Rule Now Rejects SVG Uploads by Default</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-12-10T14:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-dimensions-rule-svg?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-13-46-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "19e3d54bca741bd1",
+    "title": "A few lines of Go made a payment outage worse. The clue was in the timing.",
+    "url": "https://thenewstack.io/ai-go-payment-outage/",
+    "summary": "<img alt=\"Tangled glowing orange threads converging in dark space, illustrating concurrent process collisions in a Go payment outage.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"577\" src=\"https://cdn.thenewstack.io/media/2026/08/e0c2173e-a-c-zipspnjlecq-unsplash-1024x577.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>We used AI to help write code that lets our software resume processing payments after an interruption. During an outage,</p>\n<p>The post <a href=\"https://thenewstack.io/ai-go-payment-outage/\">A few lines of Go made a payment outage worse. The clue was in the timing.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-10T17:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/ai-go-payment-outage/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "2e0acc25d5cd5af5",
+    "title": "AI is rewriting the rules of open source. Here’s what 10 tech leaders told us.",
+    "url": "https://thenewstack.io/ai-rewriting-open-source/",
+    "summary": "<img alt=\"Abstract glowing white jagged lines distorted behind dark fluted glass, symbolizing AI rewriting the rules of open source.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/2a42fe9c-nigel-hoare-ovssegjvidm-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California,</p>\n<p>The post <a href=\"https://thenewstack.io/ai-rewriting-open-source/\">AI is rewriting the rules of open source. Here&#8217;s what 10 tech leaders told us.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-10T17:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/ai-rewriting-open-source/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "3ad8f5ce3139659d",
+    "title": "Qwen4-35B-A3B vs. Qwen3.8-27B: Same scores a third of the time, and a 50x smaller bill",
+    "url": "https://thenewstack.io/qwen4-qwen38-coding-comparison/",
+    "summary": "<img alt=\"Two red 3D rings side by side, each holding a small sphere inside, on a matching red-orange background\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/63477dc9-point-normal-6fhd_eqhwjm-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Alibaba released Qwen4-35B-A3B last week, announced Qwen3.8 in July, and released Qwen3.8-27B in August. Now the company says Qwen4-35B-A3B performs</p>\n<p>The post <a href=\"https://thenewstack.io/qwen4-qwen38-coding-comparison/\">Qwen4-35B-A3B vs. Qwen3.8-27B: Same scores a third of the time, and a 50x smaller bill</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-10T15:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/qwen4-qwen38-coding-comparison/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "72007a15f5782704",
+    "title": "How Software Developers Can Invest in Fundamentals to Grow and Remain Effective",
+    "url": "https://www.infoq.com/news/2026/12/software-developers-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/software-developers-fundamentals/en/headerimage/header-1796382081145.jpg\" /><p>Waves in programming haven't eliminated the need to understand problems; typing code was never the hardest part, Yinka Omole mentioned in his talk The Hidden Power of Boring Problems at QCon London. He suggested investing learning time in longer-half-life skills like problem decomposition and system design, and compound knowledge for lasting leverage.</p> <i>By Ben Linders</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-10T11:36:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/software-developers-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "6b99594a2a8e8185",
+    "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+    "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+    "summary": "<p>As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure that no single party — including Meta and third [...]</p>\n<p><a class=\"btn btn-secondary understrap-read-more-link\" href=\"https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/\">Read More...</a></p>\n<p>The post <a href=\"https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/\">Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</a> appeared first on <a href=\"https://engineering.fb.com\">Engineering at Meta</a>.</p>",
+    "category": "dev",
+    "source_name": "Meta Engineering",
+    "published": "2026-12-10T18:00:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Meta Engineering",
+        "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "5932334a81999be1",
+    "title": "Anticipating complexity without overengineering your .NET applications",
+    "url": "https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/",
+    "summary": "<p>Imagine building a new .NET application that will manage core business operations for a small but growing company. The initial requirements are straightforward enough: manage customer records, generate invoices, and schedule appointments.  A few releases later, employees need to filter and edit thousands of customer records. Customers want more detailed reports in multiple formats, and [&#8230;]</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/\">Anticipating complexity without overengineering your .NET applications </a> appeared first on <a href=\"https://devblogs.microsoft.com/visualstudio\">Visual Studio Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "Visual Studio Blog",
+    "published": "2026-12-10T18:30:05+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Visual Studio Blog",
+        "url": "https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "53c0b4eaa7be3336",
+    "title": "Reducing friction when deploying Office Add-ins to enterprises: Office.js now available on .microsoft",
+    "url": "https://devblogs.microsoft.com/microsoft365dev/reducing-friction-when-deploying-office-add-ins-to-enterprises-office-js-now-available-on-microsoft/",
+    "summary": "<p>Office.js is now available from a new CDN endpoint on the .microsoft domain with more secure defaults, helping simplify allow list coordination with IT admins and making it easier to deploy add-ins to enterprise customers.</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/microsoft365dev/reducing-friction-when-deploying-office-add-ins-to-enterprises-office-js-now-available-on-microsoft/\">Reducing friction when deploying Office Add-ins to enterprises: Office.js now available on .microsoft</a> appeared first on <a href=\"https://devblogs.microsoft.com/microsoft365dev\">Microsoft 365 Developer Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "Microsoft 365 Developer Blog",
+    "published": "2026-12-10T20:00:03+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Microsoft 365 Developer Blog",
+        "url": "https://devblogs.microsoft.com/microsoft365dev/reducing-friction-when-deploying-office-add-ins-to-enterprises-office-js-now-available-on-microsoft/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "a02988cd1c5f8ffe",
+    "title": "Full-Stack Monitoring for Heroku and Beyond Using the Hosted Graphite Add-On",
+    "url": "https://www.heroku.com/blog/full-stack-monitoring-using-the-hosted-graphite-add-on/",
+    "summary": "<p>Heroku Partner Guest Post from Hosted Graphite Heroku provides developers with a quick way to get their code into production, and once an application is live, teams can build on that foundation with deeper system-wide observability. A production application could make use of dynos, routers, Heroku Postgres, Heroku Key-Value Store, Apache Kafka on Heroku, Heroku [&#8230;]</p>\n<p>The post <a href=\"https://www.heroku.com/blog/full-stack-monitoring-using-the-hosted-graphite-add-on/\">Full-Stack Monitoring for Heroku and Beyond Using the Hosted Graphite Add-On</a> appeared first on <a href=\"https://www.heroku.com\">Heroku</a>.</p>",
+    "category": "dev",
+    "source_name": "Heroku Engineering",
+    "published": "2026-12-10T20:02:33+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Heroku Engineering",
+        "url": "https://www.heroku.com/blog/full-stack-monitoring-using-the-hosted-graphite-add-on/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "4ade8452474e3819",
+    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+    "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+    "category": "news",
+    "source_name": "Ars Technica",
+    "published": "2026-12-10T21:02:53+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+      }
+    ],
+    "score": 17.92
+  },
+  {
+    "id": "9fca05f0479066fb",
+    "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+    "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+    "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-10T22:26:15+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+      }
+    ],
+    "score": 17.72
+  },
+  {
+    "id": "c6956fa6d7e17a95",
+    "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+    "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+    "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+    "category": "news",
+    "source_name": "Wired",
+    "published": "2026-12-11T00:00:13+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
+      }
+    ],
+    "score": 17.5
+  },
+  {
+    "id": "4358d2000e5ed525",
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
+    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+    "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-10T18:49:39+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+      }
+    ],
+    "score": 17.4
+  },
+  {
+    "id": "719b4ff06abf5874",
+    "title": "Allstate’s website is down again, while agents complain of continued outages",
+    "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+    "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-10T19:18:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/"
+      }
+    ],
+    "score": 17.2
+  },
+  {
+    "id": "129c9b02fbffc4f3",
+    "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+    "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+    "summary": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-10T21:09:39+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+      }
+    ],
+    "score": 17.11
+  },
+  {
+    "id": "31ea57ca442de836",
+    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.\n\nTracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.\n\n\"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-10T18:44:25+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+      }
+    ],
+    "score": 16.96
+  },
+  {
+    "id": "28ed038348c62ece",
+    "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+    "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+    "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people.\n\nThere’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-10T18:07:02+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"
+      }
+    ],
+    "score": 16.96
+  }
+]
