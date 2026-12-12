@@ -9,7 +9,7 @@
     <link>https://decodethestack.com/</link>
     <language>en-US</language>
     <description>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 06:05:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:00:24 +0000</lastBuildDate>
     <atom:link href="https://decodethestack.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Decode the Stack</itunes:author>
     <itunes:summary>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</itunes:summary>
@@ -28,6 +28,20 @@
       <title>Decode the Stack</title>
       <link>https://decodethestack.com/</link>
     </image>
+    <item>
+      <title>Better AI tools still need explicit boundaries</title>
+      <description>Saturday’s briefing connects expanding AI capabilities with the engineering controls needed to use them reliably: deterministic calculations, meaningful checks, and clearer data contracts. Alongside model and tooling announcements, approaching…</description>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://decodethestack.com/podcast/audio/2026-12-12.mp3?v=ffc2be3afa99" length="11510953" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://decodethestack.com/podcast/audio/2026-12-12.mp3</guid>
+      <link>https://decodethestack.com/posts/2026-12-12-daily/</link>
+      <itunes:author>Decode the Stack</itunes:author>
+      <itunes:summary>Saturday’s briefing connects expanding AI capabilities with the engineering controls needed to use them reliably: deterministic calculations, meaningful checks, and clearer data contracts. Alongside model and tooling announcements, approaching…</itunes:summary>
+      <itunes:duration>959</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://decodethestack.com/podcast/chapters/2026-12-12.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>Faster automation puts verification in the spotlight</title>
       <description>Friday’s briefing connects easier software creation with a harder question: how to establish that the result is useful, correct, and safe. Agent infrastructure and observability announcements make that tension explicit, while deployment updates, practical…</description>

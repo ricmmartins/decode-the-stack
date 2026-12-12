@@ -1,0 +1,512 @@
+[
+  {
+    "id": "cd2b5c83fbd60e62",
+    "title": "Reduce Chrome Extension Bundle Size: 7 Practical Steps",
+    "url": "https://dev.to/extensionbooster/reduce-chrome-extension-bundle-size-7-practical-steps-1317",
+    "summary": "<p><em>Originally published on <a href=\"https://extensionbooster.net/blog/reduce-chrome-extension-bundle-size-guide/?ref=devto\" rel=\"noopener noreferrer\">ExtensionBooster</a>.</em></p>\n\n<p>If you want to reduce Chrome extension bundle size, start with the code that runs on every page: your content script. Every kilobyte in it is parsed and executed on each page load, so bloat becomes a real cost for your users. Here is a seven-step order of attack, with the numbers that make each step worth doing.</p>\n\n<h2>\n  \n  \n  1. Audit before you touch anything\n</h2>\n\n<p>Get a visual breakdown of what is actually in your bundle:</p>\n\n<ul>\n<li>\n<strong>webpack-bundle-analyzer</strong> for webpack projects</li>\n<li>\n<strong>rollup-plugin-visualizer</strong> for Vite projects (it can report gzipped sizes too)</li>\n<li>\n<strong>source-map-explorer</strong> for any bundler, run against the built content script</li>\n</ul>\n\n<p>Look for four things: dependencies taking more than 20% of the total, code dup",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-12T05:36:56+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/extensionbooster/reduce-chrome-extension-bundle-size-7-practical-steps-1317"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "beef635dfbaa2632",
+    "title": "Own the Registry: Harbor and Zot for Air-Gapped Images",
+    "url": "https://dev.to/msambare/own-the-registry-harbor-and-zot-for-air-gapped-images-1k8f",
+    "summary": "<p><em>Originally published at <a href=\"https://stribog.com/blog/harbor-zot-self-hosted-container-registry-supply-chain-replication\" rel=\"noopener noreferrer\">stribog.com</a></em></p>\n\n<blockquote>\n<p><strong>The short answer</strong></p>\n\n<p>A self-hosted container registry converts image delivery from an internet dependency into a local one: pods schedule when <strong>your</strong> registry answers, not when Docker Hub does. Harbor is the multi-service core of record — projects, RBAC, replication, retention, scanning — paid for in PostgreSQL, Redis and a scanner adapter; zot is a single OCI-native binary for an edge site where Harbor is over-provisioned. What decides whether either works is operational semantics, not the install: what a proxy cache does when upstream is gone, why deleting tags frees no disk, how the CVE database gets inside an air gap.</p>\n</blockquote>\n\n<p>Almost every Kubernetes platform we review has the same unexamined dependency. The cluster is redundant, the st",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-12T05:36:31+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/msambare/own-the-registry-harbor-and-zot-for-air-gapped-images-1k8f"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "9c0ced79e9e5e53d",
+    "title": "Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload",
+    "url": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures. Integrated into its shared queue library, it reduces pressure on unhealthy dependencies without an external coordinator. During a 32.5-hour sustained overload, workers completed 63.3 million messages while 1.8 million processing attempts failed, with just 22 reaching the Dead Letter Queue.</p> <i>By Leela Kumili</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-11T16:19:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "6c986d5452515cb1",
+    "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+    "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+    "summary": "<p><em>How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol</em></p><p>By <a href=\"https://www.linkedin.com/in/rajatshah/\">Rajat Shah</a>, <a href=\"https://www.linkedin.com/in/fan-yang-a15ba249/\">Fan Yang</a>, <a href=\"https://www.linkedin.com/in/xiangyuzhang90/\">Daneo Zhang</a></p><p>Historically, running a model at Netflix looked like a function call. The inference step, which executes the trained model, ran in the same JVM environment as the rest of the model serving workflow, and for a long time, that kept things simple. As models became more compute-heavy, we started to hit limits: the runtimes we needed lacked a Java implementation, models competed for the same thread pools and memory, and the only way to scale inference was to scale the entire serving application. This post covers how we moved inference out of the process, what that cost us, and how we built a single inference path for classical ML, deep learning, a",
+    "category": "dev",
+    "source_name": "Netflix Tech Blog",
+    "published": "2026-12-11T17:01:03+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Netflix Tech Blog",
+        "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "bad1e7bceb4aa730",
+    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+    "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+    "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
+    "category": "security",
+    "source_name": "Krebs on Security",
+    "published": "2026-12-11T13:07:34+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Krebs on Security",
+        "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
+      }
+    ],
+    "score": 19.9
+  },
+  {
+    "id": "eb789eff9d2865c1",
+    "title": "Why curated and hardened container images must be part of the software supply chain",
+    "url": "https://thenewstack.io/curated-hardened-container-images/",
+    "summary": "<img alt=\"Glowing digital pyramid balanced on a dark rocky base representing minimal, hardened container images.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/12/56540dc9-nat-gugfhhp5fhy-unsplash-1024x683.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Modern software security has a scale problem, in addition to a visibility problem. Organizations today scan container images and find</p>\n<p>The post <a href=\"https://thenewstack.io/curated-hardened-container-images/\">Why curated and hardened container images must be part of the software supply chain</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-11T14:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/curated-hardened-container-images/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "7c2f9fb086b3be62",
+    "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+    "url": "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3, and Hibernate ORM 8, and introduces Quarkus Data, experimental HTTP/3 support, and an Observability dashboard in the Dev UI.</p> <i>By Diogo Carleto</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-11T16:09:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 18.94
+  },
+  {
+    "id": "0456c31fd1ef042e",
+    "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
+    "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/gitlab-19-6-ai-governance/en/headerimage/generatedHeaderImage-1796134451142.jpg\" /><p>GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer productivity</p> <i>By Craig Risi</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-11T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 18.15
+  },
+  {
+    "id": "d219ac4fc5bf5ed4",
+    "title": "Presentation: Not Just I/O: Using Async/Await for Computational Scheduling",
+    "url": "https://www.infoq.com/presentations/async-rust-polars/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/presentations/async-rust-polars/en/mediumimage/OrsonPeters-medium-1794402687707.jpg\" /><p>Orson Peters shares how Polars challenges standard systems dogma by applying async/await to compute-heavy workloads. He discusses isolating CPU and I/O into two distinct executors, implementing custom user-space scheduling primitives, and leveraging morsel-driven parallelism with LIFO task queues to maximize cache locality and achieve predictable, high-throughput data processing.</p> <i>By Orson Peters</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-11T11:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/presentations/async-rust-polars/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "fa99dd1b9d79a3c2",
+    "title": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
+    "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/articles/architecture-as-code-finos-calm/en/headerimage/architecture-as-code-finos-calm-header-1796308409925.jpg\" /><p>FINOS CALM treats software architecture as versioned JSON validated by JSON Schema and Spectral rules, instead of hand-drawn diagrams that go stale. This lets AI coding agents check changes against organizational patterns and controls. Current limitations include schema authoring effort, experimental tooling, and unresolved cross-repository reference conventions.</p> <i>By Akshar Prabhu Desai</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-11T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "cc5f57e51b6cb3ad",
+    "title": "Building an internal data science agent at Pinterest",
+    "url": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4",
+    "summary": "<p>Rahul Chaudhary, Sr. Data Scientist</p><p>Pinterest is a data-driven company. Teams across the business rely on data to make decisions every day, but getting a trustworthy answer has often meant having a data science partner or deep knowledge of SQL and our data warehouse.</p><p>To close that gap, the Core Data Science team built <strong>Dash</strong>, an internal data science agent that helps Pinterest employees work through an analysis the way a data scientist would: gathering context, stating assumptions, breaking data pulls into clear SQL steps, interpreting results, and communicating findings. What started as a personal project has grown into a tool used by more than 350 employees across multiple teams,[1] and it is now being productionized as Pinterest’s official data science agent.</p><p>In this post, we’ll walk through the six layers that make Dash work:</p><ul><li><strong>Execution:</strong> how Dash runs SQL and Python like a data scientist</li><li><strong>Context:</strong",
+    "category": "dev",
+    "source_name": "Pinterest Engineering",
+    "published": "2026-12-11T20:01:01+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Pinterest Engineering",
+        "url": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "de1e4c45915ff1d4",
+    "title": "Patching Kubernetes Without a Release: How DigitalOcean Closed CVE-2026-124275 Before Disclosure",
+    "url": "https://www.digitalocean.com/blog/patching-kubernetes-without-release",
+    "summary": "<h2 id=\"setting-the-stakes\">Setting the stakes<a class=\"hash-anchor\" href=\"#setting-the-stakes\"></a></h2>\n<p>Every Kubernetes cluster has one front door: <code>kube-apiserver</code>. Every <code>kubectl</code> command and every controller in the cluster talks to it. In DigitalOcean Kubernetes (DOKS), we run that front door for you. The control plane, <code>kube-apiserver</code> included, runs on the infrastructure we operate. This puts it on DigitalOcean’s side of the <a href=\"/security/shared-responsibility-model\">shared responsibility</a> model, which splits security duties between us and customers.</p>\n<p>In early November, through the Kubernetes project’s coordinated disclosure process, we were privately notified of a vulnerability in kube-apiserver, now public as <a href=\"https://discuss.kubernetes.io/t/security-advisory-cve-2026-124275-kube-apiserver-remote-code-execution-via-data-race/35804\" rel=\"ugc nofollow noopener\" target=\"_blank\">CVE-2026-124275</a>. An authenticated user w",
+    "category": "dev",
+    "source_name": "DigitalOcean Blog",
+    "published": "2026-12-11T21:08:43+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "DigitalOcean Blog",
+        "url": "https://www.digitalocean.com/blog/patching-kubernetes-without-release"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "9af6571f40624a68",
+    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+    "url": "https://blog.cloudflare.com/pq-your-domain/",
+    "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+    "category": "dev",
+    "source_name": "Cloudflare Blog",
+    "published": "2026-12-11T15:59:41+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/pq-your-domain/"
+      }
+    ],
+    "score": 17.74
+  },
+  {
+    "id": "fed56d8852e4ca6b",
+    "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+    "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/retail-shopping-assistant-featured-1920x1080-1-768x432.jpeg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"retail-shopping-assistant-featured-1920x1080\" width=\"768\" />Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...",
+    "category": "dev",
+    "source_name": "Nvidia Developer Blog",
+    "published": "2026-12-11T22:35:56+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Nvidia Developer Blog",
+        "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/"
+      }
+    ],
+    "score": 17.74
+  },
+  {
+    "id": "a591b76ea9b4000a",
+    "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
+    "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
+    "summary": "Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals.",
+    "category": "ai",
+    "source_name": "LangChain Blog",
+    "published": "2026-12-12T00:51:39+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "LangChain Blog",
+        "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter"
+      }
+    ],
+    "score": 17.53
+  },
+  {
+    "id": "e547a83aaff6f58e",
+    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+    "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+    "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+    "category": "dev",
+    "source_name": "Cloudflare Blog",
+    "published": "2026-12-11T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/open-sourcing-infire/"
+      }
+    ],
+    "score": 17.37
+  },
+  {
+    "id": "a8245866ab5b9248",
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-11T20:57:05+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+      }
+    ],
+    "score": 17.27
+  },
+  {
+    "id": "7b0c679a50957655",
+    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+    "summary": "<p><a href=\"https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained\" rel=\"nofollow\">https://applescoop.org/story/anthropic-model-4-gaberil-secre...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847550\">https://news.ycombinator.com/item?id=50847550</a></p>\n<p>Points: 522</p>\n<p># Comments: 280</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-11T01:58:35+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://twitter.com/echinaceous/status/2130878499208724658"
+      }
+    ],
+    "score": 16.71
+  },
+  {
+    "id": "e75879b91a4c64fc",
+    "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+    "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+    "summary": "<p>Article URL: <a href=\"https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf\">https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50842801\">https://news.ycombinator.com/item?id=50842801</a></p>\n<p>Points: 383</p>\n<p># Comments: 239</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-10T19:17:07+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf"
+      }
+    ],
+    "score": 16.58
+  },
+  {
+    "id": "08061da2ca691cf2",
+    "title": "This is Microsoft’s new Windows 11 wallpaper",
+    "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+    "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default. There are three collections, all available on the [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-11T18:10:38+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper"
+      }
+    ],
+    "score": 16.57
+  },
+  {
+    "id": "0005a9cf93226032",
+    "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
+    "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
+    "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Google Home that no longer work. The problem appears to be issues with servers that Logitech's Harmony Hub relies on. According to [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-11T18:09:24+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google"
+      }
+    ],
+    "score": 16.57
+  },
+  {
+    "id": "9c35f5c070c3a453",
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-11T16:05:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+      }
+    ],
+    "score": 16.32
+  },
+  {
+    "id": "78981ca3a46f5c36",
+    "title": "Styling <audio> and <video> with CSS",
+    "url": "https://css-tricks.com/styling-audio-video-css/",
+    "summary": "<p>We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.</p>\n<hr />\n<p><small><a href=\"https://css-tricks.com/styling-audio-video-css/\" rel=\"nofollow\">Styling &lt;audio&gt; and &lt;video&gt; with CSS</a> originally handwritten and published with love on <a href=\"https://css-tricks.com\" rel=\"nofollow\">CSS-Tricks</a>. You should really <a href=\"https://css-tricks.com/newsletters/\">get the newsletter</a> as well.</p>",
+    "category": "dev",
+    "source_name": "CSS-Tricks",
+    "published": "2026-12-11T14:41:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CSS-Tricks",
+        "url": "https://css-tricks.com/styling-audio-video-css/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "cb117bb86111f0e0",
+    "title": "Stop the STOP CSAM Act",
+    "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+    "summary": "This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one. I wanted to put it somewhere more permanent. I realize everyone has bigger things to worry about right now. But while we were all distracted, representatives in Congress have managed to sneak the entire STOP CSAM bill into the FY2027 National &#8230; <a class=\"more-link\" href=\"https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/\">Continue reading <span class=\"screen-reader-text\">Stop the STOP CSAM&#160;Act</span> <span class=\"meta-nav\">&#8594;</span></a>",
+    "category": "security",
+    "source_name": "Matthew Green (Cryptography)",
+    "published": "2026-12-11T15:48:04+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Matthew Green (Cryptography)",
+        "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "1515a450803739af",
+    "title": "Packagist Imports GitHub Security Advisories",
+    "url": "https://laravel-news.com/packagist-github-security-advisories?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/packagist-github-security-advisories\"><img alt=\"Packagist Imports GitHub Security Advisories\" src=\"https://picperf.io/https://laravelnews.s3.amazonaws.com/featured-images/2026-12-10-packagist-github-security-advisories-ao0prjg8.jpg\" /></a></p>\n                                        <hr />\n\n                    <p>Packagist now imports GitHub security advisories directly from package repositories. Incorrect version ranges briefly blocked some Laravel updates.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/packagist-github-security-advisories\">Packagist Imports GitHub Security Advisories</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-12-11T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/packagist-github-security-advisories?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "c7bc70849497d09e",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-11T16:10:27+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+      }
+    ],
+    "score": 15.31
+  },
+  {
+    "id": "095ab5f724951c63",
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\n\nThe vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-11T16:41:37+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+      }
+    ],
+    "score": 14.97
+  },
+  {
+    "id": "31eb7cc5b0a21dd2",
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.\n\nThe vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-11T13:37:18+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+      }
+    ],
+    "score": 14.97
+  },
+  {
+    "id": "0034760ac7683959",
+    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.\n\nAffected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review.\n\nThat information sat in the company's",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-11T12:00:03+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+      }
+    ],
+    "score": 14.96
+  },
+  {
+    "id": "7c327dc092d4ff17",
+    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+    "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\n\nBut an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it.\n\nThe investigation was part of a 202-minute assessment by Pentera",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-11T12:40:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
+      }
+    ],
+    "score": 14.94
+  }
+]

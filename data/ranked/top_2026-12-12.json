@@ -1,0 +1,390 @@
+[
+  {
+    "id": "2b099af95d89d84b",
+    "title": "Node.js Lease Previews: Convert the First PDF Page to a Cached Image",
+    "url": "https://dev.to/yvessterling6854/nodejs-lease-previews-convert-the-first-pdf-page-to-a-cached-image-pnj",
+    "summary": "<p>Generate a lease thumbnail once, key it by the PDF content rather than its filename, and let Express return the cached image with conditional HTTP responses. That is the least complex design that stays correct when a property manager merges an inspection report into a lease packet or splits disclosures back out.</p>\n\n<p><strong>Short answer:</strong> hash the uploaded bytes, render page 1 in an isolated worker, store the result under a versioned derivative key, and record which source page produced it. Never treat <code>building-12-lease.pdf</code> as an immutable cache identity. A bundle edit can preserve that name while changing page 1 completely.</p>\n\n<p>The central trade-off is fidelity versus render cost. Start with one bounded raster profile for list views, then add a higher-resolution profile only if an evaluation set shows that staff cannot distinguish unit numbers, dates, or signature status at the smaller size. This keeps the thumbnail pipeline measurable instead of turnin",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-12T05:42:40+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/yvessterling6854/nodejs-lease-previews-convert-the-first-pdf-page-to-a-cached-image-pnj"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "f4529ad90a06d784",
+    "title": "Beyond POJO: Rethinking Java Object Modeling in the Age of AI",
+    "url": "https://dev.to/hannyu/beyond-pojo-rethinking-java-object-modeling-in-the-age-of-ai-4bl",
+    "summary": "<p><em>Static Types, Dynamic Data Contracts, and AI-Powered Applications</em></p>\n\n<h2>\n  \n  \n  01. AI Is Changing More Than the User Interface\n</h2>\n\n<p>For more than two decades, the way we model data in enterprise Java applications has remained remarkably consistent.</p>\n\n<p>We define classes, design database tables, build APIs, and let users enter data through predefined interfaces.</p>\n\n<p>Business logic determines data structures. Data structures determine how programs behave.</p>\n\n<p>AI is beginning to challenge that relationship.</p>\n\n<p>Imagine building an AI-powered invoice processing system. A user uploads an invoice, and an AI model automatically extracts its information and populates a business form.</p>\n\n<p>Instead of manually editing individual fields, the user simply says:</p>\n\n<blockquote>\n<p>Change the factory code to BJ-002, assign this expense to the R&amp;D cost center, and leave everything else unchanged.</p>\n</blockquote>\n\n<p>Seconds later, the form is updated.</",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-12T05:42:17+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/hannyu/beyond-pojo-rethinking-java-object-modeling-in-the-age-of-ai-4bl"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "7b9c1eae2cc13d4d",
+    "title": "End-to-End Startup Sales: A Complete Guide for SaaS Founders in 2026",
+    "url": "https://dev.to/rushi_swaminarayan_10e3f8/end-to-end-startup-sales-a-complete-guide-for-saas-founders-in-2026-3n1i",
+    "summary": "<p>Building a successful Software-as-a-Service (SaaS) product requires more than innovative features, attractive interfaces, and reliable technology. Without a structured sales strategy, even a well-developed product can struggle to attract paying customers and generate sustainable revenue.</p>\n\n<p>Many SaaS founders spend months developing software before establishing how they will acquire customers. When the product launches, they discover that customer acquisition, pricing, sales conversions, and retention require just as much attention as engineering.</p>\n\n<p>Successful startup sales involve understanding customer problems, communicating business value, building trust, and creating a repeatable customer acquisition process.</p>\n\n<p>This complete guide explains how SaaS founders can build an end-to-end startup sales strategy, from identifying potential customers to closing deals, improving retention, and scaling recurring revenue.</p>\n\n<h2>\n  \n  \n  What Is End-to-End Startup Sales?\n",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-12T05:42:03+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/rushi_swaminarayan_10e3f8/end-to-end-startup-sales-a-complete-guide-for-saas-founders-in-2026-3n1i"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "4ae075d67b34ea75",
+    "title": "GPT-6.3 Astra now available on AI Gateway",
+    "url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
+    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/openai/gpt-6.3-astra\">GPT-6.3 Astra</a> from <a href=\"https://vercel.com/ai-gateway/models/providers/openai\">OpenAI</a> is now available on <a href=\"https://vercel.com/ai-gateway\">AI Gateway</a>. It is the latest Astra model for coding, engineering, and professional work, with improved frontend design, better follow-through on long projects, and fewer unnecessary refusals than earlier Astra models.</p><p>In existing codebases, GPT-6.3 Astra follows project conventions more closely and is more likely to fix a test that will not run on its own instead of stopping to ask. It also produces more responsive frontend layouts and is stronger at code migration. Beyond software, it handles more engineering work, such as converting 3D models into technical drawings and laying out circuit boards. It is also more reliable at tracking details across long projects and at financial modeling.</p><p>GPT-6.3 Astra supports configurable <a href=\"https://ver",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-11T00:00:00+00:00",
+    "coverage_count": 6,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/nextlm-restricts-nemotron-ranking/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/openai-gpt-6-3-astra/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/ai-generated-tests-false-passes/"
+      },
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway"
+      },
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "ab52bc7064b5e638",
+    "title": "Two-factor authentication required for all Vercel accounts by January 20, 2027",
+    "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+    "summary": "<p>Starting January 20, 2027, every Vercel account must enable two-factor authentication (2FA). Using 2FA significantly improves your account security and drastically reduces the chance of account takeover.</p><p>We will implement the requirement in stages ahead of the deadline, starting with Enterprise teams, and we will notify accounts by email and in the dashboard when it takes effect.</p><p>Once the requirement applies to your account, you will need to set up an authenticator app before you can continue using the Vercel dashboard, CLI, or API. We recommend <a href=\"https://vercel.com/account/settings/authentication?setup=authenticator\">setting up 2FA</a> now to avoid any interruption in access to your account.</p><p>If an authenticator app is already enabled on your account, you already meet the 2FA requirement.</p><h3>How to prepare for 2FA:</h3><ul><li><p>Set up an authenticator app<b> </b>in <a href=\"https://vercel.com/account/settings/authentication?setup=authenticator\">Authent",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-11T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027"
+      }
+    ],
+    "score": 13.0
+  },
+  {
+    "id": "3ff02024e24cf6ab",
+    "title": "Reduce PAT usage in Azure DevOps: 2026 refresh",
+    "url": "https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/",
+    "summary": "<p>Refreshed guidance: This post updates Reducing personal access token (PAT) usage across Azure DevOps from January 2025. Since then, the organization policy previewed in that post has shipped, so administrators can now block PAT creation for everyone outside an allowlist. Global PATs are also being retired and stop working on January 27, 2027. Personal access [&#8230;]</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/\">Reduce PAT usage in Azure DevOps: 2026 refresh</a> appeared first on <a href=\"https://devblogs.microsoft.com/devops\">Azure DevOps Blog</a>.</p>",
+    "category": "devops",
+    "source_name": "Azure DevOps Blog",
+    "published": "2026-12-11T15:19:49+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Azure DevOps Blog",
+        "url": "https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "ec39232fa4ff1d69",
+    "title": "パナソニック コネクト、SaaS共通プラットフォームの統合可観測性基盤に「Grafana Cloud」を採用",
+    "url": "https://grafana.com/blog/jp-panasonic-connect-selects-grafana-cloud-as-the-unified-observability-platform/",
+    "summary": "<p></p><p><a href=\"https://grafana.com/press/2026/11/10/panasonic-connect-selects-grafana-cloud-as-the-unified-observability-platform-for-its-shared-saas-platform/\">英語版はこちら</a><br /></p><h2><br /></h2><h5><strong>— AIを活用したフルスタック運用の更なる高度化と、AIエージェント監視を同時に推進 —</strong></h5><p><br />オープンな可観測性（オブザーバビリティ）クラウドを提供する<a href=\"https://grafana.com/ja\"><u>Grafana Labs</u></a>（日本法人：グラファナラボ日本合同会社）は本日、<a href=\"https://connect.panasonic.com/jp-ja/\"><u>パナソニックコネクト</u></a>が、同社のクラウドエンジニアリングセンター（CEC）が管理する共通SaaS基盤の統合オブザーバビリティプラットフォームとして、<a href=\"https://grafana.com/ja/products/cloud/\"><u>Grafana Cloud</u></a>を採用したことを発表しました。パナソニックコネクトは、Grafana Cloudの導入によって本番環境と開発環境の監視基盤を一本化し、運用高度化AI「Grafana Assistant」を活用して顧客向けサービスを支えるフルスタック環境の運用を効率化します。さらに、自社SaaSに組み込むAIエージェントの監視基盤として「Grafana Cloud Agent Observability」を導入します。</p><h2><strong>採用の背景と目的</strong></h2><hr /><p>パナソニック コネクトのクラウドエンジニアリングセンター（CEC）では、同社が展開する多様な顧客向けSaaSを支える共通プラットフォームの開発・運用を担っています。</p><p>SaaSの規模拡大とサービス品質の向上、さらに積極的なAIエージェントの実装が進むなかで、「運用プロセスの高度化・自動化」「本番環境と開発",
+    "category": "devops",
+    "source_name": "Grafana Blog",
+    "published": "2026-12-11T10:29:14+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Grafana Blog",
+        "url": "https://grafana.com/blog/jp-panasonic-connect-selects-grafana-cloud-as-the-unified-observability-platform/"
+      }
+    ],
+    "score": 14.0
+  },
+  {
+    "id": "6130f633dc7b1e6b",
+    "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
+    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+    "summary": "<p>Nice <a href=\"https://www.surfer.com/news/giant-squid-antarctic-photos\">photo</a>.</p>\n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>\n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-11T22:06:33+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html"
+      }
+    ],
+    "score": 20.4
+  },
+  {
+    "id": "38e79d7301cf0fc2",
+    "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
+    "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
+    "summary": "<p>One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You&#8217;ve lost the money.</p>\n<p>This scam is new to me. Imagine that your cryptocurrency wallet has a list of recent accounts you&#8217;ve given money to. If I can slip an account that looks almost identical to an account you&#8217;re used to paying, then you might accidentally pay that account instead of the account you intend to pay.</p>\n<p>The way this works in practice is that scammers find accounts that repeatedly send payments to particular wallets&#8212;this is cryptocurrency, remember, so there is no transaction privacy, only anonymity&#8212;and send worthless transactions to potential victims from look-alike accounts, hoping that the victim will make the mistake...</p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-11T12:04:04+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "127c1eb8f998b68d",
+    "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+    "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+    "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=3t8vW4eu6eM\">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a></strong></p>\nThe <a href=\"https://github.com/simonw/datasette-graphql\">datasette-graphql</a> plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.</p>\n<p>The <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.2a0\">latest release</a> of that plugin adds support for <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, so you can get AI assistance constructing your GraphQL queries.</p>\n<p>This video demonstrates <code>datasette-graphql</code> and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"ht",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-11T23:52:35+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "48fa5ea1f215ce5b",
+    "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
+    "url": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
+    "summary": "LangChain raised a $300M Series C led by CapitalG. This month: a live session with Harrison on the future of agents and a new LangChain Academy course on Managed Agents.",
+    "category": "ai",
+    "source_name": "LangChain Blog",
+    "published": "2026-12-12T00:42:46+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "LangChain Blog",
+        "url": "https://www.langchain.com/blog/november-2026-langchain-newsletter"
+      }
+    ],
+    "score": 17.69
+  },
+  {
+    "id": "0b424374fef89669",
+    "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+    "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+    "summary": "<p><a href=\"https://x.com/0x0SojalSec/status/2131363096803586440\" rel=\"nofollow\">https://x.com/0x0SojalSec/status/2131363096803586440</a><p><a href=\"https://x.com/frenlick/status/2131201312100688370\" rel=\"nofollow\">https://x.com/frenlick/status/2131201312100688370</a><p><a href=\"https://cybernews.com/security/nightmare-eclipse-abdelhamid-naceri-microsoft-researcher/\" rel=\"nofollow\">https://cybernews.com/security/nightmare-eclipse-abdelhamid-...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50856761\">https://news.ycombinator.com/item?id=50856761</a></p>\n<p>Points: 531</p>\n<p># Comments: 298</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-11T18:09:45+00:00",
+    "coverage_count": 7,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://twitter.com/jcenters/status/2131159012800626885"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://cryptography-letter.ai"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://openface.co/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
+      }
+    ],
+    "score": 35.0
+  },
+  {
+    "id": "3317326c4a4c3f6a",
+    "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
+    "url": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/cpp-26-contracts-objections/en/headerimage/cpp-26-feature-complete-1797025941583.jpeg\" /><p>For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review. Most objections were centered on Contracts, which former C++ ISO committee chair Herb Sutter describes as \"the most controversial feature in C++26\".</p> <i>By Sergio De Simone</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-11T22:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 21.79
+  },
+  {
+    "id": "5d39569a2a65ac0d",
+    "title": "I scanned W3C's deliberately broken demo site: what axe-core finds before and after the fix",
+    "url": "https://dev.to/ricco020/i-scanned-w3cs-deliberately-broken-demo-site-what-axe-core-finds-before-and-after-the-fix-1163",
+    "summary": "<p>The W3C publishes a demo site that is broken on purpose: the <a href=\"https://www.w3.org/WAI/demos/bad/\" rel=\"noopener noreferrer\">Before and After Demonstration (BAD)</a>. Each page exists twice, an inaccessible \"before\" version and a repaired \"after\" version, and W3C ships an evaluation report listing what is wrong with each one.</p>\n\n<p>That makes it a good bench for a simple question: <strong>how much of a known-broken page does an automated scan actually see?</strong></p>\n\n<p>I ran the 8 pages (home, news, tickets, survey, before and after) through axe-core 4.14.1 in headless Chrome on 12 December 2026, using the scanner behind <a href=\"https://siteaccesscheck.com/en?ref=devto-bad-demo\" rel=\"noopener noreferrer\">Site Access Check</a> (disclosure: I run it). Same engine, same WCAG 2.2 A/AA tag set for every page.</p>\n\n<h2>\n  \n  \n  Raw results\n</h2>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th>Page</th>\n<th>Version</th>\n<th>Rules violated</th>\n<th>Failing elemen",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-12T05:41:59+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ricco020/i-scanned-w3cs-deliberately-broken-demo-site-what-axe-core-finds-before-and-after-the-fix-1163"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "db5ecd1d521af495",
+    "title": "Why your remote desktop goes black at the Windows lock screen",
+    "url": "https://dev.to/ayon_jodder_17efb1181fb16/why-your-remote-desktop-goes-black-at-the-windows-lock-screen-2pdp",
+    "summary": "<p>The most confusing remote desktop bug I have debugged looked like a network failure but was not one. Everything worked while I was signed in: the picture was smooth, input was responsive, and reconnecting was instant. Then I pressed Win+L. The remote screen went black or froze on the last frame, sometimes with a cursor still moving over nothing. Unlocking the PC locally brought the session straight back. A UAC prompt could cause a similar freeze, and after a reboot the login screen might never appear at all.</p>\n\n<p>If that sounds familiar, do not start by blaming your encoder, bitrate, or Wi-Fi. The stream may be perfectly healthy. It is probably capturing the wrong Windows desktop, or running in a session that is not allowed to see the desktop you need.</p>\n\n<h2>\n  \n  \n  The cause: Session 0 isolation\n</h2>\n\n<p>Since Windows Vista, services run in Session 0, isolated from the first interactive user session. That separation is a security boundary, not an implementation detail. The ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-12T05:41:48+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ayon_jodder_17efb1181fb16/why-your-remote-desktop-goes-black-at-the-windows-lock-screen-2pdp"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "0b028e270d932c8f",
+    "title": "Inkling 2 Mini Base Won't Say Paris, and That Is the Point",
+    "url": "https://dev.to/dishant0406/inkling-2-mini-base-wont-say-paris-and-that-is-the-point-34fe",
+    "summary": "<p>Ask Inkling 2 Mini Base what the capital of France is and it will not tell you Paris.</p>\n\n<p>It keeps writing. One sample turns the question into a list:</p>\n\n<ul>\n<li>Ireland?</li>\n<li>Switzerland?</li>\n<li>Spain?</li>\n<li>Italy?</li>\n<li>Germany?</li>\n<li>Norway?</li>\n<li>Sweden?</li>\n<li>Netherlands/Holland?</li>\n</ul>\n\n<p>Another turns it into a multiple choice worksheet, \"Options: 1. Madrid 2. Lisbon 3. Paris 4. Rome.\"</p>\n\n<p>Then it invents Question 4 about the word observe. Question 5 asks about passive voice. Nobody asked.</p>\n\n<p>A third sample becomes a spam page: \"Feeling stumped on What is the capital of France? Explore this data-backed guide and reach out to our network of experts,\" signed Heather, Sep 02, 2025.</p>\n\n<p>That is Thinking Machines Lab's own demo, published December 11, 2026, sitting next to a screenshot of the post-trained Inkling 2 Mini answering \"Paris.\" in one word.</p>\n\n<p>I read it three times. Not because it confused me. Because it felt like meeti",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-12T05:39:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/dishant0406/inkling-2-mini-base-wont-say-paris-and-that-is-the-point-34fe"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "8062d451ecd06231",
+    "title": "Why I Built Zero-Backend US Tax Calculators + a Stateless MCP Server on Cloudflare",
+    "url": "https://dev.to/acebravo/why-i-built-zero-backend-us-tax-calculators-a-stateless-mcp-server-on-cloudflare-3n66",
+    "summary": "<p>Every time I asked an LLM to compare a US 1099 contract rate against a W-2 salary, it sounded confident — and got the math subtly wrong. It would forget the 92.35% multiplier on self-employment tax, mix up old standard deductions, or ignore the employer side of health insurance and 401(k) match.</p>\n\n<p>On the other hand, most existing web tax calculators either gate the breakdown behind an email signup or ship heavy client bundles that send your income numbers to a backend server.</p>\n\n<p>So I built <a href=\"https://fixcrate.com/\" rel=\"noopener noreferrer\">FixCrate</a> with two simple constraints: <strong>every calculation runs 100% locally in the browser</strong>, and <strong>the same deterministic tax logic is exposed over MCP</strong> so AI assistants don't have to guess the math.</p>\n\n<h2>\n  \n  \n  1. Plain Static HTML/CSS/JS on Cloudflare Pages\n</h2>\n\n<p>Instead of reaching for a heavy SPA framework and a database, each calculator is a standalone static page served from Cloudfl",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-12T05:38:19+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/acebravo/why-i-built-zero-backend-us-tax-calculators-a-stateless-mcp-server-on-cloudflare-3n66"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "fdcdb4d6508650b9",
+    "title": "Designing a Multi-Region Climate and Code Compliance Schema for Export Cabinetry Procurement",
+    "url": "https://dev.to/urraca_christan_8aea92c8c/designing-a-multi-region-climate-and-code-compliance-schema-for-export-cabinetry-procurement-4j22",
+    "summary": "<p>Cross-border construction procurement pipelines routinely fail at a predictable data-modeling gap: the Bill of Materials (BOM) stores door color, width, and unit count, but treats destination building codes and room microclimates as free-text email notes. As a result, the same exported CSV gets quoted for a humid coastal condominium in Phuket, a chilled-water high-rise in Dubai, a residential refurbishment in Munich, and a multifamily tower in Texas—producing customs holds on EPA TSCA Title VI paperwork, rejected EU E1 submittals, or rapid wet-zone swelling after handover.</p>\n\n<p>To make regional adaptation deterministic before factory cutting starts, procurement teams and construction software engineers should model compliance as a two-axis rule engine combining Destination Jurisdiction and Room Hygrothermal Class.</p>\n\n<ol>\n<li>Reproducible Input Failure: Why Flat BOM Tables Break Across Borders</li>\n</ol>\n\n<p>Consider a repeating 180-unit apartment schedule containing kitchen ba",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-12T05:37:49+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/urraca_christan_8aea92c8c/designing-a-multi-region-climate-and-code-compliance-schema-for-export-cabinetry-procurement-4j22"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "8c4a0e61fc4e21bc",
+    "title": "Send Files From Gmail as Links: Free Gmail Add-on",
+    "url": "https://dev.to/sunnyradadiya/send-files-from-gmail-as-links-free-gmail-add-on-1kok",
+    "summary": "<p><em>Google approved my Gmail add-on in 3 days. Here is how it works, how to install it, and what it can and can't see.</em></p>\n\n<p>You can now insert a link to any file into a Gmail email in one click. Link in Seconds for Gmail is free to install from the Google Workspace Marketplace, and Google approved it on December 7, 2026.</p>\n\n<p>I'm Sunny, and I build Link in Seconds on my own. It turns any file, like a PDF, video, photo, audio file, ZIP or document, into one clean link. Now you can put that link into an email without leaving Gmail.</p>\n\n<p>Here is the short demo:</p>\n\n<p>  \n  \n</p>\n\n<h2>\n  \n  \n  Why send a link instead of an attachment?\n</h2>\n\n<p>A link keeps your email light and keeps you in control of the file. Gmail attachments are limited to 25 MB, so a long video or a folder of photos often won't fit at all.</p>\n\n<p>Attachments have other problems too:</p>\n\n<ul>\n<li>Big attachments bounce and clog the other person's inbox.</li>\n<li>Once you send an attachment, you can'",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-12T05:37:15+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/sunnyradadiya/send-files-from-gmail-as-links-free-gmail-add-on-1kok"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "10f15f4fd5c69bad",
+    "title": "One reader, three missed IDORs: what my security scanner got wrong about \"is there an ownership check?\"",
+    "url": "https://dev.to/manhminno/one-reader-three-missed-idors-what-my-security-scanner-got-wrong-about-is-there-an-ownership-35de",
+    "summary": "<p>A static security scanner in a CI gate fails in two directions. A false positive annoys someone, and if it happens often enough the gate gets switched off. A false negative is worse: nothing happens. The build passes, the endpoint ships, and the only report you get is the one from whoever finds the hole.</p>\n\n<p>Over the last few days a reader of an earlier post sent me three short Express files, one after each release, each showing a broken-object-level-authorization (BOLA/IDOR) bug that AuthWarden, the open-source scanner I maintain, did not catch. All three came from the same mistake: the rule asked \"is there an ownership check somewhere near this lookup?\" when the real question is \"does an ownership check protect this object before it leaves the handler?\"</p>\n\n<p>Here they are, with how each version handled them.</p>\n\n<h3>\n  \n  \n  1. The check belonged to another route\n</h3>\n\n\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight javascript\"><code><span class=\"n\">app<",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-12T05:36:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/manhminno/one-reader-three-missed-idors-what-my-security-scanner-got-wrong-about-is-there-an-ownership-35de"
+      }
+    ],
+    "score": 21.0
+  }
+]
