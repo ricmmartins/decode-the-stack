@@ -1,48 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-12",
-      "tags": {
-        "golang": 1,
-        "gemini": 3,
-        "deepmind": 1,
-        "google": 6,
-        "vercel": 2,
-        "api": 7,
-        "observability": 2,
-        "heroku": 1,
-        "open-source": 2,
-        "claude": 1,
-        "anthropic": 2,
-        "gitlab": 1,
-        "kubernetes": 2,
-        "mongodb": 1,
-        "cve": 3,
-        "aws": 1,
-        "rust": 2,
-        "dotnet": 2,
-        "docker": 1,
-        "github": 3,
-        "llm": 2,
-        "azure": 1,
-        "microsoft": 1,
-        "typescript": 2,
-        "argocd": 1,
-        "gcp": 2,
-        "nvidia": 2,
-        "openai": 2,
-        "laravel": 1,
-        "soc": 1,
-        "phishing": 1,
-        "amd": 1,
-        "nodejs": 1,
-        "terraform": 1,
-        "python": 1,
-        "github-actions": 1,
-        "linux": 1
-      }
-    },
-    {
       "date": "2026-11-13",
       "tags": {
         "github": 4,
@@ -1161,6 +1119,35 @@
         "meta": 1,
         "laravel": 1
       }
+    },
+    {
+      "date": "2026-12-13",
+      "tags": {
+        "microsoft": 4,
+        "api": 1,
+        "dotnet": 4,
+        "oauth": 1,
+        "github": 4,
+        "openai": 3,
+        "rag": 1,
+        "aws": 4,
+        "azure": 2,
+        "kubernetes": 1,
+        "microservices": 1,
+        "containers": 1,
+        "service-mesh": 1,
+        "envoy": 1,
+        "open-source": 1,
+        "claude": 2,
+        "google": 1,
+        "anthropic": 1,
+        "llm": 1,
+        "terraform": 1,
+        "hashicorp": 1,
+        "python": 10,
+        "mysql": 1,
+        "serverless": 1
+      }
     }
   ],
   "top_tags": [
@@ -1168,21 +1155,21 @@
     "api",
     "claude",
     "nvidia",
+    "python",
     "google",
     "dotnet",
     "microsoft",
-    "python",
     "open-source",
     "anthropic",
+    "aws",
     "vercel",
     "golang",
-    "cve",
-    "aws",
     "openai",
+    "cve",
     "llm",
-    "gemini",
     "meta",
-    "rust",
-    "apple"
+    "gemini",
+    "apple",
+    "rust"
   ]
 }
