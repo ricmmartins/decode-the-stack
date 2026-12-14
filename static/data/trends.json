@@ -1,40 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-13",
-      "tags": {
-        "github": 4,
-        "open-source": 2,
-        "python": 4,
-        "api": 3,
-        "vercel": 2,
-        "claude": 1,
-        "grafana": 1,
-        "gitlab": 1,
-        "golang": 2,
-        "mfa": 1,
-        "openai": 1,
-        "gemini": 2,
-        "llm": 2,
-        "google": 4,
-        "linux": 1,
-        "containers": 1,
-        "aws": 1,
-        "dotnet": 3,
-        "typescript": 1,
-        "javascript": 2,
-        "nextjs": 1,
-        "meta": 1,
-        "nvidia": 5,
-        "ransomware": 1,
-        "laravel": 1,
-        "django": 1,
-        "hugging-face": 1,
-        "microsoft": 1,
-        "copilot": 1
-      }
-    },
-    {
       "date": "2026-11-14",
       "tags": {
         "copilot": 1,
@@ -1148,6 +1114,32 @@
         "mysql": 1,
         "serverless": 1
       }
+    },
+    {
+      "date": "2026-12-14",
+      "tags": {
+        "javascript": 1,
+        "python": 12,
+        "observability": 1,
+        "phishing": 1,
+        "dotnet": 2,
+        "openai": 2,
+        "chatgpt": 1,
+        "open-source": 1,
+        "llm": 1,
+        "claude": 2,
+        "anthropic": 4,
+        "azure": 1,
+        "microsoft": 1,
+        "linux": 1,
+        "github": 3,
+        "aws": 1,
+        "rust": 2,
+        "golang": 1,
+        "api": 3,
+        "fastapi": 1,
+        "flask": 1
+      }
     }
   ],
   "top_tags": [
@@ -1156,20 +1148,20 @@
     "claude",
     "nvidia",
     "python",
-    "google",
     "dotnet",
+    "google",
     "microsoft",
     "open-source",
     "anthropic",
     "aws",
+    "openai",
     "vercel",
     "golang",
-    "openai",
     "cve",
     "llm",
+    "rust",
     "meta",
-    "gemini",
     "apple",
-    "rust"
+    "cloudflare"
   ]
 }

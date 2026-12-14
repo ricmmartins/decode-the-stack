@@ -1,0 +1,312 @@
+[
+  {
+    "id": "dfe2e670d38e75ee",
+    "title": "Nitro is a resource, not a button",
+    "url": "https://dev.to/_0f238580f03dfe40f07e8b/nitro-is-a-resource-not-a-button-1kc4",
+    "summary": "<p>In a racing game, a boost key is trivial. Deciding when to use the boost is the interesting part. The guide for <a href=\"https://driftnnitro.com\" rel=\"noopener noreferrer\">Drift n Nitro</a> describes a loop: charge nitro by holding a clean slide through a corner, then spend it on the straight while rivals are still fighting the wheel. That is a resource loop, and it works because charge and spend happen in different places.</p>\n\n<h2>\n  \n  \n  Make charge legible\n</h2>\n\n<p>If the meter fills for drifting, the player should see which drift earned what. A simple approach is to reward continuous slide time and distance, not abrupt handbrake taps.<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight javascript\"><code><span class=\"kd\">function</span> <span class=\"nf\">chargeForDrift</span><span class=\"p\">(</span><span class=\"n\">seconds</span><span class=\"p\">,</span> <span class=\"n\">angle</span><span class=\"p\">,</span> <span class=\"n\">speed</span><span class=\"p\">)</spa",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-14T03:37:06+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/_0f238580f03dfe40f07e8b/nitro-is-a-resource-not-a-button-1kc4"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/arun_tyagi_developer/cursor-pagination-in-a-laravel-api-faster-feeds-and-no-duplicate-items-52d3"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "be5de8787a0ef5ec",
+    "title": "Your dbt JOIN Ran Fine. Why Did Revenue Double?",
+    "url": "https://dev.to/arisyn/your-dbt-join-ran-fine-why-did-revenue-double-55gf",
+    "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu1w35qhitidyrm4a07bd.png\"><img alt=\" \" height=\"336\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu1w35qhitidyrm4a07bd.png\" width=\"800\" /></a></p>\n\n<p>There’s one order for $120. It has two events: <code>paid</code> and <code>shipped</code>.</p>\n\n<p>Join the orders to the events, sum the order total, and you get <strong>$240</strong>. The query runs without errors. The join key is even correct.</p>\n\n<p>Here’s the 45-second visual explanation. The SQL is right below it.</p>\n\n<p>  \n  \n</p>\n\n<h2>\n  \n  \n  The JOIN works. The SUM is wrong.\n</h2>\n\n<p>Suppose <code>orders</code> has one row per order and <code>order_events</code> h",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-14T03:35:08+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/arisyn/your-dbt-join-ran-fine-why-did-revenue-double-55gf"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "2615281e76e4bdcd",
+    "title": "An answer key for Support at Home software demos: five program rules as tested Python",
+    "url": "https://dev.to/rostery/an-answer-key-for-support-at-home-software-demos-five-program-rules-as-tested-python-h3f",
+    "summary": "<p><em>Based on Rostery's guide to the <a href=\"https://rostery.com.au/blog/best-support-at-home-software-2026\" rel=\"noopener noreferrer\">best Support at Home software in 2026</a>, which reads platforms against the program rules and ends with five participants to bring to any demo. The code here is new and written for this post. Every participant and every price in it is invented. Rostery is our product. General information only, not legal or financial advice.</em></p>\n\n<p>A software demo is a performance. The person running it knows the product well, picks the path through it, and has done the same tour many times. That's fine. The trouble is that the person watching often doesn't know what the right answer looks like, so a confident screen and a correct screen are hard to tell apart.</p>\n\n<p>Our comparison guide suggests a fix: bring five participants of your own, describe them to the vendor, and ask to see what the system does with each one. This post takes that one step further. Be",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-14T03:34:51+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/rostery/an-answer-key-for-support-at-home-software-demos-five-program-rules-as-tested-python-h3f"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "47e587ab8b4b1a8b",
+    "title": "Building production AI agents: a data pipeline approach",
+    "url": "https://render.com/blog/building-production-ai-agents-a-data-pipeline-approach",
+    "summary": "Discover how treating AI agents as data pipelines improves reliability, error recovery, and observability in production. Learn how to implement robust failure boundaries and parallel checks using Pydantic AI and Render Workflows.",
+    "category": "cloud",
+    "source_name": "Render Blog",
+    "published": "2026-12-14T18:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Render Blog",
+        "url": "https://render.com/blog/building-production-ai-agents-a-data-pipeline-approach"
+      }
+    ],
+    "score": 18.29
+  },
+  {
+    "id": "06b02e7a966d8275",
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-13T06:14:43+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+      }
+    ],
+    "score": 12.89
+  },
+  {
+    "id": "9a82687706da7787",
+    "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+    "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+    "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=jvSoHC_Phfg\">shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</a></strong></p>\nEarlier this year I added the <code>shot-scraper video</code> command to my <a href=\"https://shot-scraper.datasette.io/\">shot-scraper</a> CLI tool for taking screenshots and interacting with web pages from the terminal.</p>\n<p><a href=\"https://shot-scraper.datasette.io/en/stable/video.html\">shot-scraper video</a> uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the <code>shot-scraper video --help</code> output to learn the syntax.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/shot-scraper\">shot-scraper</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a></p>",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-13T23:45:15+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "d8880774e5347f31",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "summary": "<p>It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's <a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">new GPT-6.3 Astra</a> is its talent for 2D and 3D animation and modeling.</p>\n<p>I'll share some of my own experiments and dig into how it achieved these results.</p>\n<h4 id=\"2d-animated-ai-mega-slop\">2D animated AI mega-slop</h4>\n<p>Matthew Berman <a href=\"https://twitter.com/matthewberman/status/2131483662709592168\">shared his result</a> for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself.</p>\n<p>I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination:</p>\n<video controls=\"controls\" height=\"1280\" poster=\"https://static.simonwillison.net/static/2026/slop-video.jpg\" preload=\"none\" style=\"display: block; width: 80%; height: auto; margin: 0 auto;\" width=\"",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-13T22:16:51+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "d8cd3c78e198ad79",
+    "title": "DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales",
+    "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/ducklabs-db-scales/en/headerimage/generatedHeaderImage-1797176400447.jpg\" /><p>DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a preview in Amazon Athena, with an open-source release planned for the first half of 2027.</p> <i>By Robert Krzaczyński</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-13T15:59:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 21.2
+  },
+  {
+    "id": "dd7324738a5f4bbb",
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "summary": "<p>Article URL: <a href=\"https://www.sid.ai/research/llm-output-vs-human-text\">https://www.sid.ai/research/llm-output-vs-human-text</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50879862\">https://news.ycombinator.com/item?id=50879862</a></p>\n<p>Points: 364</p>\n<p># Comments: 244</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-13T19:06:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+      }
+    ],
+    "score": 21.08
+  },
+  {
+    "id": "ad845d7ce6b06f6f",
+    "title": "How to Download All Attachments from Multiple Emails in Outlook at Once",
+    "url": "https://dev.to/justaduck_246c07523b5cd0d/how-to-download-all-attachments-from-multiple-emails-in-outlook-at-once-21od",
+    "summary": "<p>Outlook makes it easy to save every attachment in <strong>one</strong> email. It does not have a button for \"save the attachments from these 40 emails\". Here are the realistic ways to do it, from no-install to fully automatic.</p>\n\n<p>Full disclosure: I built the extension in option 3 (AttachHaul). Options 1 and 2 are free and are the better choice in some cases, so I say which.</p>\n\n<h2>\n  \n  \n  1. One email at a time (built in, no install)\n</h2>\n\n<p>In Outlook on the web, open an email that has several attachments and use <strong>Download all</strong> above the attachment cards. You get one ZIP for that email.</p>\n\n<p>Good for: a handful of emails.<br />\nNot good for: anything that means repeating the same clicks dozens of times.</p>\n\n<h2>\n  \n  \n  2. A rule or flow for new mail (Power Automate)\n</h2>\n\n<p>If what you really want is \"from now on, save attachments from this sender\", a Power Automate flow with the <strong>When a new email arrives</strong> trigger can save each attachm",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-14T03:34:21+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/justaduck_246c07523b5cd0d/how-to-download-all-attachments-from-multiple-emails-in-outlook-at-once-21od"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b05fa6531dcff71a",
+    "title": "How a Birth Date Becomes Eight Characters: True Solar Time, Li Chun, and Julian Day Math in the Browser",
+    "url": "https://dev.to/easterncodex/how-a-birth-date-becomes-eight-characters-true-solar-time-li-chun-and-julian-day-math-in-the-4dkc",
+    "summary": "<p><em>Originally published at <a href=\"https://easterncodex.com/lore/how-a-birth-date-becomes-eight-characters\" rel=\"noopener noreferrer\">Eastern Codex</a>.</em></p>\n\n<p>If you have ever tried implementing a classical Chinese Four Pillars (BaZi) calendar converter, you quickly discover that most online calculators disagree on January and early-February birthdays. The reason is not mysticism; it is boundary arithmetic.</p>\n\n<p>This walkthrough takes a single concrete edge case and converts it into eight characters step by step:</p>\n\n<blockquote>\n<p>Born 30 January 1990, 12:00 noon, in Beijing.</p>\n</blockquote>\n\n<p>A naive calculator that switches the year on Lunar New Year (27 January 1990) outputs <strong>庚午 戊寅 乙未 壬午</strong>. Half of those eight characters are wrong.</p>\n\n<h2>\n  \n  \n  1. Fix the clock first: True Solar Time\n</h2>\n\n<p>Chinese two-hour periods (Shichen) follow local apparent solar time, not civil standard time.</p>\n\n<p>Beijing sits at roughly 116.4°E, while China's ci",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-14T03:34:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/easterncodex/how-a-birth-date-becomes-eight-characters-true-solar-time-li-chun-and-julian-day-math-in-the-4dkc"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "ff3a301ad6666f98",
+    "title": "The Production AI Checklist That Nobody Publishes.",
+    "url": "https://dev.to/aibughunter/the-production-ai-checklist-that-nobody-publishes-24ce",
+    "summary": "<p>Everyone publishes the launch post. \"We shipped an AI agent.\" Screenshots, a demo video, a thread about how fast it is.</p>\n\n<p>Nobody publishes the checklist they used before that launch. The boring list of things they had to get right first. So here is mine, the one I actually run through before anything goes near real users.</p>\n\n<h2>\n  \n  \n  The week that made me write this down\n</h2>\n\n<p>Three things landed in my feed this week that all point at the same gap.</p>\n\n<p>Claude users' most requested feature right now is reportedly more AI safety, not more capability. That is a strange and telling signal. People are not asking for a smarter model. They are asking to be able to trust the one they already have.</p>\n\n<p>At the same time, former OpenAI and Anthropic safety staff are going to lawmakers to talk about reining in their old employers. And OpenAI is reportedly seeing a revenue slowdown, which will push every team toward cutting the \"non-essential\" work. Guess what gets cut fi",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-14T03:32:59+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/aibughunter/the-production-ai-checklist-that-nobody-publishes-24ce"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "fedbb008c7cea483",
+    "title": "Preview first, paywall second: a one-off image product checklist",
+    "url": "https://dev.to/_0f238580f03dfe40f07e8b/preview-first-paywall-second-a-one-off-image-product-checklist-1h1l",
+    "summary": "<p>For a one-off image product, the preview is the whole sales argument. The flow on <a href=\"https://lilportrait.com\" rel=\"noopener noreferrer\">LilPortrait</a> is straightforward: upload one photo, choose a style, see a watermarked result in about a minute, then unlock a high-resolution PNG once.</p>\n\n<h2>\n  \n  \n  Show the real composition\n</h2>\n\n<p>A preview must come from the user's photo. If the paid file differs in framing or subject structure, the watermark did its job but the product failed its promise.</p>\n\n<h2>\n  \n  \n  Name styles by outcome\n</h2>\n\n<p>Watercolor, oil painting, Renaissance, classic and astronaut are useful names only if a sentence explains the texture and background. That sentence lets a reader reject a style before spending a minute.</p>\n\n<h2>\n  \n  \n  Match payment to frequency\n</h2>\n\n<p>A pet portrait is usually a gift, not a weekly workflow. One-time payment removes a subscription question from the decision.</p>\n\n<h2>\n  \n  \n  Measure regeneration, not just c",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-14T03:32:39+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/_0f238580f03dfe40f07e8b/preview-first-paywall-second-a-one-off-image-product-checklist-1h1l"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "880046373ca56bfa",
+    "title": "We're trying to automate our entire company",
+    "url": "https://dev.to/trytex/were-trying-to-automate-our-entire-company-3nh7",
+    "summary": "<p><em>This first ran on the Tex (trytex.ai) blog. I'm posting it here too.</em></p>\n\n<p><em>Running Tex on autopilot, episode 1.</em></p>\n\n<p>Last week, one of our AI agents noticed something interesting. Usage of our product had jumped 4.5x in a single day, and one account was responsible for 65 of the 72 jobs we'd run.</p>\n\n<p>Naturally, we were curious who this customer was.</p>\n\n<p>It was us. Mostly, it was another one of our AI agents.</p>\n\n<p>Specifically, our on-call agent, which woke up every 15 minutes to check whether anything was broken. As it turns out, that agent was also responsible for nearly half of our AI bill for the week.</p>\n\n<p>We've since turned it off.</p>\n\n<p>We're building <a href=\"https://trytex.ai\" rel=\"noopener noreferrer\">Tex</a>, a platform for running AI agents. And we've decided to run an experiment on ourselves.</p>\n\n<p>How much of a software company can AI agents actually run today?</p>\n\n<p>We're going to find out in public. We'll publish what works, ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-14T03:32:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/trytex/were-trying-to-automate-our-entire-company-3nh7"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "f9c73026e1af9489",
+    "title": "One 4090D, two model families: hot-swapping image and video restoration on a single GPU",
+    "url": "https://dev.to/_5ef0188e27d5d48b1d9269/one-4090d-two-model-families-hot-swapping-image-and-video-restoration-on-a-single-gpu-2c7",
+    "summary": "<p>I run a photo and video restoration service — watermark removal, depixelation, 4K upscaling, background removal — and the entire inference backend is one 24 GB RTX 4090D sitting in Chongqing, China. The web frontend is an ECS box in Silicon Valley, and a relay VPS in Los Angeles sits between them, which brought the round-trip time from 1,105 ms down to 197–215 ms. That relay story deserves its own post. This one is about the harder problem: how do you serve two model families that don't fit in VRAM at the same time, from a single card, without making users wait for cold loads?</p>\n\n<h2>\n  \n  \n  The problem: everything doesn't fit, and cold loads are slow\n</h2>\n\n<p>The workload splits into two families:</p>\n\n<ul>\n<li>\n<strong>Family A — image editing and upscaling.</strong> FLUX.2-klein-9B (FP8, with KV-cache, SageAttention, and torch.compile) for watermark/text removal and semantic edits, plus RelayVSR in INT8 for image and video upscaling. These two can co-reside in VRAM.</li>\n<li>",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-14T03:32:22+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/_5ef0188e27d5d48b1d9269/one-4090d-two-model-families-hot-swapping-image-and-video-restoration-on-a-single-gpu-2c7"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "04f203948d638f8a",
+    "title": "Data Snooping — Dò Nhiều Tham Số Trong Kiểm Định Chiến Lược",
+    "url": "https://dev.to/stockup/data-snooping-do-nhieu-tham-so-trong-kiem-dinh-chien-luoc-3i7c",
+    "summary": "<p>{/* compliance-ok: disclaimer đặt đầu bài theo yêu cầu compliance riêng của cụm \"kiem-dinh\" — phủ định \"khuyến nghị\" <em>/}<br />\n**Lưu ý rủi ro:</em>* Nội dung dưới đây mang tính giáo dục, trình bày phương pháp kiểm định một chiến lược giao dịch, không phải khuyến nghị đầu tư hay hướng dẫn giao dịch cụ thể. Giao dịch chứng khoán phái sinh dùng đòn bẩy nên lãi và lỗ đều được khuếch đại; mọi quyết định giao dịch và rủi ro thuộc về người dùng.</p>\n\n<p>Data snooping xảy ra khi nhiều bộ tham số hoặc nhiều biến thể chiến lược được thử trên cùng một tập dữ liệu, và chỉ bộ có kết quả đẹp nhất được chọn để công bố — càng thử nhiều, xác suất tìm ra một bộ \"thắng\" chỉ do may rủi thống kê càng cao, dù bản thân ý tưởng không có giá trị thực.</p>\n\n<h2>\n  \n  \n  Định nghĩa đầy đủ\n</h2>\n\n<p><a href=\"https://stockup.vn/thuat-ngu/thien-lech-do-nhieu-tham-so/\" rel=\"noopener noreferrer\">Data snooping</a> (thiên lệch dò nhiều tham số) là lỗi phương pháp luận khi nhiều bộ tham số hoặc nhiều biến thể của ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-14T03:32:18+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/stockup/data-snooping-do-nhieu-tham-so-trong-kiem-dinh-chien-luoc-3i7c"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b70a7300b5aa24eb",
+    "title": "Global Azure Outage",
+    "url": "https://azure.status.microsoft/en-us/status",
+    "summary": "<p>Article URL: <a href=\"https://azure.status.microsoft/en-us/status\">https://azure.status.microsoft/en-us/status</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880412\">https://news.ycombinator.com/item?id=50880412</a></p>\n<p>Points: 210</p>\n<p># Comments: 46</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-13T19:57:19+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://azure.status.microsoft/en-us/status"
+      }
+    ],
+    "score": 20.89
+  },
+  {
+    "id": "ef150ab3e85909cf",
+    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "url": "https://gravitylinux.org/blog/m4-release/",
+    "summary": "<p>Article URL: <a href=\"https://gravitylinux.org/blog/m4-release/\">https://gravitylinux.org/blog/m4-release/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880229\">https://news.ycombinator.com/item?id=50880229</a></p>\n<p>Points: 395</p>\n<p># Comments: 185</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-13T19:39:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://gravitylinux.org/blog/m4-release/"
+      }
+    ],
+    "score": 20.86
+  }
+]

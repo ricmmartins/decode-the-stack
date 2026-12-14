@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-13T04:33:11.495539+00:00",
+  "updated_at": "2026-12-14T03:57:20.994759+00:00",
   "configured_feeds": 242,
-  "editions_published": 41,
-  "headlines_published": 1821,
+  "editions_published": 42,
+  "headlines_published": 1866,
   "sources_credited": 114,
-  "latest_edition_date": "2026-12-13",
-  "latest_headlines": 46,
+  "latest_edition_date": "2026-12-14",
+  "latest_headlines": 45,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 429
+      "headlines": 440
     },
     {
       "name": "InfoQ",
-      "headlines": 160
+      "headlines": 162
     },
     {
       "name": "The Hacker News",
-      "headlines": 140
+      "headlines": 141
     },
     {
       "name": "Hacker News (Best)",
-      "headlines": 131
+      "headlines": 139
     },
     {
       "name": "TechCrunch",
-      "headlines": 118
+      "headlines": 120
     },
     {
       "name": "The New Stack",
-      "headlines": 101
+      "headlines": 102
     },
     {
       "name": "Simon Willison",
-      "headlines": 59
+      "headlines": 61
     },
     {
       "name": "The Verge - Tech",
-      "headlines": 59
+      "headlines": 60
+    },
+    {
+      "name": "Real Python",
+      "headlines": 54
     },
     {
       "name": "Lobsters",
-      "headlines": 50
+      "headlines": 53
     },
     {
       "name": "Vercel Blog",
       "headlines": 49
-    },
-    {
-      "name": "Real Python",
-      "headlines": 43
     },
     {
       "name": "Wired",
@@ -160,6 +160,10 @@
       "headlines": 6
     },
     {
+      "name": "Alex Xu (ByteByteGo)",
+      "headlines": 5
+    },
+    {
       "name": "AWS Blog",
       "headlines": 5
     },
@@ -178,10 +182,6 @@
     {
       "name": "SRE Weekly",
       "headlines": 5
-    },
-    {
-      "name": "Alex Xu (ByteByteGo)",
-      "headlines": 4
     },
     {
       "name": "Ars Technica",
@@ -252,6 +252,10 @@
       "headlines": 3
     },
     {
+      "name": "Render Blog",
+      "headlines": 3
+    },
+    {
       "name": "Smashing Magazine",
       "headlines": 3
     },
@@ -266,6 +270,10 @@
     {
       "name": "Zendesk Engineering",
       "headlines": 3
+    },
+    {
+      "name": "Armin Ronacher",
+      "headlines": 2
     },
     {
       "name": "Changelog",
@@ -312,10 +320,6 @@
       "headlines": 2
     },
     {
-      "name": "Render Blog",
-      "headlines": 2
-    },
-    {
       "name": "Swyx (Shawn Wang)",
       "headlines": 2
     },
@@ -337,10 +341,6 @@
     },
     {
       "name": "Airbnb Engineering",
-      "headlines": 1
-    },
-    {
-      "name": "Armin Ronacher",
       "headlines": 1
     },
     {
@@ -467,19 +467,19 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1370
+      "headlines": 1411
     },
     {
       "name": "Security",
-      "headlines": 203
+      "headlines": 204
     },
     {
       "name": "AI/ML",
-      "headlines": 107
+      "headlines": 109
     },
     {
       "name": "Cloud",
-      "headlines": 71
+      "headlines": 72
     },
     {
       "name": "DevOps & SRE",
@@ -487,11 +487,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-14",
-      "headlines": 50,
-      "sources": 23
-    },
     {
       "date": "2026-11-15",
       "headlines": 38,
@@ -636,6 +631,11 @@
       "date": "2026-12-13",
       "headlines": 46,
       "sources": 15
+    },
+    {
+      "date": "2026-12-14",
+      "headlines": 45,
+      "sources": 13
     }
   ]
 }

@@ -1,511 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-06",
-      "stories": [
-        {
-          "title": "Approval is not payment: how to let an AI agent shop without handing it your card",
-          "url": "https://dev.to/said_zeghidi/approval-is-not-payment-how-to-let-an-ai-agent-shop-without-handing-it-your-card-8jj",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>AI agents can already browse, compare and prepare a purchase. The hard part is the last step: who says \"yes\", and who actually pays?</p>\n\n<p>I'm building VotexPay, an approval and completion layer ",
-          "section": "main"
-        },
-        {
-          "title": "How to Convert Word to PowerPoint Without Turning Every Paragraph Into a Bullet",
-          "url": "https://dev.to/jay_flyppt/how-to-convert-word-to-powerpoint-without-turning-every-paragraph-into-a-bullet-160c",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>If you need to convert Word to PowerPoint, the fastest route is usually not the right one. PowerPoint can import a Word outline, copy and paste works in a pinch, and AI tools can read a whole docum",
-          "section": "main"
-        },
-        {
-          "title": "Part 1: Elasticsearch DR the Hard Way: Hourly Snapshots, NAS Replication, and a Huge Lag",
-          "url": "https://dev.to/pranay_raavi/part-1-elasticsearch-dr-the-hard-way-hourly-snapshots-nas-replication-and-a-huge-lag-3mdg",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>A few years back, Elasticsearch disaster recovery worked like this: two datacenters, an active cluster and a passive one, each with their data nodes and masters, serving an application that loaded ",
-          "section": "main"
-        },
-        {
-          "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-          "category": "security",
-          "score": 11.96,
-          "coverage_count": 1,
-          "source_name": "The Hacker News",
-          "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during ",
-          "section": "main"
-        },
-        {
-          "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-          "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-          "category": "security",
-          "score": 11.94,
-          "coverage_count": 1,
-          "source_name": "The Hacker News",
-          "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Inves",
-          "section": "main"
-        },
-        {
-          "title": "Quoting Joint statement from OpenAI and Anthropic",
-          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-          "category": "ai",
-          "score": 19.0,
-          "coverage_count": 3,
-          "source_name": "Simon Willison",
-          "summary": "<blockquote cite=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\"><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found wea",
-          "section": "main"
-        },
-        {
-          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-          "category": "ai",
-          "score": 17.0,
-          "coverage_count": 2,
-          "source_name": "Simon Willison",
-          "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</a></strong></p>\nA video introduction to <a hre",
-          "section": "main"
-        },
-        {
-          "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
-          "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 24.63,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://res.infoq.com/news/2026/12/aws-reinvent-2026-highlights/en/headerimage/generatedHeaderImage-1796584375670.jpg\" /><p>The 2026 edition of AWS re:Invent took place in Las Vegas from Nov",
-          "section": "main"
-        },
-        {
-          "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
-          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-          "category": "news",
-          "score": 24.08,
-          "coverage_count": 1,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://hy.tencent.ai/research/hymath?langVersion=en\">https://hy.tencent.ai/research/hymath?langVersion=en</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?",
-          "section": "main"
-        },
-        {
-          "title": "Camille Fournier: Your optimization won’t matter if downstream systems can’t keep up",
-          "url": "https://thenewstack.io/camille-fournier-system-context/",
-          "category": "news",
-          "score": 24.0,
-          "coverage_count": 1,
-          "source_name": "The New Stack",
-          "summary": "<img alt=\"Abstract dark digital light waves refracting through vertical ripples, illustrating system scaling and downstream bottlenecks.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\"",
-          "section": "main"
-        },
-        {
-          "title": "LLM UI Smells and How to Avoid Them",
-          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-          "category": "news",
-          "score": 21.28,
-          "coverage_count": 1,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</a></p>\n<p>Comments URL: <a href=\"https://news.y",
-          "section": "main"
-        },
-        {
-          "title": "How a 48‑Hour Press Conference Became a 2‑Second Search Engine",
-          "url": "https://dev.to/amrithesh_dev/how-a-48-hour-press-conference-became-a-2-second-search-engine-34be",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p><strong>Programmatic Multimodal Memory Turns Long‑Video Archives Into Instant‑Query Engines</strong>  </p>\n\n\n\n\n<h3>\n  \n  \n  A One‑Sentence Hook That Makes You Sit Up\n</h3>\n\n<p><em>What if a 48‑hour",
-          "section": "main"
-        },
-        {
-          "title": "Ashraf Magdy (ghs): the no-results page is the most useful page on my site",
-          "url": "https://dev.to/ahmed_magdy_2e6e5e00cc694/ashraf-magdy-ghs-the-no-results-page-is-the-most-useful-page-on-my-site-4910",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Ashraf Magdy (ghs) — AshMovis Developer</p>\n\n<p>I used to treat the \"no results\" page as an error state. Now I treat it as the most useful page on the site.</p>\n\n<p>When someone searches AshMovis f",
-          "section": "main"
-        },
-        {
-          "title": "Workflow orchestration in Go: four engines behind one plugin layer - and when a Redis queue is all you need",
-          "url": "https://dev.to/tx7do/workflow-orchestration-in-go-four-engines-behind-one-plugin-layer-and-when-a-redis-queue-is-all-2l2c",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Part 23 of the <a href=\"https://dev.to/tx7do/one-go-stack-20-products-the-building-block-architecture-behind-gowind-4d5\">GoWind series</a>, and the last stop on the framework internals tour (<a hre",
-          "section": "main"
-        },
-        {
-          "title": "An IoT platform where alerts carry their own evidence: video clips, zero-credential onboarding, debuggable rules",
-          "url": "https://dev.to/tx7do/an-iot-platform-where-alerts-carry-their-own-evidence-video-clips-zero-credential-onboarding-2d3a",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Part 22 of the <a href=\"https://dev.to/tx7do/one-go-stack-20-products-the-building-block-architecture-behind-gowind-4d5\">GoWind series</a>. IoT project delivery usually means stitching device manag",
-          "section": "main"
-        },
-        {
-          "title": "An AI education platform where the forgetting curve runs the schedule: SM-2 adaptive review in production",
-          "url": "https://dev.to/tx7do/an-ai-education-platform-where-the-forgetting-curve-runs-the-schedule-sm-2-adaptive-review-in-3bcj",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Part 21 of the <a href=\"https://dev.to/tx7do/one-go-stack-20-products-the-building-block-architecture-behind-gowind-4d5\">GoWind series</a>. Most online-practice tools solve one step — \"doing proble",
-          "section": "main"
-        },
-        {
-          "title": "A quant research workbench in Go: realistic backtesting, portfolio strategies, and AI through the whole loop",
-          "url": "https://dev.to/tx7do/a-quant-research-workbench-in-go-realistic-backtesting-portfolio-strategies-and-ai-through-the-5b1h",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Part 20 of the <a href=\"https://dev.to/tx7do/one-go-stack-20-products-the-building-block-architecture-behind-gowind-4d5\">GoWind series</a>. Quant research tooling is usually scattered: one terminal",
-          "section": "main"
-        },
-        {
-          "title": "¿Cero consumo o un contador que dejó de informar?",
-          "url": "https://dev.to/zhao_mingfei_8d86042f64c2/cero-consumo-o-un-contador-que-dejo-de-informar-2c7n",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Un panel puede mostrar el número cero durante horas. Para interpretarlo hacen falta el identificador del contador, el campo que se muestra, su unidad y la hora de la medición. Una tarjeta que solo ",
-          "section": "main"
-        },
-        {
-          "title": "An open-source TikTok-style short-video starter in Go + Flutter: the loop is the hard part, so it ships complete",
-          "url": "https://dev.to/tx7do/an-open-source-tiktok-style-short-video-starter-in-go-flutter-the-loop-is-the-hard-part-so-it-13c8",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Part 19 of the <a href=\"https://dev.to/tx7do/one-go-stack-20-products-the-building-block-architecture-behind-gowind-4d5\">GoWind series</a>. Building a TikTok clone is a classic demo — and a classic",
-          "section": "main"
-        },
-        {
-          "title": "KPF-432 v1.5.0: 8-Axis PQC Resilience Radar, Deterministic Claim Hygiene (--audit-claim) & Evolutionary License Continuum (Apache-2.0)",
-          "url": "https://dev.to/omnisavalon/kpf-432-v150-8-axis-pqc-resilience-radar-deterministic-claim-hygiene-audit-claim--1480",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>With post-quantum transition timelines accelerating toward <strong>H1 2027</strong>, security teams face two real-world blind spots beyond cipher choice itself:</p>\n\n<ol>\n<li>\n<strong>Hype vs. veri",
-          "section": "main"
-        },
-        {
-          "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-          "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-          "category": "news",
-          "score": 20.96,
-          "coverage_count": 1,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m\">https://tldrdailynews.com/n",
-          "section": "radar"
-        },
-        {
-          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-          "category": "news",
-          "score": 20.11,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-          "section": "radar"
-        },
-        {
-          "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
-          "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 20.0,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://res.infoq.com/news/2026/12/azure-local-sovereign-ignite/en/headerimage/generatedHeaderImage-1795966675814.jpg\" /><p>At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and",
-          "section": "radar"
-        },
-        {
-          "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-          "category": "news",
-          "score": 19.86,
-          "coverage_count": 1,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4",
-          "section": "radar"
-        },
-        {
-          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-          "category": "news",
-          "score": 19.82,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-          "section": "radar"
-        },
-        {
-          "title": "Why are we still fighting agents over code review?",
-          "url": "https://thenewstack.io/review-decisions-not-diffs/",
-          "category": "news",
-          "score": 19.0,
-          "coverage_count": 2,
-          "source_name": "The New Stack",
-          "summary": "<img alt=\"Swirling translucent shapes in deep purple, gold, and slate blue refracting light, representing shifting boundaries between software engineers and AI coding agents.\" class=\"webfeedsFeaturedV",
-          "section": "radar"
-        },
-        {
-          "title": "Intel Hyper-Threading bug in multiple Core CPU generations",
-          "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
-          "category": "news",
-          "score": 18.72,
-          "coverage_count": 1,
-          "source_name": "Lobsters",
-          "summary": "<p>Intel erratum documentation: <a href=\"https://edc.intel.com/output/DownloadPdfDocument?id=11862\" rel=\"ugc\">https://edc.intel.com/output/DownloadPdfDocument?id=11862</a></p>\n<p><a href=\"https://lobs",
-          "section": "radar"
-        },
-        {
-          "title": "Approaching security as risks accelerate.",
-          "url": "https://lethain.com/security-strategy/",
-          "category": "dev",
-          "score": 18.0,
-          "coverage_count": 1,
-          "source_name": "Will Larson (Irrational Exuberance)",
-          "summary": "<p>As is often the case recently, it&rsquo;s been an interesting week on security\nwith the <a href=\"https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF\">",
-          "section": "radar"
-        },
-        {
-          "title": "Fragments: December  5",
-          "url": "https://martinfowler.com/fragments/2026-12-05.html",
-          "category": "dev",
-          "score": 17.0,
-          "coverage_count": 1,
-          "source_name": "Martin Fowler",
-          "summary": "<p>I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about J",
-          "section": "radar"
-        },
-        {
-          "title": "For random numbers on the GPU, encrypt a counter",
-          "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
-          "category": "news",
-          "score": 16.98,
-          "coverage_count": 1,
-          "source_name": "Lobsters",
-          "summary": "<p><a href=\"https://lobste.rs/s/hsfd0y/for_random_numbers_on_gpu_encrypt_counter\">Comments</a></p>",
-          "section": "radar"
-        },
-        {
-          "title": "I gave Claude a $100 drone and some instructions",
-          "url": "https://oleksgorpynich.com/blog/claude-drone",
-          "category": "news",
-          "score": 16.92,
-          "coverage_count": 1,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://oleksgorpynich.com/blog/claude-drone\">https://oleksgorpynich.com/blog/claude-drone</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778976\">htt",
-          "section": "radar"
-        },
-        {
-          "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-          "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-          "category": "news",
-          "score": 16.26,
-          "coverage_count": 1,
-          "source_name": "The Verge - Tech",
-          "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows",
-          "section": "radar"
-        },
-        {
-          "title": "AIE Sydney: Amazing Aussie Tech History",
-          "url": "https://swyx.io/aie-sydney-amazing-aussie-tech-history",
-          "category": "dev",
-          "score": 16.11,
-          "coverage_count": 1,
-          "source_name": "Swyx (Shawn Wang)",
-          "summary": "type: notes",
-          "section": "radar"
-        },
-        {
-          "title": "Why not rewrite ESLint in Rust?",
-          "url": "https://github.com/eslint/eslint/discussions/21626",
-          "category": "news",
-          "score": 16.04,
-          "coverage_count": 1,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://github.com/eslint/eslint/discussions/21626\">https://github.com/eslint/eslint/discussions/21626</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=5",
-          "section": "radar"
-        },
-        {
-          "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
-          "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/",
-          "category": "news",
-          "score": 16.0,
-          "coverage_count": 1,
-          "source_name": "The New Stack",
-          "summary": "<img alt=\"Two 3D wireframe faces, teal and lavender, facing off nose to nose on black, evoking an AI coding model comparison\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576",
-          "section": "radar"
-        },
-        {
-          "title": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
-          "url": "https://thenewstack.io/ai-agent-trust-gap/",
-          "category": "news",
-          "score": 16.0,
-          "coverage_count": 1,
-          "source_name": "The New Stack",
-          "summary": "<img alt=\"Abstract 3D digital render of twisted, translucent blue glass waves warping under tension, illustrating the infrastructure and trust gap in autonomous AI agents.\" class=\"webfeedsFeaturedVisu",
-          "section": "radar"
-        },
-        {
-          "title": "Anthropic packaged the software factory. Verification is the piece you need to build.",
-          "url": "https://thenewstack.io/claude-ship-verification-bottleneck/",
-          "category": "news",
-          "score": 16.0,
-          "coverage_count": 1,
-          "source_name": "The New Stack",
-          "summary": "<img alt=\"Abstract digital signal spike made of glowing particle dots on black, representing distributed systems testing and automated pull request checks.\" class=\"webfeedsFeaturedVisual wp-post-image",
-          "section": "radar"
-        },
-        {
-          "title": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
-          "url": "https://thenewstack.io/claude-prompt-cache-costs/",
-          "category": "news",
-          "score": 16.0,
-          "coverage_count": 1,
-          "source_name": "The New Stack",
-          "summary": "<img alt=\"splashing coffee cup illustration\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/bb6610ae-gustopo-dak95kknony-unsp",
-          "section": "radar"
-        },
-        {
-          "title": "The need for at least a third mobile OS option",
-          "url": "https://blog.ovalerio.net/archives/3359",
-          "category": "news",
-          "score": 15.82,
-          "coverage_count": 1,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://blog.ovalerio.net/archives/3359\">https://blog.ovalerio.net/archives/3359</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50776982\">https://news.",
-          "section": "radar"
-        },
-        {
-          "title": "Anthropic announces closing of initial public offering",
-          "url": "https://www.anthropic.com/news/ipo-close",
-          "category": "ai",
-          "score": 15.75,
-          "coverage_count": 1,
-          "source_name": "Anthropic Blog",
-          "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including ",
-          "section": "radar"
-        },
-        {
-          "title": "Mistral Vibe: The coding agent for chonky codebases",
-          "url": "https://mistral.ai/products/vibe/",
-          "category": "news",
-          "score": 15.7,
-          "coverage_count": 1,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://mistral.ai/products/vibe/\">https://mistral.ai/products/vibe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50774578\">https://news.ycombinator.",
-          "section": "radar"
-        },
-        {
-          "title": "Common Python Data Structures (Guide)",
-          "url": "https://realpython.com/python-data-structures/",
-          "category": "dev",
-          "score": 14.46,
-          "coverage_count": 1,
-          "source_name": "Real Python",
-          "summary": "Explore Python data structures in the standard library, from dicts and arrays to sets, stacks, and queues, and learn which one fits your use case.",
-          "section": "radar"
-        },
-        {
-          "title": "The Factory Method Pattern and Its Implementation in Python",
-          "url": "https://realpython.com/factory-method-python/",
-          "category": "dev",
-          "score": 14.46,
-          "coverage_count": 1,
-          "source_name": "Real Python",
-          "summary": "Use the Python factory pattern to decouple object creation from your code. Learn Factory Method's components, when to use it, and how to refactor.",
-          "section": "radar"
-        },
-        {
-          "title": "Using ggplot in Python: Visualizing Data With plotnine",
-          "url": "https://realpython.com/ggplot-python/",
-          "category": "dev",
-          "score": 14.44,
-          "coverage_count": 1,
-          "source_name": "Real Python",
-          "summary": "Learn how to use ggplot in Python with plotnine. Combine the elements of a grammar of graphics to build concise, consistent data visualizations.",
-          "section": "radar"
-        },
-        {
-          "title": "Fourier Transforms With scipy.fft: Python Signal Processing",
-          "url": "https://realpython.com/python-scipy-fft/",
-          "category": "dev",
-          "score": 14.41,
-          "coverage_count": 1,
-          "source_name": "Real Python",
-          "summary": "Learn how to use Python's scipy.fft module to apply the Fourier transform, view a signal's frequency spectrum, and filter out unwanted noise.",
-          "section": "radar"
-        },
-        {
-          "title": "The Ultimate List of Python YouTube Channels",
-          "url": "https://realpython.com/python-youtube-channels/",
-          "category": "dev",
-          "score": 14.39,
-          "coverage_count": 1,
-          "source_name": "Real Python",
-          "summary": "Find the best Python YouTube channels for tutorials, talks, and conference recordings, from beginner-friendly walkthroughs to expert talks.",
-          "section": "radar"
-        },
-        {
-          "title": "Variables in Python: Usage and Best Practices",
-          "url": "https://realpython.com/python-variables/",
-          "category": "dev",
-          "score": 14.39,
-          "coverage_count": 1,
-          "source_name": "Real Python",
-          "summary": "Explore Python variables from creation to best practices, covering naming conventions, dynamic typing, scope, and type hints with examples.",
-          "section": "radar"
-        },
-        {
-          "title": "Thinking Recursively in Python",
-          "url": "https://realpython.com/python-thinking-recursively/",
-          "category": "dev",
-          "score": 14.32,
-          "coverage_count": 1,
-          "source_name": "Real Python",
-          "summary": "Get comfortable thinking recursively in Python by mastering recursive functions, recursive data structures, and when recursion fits.",
-          "section": "radar"
-        },
-        {
-          "title": "Python Timer Functions: Three Ways to Monitor Your Code",
-          "url": "https://realpython.com/python-timer/",
-          "category": "dev",
-          "score": 14.3,
-          "coverage_count": 1,
-          "source_name": "Real Python",
-          "summary": "Use Python timer functions to measure how quickly your code runs, and build timers with classes, context managers, and decorators.",
-          "section": "radar"
-        },
-        {
-          "title": "Pythonic Data Cleaning With pandas and NumPy",
-          "url": "https://realpython.com/python-data-cleaning-numpy-pandas/",
-          "category": "dev",
-          "score": 14.3,
-          "coverage_count": 1,
-          "source_name": "Real Python",
-          "summary": "Get started with pandas data cleaning: handle missing values, tidy messy columns, and reshape real datasets with pandas and NumPy.",
-          "section": "radar"
-        }
-      ]
-    },
-    {
       "date": "2026-12-07",
       "stories": [
         {
@@ -3886,6 +3381,461 @@
           "coverage_count": 1,
           "source_name": "Lobsters",
           "summary": "<p><a href=\"https://lobste.rs/s/afw8j0/software_archaeology_hard_coded_check\">Comments</a></p>",
+          "section": "radar"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "stories": [
+        {
+          "title": "Nitro is a resource, not a button",
+          "url": "https://dev.to/_0f238580f03dfe40f07e8b/nitro-is-a-resource-not-a-button-1kc4",
+          "category": "dev",
+          "score": 24.0,
+          "coverage_count": 2,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>In a racing game, a boost key is trivial. Deciding when to use the boost is the interesting part. The guide for <a href=\"https://driftnnitro.com\" rel=\"noopener noreferrer\">Drift n Nitro</a> describ",
+          "section": "main"
+        },
+        {
+          "title": "Your dbt JOIN Ran Fine. Why Did Revenue Double?",
+          "url": "https://dev.to/arisyn/your-dbt-join-ran-fine-why-did-revenue-double-55gf",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws",
+          "section": "main"
+        },
+        {
+          "title": "An answer key for Support at Home software demos: five program rules as tested Python",
+          "url": "https://dev.to/rostery/an-answer-key-for-support-at-home-software-demos-five-program-rules-as-tested-python-h3f",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p><em>Based on Rostery's guide to the <a href=\"https://rostery.com.au/blog/best-support-at-home-software-2026\" rel=\"noopener noreferrer\">best Support at Home software in 2026</a>, which reads platfor",
+          "section": "main"
+        },
+        {
+          "title": "Building production AI agents: a data pipeline approach",
+          "url": "https://render.com/blog/building-production-ai-agents-a-data-pipeline-approach",
+          "category": "cloud",
+          "score": 18.29,
+          "coverage_count": 1,
+          "source_name": "Render Blog",
+          "summary": "Discover how treating AI agents as data pipelines improves reliability, error recovery, and observability in production. Learn how to implement robust failure boundaries and parallel checks using Pyda",
+          "section": "main"
+        },
+        {
+          "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+          "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+          "category": "security",
+          "score": 12.89,
+          "coverage_count": 1,
+          "source_name": "The Hacker News",
+          "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe target",
+          "section": "main"
+        },
+        {
+          "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+          "category": "ai",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Simon Willison",
+          "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=jvSoHC_Phfg\">shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</a></strong></p>\nEarlier this year I added the <",
+          "section": "main"
+        },
+        {
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "category": "ai",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Simon Willison",
+          "summary": "<p>It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's <a href=\"https://openai.com/index/introducing-gpt-",
+          "section": "main"
+        },
+        {
+          "title": "DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales",
+          "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 21.2,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://res.infoq.com/news/2026/12/ducklabs-db-scales/en/headerimage/generatedHeaderImage-1797176400447.jpg\" /><p>DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a s",
+          "section": "main"
+        },
+        {
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "category": "news",
+          "score": 21.08,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://www.sid.ai/research/llm-output-vs-human-text\">https://www.sid.ai/research/llm-output-vs-human-text</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?",
+          "section": "main"
+        },
+        {
+          "title": "How to Download All Attachments from Multiple Emails in Outlook at Once",
+          "url": "https://dev.to/justaduck_246c07523b5cd0d/how-to-download-all-attachments-from-multiple-emails-in-outlook-at-once-21od",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>Outlook makes it easy to save every attachment in <strong>one</strong> email. It does not have a button for \"save the attachments from these 40 emails\". Here are the realistic ways to do it, from n",
+          "section": "main"
+        },
+        {
+          "title": "How a Birth Date Becomes Eight Characters: True Solar Time, Li Chun, and Julian Day Math in the Browser",
+          "url": "https://dev.to/easterncodex/how-a-birth-date-becomes-eight-characters-true-solar-time-li-chun-and-julian-day-math-in-the-4dkc",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p><em>Originally published at <a href=\"https://easterncodex.com/lore/how-a-birth-date-becomes-eight-characters\" rel=\"noopener noreferrer\">Eastern Codex</a>.</em></p>\n\n<p>If you have ever tried implem",
+          "section": "main"
+        },
+        {
+          "title": "The Production AI Checklist That Nobody Publishes.",
+          "url": "https://dev.to/aibughunter/the-production-ai-checklist-that-nobody-publishes-24ce",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>Everyone publishes the launch post. \"We shipped an AI agent.\" Screenshots, a demo video, a thread about how fast it is.</p>\n\n<p>Nobody publishes the checklist they used before that launch. The bori",
+          "section": "main"
+        },
+        {
+          "title": "Preview first, paywall second: a one-off image product checklist",
+          "url": "https://dev.to/_0f238580f03dfe40f07e8b/preview-first-paywall-second-a-one-off-image-product-checklist-1h1l",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>For a one-off image product, the preview is the whole sales argument. The flow on <a href=\"https://lilportrait.com\" rel=\"noopener noreferrer\">LilPortrait</a> is straightforward: upload one photo, c",
+          "section": "main"
+        },
+        {
+          "title": "We're trying to automate our entire company",
+          "url": "https://dev.to/trytex/were-trying-to-automate-our-entire-company-3nh7",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p><em>This first ran on the Tex (trytex.ai) blog. I'm posting it here too.</em></p>\n\n<p><em>Running Tex on autopilot, episode 1.</em></p>\n\n<p>Last week, one of our AI agents noticed something interes",
+          "section": "main"
+        },
+        {
+          "title": "One 4090D, two model families: hot-swapping image and video restoration on a single GPU",
+          "url": "https://dev.to/_5ef0188e27d5d48b1d9269/one-4090d-two-model-families-hot-swapping-image-and-video-restoration-on-a-single-gpu-2c7",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>I run a photo and video restoration service — watermark removal, depixelation, 4K upscaling, background removal — and the entire inference backend is one 24 GB RTX 4090D sitting in Chongqing, China",
+          "section": "main"
+        },
+        {
+          "title": "Data Snooping — Dò Nhiều Tham Số Trong Kiểm Định Chiến Lược",
+          "url": "https://dev.to/stockup/data-snooping-do-nhieu-tham-so-trong-kiem-dinh-chien-luoc-3i7c",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>{/* compliance-ok: disclaimer đặt đầu bài theo yêu cầu compliance riêng của cụm \"kiem-dinh\" — phủ định \"khuyến nghị\" <em>/}<br />\n**Lưu ý rủi ro:</em>* Nội dung dưới đây mang tính giáo dục, trình b",
+          "section": "main"
+        },
+        {
+          "title": "Global Azure Outage",
+          "url": "https://azure.status.microsoft/en-us/status",
+          "category": "news",
+          "score": 20.89,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://azure.status.microsoft/en-us/status\">https://azure.status.microsoft/en-us/status</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880412\">https",
+          "section": "main"
+        },
+        {
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "url": "https://gravitylinux.org/blog/m4-release/",
+          "category": "news",
+          "score": 20.86,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://gravitylinux.org/blog/m4-release/\">https://gravitylinux.org/blog/m4-release/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880229\">https://n",
+          "section": "main"
+        },
+        {
+          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+          "category": "news",
+          "score": 19.53,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md\">https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</a></p>\n<p>Comments UR",
+          "section": "radar"
+        },
+        {
+          "title": "First steps on a new server",
+          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+          "category": "news",
+          "score": 19.32,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/\">https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/</a></p>\n<p>Comments URL: <a href=\"https://ne",
+          "section": "radar"
+        },
+        {
+          "title": "I’m running browser tests from my terminal in natural language",
+          "url": "https://thenewstack.io/natural-language-browser-testing/",
+          "category": "news",
+          "score": 19.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"Dark abstract digital glitch art with sharp red and blue geometric fragments symbolizing hidden software bugs caught during AI-assisted development.\" class=\"webfeedsFeaturedVisual wp-post-im",
+          "section": "radar"
+        },
+        {
+          "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+          "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 18.0,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://res.infoq.com/news/2026/12/cloudfront-gta-vi-launch/en/headerimage/generatedHeaderImage-1796108745258.jpg\" /><p>AWS recently reported that CloudFront delivered significant portions o",
+          "section": "radar"
+        },
+        {
+          "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+          "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+          "category": "news",
+          "score": 17.64,
+          "coverage_count": 1,
+          "source_name": "TechCrunch",
+          "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+          "section": "radar"
+        },
+        {
+          "title": "Claude users’ biggest request is AI safety",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "category": "news",
+          "score": 17.27,
+          "coverage_count": 1,
+          "source_name": "TechCrunch",
+          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+          "section": "radar"
+        },
+        {
+          "title": "Installing PWA just became way easier",
+          "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+          "category": "news",
+          "score": 17.16,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/\">https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-bet",
+          "section": "radar"
+        },
+        {
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "category": "news",
+          "score": 17.1,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/\">https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-priv",
+          "section": "radar"
+        },
+        {
+          "title": "Starting WireGuard Interfaces Automatically with Launchd on macOS",
+          "url": "https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/",
+          "category": "news",
+          "score": 16.86,
+          "coverage_count": 1,
+          "source_name": "Lobsters",
+          "summary": "<p><a href=\"https://lobste.rs/s/33opn4/starting_wireguard_interfaces\">Comments</a></p>",
+          "section": "radar"
+        },
+        {
+          "title": "Memory safe C and C++, checked at compile time",
+          "url": "https://safe-c-project.github.io/",
+          "category": "news",
+          "score": 16.7,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://safe-c-project.github.io/\">https://safe-c-project.github.io/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50873078\">https://news.ycombinator.",
+          "section": "radar"
+        },
+        {
+          "title": "Spec sheets list coils and zones, but rarely say what a gate remembers. For audit trails, log the timestamp, gate ID, zone, sensitivity and operator disposition. If a supplier can't say what their gate logs, assume nothing.",
+          "url": "https://dev.to/uo_g_aafef216e5212c095538/spec-sheets-list-coils-and-zones-but-rarely-say-what-a-gate-remembers-for-audit-trails-log-the-3a4d",
+          "category": "dev",
+          "score": 16.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "",
+          "section": "radar"
+        },
+        {
+          "title": "Boox’s Picco takes the tiny e-reader crown",
+          "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+          "category": "news",
+          "score": 14.65,
+          "coverage_count": 1,
+          "source_name": "The Verge - Tech",
+          "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s atte",
+          "section": "radar"
+        },
+        {
+          "title": "Free workshop: How to Evaluate an AI Agent (Muse)",
+          "url": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
+          "category": "dev",
+          "score": 14.61,
+          "coverage_count": 1,
+          "source_name": "Alex Xu (ByteByteGo)",
+          "summary": "&#8220;If there is one thing we can teach people, it&#8217;s that writing evals is probably the most important thing.&#8221; &#8212; Mike Krieger (Anthropic CPO)",
+          "section": "radar"
+        },
+        {
+          "title": "PainterEngine",
+          "url": "https://www.painterengine.com/",
+          "category": "news",
+          "score": 14.24,
+          "coverage_count": 1,
+          "source_name": "Lobsters",
+          "summary": "<p><a href=\"https://github.com/matrixcascade/PainterEngine/blob/master/documents/PainterEngine%20the%20book.en.md\" rel=\"ugc\">https://github.com/matrixcascade/PainterEngine/blob/master/documents/Painte",
+          "section": "radar"
+        },
+        {
+          "title": "Rust needs to decentralize",
+          "url": "https://jyn.dev/rust-needs-to-decentralize/",
+          "category": "news",
+          "score": 13.8,
+          "coverage_count": 1,
+          "source_name": "Lobsters",
+          "summary": "<p><a href=\"https://lobste.rs/s/y0zb5t/rust_needs_decentralize\">Comments</a></p>",
+          "section": "radar"
+        },
+        {
+          "title": "A Language For Nobody",
+          "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+          "category": "dev",
+          "score": 13.0,
+          "coverage_count": 1,
+          "source_name": "Armin Ronacher",
+          "summary": "<p>Earlier in the year I wrote about <a href=\"/2026/2/9/a-language-for-agents/\">what a language for agents</a>.\nThe basic premise was that there would be languages for agents and probably that\nthey ta",
+          "section": "radar"
+        },
+        {
+          "title": "The pass Statement: How to Do Nothing in Python",
+          "url": "https://realpython.com/python-pass/",
+          "category": "dev",
+          "score": 12.47,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "See how the Python pass statement lets you do nothing on purpose, where it helps as scaffolding or in production, and when alternatives fit better.",
+          "section": "radar"
+        },
+        {
+          "title": "Introduction to Python 3",
+          "url": "https://realpython.com/python-introduction/",
+          "category": "dev",
+          "score": 12.44,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "An introduction to Python: what the language is, a brief history of how it developed, and the reasons you might choose it for your next project.",
+          "section": "radar"
+        },
+        {
+          "title": "Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects",
+          "url": "https://realpython.com/fast-flexible-pandas/",
+          "category": "dev",
+          "score": 12.42,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Speed up your pandas projects by replacing row-by-row loops with vectorized operations, parsing dates explicitly, and caching results in HDF5.",
+          "section": "radar"
+        },
+        {
+          "title": "Using the \"or\" Boolean Operator in Python",
+          "url": "https://realpython.com/python-or-operator/",
+          "category": "dev",
+          "score": 12.4,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Learn how the Python \"or\" operator works and how you can use its short-circuit evaluation to solve common programming problems in your code.",
+          "section": "radar"
+        },
+        {
+          "title": "pandas Sort: Your Guide to Sorting Data in Python",
+          "url": "https://realpython.com/pandas-sort-python/",
+          "category": "dev",
+          "score": 12.39,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Use pandas to sort a DataFrame with .sort_values() and .sort_index(), by one or more columns or by index, in ascending or descending order.",
+          "section": "radar"
+        },
+        {
+          "title": "Build a URL Shortener With FastAPI and Python",
+          "url": "https://realpython.com/build-a-python-url-shortener-with-fastapi/",
+          "category": "dev",
+          "score": 12.37,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Build a Python URL shortener with FastAPI that creates and manages short URLs, then try out your API endpoints in the automatic API docs.",
+          "section": "radar"
+        },
+        {
+          "title": "NumPy arange(): How to Use np.arange()",
+          "url": "https://realpython.com/how-to-use-numpy-arange/",
+          "category": "dev",
+          "score": 12.36,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Learn how to use np.arange() to create NumPy arrays with evenly spaced values, and see how it compares to Python's built-in range class.",
+          "section": "radar"
+        },
+        {
+          "title": "Quiz: Python REST APIs With Flask, Connexion, and SQLAlchemy",
+          "url": "https://realpython.com/quizzes/flask-connexion-rest-api/",
+          "category": "dev",
+          "score": 12.35,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Test your understanding of building a Flask REST API with Connexion, defining endpoints with OpenAPI, and exploring them in Swagger UI.",
+          "section": "radar"
+        },
+        {
+          "title": "Python pandas: Tricks & Features You May Not Know",
+          "url": "https://realpython.com/python-pandas-tricks/",
+          "category": "dev",
+          "score": 12.33,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Explore lesser-known Python pandas tricks and idiomatic features that give your data code better readability, versatility, and speed.",
+          "section": "radar"
+        },
+        {
+          "title": "How to Use Python: Your First Steps",
+          "url": "https://realpython.com/python-first-steps/",
+          "category": "dev",
+          "score": 12.31,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Learn how to use Python: install it, run code, and work with data types, functions, classes, and loops to build a solid foundation.",
+          "section": "radar"
+        },
+        {
+          "title": "Working With Linear Systems in Python With scipy.linalg",
+          "url": "https://realpython.com/python-scipy-linalg/",
+          "category": "dev",
+          "score": 12.2,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Learn to solve linear systems in Python with scipy.linalg, using NumPy vectors and matrices to model practical problems.",
           "section": "radar"
         }
       ]
