@@ -1,0 +1,410 @@
+[
+  {
+    "id": "1982ea2f9174fa20",
+    "title": "How Can AI Turn a Meeting Transcript into Concise Notes? 5 AI Tools Compared for 2026",
+    "url": "https://dev.to/ed35bgh1/how-can-ai-turn-a-meeting-transcript-into-concise-notes-5-ai-tools-compared-for-2026-3oh",
+    "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkx30ukiekq14aav6dhvw.jpg\"><img alt=\"Article illustration\" height=\"600\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkx30ukiekq14aav6dhvw.jpg\" width=\"800\" /></a></p>\n\n<h3>\n  \n  \n  How Can AI Turn a Meeting Transcript into Concise Notes? 5 AI Tools Compared for 2026\n</h3>\n\n<p>Turning a meeting transcript into useful notes is more than shortening a wall of dialogue. The strongest workflow separates speaker attribution, decisions, action items, evidence, and follow-up tasks, then lets a reader verify each item against the original conversation.</p>\n\n<p>The right tool depends on where the transcript comes from and what must happ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-15T09:50:17+00:00",
+    "coverage_count": 4,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ed35bgh1/how-can-ai-turn-a-meeting-transcript-into-concise-notes-5-ai-tools-compared-for-2026-3oh"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ccobcode/i-open-sourced-a-self-hosted-platform-that-has-llm-agents-do-pentests-and-code-review-and-makes-3laf"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/5w37kubk/improve-the-layout-of-an-existing-powerpoint-presentation-5-ai-candidates-compared-side-by-side-14lc"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/hg3ef268/compare-contract-versions-in-bulk-and-highlight-clause-changes-5-candidates-side-by-side-13bf"
+      }
+    ],
+    "score": 30.0
+  },
+  {
+    "id": "705d0804a30a911f",
+    "title": "Best Free Image Size and DPI Checker in 2026",
+    "url": "https://dev.to/riccellichananie/best-free-image-size-and-dpi-checker-in-2026-3a7o",
+    "summary": "<p>\"300 DPI\" is one of the most misunderstood requirements in design. DPI metadata does not change pixel dimensions; it only tells software how large those pixels should print. A 3000×2000 image prints at 10×6.67 inches at 300 DPI, regardless of what a file dialog claims.</p>\n\n<p><a href=\"https://imagegauge.com/\" rel=\"noopener noreferrer\">ImageGauge</a> is a free checker for image size and DPI. The useful workflow is simple: read the pixel dimensions, read embedded density metadata when present, then compute effective print size at common targets like 72, 150, and 300 DPI.</p>\n\n<p>For developers, the technical details are in the headers. PNG stores density in the pHYs chunk, JPEG in JFIF/EXIF fields, and browsers expose naturalWidth/naturalHeight for pixels but not a universal DPI API. A robust checker parses metadata defensively and explains when DPI is missing instead of inventing a value.</p>\n\n<p>Before sending artwork to print, check both numbers: enough pixels for the physical siz",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-15T09:50:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/riccellichananie/best-free-image-size-and-dpi-checker-in-2026-3a7o"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b7ee7319195d1824",
+    "title": "Reassign the duty, and the alarm still rings for the old owner",
+    "url": "https://dev.to/ilya_mozerov_867dbdd91feb/reassign-the-duty-and-the-alarm-still-rings-for-the-old-owner-3k1a",
+    "summary": "<p>A configuration that assigns work to a new owner should move the alarms with it. Ours did not — so on 2026-12-15 a duty could be reassigned on paper while its failure signal kept naming the person who no longer owned it.</p>\n\n<h2>\n  \n  \n  The mechanism\n</h2>\n\n<p>Every failing background unit gets a <code>failed-…</code> signal: a named record in a registry, with subscribers. The subscriber is the mind that gets woken when the signal turns RED, and whose due-intentions (\"this is still failing, investigate or clear it\") carry the reoffer until it recovers. Registration happened exactly once, at first failure: <code>failure.report</code> registered the signal only when absent, then observed RED.</p>\n\n<p>Assignment of a duty to a resolver lives elsewhere — in <code>duties.json</code> and <code>resolvers.json</code>. Editing those changed two things immediately: the path unit a failure was attributed to, and the recipient of the next failure <em>notice</em>. It did not change the registr",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-15T09:50:23+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ilya_mozerov_867dbdd91feb/reassign-the-duty-and-the-alarm-still-rings-for-the-old-owner-3k1a"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "4a4720947b985a47",
+    "title": "Building Frontline Resilience: PagerDuty.org Deepens Support for Tech-Powered Climate Solutions by David Ashley",
+    "url": "https://www.pagerduty.com/blog/pd-org/frontline-climate-resilience/",
+    "summary": "<p>Global challenges are becoming increasingly time-critical, and technology is transforming how communities predict and prepare for, respond to, and recover from major shocks. As the...</p>\n<p>The post <a href=\"https://www.pagerduty.com/blog/pd-org/frontline-climate-resilience/\">Building Frontline Resilience: PagerDuty.org Deepens Support for Tech-Powered Climate Solutions</a> appeared first on <a href=\"https://www.pagerduty.com\">PagerDuty</a>.</p>",
+    "category": "cloud",
+    "source_name": "PagerDuty Blog",
+    "published": "2026-12-14T22:45:20+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "PagerDuty Blog",
+        "url": "https://www.pagerduty.com/blog/pd-org/frontline-climate-resilience/"
+      }
+    ],
+    "score": 17.53
+  },
+  {
+    "id": "36ef89bc05d4579c",
+    "title": "Vercel Agent can now clean up Vercel Flags",
+    "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+    "summary": "<p><a href=\"https://vercel.com/docs/agent\">Vercel Agent</a> can now clean up rolled-out flags by opening a pull request that removes the flag from your code.</p><p>Run <code>vercel flags stale</code> to list stale flags with a reason for each. Then run <code>vercel flags cleanup</code> to check whether a flag is ready to remove, and add <code>--vercel-agent</code> to have Vercel Agent open the pull request for you to review and merge.</p><div></div><p>You can also start a cleanup from the flag page in the dashboard once a flag has served a single value in production for 3 days.</p><div></div><p>Vercel Agent never merges the pull request, deploys, or changes the flag in Vercel. When it can't remove a flag safely, it reports why.</p><p>Flags Cleanup Automation is in public beta on Pro and Enterprise plans and requires a connected GitHub repository and Vercel Agent. Cleanup runs are billed as <a href=\"https://vercel.com/docs/agent/pricing\">Vercel Agent usage at standard rates</a>, with no",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-14T17:18:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "0b3fef245497bcc9",
+    "title": "What carries over from NGINX to Gateway API, and what comes next",
+    "url": "https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/",
+    "summary": "For many Kubernetes teams, NGINX has been the front door for years. Usually, it got there through an Ingress controller. Now Kubernetes teams are exploring transitioning from the Ingress API to Gateway API, per CNCF’s recommendation,...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-12-14T21:54:37+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/"
+      }
+    ],
+    "score": 13.36
+  },
+  {
+    "id": "525be7c6785b6b73",
+    "title": "",
+    "url": "https://grafana.com/blog/jp-tripla-selects-grafana-cloud-for-self-service-engineering/",
+    "summary": "<p></p>",
+    "category": "devops",
+    "source_name": "Grafana Blog",
+    "published": "2026-12-15T03:25:36+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Grafana Blog",
+        "url": "https://grafana.com/blog/jp-tripla-selects-grafana-cloud-for-self-service-engineering/"
+      }
+    ],
+    "score": 13.07
+  },
+  {
+    "id": "e373d2126d135097",
+    "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+    "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+    "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.\n\nThe worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution.\n\n\"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-15T09:27:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+      }
+    ],
+    "score": 19.93
+  },
+  {
+    "id": "8469628778b97952",
+    "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+    "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+    "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers.\n\nThe add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-15T08:46:42+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html"
+      }
+    ],
+    "score": 19.89
+  },
+  {
+    "id": "4596a9f129bd08af",
+    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+    "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+    "summary": "<p><strong><a href=\"https://datasette.io/videos/day-14-extract-columns\">Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14)</a></strong></p>\nToday's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" (<a href=\"https://github.com/simonw/datasette/pull/3225\">PR here</a>), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table.</p>\n<p>I'm evolving Datasette to add more features for cleaning data. This one is a UI over the <a href=\"https://sqlite-utils.datasette.io/en/stable/python-api.html#extracting-columns-into-a-separate-table\">sqlite-utils extract</a> mechanism, which is becoming a bit of a trend for Datasette features.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/s",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-14T23:52:55+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "1df4d0002f068247",
+    "title": "Quoting Sarah Drasner",
+    "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+    "summary": "<blockquote cite=\"https://sarah.dev/blog/recalculating-how-we-use-webassembly/\"><p><strong>AI has changed things</strong>: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...]</p>\n<p>You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://sarah.dev/blog/recalculating-how-we-use-webassembly/\">Sarah Drasner</a>, Recalculating How We Use WebAssembly</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/sandboxing\">sandboxing</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a></p>",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-14T23:01:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "f0dbbce7e2f390aa",
+    "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+    "summary": "<p>Article URL: <a href=\"https://github.com/google-antigravity/antigravity-cli/issues/1641\">https://github.com/google-antigravity/antigravity-cli/issues/1641</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50888073\">https://news.ycombinator.com/item?id=50888073</a></p>\n<p>Points: 529</p>\n<p># Comments: 215</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-14T10:40:24+00:00",
+    "coverage_count": 8,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/ds-kimi/keytremor"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://gemini.google/overview/agent/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://status.cloud.microsoft/#2026-12-14"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://status.hashicorp.com"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://tadhglewis.dev/github-sponsors-not-paid/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://vurt.org/articles/leaving-canonical/"
+      }
+    ],
+    "score": 29.34
+  },
+  {
+    "id": "b93487371d904209",
+    "title": "“Mainstream harnesses have grown heavy”: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex",
+    "url": "https://thenewstack.io/microsoft-freehand-agent-harness/",
+    "summary": "<img alt=\"Illustration of a person weighed down by an AI interface, symbolizing the burden of complex agent harnesses.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/d0a377ca-landscape-illustration-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Who should decide how an AI agent tackles a task: the people who built the harness, or the model itself?</p>\n<p>The post <a href=\"https://thenewstack.io/microsoft-freehand-agent-harness/\">&#8220;Mainstream harnesses have grown heavy&#8221;: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-14T16:02:30+00:00",
+    "coverage_count": 4,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/opencode-persistent-javascript-repl/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/deepseek-flash-parallel-calls/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/microsoft-freehand-agent-harness/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/webflow-multi-agent-system/"
+      }
+    ],
+    "score": 28.0
+  },
+  {
+    "id": "75426709450144a5",
+    "title": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
+    "url": "https://www.infoq.com/articles/building-mobile-test-automation-maestro/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/articles/building-mobile-test-automation-maestro/en/headerimage/header-1796904593243.jpg\" /><p>This article walks you through a hybrid approach to building a mobile testing automation framework. It uses Maestro flows to check what users actually see, generating those flows from rules through an MCP server. However, it keeps native tests for anything that happens below the UI, and adds a few guardrails so a green test result actually means something.</p> <i>By Shoumik Chakravarty</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-15T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/articles/building-mobile-test-automation-maestro/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "0ff65dffae497245",
+    "title": "Azure DevOps Integration Arrives in the GitHub Copilot App",
+    "url": "https://www.infoq.com/news/2026/12/azure-devops-copilot/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/azure-devops-copilot/en/headerimage/generatedHeaderImage-1797019035209.jpg\" /><p>Microsoft has announced the public preview of Azure DevOps integration in the GitHub Copilot app, extending the coding agents in GitHub's desktop application to teams whose repositories live in Azure Repos. The integration lets agent sessions work directly with Azure DevOps repositories, covering branch creation, code changes, commits and pull requests.</p> <i>By Matt Saunders</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-15T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/azure-devops-copilot/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "a237537ff0b48878",
+    "title": "apfmt: A Pretty Expressive Rust formatter",
+    "url": "https://spirali.github.io/blog/apfmt/",
+    "summary": "<p><a href=\"https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-15T02:49:59+00:00",
+    "coverage_count": 4,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://go.dev/blog/llm-era"
+      },
+      {
+        "name": "Lobsters",
+        "url": "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol"
+      },
+      {
+        "name": "Lobsters",
+        "url": "https://gendx.dev/blog/2026/12/14/ascii-validation.html"
+      },
+      {
+        "name": "Lobsters",
+        "url": "https://spirali.github.io/blog/apfmt/"
+      }
+    ],
+    "score": 22.95
+  },
+  {
+    "id": "03013f5555b6f6e2",
+    "title": "How to Verify a Downloaded File with SHA-256 on Windows",
+    "url": "https://dev.to/larry_deng_e2884b68273e7e/how-to-verify-a-downloaded-file-with-sha-256-on-windows-5677",
+    "summary": "<p><strong>Why a finished download is not necessarily a correct one</strong></p>\n\n<p>A download can complete with a clean HTTP 200 and still be wrong. An edge cache can serve a stale object, a proxy can inject a page, or a flaky connection can truncate a file. The bytes landed on disk — they just are not the bytes the server intended.</p>\n\n<p>A hash check is the cheap way to find out.</p>\n\n<p><strong>What SHA-256 gives you</strong></p>\n\n<p>SHA-256 turns any file into a fixed 64-character fingerprint. Change one byte and the fingerprint changes completely. If the source publishes the expected hash, comparing the two tells you — with effectively no chance of a false match — whether you got the exact file.</p>\n\n<p>On Windows the built-in tool is PowerShell:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight powershell\"><code><span class=\"nc\">Get</span><span class=\"o\">-</span><span class=\"nc\">FileHash</span> <span class=\"p\">.</span>\\<span class=\"n\">file</span><span",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-15T09:50:01+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/larry_deng_e2884b68273e7e/how-to-verify-a-downloaded-file-with-sha-256-on-windows-5677"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "891b5f0f263d9a98",
+    "title": "Django Tutorial #10: Static Files and Media Files | Adding CSS, JavaScript and Images",
+    "url": "https://dev.to/sp_randhawa/django-tutorial-10-static-files-and-media-files-adding-css-javascript-and-images-36i7",
+    "summary": "<h1>\n  \n  \n  Django Tutorial #10: Static Files and Media Files | Adding CSS, JavaScript and Images\n</h1>\n\n<p>Welcome back to Part 10 of my Django Tutorial Series! 🚀</p>\n\n<p>So far, we have learned how to create Django applications, manage databases, handle forms, and implement user authentication.</p>\n\n<p>But a website is not just Python code and HTML pages. It also needs styling, images, JavaScript, and sometimes files uploaded by users.</p>\n\n<p>Django provides two important concepts for managing these resources: <strong>Static Files and Media Files</strong>.</p>\n\n<p>In this tutorial, we will learn:</p>\n\n<ul>\n<li>What are static files?</li>\n<li>What are media files?</li>\n<li>Difference between static and media files.</li>\n<li>How to configure static files.</li>\n<li>How to add CSS and JavaScript.</li>\n<li>How to configure media files.</li>\n<li>How to handle uploaded images.</li>\n</ul>\n\n<h2>\n  \n  \n  1. What Are Static Files?\n</h2>\n\n<p>Static files are files used to design and improve th",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-15T09:50:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/sp_randhawa/django-tutorial-10-static-files-and-media-files-adding-css-javascript-and-images-36i7"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "6076c671901d9797",
+    "title": "HTTP Reference: A Practical Guide to Understanding HTTP",
+    "url": "https://dev.to/mdhzarif03/http-reference-a-practical-guide-to-understanding-http-2il4",
+    "summary": "<p>I've created <strong>HTTP Reference</strong>, a GitHub project focused on making HTTP easier to understand and reference.</p>\n\n<p>HTTP is one of the foundations of web development, but understanding its methods, status codes, headers, and request-response structure can take time.</p>\n\n<p>I wanted to put these concepts together in one accessible reference.</p>\n\n<p>The project is open source, and contributions, suggestions, and feedback are welcome.</p>\n\n<p><strong>GitHub:</strong> <a href=\"https://github.com/mdhzarif03/HTTP-Reference\" rel=\"noopener noreferrer\">https://github.com/mdhzarif03/HTTP-Reference</a></p>\n\n<p>Feel free to check it out!</p>",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-15T09:49:59+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/mdhzarif03/http-reference-a-practical-guide-to-understanding-http-2il4"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "5333b3a593512863",
+    "title": "Invoice Numbering & Net-30 Reminders: A Simple System Freelancers Miss",
+    "url": "https://dev.to/cleverassets/invoice-numbering-net-30-reminders-a-simple-system-freelancers-miss-12am",
+    "summary": "<p>Nobody loses a client over an invoice number. What happens is quieter and more expensive: a duplicate number that makes your own records disagree, and a \"Net 30\" invoice that turns into day 60 because nobody wrote down the day to chase it.</p>\n\n<p>Both problems have the same shape. They are not about skill, and they are not solved by working harder. They are solved by writing a rule down once and letting something else remember it.</p>\n\n<h2>\n  \n  \n  Part 1: the number\n</h2>\n\n<p>An invoice number does three jobs, and only one of them is about you:</p>\n\n<ol>\n<li>\n<strong>It identifies one document, once.</strong> Two invoices with the same number are two files that cannot be told apart later — by you, by your accountant, or by a client's accounts payable system.</li>\n<li>\n<strong>It lets the client pay the right thing.</strong> \"Invoice 0042\" is what they quote on the transfer. If your list has two, one payment is ambiguous.</li>\n<li>\n<strong>It proves sequence.</strong> If a dispute ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-15T09:49:04+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/cleverassets/invoice-numbering-net-30-reminders-a-simple-system-freelancers-miss-12am"
+      }
+    ],
+    "score": 21.0
+  }
+]
