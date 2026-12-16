@@ -1,0 +1,516 @@
+[
+  {
+    "id": "87bf573242756a71",
+    "title": "Azure SQL Failover Groups vs Active Geo-Replication: Disaster Recovery Compared",
+    "url": "https://dev.to/lingamsuyambu/azure-sql-failover-groups-vs-active-geo-replication-disaster-recovery-compared-42gc",
+    "summary": "<p><em>Originally published at <a href=\"https://sqlcloudlab.blogspot.com/2026/11/azure-sql-failover-groups-vs-active-geo.html\" rel=\"noopener noreferrer\">SQL &amp; Cloud Lab</a>.</em></p>\n\n<p><em>This post was drafted with AI assistance.</em></p>\n\n<p>Azure SQL Database already keeps your database highly available inside a region. But what if a whole region has an outage? For cross-region disaster recovery, Azure offers two closely related features: <strong>active geo-replication</strong> and <strong>failover groups</strong>. Both keep a readable copy of your database in another region; they differ in scope, endpoints and how failover is handled.</p>\n\n<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsjkeqq6ut0qr7vbdofxj.webp\"><img alt=\"Azure SQL failover groups vs active geo-replication comparison\" height=\"420\" src=\"https://m",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-16T04:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/lingamsuyambu/azure-sql-failover-groups-vs-active-geo-replication-disaster-recovery-compared-42gc"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "c6cd6298baca8d61",
+    "title": "Canonical Tag",
+    "url": "https://dev.to/salauddinahmed/canonical-tag-o6c",
+    "summary": "<p>This week Google Search Console sent me an email that looks like an error:</p>\n\n<blockquote>\n<p>Alternate page with proper canonical tag</p>\n</blockquote>\n\n<p>If you run a blog, your first reaction is probably the same as mine was: something is broken, and I need to fix it today.</p>\n\n<p>Most of the time, nothing is broken. Here is what that message actually means, and the one check that tells you whether to worry.</p>\n\n<h2>\n  \n  \n  What Google is really saying\n</h2>\n\n<p>Google found two versions of the same page. On Blogger, for example, there is the normal page and an alternate version of it. The alternate version carries a canonical tag that points to the main page, saying: \"the real version lives over there.\"</p>\n\n<p>Google is telling you it read that tag, believed it, and indexed the main page instead of the alternate one.</p>\n\n<p>That is the system working exactly as designed. The word \"alternate\" makes it sound like a problem. It is not. It is a report, not an error.</p>\n\n<h2",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-16T04:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/salauddinahmed/canonical-tag-o6c"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "327b510d1e05dbea",
+    "title": "How I stopped a Unity WebGL game crashing on iOS Safari",
+    "url": "https://dev.to/whitecubestudios/how-i-stopped-a-unity-webgl-game-crashing-on-ios-safari-20l2",
+    "summary": "<p>Dragon City is a Unity 2022.3 game portal that ships as a WebGL build inside a Progressive Web App. On desktop browsers and Android it ran well. On iOS Safari it crashed every so often with out-of-memory errors, which on a phone just looks like the page reloading in the middle of play.</p>\n\n<p>The fix was to bring peak memory under 200 MB. After that the crashes stopped. Here's what made the difference.</p>\n\n<h2>\n  \n  \n  Why iOS Safari is the hard case\n</h2>\n\n<p>A Unity WebGL build keeps its whole managed and native heap in one block of WebAssembly memory. When that block needs to grow, the browser has to find room for a bigger one, and iOS gives a single tab much less room than a desktop browser does. So a build that peaks a little too high, or grows at the wrong moment, gets the tab killed.</p>\n\n<p>That means two things matter: how high memory peaks, and how it grows.</p>\n\n<h2>\n  \n  \n  1. Set the heap on purpose\n</h2>\n\n<p>Unity's WebGL Player Settings let you set the initial heap ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-16T04:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/whitecubestudios/how-i-stopped-a-unity-webgl-game-crashing-on-ios-safari-20l2"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "de0fd0bcdbf334f7",
+    "title": "FL Studio's project-file code execution flaw: what is known, what is not, and how to check your machines",
+    "url": "https://dev.to/loginsoft/fl-studios-project-file-code-execution-flaw-what-is-known-what-is-not-and-how-to-check-your-3h53",
+    "summary": "<p>Image-Line has fixed a code execution flaw that affects every FL Studio release from FruityLoops 2.7 through 2026.1. The vendor's advisory says that opening a crafted .flp project or .zip project archive containing an affected plugin or component could run arbitrary code on the host. The fix ships in FL Studio 2026.2. This post summarizes the public facts, notes what remains unconfirmed, and includes two snippets you can run today.&nbsp;</p>\n\n<p>The short version: this is a local, user-interaction bug. Nothing in the public record suggests it can be triggered remotely without someone opening a file, which shapes both the risk and the response.&nbsp;</p>\n\n<h2>\n  \n  \n  What is confirmed&nbsp;\n</h2>\n\n<ul>\n<li>Location: a shared bitmap parser used to load images, including by FL Studio, BeepMap and Harmor.&nbsp;</li>\n<li>Trigger: opening a malicious third-party project. User interaction is required and the vector is local.&nbsp;</li>\n<li>Fix: FL Studio 2026.2, free for licensed and tria",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-16T04:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/loginsoft/fl-studios-project-file-code-execution-flaw-what-is-known-what-is-not-and-how-to-check-your-3h53"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "dfde204f95ddbc7c",
+    "title": "UFW without the lockout: the order of commands that matters",
+    "url": "https://dev.to/bigdomainhost/ufw-without-the-lockout-the-order-of-commands-that-matters-3k82",
+    "summary": "<p>UFW is the friendliest firewall on Ubuntu, and it has exactly one way to hurt you on a remote server: enable it before it knows about SSH. Once enabled, the default policy denies every incoming connection, and the SSH session you are typing in can be the first thing to go.</p>\n\n<p>The fix is not a clever rule. It is the order.</p>\n\n<h2>\n  \n  \n  The five commands, in this order\n</h2>\n\n\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight shell\"><code>sudo ufw status verbose          <span class=\"c\"># 1. where you start (fresh Ubuntu: Status: inactive)</span>\nsudo ufw allow OpenSSH           <span class=\"c\"># 2. SSH first, while the firewall is still off</span>\nsudo ufw --dry-run <span class=\"nb\">enable</span>        <span class=\"c\"># 3. optional: print what would be applied</span>\nsudo ufw <span class=\"nb\">enable</span>                  <span class=\"c\"># 4. answer y to the SSH warning</span>\nsudo ufw status verbose          <span class=\"c\"># 5. confirm</span>\n</code></pre",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-16T04:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/bigdomainhost/ufw-without-the-lockout-the-order-of-commands-that-matters-3k82"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "16ae68985201cc32",
+    "title": "Fragments: December 15",
+    "url": "https://martinfowler.com/fragments/2026-12-15.html",
+    "summary": "<p>Last week, we held another <a href=\"https://martinfowler.com/bliki/FutureOfSoftwareDevelopment.html\">Thoughtworks Future of Software Development Retreat</a> \nevent, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of <a href=\"https://martinfowler.com/bliki/AgenticEngineering.html\">agentic engineering</a>. India is a major center of enterprise software development, so their perspective is important. As usual, I could only attend a few of the open-space sessions, but here are some of my notes on what we discussed. The session was held under the <a href=\"https://www.chathamhouse.org/about-us/chatham-house-rule\">Chatham House Rule</a>, so I won’t attribute any comments (but if you want to be attributed, let me know).</p>\n\n<p> ❄                ❄</p>\n\n<p>We talk about the power of agents, but what ROI have folks seen so far? There were several examples about gathering information fro",
+    "category": "dev",
+    "source_name": "Martin Fowler",
+    "published": "2026-12-15T14:29:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Martin Fowler",
+        "url": "https://martinfowler.com/fragments/2026-12-15.html"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "189e01a2163154a9",
+    "title": "AI Recovers Typing from Audio",
+    "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+    "summary": "<p><a href=\"https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&#38;js_challenge=1&#38;jsc_token=2824be10929bdc604753c70a67a1c331571413c1e03923fd4b0f2dd85f821087&#38;jsc_orig_r=\">Here&#8217;s</a> someone who asked GPT Astra 6.3 to recover typing from a video.</p>\n<p>This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.</p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-15T12:03:49+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html"
+      }
+    ],
+    "score": 19.68
+  },
+  {
+    "id": "8c29a3c000e71798",
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "summary": "<p>In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/\">How GitHub Copilot Fusion can save energy on coding agent tasks</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "GitHub Engineering",
+    "published": "2026-12-15T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitHub Engineering",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+      }
+    ],
+    "score": 19.42
+  },
+  {
+    "id": "4d2aae547c2325b3",
+    "title": "Muse AI now has a Windows app",
+    "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+    "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-15T18:46:25+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+      }
+    ],
+    "score": 19.03
+  },
+  {
+    "id": "59ddef45044d910d",
+    "title": "The stitched-together AI search pilot is dead. Here’s what comes next.",
+    "url": "https://thenewstack.io/elasticsearch-hybrid-vector-search/",
+    "summary": "<img alt=\"3D orange cube assembling from scattered blocks, evoking a stitched-together AI search stack consolidated into one system\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"762\" src=\"https://cdn.thenewstack.io/media/2026/12/2e27423b-a-c-2jqarv2swu4-unsplash-1024x762.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Enterprises can spend too much time and money assembling the infrastructure behind AI search. Preparing business data for retrieval is</p>\n<p>The post <a href=\"https://thenewstack.io/elasticsearch-hybrid-vector-search/\">The stitched-together AI search pilot is dead. Here’s what comes next.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T16:55:39+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/elasticsearch-hybrid-vector-search/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "ec226bfb866449ff",
+    "title": "Why Checkmarx says the most severe vulnerability may not be the first to fix",
+    "url": "https://thenewstack.io/checkmarx-ai-vulnerability-prioritization/",
+    "summary": "<img alt=\"As AI reshapes application security, enterprises are shifting from experimentation to scaling and standardizing AI-driven security practices. In this episode of The New Stack Podcast, recorded at AWS re:Invent 2026 in Las Vegas, Nick Lucchesi speaks with Frank Emery, vice president of product management at Checkmarx, about how AI is transforming vulnerability detection, prioritization and remediation.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/a2c3e053-thumbnail-34-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Checkmarx VP of Product Management Frank Emery explains how AI-powered vulnerability detection, intelligent prioritization and automated remediation are reshaping application security for developers.</p>\n<p>The post <a href=\"https://thenewstack.io/checkmarx-ai-vulnerability-prioritization/\">Why Checkmarx says the most severe vulnerability may not ",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T16:38:07+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/checkmarx-ai-vulnerability-prioritization/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "5e93012564b97298",
+    "title": "Nvidia’s new Nemotron decision model gives AI agents two modes to choose from",
+    "url": "https://thenewstack.io/nvidia-nemotron-decision-model/",
+    "summary": "<img alt=\"The crowd leaving Nvidia&#039;s GTC 2025 event in San Jose, CA.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2025/12/ac9a49ad-img_0477-edit-scaled-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Nvidia on Tuesday launched Nemotron 3.5 Decision, a new open decision model based on Mistral that aims to be small</p>\n<p>The post <a href=\"https://thenewstack.io/nvidia-nemotron-decision-model/\">Nvidia&#8217;s new Nemotron decision model gives AI agents two modes to choose from</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T16:20:57+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/nvidia-nemotron-decision-model/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "efbb6516ecabb46b",
+    "title": "Ops agents have arrived. The operating model hasn’t.",
+    "url": "https://thenewstack.io/multicloud-ai-ops-agents/",
+    "summary": "<img alt=\"Interlocking 3D pill-shaped blocks in purple, pink, and blue gradients, evoking coordinated AI ops agents across clouds\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"614\" src=\"https://cdn.thenewstack.io/media/2026/12/5f9dc6a4-shubham-dhage-mjl0yidsi18-unsplash-1024x614.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>During my 14 years building developer platforms and eCommerce services at eBay and Amazon, the most costly outages were rarely</p>\n<p>The post <a href=\"https://thenewstack.io/multicloud-ai-ops-agents/\">Ops agents have arrived. The operating model hasn&#8217;t.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T16:20:18+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/multicloud-ai-ops-agents/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "6774031af2fb18eb",
+    "title": "“The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets",
+    "url": "https://thenewstack.io/cognition-devin-outcomes-budgets/",
+    "summary": "<img alt=\"Robotic arms on a factory assembly line.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"614\" src=\"https://cdn.thenewstack.io/media/2026/12/51c1be9f-erone-stuff-fa3ilaetkic-unsplash-1024x614.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>How do you let an AI agent work autonomously for weeks without it losing sight of its goal or running</p>\n<p>The post <a href=\"https://thenewstack.io/cognition-devin-outcomes-budgets/\">&#8220;The age of outcome engineering&#8221;: Cognition gives Devin Bots KPIs and budgets</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T16:13:54+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/cognition-devin-outcomes-budgets/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "92bf0fe9786d8b77",
+    "title": "Fewer bugs per change, more incidents: the math of agentic development",
+    "url": "https://thenewstack.io/agentic-development-incident-math/",
+    "summary": "<img alt=\"Abstract diagonal blue light rays and dark shadows representing hidden blind spots in AI agent software testing\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"563\" src=\"https://cdn.thenewstack.io/media/2026/12/f894cbcd-aakash-dhage-dfkqic6js7u-unsplash-1024x563.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Incident.io shared a number this fall that every engineering leader running coding agents should look at closely. In September, the</p>\n<p>The post <a href=\"https://thenewstack.io/agentic-development-incident-math/\">Fewer bugs per change, more incidents: the math of agentic development</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T15:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/agentic-development-incident-math/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "5891eb8e0ff81d13",
+    "title": "“It’s never just SAP”: what SAP’s own executives really think about AI agent context",
+    "url": "https://thenewstack.io/sap-agents-business-context/",
+    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"768\" src=\"https://cdn.thenewstack.io/media/2026/12/9b1df2e6-img_5739-1024x768.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>SAP&#8217;s pitch for managing a business&#8217; AI agents rests on a straightforward argument: The company also runs many of the</p>\n<p>The post <a href=\"https://thenewstack.io/sap-agents-business-context/\">&#8220;It&#8217;s never just SAP&#8221;: what SAP&#8217;s own executives really think about AI agent context</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T13:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/sap-agents-business-context/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "69b0f9e3da4c2433",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "category": "ai",
+    "source_name": "OpenAI Blog",
+    "published": "2026-12-15T18:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/the-judgement-bubble"
+      }
+    ],
+    "score": 18.39
+  },
+  {
+    "id": "ba8441e5e10d3852",
+    "title": "Host apps and agents on DigitalOcean from the Stripe CLI",
+    "url": "https://www.digitalocean.com/blog/digitalocean-stripe-projects-announcement",
+    "summary": "<p>Agents are building production-ready apps fast. But deploying an app to a new cloud is where they can get stuck, because someone still has to create the account, add a card, and paste an API token back into the terminal. That’s a wall for agents; they can’t sign up or click verification links. Starting today, <strong>DigitalOcean is a provider in</strong> <a href=\"https://projects.dev/\" rel=\"ugc nofollow noopener\" target=\"_blank\"><strong>Stripe Projects</strong></a>, a developer tool that lets builders and their coding agents discover and buy infrastructure services from the CLI. Your agent can now skip those steps on DigitalOcean. One Stripe CLI command and your agent has a DigitalOcean team, credentials, and a live app.</p>\n<p>From the Stripe CLI, your agent can create a DigitalOcean team and provision five products: DigitalOcean <a href=\"/products/droplets\">Droplets</a>, <a href=\"/products/app-platform\">App Platform</a>, and <a href=\"/products/managed-databases\">Managed Databases",
+    "category": "dev",
+    "source_name": "DigitalOcean Blog",
+    "published": "2026-12-15T20:19:37+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "DigitalOcean Blog",
+        "url": "https://www.digitalocean.com/blog/digitalocean-stripe-projects-announcement"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "7daf99def9561ba2",
+    "title": "Vercel now supports Git repositories hosted on Entire",
+    "url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire",
+    "summary": "<p>You can now connect repositories from <a href=\"https://entire.com\">Entire</a> to Vercel.</p><p>Once connected, your project deploys automatically on every push. It also supports Vercel CI, which reports check results directly on commits in Entire.\n</p><div></div><p>Select <b>Entire</b> as your Git provider when you <a href=\"https://vercel.com/d?to=%2Fnew%2F%5Bteam%5D&amp;title=Create+a+new+project\">create a new project</a>. For an existing project, connect your repository in <a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%5Bproject%5D%2Fsettings%2Fgit&amp;title=Go+to+project+Git+settings\">Project Settings → Git</a>.</p><p>Learn more in the <a href=\"https://vercel.com/docs/git/vercel-for-entire\">Vercel for Entire documentation</a>.</p>\n          <p class=\"more\">\n            <a href=\"https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire\">Read more</a>\n          </p>",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-15T18:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "a0d61c21fb29eb56",
+    "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+    "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+    "summary": "<img alt=\"Full-resolution game screenshot from Gears of War: E-Day with RTX Mega Geometry enabled.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/game-dev-dec-2026-gears-featured-768x432.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"game-dev-dec-2026-gears-featured\" width=\"768\" />This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes...",
+    "category": "dev",
+    "source_name": "Nvidia Developer Blog",
+    "published": "2026-12-15T18:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Nvidia Developer Blog",
+        "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "8a0c96762c58cf19",
+    "title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
+    "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/postgresql-s3-tables-integration/en/headerimage/cloudflare-writeguard-1797283451857.jpeg\" /><p>AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the open Apache Iceberg format, eliminating the need for developers to build and maintain their own data pipelines.</p> <i>By Sergio De Simone</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-15T10:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 17.8
+  },
+  {
+    "id": "f094e0e7ce1f1c69",
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-15T21:34:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+      }
+    ],
+    "score": 17.66
+  },
+  {
+    "id": "291a1381cd9f2b99",
+    "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+    "url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+    "summary": "<p>Meet IDecisionClient, an experimental .NET API for decision models. Ask a model a fixed set of questions and get a probability for each option you give it, from a hosted or local provider.</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/\">Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET</a> appeared first on <a href=\"https://devblogs.microsoft.com/dotnet\">.NET Blog</a>.</p>",
+    "category": "dev",
+    "source_name": ".NET Blog",
+    "published": "2026-12-15T18:05:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/"
+      }
+    ],
+    "score": 17.5
+  },
+  {
+    "id": "9baea2348df2e6b1",
+    "title": "The Supabase plugin is in the Antigravity Marketplace",
+    "url": "https://supabase.com/blog/supabase-plugin-antigravity-marketplace",
+    "summary": "Install the Supabase plugin from the Antigravity Marketplace and your agent can build, query, and ship on your Supabase backend.",
+    "category": "cloud",
+    "source_name": "Supabase Blog",
+    "published": "2026-12-16T07:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Supabase Blog",
+        "url": "https://supabase.com/blog/supabase-plugin-antigravity-marketplace"
+      }
+    ],
+    "score": 17.28
+  },
+  {
+    "id": "c46563e545365fb1",
+    "title": "AI agents are running into a busywork problem",
+    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+    "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-15T19:48:51+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+      }
+    ],
+    "score": 17.19
+  },
+  {
+    "id": "2c2f76d7fe302933",
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+    "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-15T20:49:47+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+      }
+    ],
+    "score": 17.15
+  },
+  {
+    "id": "128dbb2e031bd190",
+    "title": "One dev, a new language, three months: the story of Exact",
+    "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+    "summary": "The creator of Expo built a new &#8220;AI-native&#8221; language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
+    "category": "dev",
+    "source_name": "Pragmatic Engineer",
+    "published": "2026-12-15T17:37:25+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Pragmatic Engineer",
+        "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive"
+      }
+    ],
+    "score": 17.12
+  },
+  {
+    "id": "d61dd9f2cf8bdaac",
+    "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
+    "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+    "summary": "<p>I found my Spotify &quot;Wrapped&quot; review of 2026 kinda interesting. The Duolingo equivalent was also pretty neat. But given the current unprecedented climate of data breaches, where&apos;s my Have I Been Pwned version? Pondering this right as ChatGPT Astra 6.3 dropped and people started building</p>",
+    "category": "security",
+    "source_name": "Troy Hunt",
+    "published": "2026-12-15T16:05:21+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Troy Hunt",
+        "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/"
+      }
+    ],
+    "score": 17.08
+  },
+  {
+    "id": "3f0fa166eed162e1",
+    "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
+    "url": "https://www.troyhunt.com/weekly-update-534/",
+    "summary": "<p>These are genuinely unprecedented times. We&apos;re presently at a rate of breaches we&apos;ve not seen before, and Australia has undoubtedly been hardest hit. Not deliberately - there&apos;s no &quot;let&apos;s target Australia&quot; agreement between nefarious parties - we&apos;re just on the</p>",
+    "category": "security",
+    "source_name": "Troy Hunt",
+    "published": "2026-12-15T13:15:56+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Troy Hunt",
+        "url": "https://www.troyhunt.com/weekly-update-534/"
+      }
+    ],
+    "score": 17.02
+  },
+  {
+    "id": "7b99ba4895dc5906",
+    "title": "Building Databricks’ cross-cloud billing and rating engine",
+    "url": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+    "summary": "Every Databricks customer expects one bill, even when their usage spans AWS, Azure,...",
+    "category": "dev",
+    "source_name": "Databricks Engineering",
+    "published": "2026-12-16T04:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Databricks Engineering",
+        "url": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine"
+      }
+    ],
+    "score": 16.86
+  }
+]

@@ -1,0 +1,2478 @@
+[
+  {
+    "id": "63e4a9e452de5363",
+    "title": "We call upon Congress to protect open source and open-weight A.I.",
+    "url": "https://openintelligence.foundation/protect-open-models/",
+    "summary": "<p><a href=\"https://web.archive.org/web/20261216004833/https://openintelligence.foundation/protect-open-models/\" rel=\"nofollow\">https://web.archive.org/web/20261216004833/https://openintel...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50913048\">https://news.ycombinator.com/item?id=50913048</a></p>\n<p>Points: 577</p>\n<p># Comments: 229</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-16T00:36:57+00:00",
+    "coverage_count": 4,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://openintelligence.foundation/protect-open-models/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/lostfnm/hotd0g"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://jonathannen.com/principles-of-loop-engineering/"
+      }
+    ]
+  },
+  {
+    "id": "c5bb6fc1a235b8b1",
+    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+    "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+    "summary": "<p><strong><a href=\"https://datasette.io/videos/day-15-fly-sprites\">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a></strong></p>\n<a href=\"https://fly.io/\">Fly.io</a> released <a href=\"https://fly.io/blog/sprites-2/\">Sprites 2.0</a> today - the upgraded version of their Sprites sandboxing product, which I first wrote about <a href=\"https://simonwillison.net/2026/Jan/9/sprites-dev/\">back in January</a>.</p>\n<p>I've been looking for ways to add sandboxed code execution to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries.</p>\n<p>Today's video is a demo of the brand new <a href=\"https://github.com/datasette/datasette-agent-sandbox-sprites\">datasette-agent-sandbox-sprites</a> plugin, the first backend for my planned general <a href=\"https://github.com/datasette/datasette-agent-sandbox\">datasette-agent-",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-15T23:54:07+00:00",
+    "coverage_count": 4,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
+      }
+    ]
+  },
+  {
+    "id": "d1554e954213ce60",
+    "title": "Why open AI matters",
+    "url": "https://thenewstack.io/why-open-ai-matters/",
+    "summary": "<img alt=\"Abstract dark digital artwork of surging data threads, illustrating the tension in open-source software security and vulnerability management.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/10/90417122-pham-nhat-m7m4t96tb7s-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Read the technology press, and you&#8217;d be forgiven for thinking that there were but a few AI companies in the</p>\n<p>The post <a href=\"https://thenewstack.io/why-open-ai-matters/\">Why open AI matters</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T17:57:20+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/ai-agents-rust-migration/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/factory-workstreams-coding-agents/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/why-open-ai-matters/"
+      }
+    ]
+  },
+  {
+    "id": "2bfcdb768dd3445d",
+    "title": "Instant App Restore in Under 2 Seconds — By Downloading Receipts Lazily",
+    "url": "https://dev.to/devanshu_patil/instant-app-restore-in-under-2-seconds-by-downloading-receipts-lazily-1edc",
+    "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj4reltlvc0pb77j4xtpy.png\"><img alt=\"Instant App Restore in Under 2 Seconds — By Downloading Receipts Lazily\" height=\"420\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj4reltlvc0pb77j4xtpy.png\" width=\"800\" /></a></p>\n\n<p>When setting up an app on a new phone, users expect instant gratification:</p>\n\n<ol>\n<li>Tap \"Restore from Google Drive\".</li>\n<li>Enter backup passphrase.</li>\n<li>See transactions, balances, and accounts immediately.</li>\n</ol>\n\n<p>If the app forces the user to sit through a progress bar waiting for 150MB of historical receipt images to download before unlocking the interface, users assume the app has froz",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-16T04:30:00+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/devanshu_patil/instant-app-restore-in-under-2-seconds-by-downloading-receipts-lazily-1edc"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/trontron/a-token-is-only-as-useful-as-its-way-in-and-out-exploring-pros-swaps-on-tron-2ln9"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/cointron/your-crypto-should-have-options-discovering-tbk-swap-and-the-tronbank-ecosystem-28nj"
+      }
+    ]
+  },
+  {
+    "id": "c10afa687f8a2a57",
+    "title": "Control How Laravel PHP Reports Queue Job Exceptions",
+    "url": "https://laravel-news.com/laravel-queue-job-exception-reporting?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/laravel-queue-job-exception-reporting\"><img alt=\"Control How Laravel PHP Reports Queue Job Exceptions\" src=\"https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/laravel-queue-job-exception-reporting-featured.png\" /></a></p>\n                                        <hr />\n\n                    <p>Laravel&#039;s Worker::reportUsing() lets you report queue job exceptions only when a job fails, and log the attempts that are released and retried.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-queue-job-exception-reporting\">Control How Laravel PHP Reports Queue Job Exceptions</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-12-15T13:45:00+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/state-of-php-2026?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-queue-job-exception-reporting?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ]
+  },
+  {
+    "id": "4d2aae547c2325b3",
+    "title": "Muse AI now has a Windows app",
+    "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+    "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-15T18:46:25+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+      }
+    ]
+  },
+  {
+    "id": "5753e2ee9ef45cdd",
+    "title": "Nebius says model selection should be treated as a measurement problem",
+    "url": "https://thenewstack.io/open-model-inference-economics/",
+    "summary": "<img alt=\"As AI agents accelerate data exploration and analysis, enterprises face growing challenges around query costs, performance and trust. In this episode of The New Stack Podcast, recorded at AWS re:Invent 2026 in Las Vegas, Nick Lucchesi speaks with Barry McCardel, CEO and co-founder of Hex, about rebuilding its analytics platform for the agentic AI era and leveraging DuckDB as a foundational technology.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/8b66bce9-thumbnail-37-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Public benchmarks have become the default shorthand for judging open-weight models, but for engineers building production systems, they answer only</p>\n<p>The post <a href=\"https://thenewstack.io/open-model-inference-economics/\">Nebius says model selection should be treated as a measurement problem</a> appeared first on <a href=\"https://thenewstac",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T21:26:23+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/hex-duckdb-agentic-analytics/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/open-model-inference-economics/"
+      }
+    ]
+  },
+  {
+    "id": "335d6d7a258f3c87",
+    "title": "GitHub cooks up Noodles, a shared workspace for developers and their coding agents",
+    "url": "https://thenewstack.io/github-noodles-coding-agents/",
+    "summary": "<img alt=\"A photo of a noodles restaurant.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/12/c1db49b1-oleg-ivanov-w58xev2ji5u-unsplash-1-1024x683.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>GitHub has announced a new collaboration tool that promises to help software development teams and their AI coding agents plan</p>\n<p>The post <a href=\"https://thenewstack.io/github-noodles-coding-agents/\">GitHub cooks up Noodles, a shared workspace for developers and their coding agents</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T19:30:23+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/github-noodles-coding-agents/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/localstack-saas-application-emulators/"
+      }
+    ]
+  },
+  {
+    "id": "646a858ebb00b2b0",
+    "title": "Isolating, observing and controlling AI agents",
+    "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+    "summary": "<p><em>How Netflix sandboxed agents without slowing developers down</em></p><p><a href=\"https://www.linkedin.com/in/burnos/\">Alex Burnos</a>, <a href=\"https://www.linkedin.com/in/ian-haken-6b64751a/\">Ian Haken</a>, <a href=\"https://www.linkedin.com/in/joshleder/\">Josh Leder</a>, <a href=\"https://www.linkedin.com/in/just/\">Justice Cassel</a>, <a href=\"https://www.linkedin.com/in/scott-behrens-6bb8611/\">Scott Behrens</a></p><p>At Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing workflows. Our infrastructure trusts developers. When agents act on a developer’s behalf, they inherit that trust without the judgment the developer would bring.</p><p>To make the problem more interesting, we let developers choose agentic harnesses and models based on their needs, rather than corporate mandates. This meant the attack surface was effectively unbounded. It would not be sufficient to integrate whatever security mechanisms we come up with into a single harness",
+    "category": "dev",
+    "source_name": "Netflix Tech Blog",
+    "published": "2026-12-15T18:05:53+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Netflix Tech Blog",
+        "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"
+      },
+      {
+        "name": "Netflix Tech Blog",
+        "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4"
+      }
+    ]
+  },
+  {
+    "id": "2e980fe756c2cd37",
+    "title": "Gemini Decision 2 now available on AI Gateway",
+    "url": "https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway",
+    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/gemini-decision-2\">Gemini Decision 2 from Google</a> is now available on AI Gateway. The model returns Boolean probabilities, choices, and scores instead of generated text for classification, routing, clustering, ranking, and rubric-based scoring. <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/\">Google reports</a> higher accuracy and lower latency than Gemini Decision 1.</p><p>The model supports:</p><ul><li><p>Up to 1,000 questions against shared input per request, within a 262,144-token context window.</p></li><li><p>Text, images, video, audio, and multi-page PDFs through AI SDK 7.</p></li><li><p><code>low</code>, <code>medium</code>, and <code>high</code> visual resolution for images, video, and PDFs, plus <code>ultra_high</code> for images.</p></li></ul><p>Gemini Decision 2 accepts the same request format as Gemini Decision 1, but Boolean probabilities now span the full 0 to 1 range,",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway"
+      },
+      {
+        "name": "DeepMind Blog",
+        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+      }
+    ]
+  },
+  {
+    "id": "44097898649688bd",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+    "category": "ai",
+    "source_name": "Google AI Blog",
+    "published": "2026-12-15T17:30:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+      },
+      {
+        "name": "DeepMind Blog",
+        "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+      }
+    ]
+  },
+  {
+    "id": "0290811ded1d3d98",
+    "title": "How can I hook the Paste operation in Windows Explorer?",
+    "url": "https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/",
+    "summary": "<p>Looking past the question to the actual problem.</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/\">How can I hook the Paste operation in Windows Explorer?</a> appeared first on <a href=\"https://devblogs.microsoft.com/oldnewthing\">The Old New Thing</a>.</p>",
+    "category": "dev",
+    "source_name": "Raymond Chen (Old New Thing)",
+    "published": "2026-12-11T15:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Raymond Chen (Old New Thing)",
+        "url": "https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/"
+      },
+      {
+        "name": "Raymond Chen (Old New Thing)",
+        "url": "https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/"
+      }
+    ]
+  },
+  {
+    "id": "cfdd681aeed96c62",
+    "title": "Better Software Conference 2026",
+    "url": "https://bettersoftwareconference.com",
+    "summary": "<p><a href=\"https://lobste.rs/s/0cbxbg/better_software_conference_2026\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-15T14:28:57+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://bettersoftwareconference.com"
+      }
+    ]
+  },
+  {
+    "id": "aea8bd59cce54b92",
+    "title": "Open Source, Inc: The World's Largest Company Doesn't Even Exist",
+    "url": "https://maevyn.codes/open-source-inc",
+    "summary": "<p><a href=\"https://lobste.rs/s/l8tuyr/open_source_inc_world_s_largest_company\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-15T21:25:31+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://maevyn.codes/open-source-inc"
+      }
+    ]
+  },
+  {
+    "id": "23ad0af0a7b948da",
+    "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+    "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
+    "summary": "<p><a href=\"https://lobste.rs/s/byaiiw/fast_software_rendered_3d_graphics\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-15T14:53:50+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/"
+      }
+    ]
+  },
+  {
+    "id": "3b1221f3ddfdaed4",
+    "title": "Gemini’s computer use is now free on Mac",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-15T21:45:14+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+      }
+    ]
+  },
+  {
+    "id": "f094e0e7ce1f1c69",
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-15T21:34:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+      }
+    ]
+  },
+  {
+    "id": "2c2f76d7fe302933",
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+    "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-15T20:49:47+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+      }
+    ]
+  },
+  {
+    "id": "c46563e545365fb1",
+    "title": "AI agents are running into a busywork problem",
+    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+    "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-15T19:48:51+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+      }
+    ]
+  },
+  {
+    "id": "5e8e9c596a87661c",
+    "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+    "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+    "summary": "The fund will value Stripe at $159 billion.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-15T18:44:04+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
+      }
+    ]
+  },
+  {
+    "id": "9873ddff8d493861",
+    "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+    "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+    "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-15T17:25:56+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+      }
+    ]
+  },
+  {
+    "id": "82caedf348129436",
+    "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+    "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+    "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-15T16:50:53+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"
+      }
+    ]
+  },
+  {
+    "id": "b475b13713bd060a",
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-15T15:11:14+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+      }
+    ]
+  },
+  {
+    "id": "89a83c6f669754d8",
+    "title": "MetLife confirms data breach after November cyberattack",
+    "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+    "summary": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-15T14:28:43+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
+      }
+    ]
+  },
+  {
+    "id": "8e47c92d70f52f36",
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-15T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+      }
+    ]
+  },
+  {
+    "id": "665f3abe2080ef44",
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+    "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-15T12:24:20+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+      }
+    ]
+  },
+  {
+    "id": "8a0c96762c58cf19",
+    "title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
+    "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/postgresql-s3-tables-integration/en/headerimage/cloudflare-writeguard-1797283451857.jpeg\" /><p>AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the open Apache Iceberg format, eliminating the need for developers to build and maintain their own data pipelines.</p> <i>By Sergio De Simone</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-15T10:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ]
+  },
+  {
+    "id": "5642e5765f315f59",
+    "title": "Groundcover wants to make debugging production issues a multiplayer experience",
+    "url": "https://thenewstack.io/groundcover-ai-agents-observability/",
+    "summary": "<img alt=\"In this episode of The New Stack Podcast, recorded at AWS re:Invent 2026 in Las Vegas, Frederic Lardinois speaks with Shahar Azulay, co-founder and CEO of groundcover, about the evolving role of observability in the AI-native software development lifecycle (SDLC).\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/276e5c53-thumbnail-35-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Groundcover co-founder and CEO Shahar Azulay explains how the company's new Investigations product brings engineers and AI agents together using observability to troubleshoot production issues and lay the groundwork for autonomous software operations.</p>\n<p>The post <a href=\"https://thenewstack.io/groundcover-ai-agents-observability/\">Groundcover wants to make debugging production issues a multiplayer experience</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T18:45:41+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/groundcover-ai-agents-observability/"
+      }
+    ]
+  },
+  {
+    "id": "59ddef45044d910d",
+    "title": "The stitched-together AI search pilot is dead. Here’s what comes next.",
+    "url": "https://thenewstack.io/elasticsearch-hybrid-vector-search/",
+    "summary": "<img alt=\"3D orange cube assembling from scattered blocks, evoking a stitched-together AI search stack consolidated into one system\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"762\" src=\"https://cdn.thenewstack.io/media/2026/12/2e27423b-a-c-2jqarv2swu4-unsplash-1024x762.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Enterprises can spend too much time and money assembling the infrastructure behind AI search. Preparing business data for retrieval is</p>\n<p>The post <a href=\"https://thenewstack.io/elasticsearch-hybrid-vector-search/\">The stitched-together AI search pilot is dead. Here’s what comes next.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T16:55:39+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/elasticsearch-hybrid-vector-search/"
+      }
+    ]
+  },
+  {
+    "id": "ec226bfb866449ff",
+    "title": "Why Checkmarx says the most severe vulnerability may not be the first to fix",
+    "url": "https://thenewstack.io/checkmarx-ai-vulnerability-prioritization/",
+    "summary": "<img alt=\"As AI reshapes application security, enterprises are shifting from experimentation to scaling and standardizing AI-driven security practices. In this episode of The New Stack Podcast, recorded at AWS re:Invent 2026 in Las Vegas, Nick Lucchesi speaks with Frank Emery, vice president of product management at Checkmarx, about how AI is transforming vulnerability detection, prioritization and remediation.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/a2c3e053-thumbnail-34-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Checkmarx VP of Product Management Frank Emery explains how AI-powered vulnerability detection, intelligent prioritization and automated remediation are reshaping application security for developers.</p>\n<p>The post <a href=\"https://thenewstack.io/checkmarx-ai-vulnerability-prioritization/\">Why Checkmarx says the most severe vulnerability may not ",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T16:38:07+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/checkmarx-ai-vulnerability-prioritization/"
+      }
+    ]
+  },
+  {
+    "id": "5e93012564b97298",
+    "title": "Nvidia’s new Nemotron decision model gives AI agents two modes to choose from",
+    "url": "https://thenewstack.io/nvidia-nemotron-decision-model/",
+    "summary": "<img alt=\"The crowd leaving Nvidia&#039;s GTC 2025 event in San Jose, CA.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2025/12/ac9a49ad-img_0477-edit-scaled-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Nvidia on Tuesday launched Nemotron 3.5 Decision, a new open decision model based on Mistral that aims to be small</p>\n<p>The post <a href=\"https://thenewstack.io/nvidia-nemotron-decision-model/\">Nvidia&#8217;s new Nemotron decision model gives AI agents two modes to choose from</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T16:20:57+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/nvidia-nemotron-decision-model/"
+      }
+    ]
+  },
+  {
+    "id": "efbb6516ecabb46b",
+    "title": "Ops agents have arrived. The operating model hasn’t.",
+    "url": "https://thenewstack.io/multicloud-ai-ops-agents/",
+    "summary": "<img alt=\"Interlocking 3D pill-shaped blocks in purple, pink, and blue gradients, evoking coordinated AI ops agents across clouds\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"614\" src=\"https://cdn.thenewstack.io/media/2026/12/5f9dc6a4-shubham-dhage-mjl0yidsi18-unsplash-1024x614.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>During my 14 years building developer platforms and eCommerce services at eBay and Amazon, the most costly outages were rarely</p>\n<p>The post <a href=\"https://thenewstack.io/multicloud-ai-ops-agents/\">Ops agents have arrived. The operating model hasn&#8217;t.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T16:20:18+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/multicloud-ai-ops-agents/"
+      }
+    ]
+  },
+  {
+    "id": "6774031af2fb18eb",
+    "title": "“The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets",
+    "url": "https://thenewstack.io/cognition-devin-outcomes-budgets/",
+    "summary": "<img alt=\"Robotic arms on a factory assembly line.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"614\" src=\"https://cdn.thenewstack.io/media/2026/12/51c1be9f-erone-stuff-fa3ilaetkic-unsplash-1024x614.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>How do you let an AI agent work autonomously for weeks without it losing sight of its goal or running</p>\n<p>The post <a href=\"https://thenewstack.io/cognition-devin-outcomes-budgets/\">&#8220;The age of outcome engineering&#8221;: Cognition gives Devin Bots KPIs and budgets</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T16:13:54+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/cognition-devin-outcomes-budgets/"
+      }
+    ]
+  },
+  {
+    "id": "92bf0fe9786d8b77",
+    "title": "Fewer bugs per change, more incidents: the math of agentic development",
+    "url": "https://thenewstack.io/agentic-development-incident-math/",
+    "summary": "<img alt=\"Abstract diagonal blue light rays and dark shadows representing hidden blind spots in AI agent software testing\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"563\" src=\"https://cdn.thenewstack.io/media/2026/12/f894cbcd-aakash-dhage-dfkqic6js7u-unsplash-1024x563.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Incident.io shared a number this fall that every engineering leader running coding agents should look at closely. In September, the</p>\n<p>The post <a href=\"https://thenewstack.io/agentic-development-incident-math/\">Fewer bugs per change, more incidents: the math of agentic development</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T15:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/agentic-development-incident-math/"
+      }
+    ]
+  },
+  {
+    "id": "5891eb8e0ff81d13",
+    "title": "“It’s never just SAP”: what SAP’s own executives really think about AI agent context",
+    "url": "https://thenewstack.io/sap-agents-business-context/",
+    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"768\" src=\"https://cdn.thenewstack.io/media/2026/12/9b1df2e6-img_5739-1024x768.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>SAP&#8217;s pitch for managing a business&#8217; AI agents rests on a straightforward argument: The company also runs many of the</p>\n<p>The post <a href=\"https://thenewstack.io/sap-agents-business-context/\">&#8220;It&#8217;s never just SAP&#8221;: what SAP&#8217;s own executives really think about AI agent context</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-15T13:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/sap-agents-business-context/"
+      }
+    ]
+  },
+  {
+    "id": "80aed16bea386701",
+    "title": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟",
+    "url": "https://tldr.tech/tech/2026-12-15",
+    "summary": "",
+    "category": "news",
+    "source_name": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TLDR",
+        "url": "https://tldr.tech/tech/2026-12-15"
+      }
+    ]
+  },
+  {
+    "id": "bc8aa6fb2d324333",
+    "title": "How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality",
+    "url": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
+    "summary": "While the promise of abundant solar energy means operating data centers in space would be free, the amount of energy to launch them has a high price.",
+    "category": "news",
+    "source_name": "Wired",
+    "published": "2026-12-15T11:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/"
+      }
+    ]
+  },
+  {
+    "id": "1e04a61faa8b4435",
+    "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+    "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+    "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+    "category": "news",
+    "source_name": "Wired",
+    "published": "2026-12-15T10:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/"
+      }
+    ]
+  },
+  {
+    "id": "8100b61e7235ce39",
+    "title": "Giving Tuesday 2026 on Stripe, and four new ways nonprofits can build for 2027",
+    "url": "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
+    "summary": "More than 3.5 million donors gave to 157,000 organizations on Stripe this Giving Tuesday. We’ve also added new features to help nonprofits accept agentic donations, distribute money globally, and expand their impact.",
+    "category": "dev",
+    "source_name": "Stripe Engineering",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Stripe Engineering",
+        "url": "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027"
+      }
+    ]
+  },
+  {
+    "id": "8c29a3c000e71798",
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "summary": "<p>In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/\">How GitHub Copilot Fusion can save energy on coding agent tasks</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "GitHub Engineering",
+    "published": "2026-12-15T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitHub Engineering",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+      }
+    ]
+  },
+  {
+    "id": "cca56b4f6fc7ddd4",
+    "title": "Google AI Studio: Publish more, see your data, track usage",
+    "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+    "summary": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.",
+    "category": "dev",
+    "source_name": "Google Developers Blog",
+    "published": null,
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Google Developers Blog",
+        "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/"
+      }
+    ]
+  },
+  {
+    "id": "c52a5868e341ed52",
+    "title": "Secure by design: Stay in control of ISV app access – Part 2",
+    "url": "https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2/",
+    "summary": "<p>With this three-part Secure by design series, we do a deep dive into how SharePoint Embedded is designed so that the content an application stores for you lives inside the Microsoft 365 consuming tenant, under your policies, your identities, and your audit log. We take you through the full path: container types, registration and consent, [&#8230;]</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2/\">Secure by design: Stay in control of ISV app access &#8211; Part 2</a> appeared first on <a href=\"https://devblogs.microsoft.com/microsoft365dev\">Microsoft 365 Developer Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "Microsoft 365 Developer Blog",
+    "published": "2026-12-15T14:00:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Microsoft 365 Developer Blog",
+        "url": "https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2/"
+      }
+    ]
+  },
+  {
+    "id": "7f6db13d9968e9dc",
+    "title": "GitHub Copilot meets Microsoft IQ!",
+    "url": "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/",
+    "summary": "<p>What if your coding assistant understood not only your repository, but also the business behind it? Today, with Microsoft IQ, and Work IQ in particular, GitHub Copilot can securely bring requirements, conversations, and decisions stored in Microsoft 365 directly into an AI-assisted development session, while respecting your existing permissions. You no longer need to copy [&#8230;]</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/\">GitHub Copilot meets Microsoft IQ!</a> appeared first on <a href=\"https://devblogs.microsoft.com/microsoft365dev\">Microsoft 365 Developer Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "Microsoft 365 Developer Blog",
+    "published": "2026-12-14T10:36:31+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Microsoft 365 Developer Blog",
+        "url": "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/"
+      }
+    ]
+  },
+  {
+    "id": "76d49d0b60590c7d",
+    "title": "How to Build an RCS Business Messaging Campaign with Twilio in Python",
+    "url": "https://www.twilio.com/en-us/blog/developers/tutorials/product/build-rcs-business-messaging-campaign-twilio-python",
+    "summary": "Build a rich RCS Business Messaging campaign with Twilio and Python. Learn how to send templates, track webhooks, and handle replies step by step.",
+    "category": "dev",
+    "source_name": "Twilio Blog",
+    "published": "2026-12-14T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Twilio Blog",
+        "url": "https://www.twilio.com/en-us/blog/developers/tutorials/product/build-rcs-business-messaging-campaign-twilio-python"
+      }
+    ]
+  },
+  {
+    "id": "ba8441e5e10d3852",
+    "title": "Host apps and agents on DigitalOcean from the Stripe CLI",
+    "url": "https://www.digitalocean.com/blog/digitalocean-stripe-projects-announcement",
+    "summary": "<p>Agents are building production-ready apps fast. But deploying an app to a new cloud is where they can get stuck, because someone still has to create the account, add a card, and paste an API token back into the terminal. That’s a wall for agents; they can’t sign up or click verification links. Starting today, <strong>DigitalOcean is a provider in</strong> <a href=\"https://projects.dev/\" rel=\"ugc nofollow noopener\" target=\"_blank\"><strong>Stripe Projects</strong></a>, a developer tool that lets builders and their coding agents discover and buy infrastructure services from the CLI. Your agent can now skip those steps on DigitalOcean. One Stripe CLI command and your agent has a DigitalOcean team, credentials, and a live app.</p>\n<p>From the Stripe CLI, your agent can create a DigitalOcean team and provision five products: DigitalOcean <a href=\"/products/droplets\">Droplets</a>, <a href=\"/products/app-platform\">App Platform</a>, and <a href=\"/products/managed-databases\">Managed Databases",
+    "category": "dev",
+    "source_name": "DigitalOcean Blog",
+    "published": "2026-12-15T20:19:37+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "DigitalOcean Blog",
+        "url": "https://www.digitalocean.com/blog/digitalocean-stripe-projects-announcement"
+      }
+    ]
+  },
+  {
+    "id": "503ab4d6dc6d502b",
+    "title": "Agent swarm tool call latency adds up: How we cut overhead",
+    "url": "https://www.digitalocean.com/blog/agent-swarms-tool-call-latency",
+    "summary": "<p><em>In our December 2026 tests of one GitHub operation, DigitalOcean Action Gateway added 58% less tail (p95) latency overhead than Composio and 70% less than Nango. Pricing starts at $0.10 per 1,000 tool calls.</em></p>\n<p>As agentic systems move from a single agent operated by a human to swarms of agents working together to complete tasks, slow tool calls start to compound. That shift is already happening. OpenAI reported putting thousands of agents to work in parallel on <a href=\"https://venturebeat.com/technology/openai-solves-longstanding-math-problem-with-10-000-agent-swarm-but-cant-rule-out-benefitting-from-a-researchers-private-codex-data\" rel=\"ugc nofollow noopener\" target=\"_blank\">a long-standing math problem</a>, Cursor has run <a href=\"https://cursor.com/blog/scaling-agents\" rel=\"ugc nofollow noopener\" target=\"_blank\">hundreds of concurrent agents</a> on a single codebase for weeks, and in November 2026, Hugging Face reported a run in which <a href=\"https://huggingfacesw",
+    "category": "dev",
+    "source_name": "DigitalOcean Blog",
+    "published": "2026-12-15T16:48:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "DigitalOcean Blog",
+        "url": "https://www.digitalocean.com/blog/agent-swarms-tool-call-latency"
+      }
+    ]
+  },
+  {
+    "id": "fa432f855073ec16",
+    "title": "The path from AI spend to AI value runs through your infrastructure",
+    "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+    "summary": "<p>At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment.</p>\n<p>The post <a href=\"https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/\">The path from AI spend to AI value runs through your infrastructure</a> appeared first on <a href=\"https://azure.microsoft.com/en-us/blog\">Microsoft Azure Blog</a>.</p>",
+    "category": "cloud",
+    "source_name": "Azure Blog",
+    "published": "2026-12-14T17:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Azure Blog",
+        "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/"
+      }
+    ]
+  },
+  {
+    "id": "f9950cacffb33885",
+    "title": "How we make Vercel Flags fast",
+    "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
+    "summary": "<p>Over 25 billion flag evaluations run on <a href=\"https://vercel.com/docs/flags/vercel-flags\">Vercel Flags</a> every day. Each one happens in your application's memory and resolves in under a millisecond, and flag updates reach every region globally in about a second.</p><p>Evaluations stay fast because they don't touch the network. Your application still needs the current rules before its first evaluation, though, and it needs to know when those rules change. Checking with the Flags service on every evaluation would make each request wait on the network, even when nothing has changed.</p><p>Because Vercel Flags is built into Vercel, we can work on both sides of that problem. We fetch flag rules during builds, reuse incoming requests to tell your application when those rules change, and distribute updates close to where your applications are already running.</p><div></div><h2>From your dashboard to your application</h2><p><a href=\"https://vercel.com/blog/vercel-flags-platform-native-",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-15T22:05:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast"
+      }
+    ]
+  },
+  {
+    "id": "f18dd680c738bc20",
+    "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
+    "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
+    "summary": "<div></div><p>DeepSeek V4.1 Flash 1214 is now available as a featured model in <a href=\"/docs/ai-gateway/token-pass\">Vercel Token Pass</a>, with parallel tool calling and a 1M-token context window.</p><p>If you already use <code>deepseek/deepseek-v4.1-flash</code>, your requests now use the 1214 weights instead of 1017. No configuration changes are needed.</p><h3>Token Pass</h3><p><a href=\"https://vercel.com/get/token-pass\">Token Pass</a> is an Early Access subscription for Pro teams. For $30 per team per month, you get $150 in monthly credit for <a href=\"https://vercel.com/docs/ai-gateway/token-pass#featured-models-and-providers\">featured models</a>. </p><p>Use it in any coding agent or app connected to <a href=\"https://vercel.com/ai-gateway\">AI Gateway</a>, including <a href=\"https://fx.sh/\">fx</a>, <a href=\"https://pi.dev/\">Pi</a>, <a href=\"https://cline.bot/\">Cline</a>, <a href=\"https://commandcode.ai/\">Command Code</a>, and apps built with the <a href=\"https://vercel.com/docs/ai-s",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-15T19:09:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass"
+      }
+    ]
+  },
+  {
+    "id": "7daf99def9561ba2",
+    "title": "Vercel now supports Git repositories hosted on Entire",
+    "url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire",
+    "summary": "<p>You can now connect repositories from <a href=\"https://entire.com\">Entire</a> to Vercel.</p><p>Once connected, your project deploys automatically on every push. It also supports Vercel CI, which reports check results directly on commits in Entire.\n</p><div></div><p>Select <b>Entire</b> as your Git provider when you <a href=\"https://vercel.com/d?to=%2Fnew%2F%5Bteam%5D&amp;title=Create+a+new+project\">create a new project</a>. For an existing project, connect your repository in <a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%5Bproject%5D%2Fsettings%2Fgit&amp;title=Go+to+project+Git+settings\">Project Settings → Git</a>.</p><p>Learn more in the <a href=\"https://vercel.com/docs/git/vercel-for-entire\">Vercel for Entire documentation</a>.</p>\n          <p class=\"more\">\n            <a href=\"https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire\">Read more</a>\n          </p>",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-15T18:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire"
+      }
+    ]
+  },
+  {
+    "id": "07bcdd3028d6d8b9",
+    "title": "Workflow SDK adds concurrency controls",
+    "url": "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
+    "summary": "<p>The Workflow SDK now lets you limit how many workflow runs access a shared resource at once with <code>experimental_lock()</code>. Runs using the same key wait their turn instead of all hitting the same account or service at once.</p><p>On Vercel, the limit is shared across workflows within a project and environment. Waiting runs suspend without using compute.</p><p>By default, a lock allows one holder at a time:</p><div></div><p>Set <code>concurrency</code> to allow multiple holders:</p><div></div><p>On Vercel, <code>concurrency</code> supports values from 1 to 256. </p><p><code>await using</code> releases the slot at the end of its block. Slots also free automatically when their lease expires or the run ends, so a crashed or canceled run can’t permanently block them.</p><p>Choose a lease longer than the work it protects. Expiry frees the slot but doesn’t stop an in-flight step. Downstream systems can check <code>slot.fencingToken</code> to reject stale writes from a previous holde",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-15T07:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls"
+      }
+    ]
+  },
+  {
+    "id": "1c3e6582ee940456",
+    "title": "Vercel blocks more malicious npm packages with OpenSSF reports",
+    "url": "https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports",
+    "summary": "<p>Vercel now blocks more malicious npm package versions using reports from the <a href=\"https://github.com/ossf/malicious-packages\">OpenSSF Malicious Packages dataset</a>. Newly reported versions are typically blocked in new builds within minutes of appearing in the dataset.</p><p>The reports are used in Vercel’s existing checks before and during installation and before deployment. This protection applies automatically across all plans, with no configuration required.</p><p>If a blocked version is detected, the deployment fails with an error naming the package, version, and malware report ID. Vercel also attempts to invalidate the affected build cache. </p><p>To fix the build, remove the dependency or update it to a safe version, update your lockfile, and redeploy. </p><p>Learn more in the <a href=\"https://vercel.com/docs/errors/error-list#malicious-package-detected\">documentation</a>.</p>\n          <p class=\"more\">\n            <a href=\"https://vercel.com/changelog/vercel-blocks-more-",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports"
+      }
+    ]
+  },
+  {
+    "id": "d80723ebb58a6e83",
+    "title": "Security Review now supports scheduled Deep Scans",
+    "url": "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
+    "summary": "<p>Vercel Security Review can now run Deep Scans on a schedule.</p><p>A scheduled scan can cover an entire GitHub repository or just one Vercel project connected to it. Deep Scans skip groups of files that haven’t changed since their last review, so repeat runs can cost less.</p><h3>Managing schedules</h3><p>Pro and Enterprise teams can have up to 20 schedules.</p><ul><li><p><b>Timing:</b> Scans run daily, weekly, or monthly at a time you choose.</p></li><li><p><b>Scan history:</b> Scheduled runs appear alongside manual runs under <b>Scans</b>.</p></li><li><p><b>Schedule changes:</b> You can edit or delete a schedule in the <b>Scheduled</b> tab.</p></li></ul><h3>Pricing</h3><p>Scheduled Deep Scans use the same rates as manual Deep Scans. Each run starts automatically, without a cost estimate to approve.</p><p>Read the <a href=\"https://vercel.com/docs/agent/security-review/deep-scans\">Deep Scans documentation</a> to learn more.</p>\n          <p class=\"more\">\n            <a href=\"https:/",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans"
+      }
+    ]
+  },
+  {
+    "id": "88f213e7e6654396",
+    "title": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
+    "url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/arrow-2.5\">Arrow 2.5</a> and <a href=\"https://vercel.com/ai-gateway/models/arrow-2.5-telos\">Arrow 2.5 Telos</a> from QuiverAI are now available on AI Gateway. Both are preview models that generate, edit, vectorize, and animate SVGs from text, images, or existing SVG code. Arrow 2.5 is free through Friday, December 18, 2026. </p><p>Both models have a 131K-token context window and support SVG icon generation and editing, tool calling, prompt caching, and reasoning. Arrow 2.5 can also use reference SVGs to create icons that match an existing set’s colors, line endings, and corner shapes.</p><table><tr><th><p>Model ID</p></th><th><p>Best for</p></th><th><p>Maximum output</p></th></tr><tr><td><p><code>quiverai/arrow-2.5</code></p></td><td><p>Everyday SVG and icon work, balancing quality and speed</p></td><td><p>65,536 tokens</p></td></tr><tr><td><p><code>quiverai/arrow-2.5-telos</code></p></td><td><p>Detailed illustrations, precise geometry, ",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free"
+      }
+    ]
+  },
+  {
+    "id": "d3f4beb6b446461e",
+    "title": "Python 3.15 is now available on Vercel",
+    "url": "https://vercel.com/changelog/python-3-15-is-now-available-on-vercel",
+    "summary": "<p><a href=\"https://vercel.com/docs/functions/runtimes/python\">Python 3.15</a> is now available for builds and Vercel Functions.</p><p><a href=\"https://docs.python.org/3/whatsnew/3.15.html\">This release</a> includes:</p><ul><li><p><b>Lazy imports:</b> Mark an import as <code>lazy</code> and Python won’t load the module until your code first uses it.</p></li><li><p><b>Async tasks:</b> Once you have the result you need, you can cancel the remaining tasks in a group with <code>asyncio.TaskGroup.cancel()</code>.</p></li><li><p><b>Base64:</b> Encoding and decoding are both faster in Python’s standard library.</p></li></ul><h3>Using Python 3.15</h3><p>Your project continues to use the Python version that you’ve already configured, or Python 3.12 by default. To switch to 3.15, set <code>requires-python</code> in <code>pyproject.toml</code> and redeploy:</p><div></div><p>Python 3.15 is also available as a <a href=\"https://vercel.com/changelog/python-3-15-now-available-as-a-vercel-managed-image",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/python-3-15-is-now-available-on-vercel"
+      }
+    ]
+  },
+  {
+    "id": "433e3ab9983af5c9",
+    "title": "Sprites 2.0",
+    "url": "https://fly.io/blog/sprites-2/",
+    "summary": "<div class=\"lead\"><p>In just a few days, it will be a year since we revealed our computers-for-agents ambitions with the launch of Sprites. We were already firm in our belief that agents were going to need more than sandboxes. What we didn’t know is that you were all about to show us exactly how <em>much</em> more.</p>\n</div>\n<p>Sprites enthusiasm cut both ways. We became more excited with every brilliant new application people found for them, but with each one, a list of features that people needed to build real products was growing. And so was our doubt that Sprites, as they were, could support the speed of iteration needed to keep you building with them.</p>\n\n<p>Agents do need a computer, but it turns out they also often need all the power and conveniences of a modern cloud. So, that&rsquo;s exactly what we built with Sprites 2.0.</p>\n\n<p>Sprites 2.0 is generally available (checks notes) <strong class=\"font-semibold text-navy-950\">today!</strong></p>\n\n<p>What does this mean for you?",
+    "category": "cloud",
+    "source_name": "Fly.io Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Fly.io Blog",
+        "url": "https://fly.io/blog/sprites-2/"
+      }
+    ]
+  },
+  {
+    "id": "9baea2348df2e6b1",
+    "title": "The Supabase plugin is in the Antigravity Marketplace",
+    "url": "https://supabase.com/blog/supabase-plugin-antigravity-marketplace",
+    "summary": "Install the Supabase plugin from the Antigravity Marketplace and your agent can build, query, and ship on your Supabase backend.",
+    "category": "cloud",
+    "source_name": "Supabase Blog",
+    "published": "2026-12-16T07:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Supabase Blog",
+        "url": "https://supabase.com/blog/supabase-plugin-antigravity-marketplace"
+      }
+    ]
+  },
+  {
+    "id": "de10cedbbafefbee",
+    "title": "Size and tune your database with Insights Agent",
+    "url": "https://planetscale.com/blog/insights-agent-branch-tuning",
+    "summary": "Getting your cluster tuned just right requires a lot of expertise, research, and recent information about the performance of your database. Delegate all that to Insights Agent.",
+    "category": "cloud",
+    "source_name": "PlanetScale Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "PlanetScale Blog",
+        "url": "https://planetscale.com/blog/insights-agent-branch-tuning"
+      }
+    ]
+  },
+  {
+    "id": "2a2fb519addb6464",
+    "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
+    "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+    "summary": "<h2 id=\"what-happened\">What Happened<a class=\"td-heading-self-link\" href=\"#what-happened\"></a></h2><p>On December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both.</p>\n<p>The only authorized avenues for reporting a vulnerability in Kubernetes are via email to the <a href=\"https://kubernetes.io/docs/reference/issues-security/security/#report-a-vulnerability\">Security Response Committee</a> or through <a href=\"https://hackerone.com/kubernetes?type=team\">HackerOne</a>. The only authorized avenue for reporting a vulnerability in etcd is via the <a href=\"https://github.com/etcd-io/etcd/security/advisories/new\">Security Vulnerability Reporting form</a> on GitHub. The <a href=\"https://kubernetes.io/docs/reference/issues-security/security/#report-a-vulnerability\">Security Response Committee</a",
+    "category": "devops",
+    "source_name": "Kubernetes Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Kubernetes Blog",
+        "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/"
+      }
+    ]
+  },
+  {
+    "id": "b6b18ecc08f32401",
+    "title": "What’s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live",
+    "url": "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/",
+    "summary": "What happens when AI agents become another workload that platform teams need to manage? How do we balance the growing demand for compute with the realities of infrastructure costs? And how do we maintain trust and...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-12-15T16:27:28+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/"
+      }
+    ]
+  },
+  {
+    "id": "2b0369e458519f3e",
+    "title": "The platform must account for what its agents do",
+    "url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
+    "summary": "Implementing the Safe Operating Model with cloud native technologies In our previous article, The boundary problem in agentic AI is a platform problem, we established that bounded autonomy is a property of the platform an agent...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-12-15T12:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/"
+      }
+    ]
+  },
+  {
+    "id": "22bde9d966480241",
+    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
+    "category": "security",
+    "source_name": "Krebs on Security",
+    "published": "2026-12-16T03:00:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Krebs on Security",
+        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+      }
+    ]
+  },
+  {
+    "id": "e5e5175a43a84e8f",
+    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.\n\nThe malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-15T16:22:43+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+      }
+    ]
+  },
+  {
+    "id": "5247cc6e271c72d1",
+    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+    "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+    "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.\n\nThose keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-15T16:10:25+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html"
+      }
+    ]
+  },
+  {
+    "id": "ff882365a0b94d61",
+    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+    "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.\n\nThe iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-15T14:27:17+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+      }
+    ]
+  },
+  {
+    "id": "f03fed1bf40c91d7",
+    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+    "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload?\n\nANY.RUN’s 2026 Threat",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-15T12:40:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html"
+      }
+    ]
+  },
+  {
+    "id": "be43deda5f256a3e",
+    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+    "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\n\nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance.\n\nSuccessful exploitation of the flaw",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-15T12:35:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+      }
+    ]
+  },
+  {
+    "id": "7992a95a6a43ca5c",
+    "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+    "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+    "summary": "TL;DR:\n\n\n  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.\n  Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-15T11:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html"
+      }
+    ]
+  },
+  {
+    "id": "4f6561c224273fb3",
+    "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+    "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+    "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems.\n\n\"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-14T13:16:08+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
+      }
+    ]
+  },
+  {
+    "id": "189e01a2163154a9",
+    "title": "AI Recovers Typing from Audio",
+    "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+    "summary": "<p><a href=\"https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&#38;js_challenge=1&#38;jsc_token=2824be10929bdc604753c70a67a1c331571413c1e03923fd4b0f2dd85f821087&#38;jsc_orig_r=\">Here&#8217;s</a> someone who asked GPT Astra 6.3 to recover typing from a video.</p>\n<p>This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.</p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-15T12:03:49+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html"
+      }
+    ]
+  },
+  {
+    "id": "d61dd9f2cf8bdaac",
+    "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
+    "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+    "summary": "<p>I found my Spotify &quot;Wrapped&quot; review of 2026 kinda interesting. The Duolingo equivalent was also pretty neat. But given the current unprecedented climate of data breaches, where&apos;s my Have I Been Pwned version? Pondering this right as ChatGPT Astra 6.3 dropped and people started building</p>",
+    "category": "security",
+    "source_name": "Troy Hunt",
+    "published": "2026-12-15T16:05:21+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Troy Hunt",
+        "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/"
+      }
+    ]
+  },
+  {
+    "id": "3f0fa166eed162e1",
+    "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
+    "url": "https://www.troyhunt.com/weekly-update-534/",
+    "summary": "<p>These are genuinely unprecedented times. We&apos;re presently at a rate of breaches we&apos;ve not seen before, and Australia has undoubtedly been hardest hit. Not deliberately - there&apos;s no &quot;let&apos;s target Australia&quot; agreement between nefarious parties - we&apos;re just on the</p>",
+    "category": "security",
+    "source_name": "Troy Hunt",
+    "published": "2026-12-15T13:15:56+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Troy Hunt",
+        "url": "https://www.troyhunt.com/weekly-update-534/"
+      }
+    ]
+  },
+  {
+    "id": "550858c9cf14260c",
+    "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+    "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+    "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-12-15T22:27:20+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
+      }
+    ]
+  },
+  {
+    "id": "d0187e6d88819874",
+    "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+    "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+    "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-12-15T22:06:45+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+      }
+    ]
+  },
+  {
+    "id": "46e0002d2ef57804",
+    "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+    "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+    "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-12-15T21:06:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365"
+      }
+    ]
+  },
+  {
+    "id": "9fc24c4ea94a3611",
+    "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+    "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+    "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-12-15T17:46:26+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers"
+      }
+    ]
+  },
+  {
+    "id": "cb9411edb774c8f5",
+    "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+    "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-12-15T13:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses"
+      }
+    ]
+  },
+  {
+    "id": "69b0f9e3da4c2433",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "category": "ai",
+    "source_name": "OpenAI Blog",
+    "published": "2026-12-15T18:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/the-judgement-bubble"
+      }
+    ]
+  },
+  {
+    "id": "48a78baafcf21826",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "category": "ai",
+    "source_name": "OpenAI Blog",
+    "published": "2026-12-15T18:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming"
+      }
+    ]
+  },
+  {
+    "id": "1ac783f54bdbd1c5",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "category": "ai",
+    "source_name": "OpenAI Blog",
+    "published": "2026-12-15T06:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/enterprise-ai-in-2027"
+      }
+    ]
+  },
+  {
+    "id": "a5b431f4bd321fad",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "category": "ai",
+    "source_name": "OpenAI Blog",
+    "published": "2026-12-15T08:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+      }
+    ]
+  },
+  {
+    "id": "1d729e7a7bce0c11",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "summary": "a video showing the flow launch film",
+    "category": "ai",
+    "source_name": "Google AI Blog",
+    "published": "2026-12-15T18:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+      }
+    ]
+  },
+  {
+    "id": "413649c04c99694b",
+    "title": "How scientists really use AI, according to new data",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+    "category": "ai",
+    "source_name": "Google AI Blog",
+    "published": "2026-12-15T15:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+      }
+    ]
+  },
+  {
+    "id": "c196074364dab1be",
+    "title": "3 things we learned from 60 million AI interactions",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+    "category": "ai",
+    "source_name": "Google AI Blog",
+    "published": "2026-12-15T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+      }
+    ]
+  },
+  {
+    "id": "abe9177f4a23e428",
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+    "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+    "category": "ai",
+    "source_name": "Anthropic Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Anthropic Blog",
+        "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+      }
+    ]
+  },
+  {
+    "id": "a3207aec852ccffb",
+    "title": "Disrupting a deceptive recruitment operation",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+    "category": "ai",
+    "source_name": "Anthropic Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Anthropic Blog",
+        "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+      }
+    ]
+  },
+  {
+    "id": "40ff48f48cdd6d5b",
+    "title": "Anthropic Economic Index data release: December 2026",
+    "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+    "summary": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
+    "category": "ai",
+    "source_name": "Anthropic Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Anthropic Blog",
+        "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+      }
+    ]
+  },
+  {
+    "id": "68ab4775ade4e248",
+    "title": "Anthropic Economic Index report: Undercurrents",
+    "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+    "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+    "category": "ai",
+    "source_name": "Anthropic Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Anthropic Blog",
+        "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+      }
+    ]
+  },
+  {
+    "id": "cdbdf14565b5acb5",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "summary": "",
+    "category": "ai",
+    "source_name": "Hugging Face Blog",
+    "published": "2026-12-15T18:00:53+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+      }
+    ]
+  },
+  {
+    "id": "4ac9e619f9bcba60",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "summary": "",
+    "category": "ai",
+    "source_name": "Hugging Face Blog",
+    "published": "2026-12-15T15:47:52+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+      }
+    ]
+  },
+  {
+    "id": "2c67f8aa6c6ee784",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "summary": "",
+    "category": "ai",
+    "source_name": "Hugging Face Blog",
+    "published": "2026-12-15T15:13:08+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
+      }
+    ]
+  },
+  {
+    "id": "de505f71a5727fd5",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "summary": "",
+    "category": "ai",
+    "source_name": "Hugging Face Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/diffusersjs"
+      }
+    ]
+  },
+  {
+    "id": "7d1334e0fbab1a74",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "summary": "",
+    "category": "ai",
+    "source_name": "Hugging Face Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/phonon-small"
+      }
+    ]
+  },
+  {
+    "id": "2e3075266eef1991",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "summary": "",
+    "category": "ai",
+    "source_name": "DeepMind Blog",
+    "published": "2026-12-15T18:01:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "DeepMind Blog",
+        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+      }
+    ]
+  },
+  {
+    "id": "eb46545d8bc5f8a9",
+    "title": "Protein binder design with Deep Agents and open-weight models",
+    "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+    "summary": "Deep Agents running Kimi K3 and GLM-5.3 designed protein binders for five disease targets, often matching frontier closed models on the small targets.",
+    "category": "ai",
+    "source_name": "LangChain Blog",
+    "published": "2026-12-15T21:09:23+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "LangChain Blog",
+        "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models"
+      }
+    ]
+  },
+  {
+    "id": "46b6adf22620a4d8",
+    "title": "Ask HN: How do I stop getting dumber",
+    "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+    "summary": "<p><a href=\"https://news.ycombinator.com/item?id=50906074#50906511\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=50906074\">Ask HN: How do I stop getting dumber</a> &mdash; Hacker News.</p><p>Stay curious.</p>\n<p>One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).</p>\n<p>In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example.</p>\n<p>See also \"The Law of Leaky Abstractions\" by Joel Spolsky: <a href=\"https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/\">https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a...</a></p>\n<p>AI makes this easier, because you can accelerate your rate of learning about different topi",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-15T15:58:40+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/"
+      }
+    ]
+  },
+  {
+    "id": "16ae68985201cc32",
+    "title": "Fragments: December 15",
+    "url": "https://martinfowler.com/fragments/2026-12-15.html",
+    "summary": "<p>Last week, we held another <a href=\"https://martinfowler.com/bliki/FutureOfSoftwareDevelopment.html\">Thoughtworks Future of Software Development Retreat</a> \nevent, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of <a href=\"https://martinfowler.com/bliki/AgenticEngineering.html\">agentic engineering</a>. India is a major center of enterprise software development, so their perspective is important. As usual, I could only attend a few of the open-space sessions, but here are some of my notes on what we discussed. The session was held under the <a href=\"https://www.chathamhouse.org/about-us/chatham-house-rule\">Chatham House Rule</a>, so I won’t attribute any comments (but if you want to be attributed, let me know).</p>\n\n<p> ❄                ❄</p>\n\n<p>We talk about the power of agents, but what ROI have folks seen so far? There were several examples about gathering information fro",
+    "category": "dev",
+    "source_name": "Martin Fowler",
+    "published": "2026-12-15T14:29:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Martin Fowler",
+        "url": "https://martinfowler.com/fragments/2026-12-15.html"
+      }
+    ]
+  },
+  {
+    "id": "128dbb2e031bd190",
+    "title": "One dev, a new language, three months: the story of Exact",
+    "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+    "summary": "The creator of Expo built a new &#8220;AI-native&#8221; language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
+    "category": "dev",
+    "source_name": "Pragmatic Engineer",
+    "published": "2026-12-15T17:37:25+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Pragmatic Engineer",
+        "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive"
+      }
+    ]
+  },
+  {
+    "id": "dcc5642694ad51b0",
+    "title": "I Built a Claude Code Skill That Fixes Your Web App Instead of Just Scoring It",
+    "url": "https://dev.to/devpato/i-built-a-claude-code-skill-that-fixes-your-web-app-instead-of-just-scoring-it-6dg",
+    "summary": "<p>You run Lighthouse. You get a 62. You get a list of audits with links to docs. Then the actual work starts: figuring out which file renders the hero image, why the same API call fires three times, what \"Element has no accessible name\" means for your component library, and which caching header goes where.</p>\n\n<p>Lighthouse is great at telling you what's wrong. It doesn't touch your code.</p>\n\n<p>So I built <strong>web-app-optimizer</strong>, a Claude Code skill that reads your codebase, measures it, fixes what it safely can, and hands you a pull request with a comment on every change. It's free and open source: <a href=\"https://github.com/devpato/web-app-optimizer\" rel=\"noopener noreferrer\">devpato/web-app-optimizer</a>.</p>\n\n<p>In this post I'll cover:</p>\n\n<ul>\n<li>What the skill does and how a run goes</li>\n<li>The part I'm most excited about: finding <strong>your app's own data</strong> that's worth caching</li>\n<li>A real before and after, including the part that got worse</li>",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-16T05:48:17+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/devpato/i-built-a-claude-code-skill-that-fixes-your-web-app-instead-of-just-scoring-it-6dg"
+      }
+    ]
+  },
+  {
+    "id": "f11a994454700176",
+    "title": "A doctor booking app for a small town in Bihar: what actually mattered",
+    "url": "https://dev.to/techfieldsolution/a-doctor-booking-app-for-a-small-town-in-bihar-what-actually-mattered-34hf",
+    "summary": "<p>Forbesganj is a small town in Bihar. Booking a doctor there used to mean travelling to the clinic, standing in line, and hoping your turn came before the doctor left. We built Doctor Help, an Android app for exactly this town.</p>\n\n<h2>\n  \n  \n  What the app does\n</h2>\n\n<p>Patients book doctors and lab tests from their phone. Lab samples are collected from home. Payment happens online. A token number tells the patient when to come, instead of waiting in a crowd. The app also helps find blood donors, because in a small town that search usually happens through frantic phone calls.</p>\n\n<h2>\n  \n  \n  Design decisions for real users\n</h2>\n\n<p>Our users are not tech people. Many are booking for their parents. So: big buttons, simple language, minimal typing, and every important update also reachable without digging through menus. If a patient needs a tutorial, we failed.</p>\n\n<p>Android first, obviously. In Forbesganj, the phone in the pocket is an Android phone, often a budget one. React ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-16T05:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/techfieldsolution/a-doctor-booking-app-for-a-small-town-in-bihar-what-actually-mattered-34hf"
+      }
+    ]
+  },
+  {
+    "id": "86070bae614b90ee",
+    "title": "AI Just Gave Blind Users a New Pair of Eyes. The Price Is the Problem",
+    "url": "https://dev.to/faraz_farhan_83ed23a154a2/ai-just-gave-blind-users-a-new-pair-of-eyes-the-price-is-the-problem-11oe",
+    "summary": "<p>Imagine you cannot see the expiry date on a medicine bottle. You cannot read the menu in a restaurant. You cannot tell which bus just stopped in front of you, or whether the person smiling at you is a friend or a stranger.</p>\n\n<p>Now imagine you point your phone at the world, and a calm voice tells you what it sees. It reads the label, describes the room, tells you the bus number, and reads your child's homework out loud.</p>\n\n<p>That is not science fiction anymore. That is Be My Eyes, Seeing AI, Envision, and Ray-Ban Meta glasses, working today, in real homes, for real people. The miracle has arrived. The problem is who can afford it.</p>\n\n<h2>\n  \n  \n  What is actually happening\n</h2>\n\n<p>At least 2.2 billion people around the world have a vision impairment, of whom at least 1 billion have a vision impairment that could have been prevented or is yet to be addressed, according to the World Health Organization World Report on Vision. The WHO also reported that more than 1 billion pe",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-16T05:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/faraz_farhan_83ed23a154a2/ai-just-gave-blind-users-a-new-pair-of-eyes-the-price-is-the-problem-11oe"
+      }
+    ]
+  },
+  {
+    "id": "e580cc3856f874b0",
+    "title": "Why Your Website Images Are Still Too Large: A Practical Guide to Compression and Resizing",
+    "url": "https://dev.to/toolzenhub/why-your-website-images-are-still-too-large-a-practical-guide-to-compression-and-resizing-9e9",
+    "summary": "<p>You finish building a website.</p>\n\n<p>The layout looks good. The JavaScript works. The CSS is clean.</p>\n\n<p>But when you open the page on a mobile connection, the main image takes noticeably longer to load.</p>\n\n<p>You inspect the image and discover:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight plaintext\"><code>Filename: homepage-banner.png\nDimensions: 4000 × 2500\nFile size: 7.8 MB\nDisplayed size: 800 × 500 CSS pixels\n</code></pre>\n\n</div>\n\n\n\n<p>The browser is downloading an image containing 10 million pixels, even though the page displays it in a much smaller area.</p>\n\n<p>This is a common website optimization problem.</p>\n\n<p>Before introducing complicated performance tooling, we can often make meaningful improvements by understanding image dimensions, file formats, and compression.</p>\n\n<p>Let's work through a practical approach.</p>\n\n<h2>\n  \n  \n  1. Why image dimensions matter\n</h2>\n\n<p>An image has pixel dimensions.</p>\n\n<p>For example:<br />\n</",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-16T04:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/toolzenhub/why-your-website-images-are-still-too-large-a-practical-guide-to-compression-and-resizing-9e9"
+      }
+    ]
+  },
+  {
+    "id": "87bf573242756a71",
+    "title": "Azure SQL Failover Groups vs Active Geo-Replication: Disaster Recovery Compared",
+    "url": "https://dev.to/lingamsuyambu/azure-sql-failover-groups-vs-active-geo-replication-disaster-recovery-compared-42gc",
+    "summary": "<p><em>Originally published at <a href=\"https://sqlcloudlab.blogspot.com/2026/11/azure-sql-failover-groups-vs-active-geo.html\" rel=\"noopener noreferrer\">SQL &amp; Cloud Lab</a>.</em></p>\n\n<p><em>This post was drafted with AI assistance.</em></p>\n\n<p>Azure SQL Database already keeps your database highly available inside a region. But what if a whole region has an outage? For cross-region disaster recovery, Azure offers two closely related features: <strong>active geo-replication</strong> and <strong>failover groups</strong>. Both keep a readable copy of your database in another region; they differ in scope, endpoints and how failover is handled.</p>\n\n<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsjkeqq6ut0qr7vbdofxj.webp\"><img alt=\"Azure SQL failover groups vs active geo-replication comparison\" height=\"420\" src=\"https://m",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-16T04:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/lingamsuyambu/azure-sql-failover-groups-vs-active-geo-replication-disaster-recovery-compared-42gc"
+      }
+    ]
+  },
+  {
+    "id": "c6cd6298baca8d61",
+    "title": "Canonical Tag",
+    "url": "https://dev.to/salauddinahmed/canonical-tag-o6c",
+    "summary": "<p>This week Google Search Console sent me an email that looks like an error:</p>\n\n<blockquote>\n<p>Alternate page with proper canonical tag</p>\n</blockquote>\n\n<p>If you run a blog, your first reaction is probably the same as mine was: something is broken, and I need to fix it today.</p>\n\n<p>Most of the time, nothing is broken. Here is what that message actually means, and the one check that tells you whether to worry.</p>\n\n<h2>\n  \n  \n  What Google is really saying\n</h2>\n\n<p>Google found two versions of the same page. On Blogger, for example, there is the normal page and an alternate version of it. The alternate version carries a canonical tag that points to the main page, saying: \"the real version lives over there.\"</p>\n\n<p>Google is telling you it read that tag, believed it, and indexed the main page instead of the alternate one.</p>\n\n<p>That is the system working exactly as designed. The word \"alternate\" makes it sound like a problem. It is not. It is a report, not an error.</p>\n\n<h2",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-16T04:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/salauddinahmed/canonical-tag-o6c"
+      }
+    ]
+  },
+  {
+    "id": "327b510d1e05dbea",
+    "title": "How I stopped a Unity WebGL game crashing on iOS Safari",
+    "url": "https://dev.to/whitecubestudios/how-i-stopped-a-unity-webgl-game-crashing-on-ios-safari-20l2",
+    "summary": "<p>Dragon City is a Unity 2022.3 game portal that ships as a WebGL build inside a Progressive Web App. On desktop browsers and Android it ran well. On iOS Safari it crashed every so often with out-of-memory errors, which on a phone just looks like the page reloading in the middle of play.</p>\n\n<p>The fix was to bring peak memory under 200 MB. After that the crashes stopped. Here's what made the difference.</p>\n\n<h2>\n  \n  \n  Why iOS Safari is the hard case\n</h2>\n\n<p>A Unity WebGL build keeps its whole managed and native heap in one block of WebAssembly memory. When that block needs to grow, the browser has to find room for a bigger one, and iOS gives a single tab much less room than a desktop browser does. So a build that peaks a little too high, or grows at the wrong moment, gets the tab killed.</p>\n\n<p>That means two things matter: how high memory peaks, and how it grows.</p>\n\n<h2>\n  \n  \n  1. Set the heap on purpose\n</h2>\n\n<p>Unity's WebGL Player Settings let you set the initial heap ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-16T04:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/whitecubestudios/how-i-stopped-a-unity-webgl-game-crashing-on-ios-safari-20l2"
+      }
+    ]
+  },
+  {
+    "id": "de0fd0bcdbf334f7",
+    "title": "FL Studio's project-file code execution flaw: what is known, what is not, and how to check your machines",
+    "url": "https://dev.to/loginsoft/fl-studios-project-file-code-execution-flaw-what-is-known-what-is-not-and-how-to-check-your-3h53",
+    "summary": "<p>Image-Line has fixed a code execution flaw that affects every FL Studio release from FruityLoops 2.7 through 2026.1. The vendor's advisory says that opening a crafted .flp project or .zip project archive containing an affected plugin or component could run arbitrary code on the host. The fix ships in FL Studio 2026.2. This post summarizes the public facts, notes what remains unconfirmed, and includes two snippets you can run today.&nbsp;</p>\n\n<p>The short version: this is a local, user-interaction bug. Nothing in the public record suggests it can be triggered remotely without someone opening a file, which shapes both the risk and the response.&nbsp;</p>\n\n<h2>\n  \n  \n  What is confirmed&nbsp;\n</h2>\n\n<ul>\n<li>Location: a shared bitmap parser used to load images, including by FL Studio, BeepMap and Harmor.&nbsp;</li>\n<li>Trigger: opening a malicious third-party project. User interaction is required and the vector is local.&nbsp;</li>\n<li>Fix: FL Studio 2026.2, free for licensed and tria",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-16T04:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/loginsoft/fl-studios-project-file-code-execution-flaw-what-is-known-what-is-not-and-how-to-check-your-3h53"
+      }
+    ]
+  },
+  {
+    "id": "dfde204f95ddbc7c",
+    "title": "UFW without the lockout: the order of commands that matters",
+    "url": "https://dev.to/bigdomainhost/ufw-without-the-lockout-the-order-of-commands-that-matters-3k82",
+    "summary": "<p>UFW is the friendliest firewall on Ubuntu, and it has exactly one way to hurt you on a remote server: enable it before it knows about SSH. Once enabled, the default policy denies every incoming connection, and the SSH session you are typing in can be the first thing to go.</p>\n\n<p>The fix is not a clever rule. It is the order.</p>\n\n<h2>\n  \n  \n  The five commands, in this order\n</h2>\n\n\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight shell\"><code>sudo ufw status verbose          <span class=\"c\"># 1. where you start (fresh Ubuntu: Status: inactive)</span>\nsudo ufw allow OpenSSH           <span class=\"c\"># 2. SSH first, while the firewall is still off</span>\nsudo ufw --dry-run <span class=\"nb\">enable</span>        <span class=\"c\"># 3. optional: print what would be applied</span>\nsudo ufw <span class=\"nb\">enable</span>                  <span class=\"c\"># 4. answer y to the SSH warning</span>\nsudo ufw status verbose          <span class=\"c\"># 5. confirm</span>\n</code></pre",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-16T04:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/bigdomainhost/ufw-without-the-lockout-the-order-of-commands-that-matters-3k82"
+      }
+    ]
+  },
+  {
+    "id": "7596d26f6ed9d258",
+    "title": "frame-sizing",
+    "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+    "summary": "<p>The <code>frame-sizing</code> CSS property makes the horizontal or vertical size of an &#60;iframe&#60; that of its embedded document.</p>\n<hr />\n<p><small><a href=\"https://css-tricks.com/almanac/properties/f/frame-sizing/\" rel=\"nofollow\">frame-sizing</a> originally handwritten and published with love on <a href=\"https://css-tricks.com\" rel=\"nofollow\">CSS-Tricks</a>. You should really <a href=\"https://css-tricks.com/newsletters/\">get the newsletter</a> as well.</p>",
+    "category": "dev",
+    "source_name": "CSS-Tricks",
+    "published": "2026-12-15T14:50:05+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CSS-Tricks",
+        "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/"
+      }
+    ]
+  },
+  {
+    "id": "dd247f0b66872c00",
+    "title": "Debugging Mobile Applications On Real Devices",
+    "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+    "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
+    "category": "dev",
+    "source_name": "Smashing Magazine",
+    "published": "2026-12-15T10:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Smashing Magazine",
+        "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"
+      }
+    ]
+  },
+  {
+    "id": "7b99ba4895dc5906",
+    "title": "Building Databricks’ cross-cloud billing and rating engine",
+    "url": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+    "summary": "Every Databricks customer expects one bill, even when their usage spans AWS, Azure,...",
+    "category": "dev",
+    "source_name": "Databricks Engineering",
+    "published": "2026-12-16T04:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Databricks Engineering",
+        "url": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine"
+      }
+    ]
+  },
+  {
+    "id": "7e42acef9d9afca2",
+    "title": "How EOS built an AI agent for field service",
+    "url": "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service",
+    "summary": "When an EOS machine goes down at a customer site, the fix has often been found before,...",
+    "category": "dev",
+    "source_name": "Databricks Engineering",
+    "published": "2026-12-15T20:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Databricks Engineering",
+        "url": "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service"
+      }
+    ]
+  },
+  {
+    "id": "e0599a0b89a1fb43",
+    "title": "Building self-improving agents with Issue Detection powered by MLflow",
+    "url": "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow",
+    "summary": "Building self-improving agents starts with automating how you detect and learn from failures...",
+    "category": "dev",
+    "source_name": "Databricks Engineering",
+    "published": "2026-12-15T15:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Databricks Engineering",
+        "url": "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow"
+      }
+    ]
+  },
+  {
+    "id": "053526b48eba32b3",
+    "title": "Ask don’t wait: four ways organizations are putting Databricks Genie to work",
+    "url": "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
+    "summary": "Most organizations that invest in Databricks naturally see the earliest returns through their data teams...",
+    "category": "dev",
+    "source_name": "Databricks Engineering",
+    "published": "2026-12-15T13:20:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Databricks Engineering",
+        "url": "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work"
+      }
+    ]
+  },
+  {
+    "id": "a0d61c21fb29eb56",
+    "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+    "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+    "summary": "<img alt=\"Full-resolution game screenshot from Gears of War: E-Day with RTX Mega Geometry enabled.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/game-dev-dec-2026-gears-featured-768x432.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"game-dev-dec-2026-gears-featured\" width=\"768\" />This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes...",
+    "category": "dev",
+    "source_name": "Nvidia Developer Blog",
+    "published": "2026-12-15T18:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Nvidia Developer Blog",
+        "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/"
+      }
+    ]
+  },
+  {
+    "id": "d739241049488d87",
+    "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"338\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-tech-blog-nemotron-3-5-decision-600x338-6062924.gif\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"agentic-ai-tech-blog-nemotron-3-5-decision-600x338-6062924\" width=\"600\" />Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
+    "category": "dev",
+    "source_name": "Nvidia Developer Blog",
+    "published": "2026-12-15T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Nvidia Developer Blog",
+        "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+      }
+    ]
+  },
+  {
+    "id": "d621213ecc9970c8",
+    "title": "Device Authorization Grant vs. CIBA: Who Moves the Session?",
+    "url": "https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/",
+    "summary": "While both the Device Authorization and CIBA flows use a secondary device, they cover different use cases. Learn more.",
+    "category": "dev",
+    "source_name": "Auth0 Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Auth0 Blog",
+        "url": "https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/"
+      }
+    ]
+  },
+  {
+    "id": "32fbbaf4e19a7523",
+    "title": "Future-Proof Your Apps Now for Post-Quantum Identity with OIDC",
+    "url": "https://developer.okta.com/blog/2026/12/15/post-quantum-identity/",
+    "summary": "Compare SAML vs OIDC for post-quantum crypto agility, and follow our guide to migrate your apps before quantum threats arrive.",
+    "category": "dev",
+    "source_name": "Okta Developer Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Okta Developer Blog",
+        "url": "https://developer.okta.com/blog/2026/12/15/post-quantum-identity/"
+      }
+    ]
+  },
+  {
+    "id": "0f73a1797016e306",
+    "title": "The Race From Disclosure to Exploit: Inside Fastly's Threat Insights Report",
+    "url": "https://www.fastly.com/blog/exploits-in-hours-fastly-threat-insights-report/",
+    "summary": "Exploit attempts arrive in hours, old CVEs still get probed, and half of all requests are automated. See what Fastly's latest Threat Insights Report found.",
+    "category": "cloud",
+    "source_name": "Fastly Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Fastly Blog",
+        "url": "https://www.fastly.com/blog/exploits-in-hours-fastly-threat-insights-report/"
+      }
+    ]
+  },
+  {
+    "id": "eb3653d272d21279",
+    "title": "Own Your State, Stay Resilient: Running Spacelift With Your Own Backend",
+    "url": "https://spacelift.io/blog/running-spacelift-with-your-own-backend",
+    "summary": "When your IaC platform holds your state, its outage is yours. Run Spacelift on your own backend and keep policy checks on every run.",
+    "category": "devops",
+    "source_name": "Spacelift Blog",
+    "published": "2026-12-15T19:23:17+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Spacelift Blog",
+        "url": "https://spacelift.io/blog/running-spacelift-with-your-own-backend"
+      }
+    ]
+  },
+  {
+    "id": "55f1300e5227fd80",
+    "title": "Pulumi + Entire: Infrastructure workflows for humans and agents",
+    "url": "https://www.pulumi.com/blog/entire/",
+    "summary": "<img src=\"https://www.pulumi.com/images/generated/blog/entire/index.png\" />\n<p>Most of us aren&rsquo;t typing much code anymore. Coding agents write it, often more of it than any of us could ever read line by line. Writing the code is no longer the bottleneck. Reviewing it and shipping it safely are.</p>\n<p>Infrastructure makes this harder; a two-line diff can look harmless, yet still replace a production database. Reviewers need more than the code, they need to know what the change will do in the cloud, why it was made, and whether it&rsquo;s safe to merge.</p>\n<p>Today we&rsquo;re announcing the Pulumi integration with <a href=\"https://entire.com\">Entire</a>, the agentic Git forge. Engineers and agents working in Entire repositories can now:</p>\n<ul>\n<li>Preview infrastructure changes on every <a href=\"https://docs.entire.com/guides/trails/overview\">Entire trail</a> and report the results as checks</li>\n<li>Block merges when a Pulumi check fails with Entire gates</li>\n<li>Run <a href",
+    "category": "devops",
+    "source_name": "Pulumi Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Pulumi Blog",
+        "url": "https://www.pulumi.com/blog/entire/"
+      }
+    ]
+  },
+  {
+    "id": "9fa56cefd348f35d",
+    "title": "Risky Business #864 -- IIS had a bad week",
+    "url": "https://risky.biz/RB864/",
+    "summary": "On our final weekly show for 2026 Patrick Gray and James Wilson are joined by Mark El-Khoury to talk through the week’s cybersecurity news, including:\n\n\n  IIS had a rough week\n  Using deception to trick AOFs may bear fruit\n  The Woolworths hack goes political in the stupidest possible way\n  Trump signs AI cybersecurity EO\n  Much, much more\n\n\nThis week’s show is brought to you by Push Security. Principal Security Researcher Jon Cave joins Patrick Gray to chat about the company’s threat intelligence leaderboard. It’s an analysis of the breakthrough rate of the current popular attacker tools and kits.\n\nRisky Business weekly will return on the afternoon of Wednesday, January 13 (AEDT… so Tuesday evening US time!)\n\nThis episode is also available on YouTube",
+    "category": "security",
+    "source_name": "Risky Business (Podcast)",
+    "published": "2026-12-16T04:43:53+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Risky Business (Podcast)",
+        "url": "https://risky.biz/RB864/"
+      }
+    ]
+  },
+  {
+    "id": "525bb336a1c6375a",
+    "title": "Inside Microsoft’s AI Agent Platform",
+    "url": "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
+    "summary": "Stop attackers from exploiting your AI apps (Sponsored)",
+    "category": "dev",
+    "source_name": "Alex Xu (ByteByteGo)",
+    "published": "2026-12-15T16:30:50+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Alex Xu (ByteByteGo)",
+        "url": "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform"
+      }
+    ]
+  },
+  {
+    "id": "274e0451c939ea5e",
+    "title": "50 things you should do on your website",
+    "url": "https://cassidoo.co/post/things-to-do-on-your-website/",
+    "summary": "If you have a website and you're not sure what to do with it... you've come to the right place!",
+    "category": "dev",
+    "source_name": "Cassidy Williams",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cassidy Williams",
+        "url": "https://cassidoo.co/post/things-to-do-on-your-website/"
+      }
+    ]
+  },
+  {
+    "id": "5d4f2fae04f6e531",
+    "title": "How Kotlin developers are using AI today",
+    "url": "https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/",
+    "summary": "What 623 developers told us about AI-assisted workflows, the quality of AI-generated Kotlin code, and Kotlin&#8217;s role in the age of agents AI coding tools have already become the new norm for many. But adoption alone tells us little about the day-to-day use of AI tools, the quality of AI-generated Kotlin code, or how much [&#8230;]",
+    "category": "dev",
+    "source_name": "Kotlin Blog",
+    "published": "2026-12-15T17:57:42+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Kotlin Blog",
+        "url": "https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/"
+      }
+    ]
+  },
+  {
+    "id": "291a1381cd9f2b99",
+    "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+    "url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+    "summary": "<p>Meet IDecisionClient, an experimental .NET API for decision models. Ask a model a fixed set of questions and get a probability for each option you give it, from a hosted or local provider.</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/\">Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET</a> appeared first on <a href=\"https://devblogs.microsoft.com/dotnet\">.NET Blog</a>.</p>",
+    "category": "dev",
+    "source_name": ".NET Blog",
+    "published": "2026-12-15T18:05:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": ".NET Blog",
+        "url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/"
+      }
+    ]
+  },
+  {
+    "id": "112818b40661d639",
+    "title": "Python 3.16.0 alpha 3 is now available",
+    "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
+    "summary": "Try Python 3.16.0 alpha 3, featuring the new ?? operator for supplying a fallback when a value is None.",
+    "category": "dev",
+    "source_name": "Python Insider",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Python Insider",
+        "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/"
+      }
+    ]
+  },
+  {
+    "id": "7904209489405c76",
+    "title": "Go Performance Optimization: A Complete Developer Guide",
+    "url": "https://blog.jetbrains.com/go/2026/12/15/go-performance-optimization/",
+    "summary": "In our interviews with Go developers, we’ve found that when it comes to performance optimization, they all follow a similar sequence. They reach for metrics, traces, and logs first, since these run all the time and can cheaply point them to slow services or request paths. Then, when they roughly know where to look, they [&#8230;]",
+    "category": "dev",
+    "source_name": "JetBrains Blog",
+    "published": "2026-12-15T15:22:42+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "JetBrains Blog",
+        "url": "https://blog.jetbrains.com/go/2026/12/15/go-performance-optimization/"
+      }
+    ]
+  },
+  {
+    "id": "a21dbd50bdc8099a",
+    "title": "Redefining the IDE: Intelligence, Delivered Everywhere",
+    "url": "https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/",
+    "summary": "Our strategy for the agentic software development lifecycle (SDLC): one code intelligence engine for you and your agents, and the tools to work with both, wherever they run. Developers are spending less and less time in their IDEs. As AI takes on much of what IDEs used to handle on their own, the traditional IDE [&#8230;]",
+    "category": "dev",
+    "source_name": "JetBrains Blog",
+    "published": "2026-12-15T13:57:37+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "JetBrains Blog",
+        "url": "https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/"
+      }
+    ]
+  },
+  {
+    "id": "f966c4b5676b437f",
+    "title": "4 questions to ask before fixing an AI reviewer's findings, and the humanness of saying \"no\"",
+    "url": "https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no",
+    "summary": "AI reviewers are worth running, but fixing everything they find isn't. 4 questions to ask before your coding agent fixes a finding, from several hundred PRs.",
+    "category": "dev",
+    "source_name": "Evil Martians Chronicles",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Evil Martians Chronicles",
+        "url": "https://evilmartians.com/chronicles/4-questions-to-ask-before-fixing-an-ai-reviewers-findings-and-the-humanness-of-saying-no"
+      }
+    ]
+  },
+  {
+    "id": "984997f884ed153b",
+    "title": "The 5 best time tracking apps in 2027",
+    "url": "https://zapier.com/blog/best-time-tracking-apps",
+    "summary": "If you spent an hour working on a client project, but no timer was around to track it, did you even do any work? (That's how that saying goes, right?) As a freelancer, I'm responsible for every aspect of my business, from client work to marketing to record-keeping and admin. I keep detailed records of how long every business task and client project takes me, which helps me price my services accurately and avoid overbooking my schedule. But whether you're a solopreneur like me or a 9-5 office wor",
+    "category": "dev",
+    "source_name": "Zapier Engineering",
+    "published": "2026-12-15T11:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Zapier Engineering",
+        "url": "https://zapier.com/blog/best-time-tracking-apps"
+      }
+    ]
+  },
+  {
+    "id": "a28fda3692b9bfe2",
+    "title": "The best video conferencing software for teams in 2027",
+    "url": "https://zapier.com/blog/best-video-conferencing-apps",
+    "summary": "Video meetings, at this point, should just be called \"meetings\"—it's the in-person meetings that are the exception now. It's true in remote companies, it's true in hybrid companies, and it's increasingly true in companies that mostly work in physical offices. Almost everyone collaborates with clients or fellow employees who happen to be off-site. So low-quality video calls aren't a niche problem—they're bad for productivity all around. Every dropped call is a major annoyance, and it's also not a",
+    "category": "dev",
+    "source_name": "Zapier Engineering",
+    "published": "2026-12-15T09:37:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Zapier Engineering",
+        "url": "https://zapier.com/blog/best-video-conferencing-apps"
+      }
+    ]
+  },
+  {
+    "id": "13517b39190596a3",
+    "title": "Gemini Canvas: What it is and how to use it",
+    "url": "https://zapier.com/blog/gemini-canvas",
+    "summary": "I recently got into vibe coding and found out Gemini Canvas could send an app straight to Google Sites. It sounded like a quick way to get something online without building a whole website around it, so I gave it a try. Gemini Canvas's app-sharing feature drew me in, but what kept me experimenting was how much I could do with one piece of content. What started as a recycling guide became an apartment flyer, a searchable infographic, a quiz, and even a short podcast. Here's everything you need to",
+    "category": "dev",
+    "source_name": "Zapier Engineering",
+    "published": "2026-12-15T05:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Zapier Engineering",
+        "url": "https://zapier.com/blog/gemini-canvas"
+      }
+    ]
+  },
+  {
+    "id": "d270175bb8b0e168",
+    "title": "The best large language models (LLMs) in 2027",
+    "url": "https://zapier.com/blog/best-llm",
+    "summary": "Large language models (LLMs) are the AI models that power chatbots like ChatGPT and Claude, coding tools like Claude Code and Codex, and other AI features like Google's AI Answers in search and Apple Intelligence. The same kind of model can draft an email, analyze a document, write code, and even direct apps on your computer. We're now a few years into the widespread availability of LLMs, and they've reshaped the way people work and learn.  While ChatGPT and Claude are household names, there are",
+    "category": "dev",
+    "source_name": "Zapier Engineering",
+    "published": "2026-12-15T04:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Zapier Engineering",
+        "url": "https://zapier.com/blog/best-llm"
+      }
+    ]
+  },
+  {
+    "id": "6c5fe2ffc3248eef",
+    "title": "Sentiment Analysis: First Steps With Python's NLTK Library",
+    "url": "https://realpython.com/python-nltk-sentiment-analysis/",
+    "summary": "Learn how to use Python's NLTK for sentiment analysis. You'll process and analyze text, then classify it with built-in and custom classifiers.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-15T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-nltk-sentiment-analysis/"
+      }
+    ]
+  },
+  {
+    "id": "0fa03cac71f42b57",
+    "title": "OrderedDict vs dict in Python: The Right Tool for the Job",
+    "url": "https://realpython.com/python-ordereddict/",
+    "summary": "Learn what Python's OrderedDict is, how it differs from a regular dict, and when its order-aware features still make it the right tool.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-15T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-ordereddict/"
+      }
+    ]
+  },
+  {
+    "id": "826b07e8d75187c1",
+    "title": "The k-Nearest Neighbors (kNN) Algorithm in Python",
+    "url": "https://realpython.com/knn-python/",
+    "summary": "Learn the k-Nearest Neighbors (kNN) algorithm in Python: implement kNN from scratch, tune its hyperparameters, and improve performance with bagging.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-15T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/knn-python/"
+      }
+    ]
+  },
+  {
+    "id": "edf6d634435e6fd3",
+    "title": "Python Command-Line Arguments",
+    "url": "https://realpython.com/python-command-line-arguments/",
+    "summary": "Learn how to handle Python command-line arguments with sys.argv, argparse, and Click to turn your programs into useful terminal tools.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-15T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-command-line-arguments/"
+      }
+    ]
+  },
+  {
+    "id": "bd08c8af9b9d4672",
+    "title": "DeepSeek V4.1 Flash 1214 Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-deepseek-v4-1-flash-1214/",
+    "summary": "Explore DeepSeek V4.1 Flash 1214's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-15T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/ai-benchmark-deepseek-v4-1-flash-1214/"
+      }
+    ]
+  },
+  {
+    "id": "c47fdcc64c94b088",
+    "title": "Build a Content Aggregator in Python",
+    "url": "https://realpython.com/build-a-content-aggregator-python/",
+    "summary": "Build a content aggregator in Python and Django that parses podcast RSS feeds and refreshes them on a schedule with django-apscheduler.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-15T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/build-a-content-aggregator-python/"
+      }
+    ]
+  },
+  {
+    "id": "e2e8ec3f9c3b1996",
+    "title": "Grow Your Python Developer Career With JavaScript",
+    "url": "https://realpython.com/python-developer-career-javascript/",
+    "summary": "Grow your Python developer career with JavaScript: see what happens to a Python set in JSON, and pick the RealJS career track that fits your work.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-15T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-developer-career-javascript/"
+      }
+    ]
+  },
+  {
+    "id": "a9e379ae089eba78",
+    "title": "Qt Designer and Python: Build Your GUI Applications Faster",
+    "url": "https://realpython.com/qt-designer-python/",
+    "summary": "Learn how to use Qt Designer to build Python GUIs with PyQt6. Create your main windows and dialogs visually, then load them in your app.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-15T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/qt-designer-python/"
+      }
+    ]
+  },
+  {
+    "id": "9ca23ffa8e7ed9ff",
+    "title": "C for Python Programmers",
+    "url": "https://realpython.com/c-for-python-programmers/",
+    "summary": "Learn C for Python programmers, from preprocessor directives to pointers, strings, and structs, so you can read and understand CPython's source code.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-15T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/c-for-python-programmers/"
+      }
+    ]
+  },
+  {
+    "id": "036260d1405619b2",
+    "title": "Logistic Regression in Python",
+    "url": "https://realpython.com/logistic-regression-python/",
+    "summary": "Get started with logistic regression in Python. You'll create, evaluate, and apply a classification model with scikit-learn and statsmodels.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-15T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/logistic-regression-python/"
+      }
+    ]
+  },
+  {
+    "id": "90f0b8fe46a22bbb",
+    "title": "Understanding Python Namespace Packages",
+    "url": "https://realpython.com/courses/understanding-python-namespace-packages/",
+    "summary": "Learn what Python namespace packages are, how they differ from regular packages, and how to build, publish, and install them with uv.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-15T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/courses/understanding-python-namespace-packages/"
+      }
+    ]
+  },
+  {
+    "id": "aa4b5517cf5afbfe",
+    "title": "Quiz: How to Implement a Python Stack",
+    "url": "https://realpython.com/quizzes/how-to-implement-python-stack/",
+    "summary": "Test your understanding of Python stacks, from LIFO basics to choosing between list, deque, and LifoQueue for regular and threaded code.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-15T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/how-to-implement-python-stack/"
+      }
+    ]
+  },
+  {
+    "id": "f939520def4b1089",
+    "title": "CodeSOD: A True UI Library",
+    "url": "https://thedailywtf.com/articles/a-true-ui-library",
+    "summary": "<p><strong>Ryan</strong>'s company purchased a suite of libraries from a vendor, and that vendor had an <em>interesting</em> approach to making sure their tools were extensible.</p>\n<p>For example, there was a grid view UI widget. This grid view widget had an attached column chooser widget, which would let the end user decide which columns they wanted to see. But as a developer, you might not want them to be able to hide <em>all</em> of the columns, so each column had an \"exclude from column picker\" field. Now, you or I might choose to make that a boolean, but that's because we're not thinking about extensibility, and the importance of <code>FILE_NOT_FOUND</code>. So this vendor didn't make it a boolean, they made it an enum:</p>\n<pre><code class=\"language-csharp\"><span class=\"hljs-built_in\">enum</span> ExcludeFromColumnChooser\n{\n    True,\n    False\n};\n</code></pre>\n<p>This was C#, so just making an enumerated type to replace a boolean is already a pretty solid WTF, but it's also somet",
+    "category": "dev",
+    "source_name": "The Daily WTF",
+    "published": "2026-12-15T06:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Daily WTF",
+        "url": "https://thedailywtf.com/articles/a-true-ui-library"
+      }
+    ]
+  },
+  {
+    "id": "38d89b198b938aa3",
+    "title": "A Synth, a Timeline Editor and a CMS for One: The Custom Tools Behind Orchestrated",
+    "url": "https://tympanus.net/codrops/2026/12/15/orchestrated/",
+    "summary": "A synth, a GSAP timeline editor and a case CMS, built with AI to tune every detail of the Orchestrated portfolio.",
+    "category": "dev",
+    "source_name": "Codrops",
+    "published": "2026-12-15T15:20:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Codrops",
+        "url": "https://tympanus.net/codrops/2026/12/15/orchestrated/"
+      }
+    ]
+  },
+  {
+    "id": "2608d939647a3a98",
+    "title": "Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills",
+    "url": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
+    "summary": "Today, we're sharing the latest updates to Android CLI.",
+    "category": "dev",
+    "source_name": "Android Developers Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Android Developers Blog",
+        "url": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling"
+      }
+    ]
+  },
+  {
+    "id": "0c4bd22be4a54145",
+    "title": "Catching Jetpack Compose performance gotchas with your AI coding agent",
+    "url": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent",
+    "summary": "On a modern 120 Hz Android phone, your app gets roughly 8.3 milliseconds to produce each frame. Meet that metric every time and everything feels smooth. Miss it, and your users feel the stutter right away.",
+    "category": "dev",
+    "source_name": "Android Developers Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Android Developers Blog",
+        "url": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent"
+      }
+    ]
+  },
+  {
+    "id": "de04ca7ffdc404e6",
+    "title": "Introducing the Refreshed AndroidX Biometric Libraries: Built for Jetpack Compose and Modern Android",
+    "url": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android",
+    "summary": "Today, we are thrilled to announce the release of the refreshed AndroidX Biometric (version 1.4.0) and the brand-new AndroidX Biometric Compose (version 1.4.0) libraries, redesigned from the ground up for modern Android app development.",
+    "category": "dev",
+    "source_name": "Android Developers Blog",
+    "published": "2026-12-15T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Android Developers Blog",
+        "url": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android"
+      }
+    ]
+  }
+]

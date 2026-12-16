@@ -9,7 +9,7 @@
     <link>https://decodethestack.com/</link>
     <language>en-US</language>
     <description>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 10:19:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:12:18 +0000</lastBuildDate>
     <atom:link href="https://decodethestack.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Decode the Stack</itunes:author>
     <itunes:summary>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</itunes:summary>
@@ -28,6 +28,20 @@
       <title>Decode the Stack</title>
       <link>https://decodethestack.com/</link>
     </image>
+    <item>
+      <title>Faster software needs clearer boundaries</title>
+      <description>The strongest theme in this briefing is a separation of concerns: applications become more responsive when expensive work leaves the critical path, while AI agents become more manageable when execution, permissions, and accountability are explicit.…</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://decodethestack.com/podcast/audio/2026-12-16.mp3?v=dd191b9604c0" length="11560168" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://decodethestack.com/podcast/audio/2026-12-16.mp3</guid>
+      <link>https://decodethestack.com/posts/2026-12-16-daily/</link>
+      <itunes:author>Decode the Stack</itunes:author>
+      <itunes:summary>The strongest theme in this briefing is a separation of concerns: applications become more responsive when expensive work leaves the critical path, while AI agents become more manageable when execution, permissions, and accountability are explicit.…</itunes:summary>
+      <itunes:duration>963</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://decodethestack.com/podcast/chapters/2026-12-16.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>Automation expands, but verification remains the hard part</title>
       <description>Tuesday’s reporting connects growing automation ambitions with a persistent engineering constraint: useful results must remain verifiable, reviewable, and tied to the right owner. Agent integrations and maintenance tools promise broader reach, while…</description>
