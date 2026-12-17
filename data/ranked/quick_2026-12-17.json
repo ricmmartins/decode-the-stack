@@ -1,0 +1,532 @@
+[
+  {
+    "id": "1878ef43f145f1ce",
+    "title": "RefDesk: a local, read-only docs index for AI coding assistants, in one Rust binary",
+    "url": "https://dev.to/bijay_shrestha_c545537503/refdesk-a-local-read-only-docs-index-for-ai-coding-assistants-in-one-rust-binary-3o1j",
+    "summary": "<p>RefDesk: a local, read-only docs index for AI coding assistants, in one Rust binary</p>\n\n<p>AI coding assistants have one recurring failure: they guess. Ask about a library and you get an API from two versions ago, or a function that never existed. The usual fix is to paste docs into the chat, which burns context and still misses the page you needed.</p>\n\n<p>I wanted the assistant to look things up the way I do: search the real docs, read the relevant section, move on. So I built RefDesk (<a href=\"https://github.com/Bijay-Shre-stha/refdesk\" rel=\"noopener noreferrer\">https://github.com/Bijay-Shre-stha/refdesk</a>).</p>\n\n<p>WHAT IT IS</p>\n\n<p>RefDesk crawls the documentation sites you choose, stores them on your machine (SQLite + Tantivy), and serves them to your assistant through a read-only MCP server. It's one native binary: no Docker, Python, Node or hosted backend.</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight plaintext\"><code>cargo install refdesk\nrefdesk ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-17T13:09:13+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/bijay_shrestha_c545537503/refdesk-a-local-read-only-docs-index-for-ai-coding-assistants-in-one-rust-binary-3o1j"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "3cc07e02a86cbfa2",
+    "title": "Reducing WAN DNS Attack Surface While Patching CVE-2026-151937",
+    "url": "https://dev.to/ioneyrezende/reducing-wan-dns-attack-surface-while-patching-cve-2026-151937-2amd",
+    "summary": "<h1>\n  \n  \n  Reducing WAN DNS Attack Surface While Patching CVE-2026-151937\n</h1>\n\n<h2>\n  \n  \n  Firmware remains the primary control\n</h2>\n\n<p>CVE-2026-151937 is a stack overflow in the DrayOS DNS response handler on affected DrayTek Vigor routers. INCIBE recommends firmware 4.4.6.4 or later compatible firmware, and the CVE.org and NVD references point to an official fixed archive for Vigor2962. Network restrictions can lower risk during a maintenance delay, but the reviewed sources do not identify them as a vendor-confirmed replacement for the update. The aim of this guide is to reduce opportunity while the permanent fix is scheduled.</p>\n\n<h2>\n  \n  \n  Restrict who can send DNS replies\n</h2>\n\n<p>The public research repository by yikesoftware says its crafted trigger uses UDP traffic from source port 53 to the router WAN interface and can target any destination port. Many networks only expect DNS replies from configured recursive resolvers. Accepting response-shaped traffic from arbitr",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-17T13:08:55+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ioneyrezende/reducing-wan-dns-attack-surface-while-patching-cve-2026-151937-2amd"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "a391cfac7311d8eb",
+    "title": "How I Built a Zero-Dependency Scholarship Eligibility Engine in Next.js App Router & TypeScript",
+    "url": "https://dev.to/sayandeepghosh/how-i-built-a-zero-dependency-scholarship-eligibility-engine-in-nextjs-app-router-typescript-208h",
+    "summary": "<p>Students in West Bengal often lose out on government scholarships not because they aren't eligible, but because the rules are scattered across multiple portals—and applying to two schemes at once triggers Aadhaar/PFMS deduplication.</p>\n\n<p>To solve this, I built the <strong><a href=\"https://www.mycollegegyd.com/tools/wb-scholarship-eligibility-checker\" rel=\"noopener noreferrer\">West Bengal Scholarship Eligibility Checker 2026–27</a></strong> on MyCollegeGYD using <strong>Next.js App Router</strong> and a <strong>zero-dependency pure TypeScript rule engine</strong>.</p>\n\n<p>Here is a quick breakdown of the architecture, the edge cases I had to model, and how I kept the page SSR-friendly for search engines.</p>\n\n\n\n\n<h2>\n  \n  \n  1. The Domain Problem (Real-World Edge Cases)\n</h2>\n\n<p>Modeling government scholarship rules isn't just a simple <code>if (marks &gt;= 60)</code> check. In West Bengal, the logic has several strict branching rules:</p>\n\n<ul>\n<li>\n<strong>The Minority Portal S",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-17T13:08:45+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/sayandeepghosh/how-i-built-a-zero-dependency-scholarship-eligibility-engine-in-nextjs-app-router-typescript-208h"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "efabb7406ce98ce7",
+    "title": "An AI Agent Improved a Quantum Circuit Inside a Checked Loop",
+    "url": "https://dev.to/aahyouoos/an-ai-agent-improved-a-quantum-circuit-inside-a-checked-loop-a2d",
+    "summary": "<p>Most people picture an AI agent as a clever guesser. Give it a goal, let it try things, and hope the good ideas outnumber the bad ones. The trouble is that a bad idea costs nothing to propose and a lot to check. In a hard optimization problem, the bottleneck is often not generating ideas. It is knowing which ideas are worth keeping.</p>\n\n<p>A new arXiv paper, <a href=\"https://arxiv.org/abs/2612.20052\" rel=\"noopener noreferrer\">Agentic AI Optimization of a Verifiable 1/sqrt(x) Quantum Circuit</a>, makes that point with an unusual test case: a quantum circuit, scored by a competition's official verifier.</p>\n\n<h2>\n  \n  \n  The problem: a verifier that checks by sampling\n</h2>\n\n<p>Google's Kaggle competition asks participants to find better ways to translate three quantum subroutines into the basic operations a quantum computer runs. One of them applies a phase (a rotation of a quantum state's angle) to every number in a huge range. It is a core step in Coulomb simulations, which model ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-17T13:07:39+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/aahyouoos/an-ai-agent-improved-a-quantum-circuit-inside-a-checked-loop-a2d"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "a955a57dcee9d57e",
+    "title": "Chrome sends your no-SameSite cookie cross-site for two minutes after it's set",
+    "url": "https://dev.to/rapls/chrome-sends-your-no-samesite-cookie-cross-site-for-two-minutes-after-its-set-mkh",
+    "summary": "<p>Chrome treats a cookie without a <code>SameSite</code> attribute as <code>SameSite=Lax</code>. Lax cookies aren't sent on cross-site POST requests.</p>\n\n<p>There's an exception. For about two minutes after a cookie is set, Chrome still sends it on a cross-site top-level POST.</p>\n\n<p>I measured exactly which requests get it, and when.</p>\n\n<h2>\n  \n  \n  Why I looked\n</h2>\n\n<p>I build WordPress plugins. WordPress 7.1.2 sets its login cookies with <code>setcookie()</code> and no <code>SameSite</code> attribute (it does set <code>HttpOnly</code>, and <code>Secure</code> on HTTPS). WordPress protects against CSRF with nonces, so this isn't a hole by itself. But if you rely on \"Chrome defaults to Lax\" as your CSRF protection, the two minutes after login aren't covered.</p>\n\n<h2>\n  \n  \n  The setup\n</h2>\n\n<ul>\n<li>Chromium 153.0.8010.12 via Playwright 1.63.0, headless</li>\n<li>Two Node.js servers: the \"site\" on <code>http://127.0.0.1:8841</code> and the \"attacker\" page on <code>http://local",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-17T13:07:27+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/rapls/chrome-sends-your-no-samesite-cookie-cross-site-for-two-minutes-after-its-set-mkh"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "f4590a1101ccfb65",
+    "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+    "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+    "summary": "<img alt=\"Person at a workstation with four monitors showing financial charts, maps, and dashboards.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/holoscan-finance-market-data-cover-768x432.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"holoscan-finance-market-data-cover\" width=\"768\" />Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window...",
+    "category": "dev",
+    "source_name": "Nvidia Developer Blog",
+    "published": "2026-12-16T17:00:00+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Nvidia Developer Blog",
+        "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/"
+      },
+      {
+        "name": "Nvidia Developer Blog",
+        "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/"
+      },
+      {
+        "name": "Nvidia Developer Blog",
+        "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "8551e9a0a53d4497",
+    "title": "Pelican Panel 1.0 Uses Filament to Manage Game Servers",
+    "url": "https://laravel-news.com/pelican-panel-1-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/pelican-panel-1-0\"><img alt=\"Pelican Panel 1.0 Uses Filament to Manage Game Servers\" src=\"https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/2026-12-16-pelican-panel-1-0-ufborkji.png\" /></a></p>\n                                        <hr />\n\n                    <p>Pelican Panel 1.0 is a free, open source game server panel built on Laravel 13 and Filament 5. See how it runs Minecraft and other games in Docker.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/pelican-panel-1-0\">Pelican Panel 1.0 Uses Filament to Manage Game Servers</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-12-16T15:30:00+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-rust-go-0-4-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/pelican-panel-1-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-13-47-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "9e53ef073d3fcd9b",
+    "title": "FedRAMP compliance: The boundaries that most often get missed",
+    "url": "https://thenewstack.io/fedramp-authorization-boundary-compliance/",
+    "summary": "<img alt=\"Abstract digital waves of glowing blue and magenta particles curving against a dark background, symbolizing FedRAMP cloud authorization boundaries.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/96479f08-getty-images-ftowcxy_fxe-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>On December 7, FedRAMP&#8217;s vulnerability detection and response (VDR) and vulnerability evaluation and reporting (VER) rules became mandatory for every</p>\n<p>The post <a href=\"https://thenewstack.io/fedramp-authorization-boundary-compliance/\">FedRAMP compliance: The boundaries that most often get missed</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-16T15:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/fedramp-authorization-boundary-compliance/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/bottlerocket-minimal-container-os/"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "ea0ea54be434cce9",
+    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+    "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\n\"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-17T08:47:35+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+      }
+    ],
+    "score": 19.95
+  },
+  {
+    "id": "440325e8b69a7028",
+    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired.\n\n\"The incident that",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-17T08:01:26+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+      }
+    ],
+    "score": 19.95
+  },
+  {
+    "id": "2fa3f638da30d34d",
+    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+    "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.\n\nThe module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-17T07:14:15+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+      }
+    ],
+    "score": 19.95
+  },
+  {
+    "id": "9b3086bf73645b45",
+    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.\n\nThe activity, observed by Proofpoint between November 2025 and September 2026, revolves",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-17T08:30:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+      }
+    ],
+    "score": 19.94
+  },
+  {
+    "id": "333438cae8759f84",
+    "title": "Tesla spent 2026 quietly quitting the car business",
+    "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+    "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of impressive engineering under the hood but no clear reason to [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-17T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab"
+      }
+    ],
+    "score": 19.5
+  },
+  {
+    "id": "367cb81210f6aa46",
+    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+    "summary": "<p>Article URL: <a href=\"https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/\">https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50924548\">https://news.ycombinator.com/item?id=50924548</a></p>\n<p>Points: 493</p>\n<p># Comments: 136</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-16T19:19:40+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+      }
+    ],
+    "score": 19.46
+  },
+  {
+    "id": "a68e6c34c70678de",
+    "title": "Configuring and Debugging an Emulated STM32 With an AI Agent in CLion",
+    "url": "https://blog.jetbrains.com/clion/2026/12/renode-stm32/",
+    "summary": "Set up Renode, run an ST example, and fix a HardFault with just three prompts. You may want to quickly test your firmware but not have the appropriate board on your desk. Emulation tools like Renode can help you out in that case. Renode is an open-source framework from Antmicro that emulates popular MCU families, [&#8230;]",
+    "category": "dev",
+    "source_name": "JetBrains Blog",
+    "published": "2026-12-17T11:52:35+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "JetBrains Blog",
+        "url": "https://blog.jetbrains.com/clion/2026/12/renode-stm32/"
+      }
+    ],
+    "score": 19.24
+  },
+  {
+    "id": "fb851c85b7dfb5bf",
+    "title": "Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected",
+    "url": "https://thenewstack.io/anthropic-arm-hardware-standard/",
+    "summary": "<img alt=\"Two robotic arms and subtle digital networking overlay\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/77b9c5cd-getty-images-myh7w9jksyi-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Anthropic announced Wednesday that Arm is a leading co-developer of the Model Hardware Standard (MHS), extending the specification to let</p>\n<p>The post <a href=\"https://thenewstack.io/anthropic-arm-hardware-standard/\">Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-16T22:25:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/anthropic-arm-hardware-standard/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "86f02834e4560750",
+    "title": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
+    "url": "https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/pixel-react-terminal/en/headerimage/generatedHeaderImage-1797425168794.jpg\" /><p>Zenbu-labs has released Pixel, an open-source toolkit for building graphical terminal applications with a TypeScript React API and a Rust rendering engine using the kitty graphics protocol. It includes a Chromium WebView component and supports macOS and Linux. Windows works through WSL. It also underlies the company's terminal-browser project.</p> <i>By Daniel Curtis</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-16T15:38:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 17.99
+  },
+  {
+    "id": "fb54c32678752011",
+    "title": "Quiz: Structuring a Python Application",
+    "url": "https://realpython.com/quizzes/structuring-python-application/",
+    "summary": "Check your understanding of Python project layouts, from single-file scripts and installable packages to Django and Flask web apps.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-17T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/structuring-python-application/"
+      }
+    ],
+    "score": 17.31
+  },
+  {
+    "id": "7e6a5654c41732cc",
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-17T04:53:24+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+      }
+    ],
+    "score": 17.29
+  },
+  {
+    "id": "efa4213be5cc5c48",
+    "title": "Quiz: How to Run Parallel AI Agents With Git Worktrees",
+    "url": "https://realpython.com/quizzes/git-worktree-ai-agents/",
+    "summary": "Check your grasp of Git worktrees for running parallel AI coding agents, reviewing their branches, and resolving merge conflicts.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-17T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/git-worktree-ai-agents/"
+      }
+    ],
+    "score": 17.29
+  },
+  {
+    "id": "940207b03baf90a6",
+    "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+    "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions, and support TypeScript and Rust implementations.</p> <i>By Leela Kumili</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-16T14:56:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 17.12
+  },
+  {
+    "id": "88280b2d63a083dd",
+    "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
+    "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/articles/privacy-aware-mcp-servers-runbook/en/headerimage/privacy-aware-mcp-servers-runbook-header-1796984788822.jpg\" /><p>This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and limits, model-boundary controls, audit logging, and canary tests in CI. A synthetic customer-support example and reference implementation demonstrate how these measures reduce data exposure.</p> <i>By Adwait Arun Sathe, Saurabh Yergattikar</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-16T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "91d66b3e6667bf7f",
+    "title": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
+    "url": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/en/headerimage/generatedHeaderImage-1797020152724.jpg\" /><p>Jaeger, the CNCF-graduated distributed tracing project, has previewed its first integrated AI-assisted troubleshooting and GenAI observability experience. The experimental capabilities, available in Jaeger v2.22, combine an in-product natural-language assistant, native Model Context Protocol (MCP) tools, reusable diagnostic skills and specialised trace views for generative AI workloads.</p> <i>By Matt Saunders</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-16T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "853638ed2d3e722c",
+    "title": "Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture",
+    "url": "https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/cloudflare-git/en/headerimage/generatedHeaderImage-1797308113874.jpg\" /><p>Cloudflare has shared the engineering work behind scaling Artifacts, its Git hosting service, to more than 40 million repositories following a fivefold increase in just 90 days. The company now handles approximately 1.5 billion operations per month, with its growth driven largely by development platforms creating small, short-lived repositories on demand.</p> <i>By Matt Foster</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-16T07:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "9eb4e1cf85c84214",
+    "title": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days",
+    "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/",
+    "summary": "<img alt=\"Abstract illustration of a glowing digital globe surrounded by interconnected circuits and neon data streams, representing AI-powered cybersecurity.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"614\" src=\"https://cdn.thenewstack.io/media/2026/12/872c74d5-ghariza-mahavira-1rix0p5j17g-unsplash-1024x614.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Five security researchers and research groups discovered and reported more than 100 zero-day vulnerabilities during 48 hours of early access</p>\n<p>The post <a href=\"https://thenewstack.io/gemini-titanium-cybersecurity-model/\">Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-16T17:52:46+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "d16888450667aab7",
+    "title": "Frederic Lardinois is The New Stack’s new editor-in-chief",
+    "url": "https://thenewstack.io/frederic-lardinois-editor-in-chief/",
+    "summary": "<img alt=\"Frederic Lardinois seated onstage with Hovhannes Avoyan at Web Summit 2023.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"577\" src=\"https://cdn.thenewstack.io/media/2026/12/82f85afd-frederic-web-summit-2023-copy-1024x577.jpeg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Frederic has covered developer tools, cloud platforms and AI for 17 years at TechCrunch, ReadWriteWeb and TNS. Now he runs The New Stack.</p>\n<p>The post <a href=\"https://thenewstack.io/frederic-lardinois-editor-in-chief/\">Frederic Lardinois is The New Stack’s new editor-in-chief</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-16T17:00:39+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/frederic-lardinois-editor-in-chief/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "0d2d2d23ef6c3d51",
+    "title": "Kubernetes 1.38 conditional authorization, explained with Cedar",
+    "url": "https://thenewstack.io/kubernetes-conditional-authorization-cedar/",
+    "summary": "<img alt=\"In this episode of The New Stack Podcast, recorded at KubeCon + CloudNativeCon 2026 in Salt Lake City, Nick Lucchesi speaks with Lucas Käldström, a senior applied scientist on AWS’ open source Cedar team, about conditional authorization and its implications for securing Kubernetes workloads and AI agents.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/8ef8b732-thumbnail-30-1024x576.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>A Kubernetes role can let a deployment bot update an application. That&#8217;s useful right up until someone asks a more</p>\n<p>The post <a href=\"https://thenewstack.io/kubernetes-conditional-authorization-cedar/\">Kubernetes 1.38 conditional authorization, explained with Cedar</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-16T17:00:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/kubernetes-conditional-authorization-cedar/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "2cc51650d0cdbff0",
+    "title": "11 tech leaders share their best advice for developers in the age of AI agents",
+    "url": "https://thenewstack.io/developer-advice-ai-agents/",
+    "summary": "<img alt=\"Rows of people in bright clothes cheering against a gray backdrop, evoking a growing crowd of Linux users at work\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"762\" src=\"https://cdn.thenewstack.io/media/2026/10/60d245a1-curated-lifestyle-tkuj9o0ieyi-unsplash-1024x762.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California,</p>\n<p>The post <a href=\"https://thenewstack.io/developer-advice-ai-agents/\">11 tech leaders share their best advice for developers in the age of AI agents</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-16T17:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/developer-advice-ai-agents/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "e6f12523c4149ed8",
+    "title": "Google’s Gemini Decision 2 model glides to joint first on AI leaderboard. Nvidia’s open rival lands mid-table.",
+    "url": "https://thenewstack.io/gemini-decision-2-model-leaderboard/",
+    "summary": "<img alt=\"Illustration of a robot playing chess.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"640\" src=\"https://cdn.thenewstack.io/media/2026/12/45cef1fd-ayush-kumar-bb1c6n6eeck-unsplash-1024x640.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Decision models are all the rage. While traditional large language models (LLMs) are designed to generate content and reason through</p>\n<p>The post <a href=\"https://thenewstack.io/gemini-decision-2-model-leaderboard/\">Google&#8217;s Gemini Decision 2 model glides to joint first on AI leaderboard. Nvidia&#8217;s open rival lands mid-table.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-16T16:41:57+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/gemini-decision-2-model-leaderboard/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "1a8b738431e91a54",
+    "title": "GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code",
+    "url": "https://thenewstack.io/gpt-astra-upgrade-comparison/",
+    "summary": "<img alt=\"OpenAI GPT-6.3 official art\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"530\" src=\"https://cdn.thenewstack.io/media/2026/12/4b8f1bb2-screenshot-2026-12-15-at-16.11.22.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"842\" /><p>GPT-6.3 Astra came out on December 11 as the follow-up to GPT-6.2 Astra, OpenAI’s previous flagship model for coding work.</p>\n<p>The post <a href=\"https://thenewstack.io/gpt-astra-upgrade-comparison/\">GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-16T15:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/gpt-astra-upgrade-comparison/"
+      }
+    ],
+    "score": 17.0
+  }
+]

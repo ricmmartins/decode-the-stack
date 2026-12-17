@@ -1,0 +1,414 @@
+[
+  {
+    "id": "14d294b348138018",
+    "title": "discord.py cogs: split a bot into files without losing commands",
+    "url": "https://dev.to/mamalubitlal/discordpy-cogs-split-a-bot-into-files-without-losing-commands-meg",
+    "summary": "<p>Your Discord bot works fine in one file. Then it reaches twenty commands: the file gets long, two changes touch the same lines, and you move a group of commands into its own file. Suddenly the commands are gone and the log says <code>ExtensionNotFound</code>. In discord.py 2.x the tool for this is a cog.</p>\n\n<h2>\n  \n  \n  Folder layout\n</h2>\n\n\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight plaintext\"><code>bot.py\ncogs/\n    __init__.py\n    ping.py\n    moderation.py\n</code></pre>\n\n</div>\n\n\n\n<p><code>__init__.py</code> can be empty. It turns <code>cogs</code> into a package, so the dotted path <code>cogs.ping</code> resolves.</p>\n\n<h2>\n  \n  \n  A cog with a prefix command\n</h2>\n\n\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight python\"><code><span class=\"k\">from</span> <span class=\"n\">discord</span><span class=\"p\">.</span><span class=\"n\">ext</span> <span class=\"k\">import</span> <span class=\"n\">commands</span>\n\n<span class=\"k\">class</span> <span class=\"n",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-17T13:07:00+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/mamalubitlal/discordpy-cogs-split-a-bot-into-files-without-losing-commands-meg"
+      },
+      {
+        "name": "The Daily WTF",
+        "url": "https://thedailywtf.com/articles/less-than-plus"
+      },
+      {
+        "name": "The Daily WTF",
+        "url": "https://thedailywtf.com/articles/clarity-in-design"
+      }
+    ],
+    "score": 27.0
+  },
+  {
+    "id": "0748c7843d054fe0",
+    "title": "Testing and Deploying AI Agents to Production: Pytest, Strands Evals, FastAPI & AWS Bedrock AgentCore",
+    "url": "https://dev.to/aws-builders/testing-and-deploying-ai-agents-to-production-pytest-strands-evals-fastapi-aws-bedrock-3hhb",
+    "summary": "<p>Building an AI agent that works once in your terminal is easy. Making sure it doesn't silently break when you tweak a system prompt - and running it safely in production for real customers - is where most projects stall.</p>\n\n<p>In this <strong>final part (Part 4)</strong> of our series, we’ll wrap up our universal e-commerce AI agent with two production essentials:</p>\n\n<ol>\n<li>\n<strong>Two-Tier Testing:</strong> Fast, free offline unit tests with <strong>Pytest</strong> (mocking Claude's SSE stream) paired with automated <strong>LLM-as-a-Judge</strong> evaluations using <strong>Strands Evals</strong>.</li>\n<li>\n<strong>Production Deployment:</strong> Exposing the agent via <strong>FastAPI</strong> and deploying it to serverless, session - isolated micro-VMs on <strong>Amazon Bedrock AgentCore Runtime</strong>.</li>\n</ol>\n\n\n\n\n<h2>\n  \n  \n  Tier 1: Zero-Cost Offline Tests with Pytest\n</h2>\n\n<p>Every time you refactor your MCP server or connector logic, calling a live LLM API costs m",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-17T13:09:55+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/aws-builders/testing-and-deploying-ai-agents-to-production-pytest-strands-evals-fastapi-aws-bedrock-3hhb"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/shreyvijayvargiya/social-media-posting-automation-free-tools-apis-2027-1mlc"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "58bde766fa0168ee",
+    "title": "Robot cartesiani: la portata utile comincia dalla bilancia, non dal catalogo",
+    "url": "https://dev.to/robotpallettizzatori/robot-cartesiani-la-portata-utile-comincia-dalla-bilancia-non-dal-catalogo-45cg",
+    "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftfpzy550dafto17lx77e.jpg\"><img alt=\"Robot cartesiano a portale in montaggio: traversa, asse verticale e testa da pesare prima del calcolo della portata\" height=\"637\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftfpzy550dafto17lx77e.jpg\" width=\"800\" /></a><br />\n<em>Robot cartesiano a portale in montaggio: traversa, asse verticale e testa da pesare prima del calcolo della portata</em></p>\n\n<p>La prima domanda che faccio quando qualcuno mi mostra una scheda tecnica è quasi sempre la stessa. Quanto pesa tutto quello che sta in testa alla macchina? Non il collo, quello lo sanno tutti. Intendo la piastra, la staffa, i sensori, i",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-17T13:09:15+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/robotpallettizzatori/robot-cartesiani-la-portata-utile-comincia-dalla-bilancia-non-dal-catalogo-45cg"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/embedsbc/esp32-s31-linux-preview-runs-cpython-312-with-16-mb-of-psram-1gpn"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "2c481855f7ff5ece",
+    "title": "Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway",
+    "url": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway",
+    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/google/gemini-live-1\">Gemini Live 1</a> and <a href=\"https://vercel.com/ai-gateway/models/google/gemini-live-duplex-1\">Gemini Live Duplex 1</a> from Google are now available on AI Gateway. Both are real-time audio and video conversation models with more than 2,000 expressive voices, live camera and screen understanding, automatic implicit context caching, Google Search grounding, and SynthID audio watermarks.</p><p><b>Gemini Live 1 (</b><code><b>google/gemini-live-1</b></code><b>)</b> is built for production voice agents across 70+ languages, with stronger multilingual task completion, consistent speech over long sessions, and smooth narration while running multi-step tool calls.</p><p><b>Gemini Live Duplex 1 (</b><code><b>google/gemini-live-duplex-1</b></code><b>)</b> is Google's first full-duplex model for English, streaming audio, live video, and speech in parallel. Users can think out loud or acknowledge mid-sentence without cutting ",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-16T00:00:00+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/gemini-live-duplex-voice/"
+      },
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway"
+      },
+      {
+        "name": "DeepMind Blog",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "54d422e21868eb88",
+    "title": "You can now sign in to Vercel with your Claude account",
+    "url": "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel",
+    "summary": "<p>You can now sign in to Vercel with your Claude account. </p><p>To sign in, add the Vercel plugin in Claude, then sign up or sign in to Vercel with your Claude account as you connect. </p><p>Signing in and approving the connection are separate steps, so after you sign in, Vercel asks you to approve the connection.</p><p>Once the connection is approved, \"Continue with Claude\" appears as a sign-in option on the Vercel and v0 sign-in and sign-up pages.</p><div></div><p>If you already have a Vercel account, adding the plugin takes you to Vercel to sign in. Use your existing sign-in method or your Claude account, then approve the connection. The first time you sign in with Claude on an existing account, you confirm a code sent to your account email before Claude is added as a sign-in method.</p><p>New users can now sign up for Vercel with their Claude account, with no new password to create. Your Vercel team's requirements, like 2FA and SSO, still apply. You can re-authenticate or disconn",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-16T00:00:00+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel"
+      },
+      {
+        "name": "Supabase Blog",
+        "url": "https://supabase.com/blog/you-can-now-sign-in-to-supabase-with-your-claude-account"
+      },
+      {
+        "name": "Zapier Engineering",
+        "url": "https://zapier.com/blog/sign-in-to-zapier-with-claude"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "c1757651d1d41494",
+    "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
+    "url": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/",
+    "summary": "Key takeaways Spring Boot&#8217;s spring-boot-starter-opentelemetry and the OpenTelemetry community&#8217;s opentelemetry-spring-boot-starter configure different instrumentation paths, so choose one before copying dependencies or properties. Use Micrometer Observation for application operations in a Spring-managed observability setup, and use the...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-12-17T12:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/"
+      }
+    ],
+    "score": 19.51
+  },
+  {
+    "id": "4e970276c6036ad9",
+    "title": "How to Use HashiCorp Vault with Terraform",
+    "url": "https://spacelift.io/blog/hashicorp-vault-terraform",
+    "summary": "Learn how to use HashiCorp Vault with Terraform, configure the Vault provider, read static and dynamic secrets, and keep them out of state.",
+    "category": "devops",
+    "source_name": "Spacelift Blog",
+    "published": "2026-12-17T14:03:22+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Spacelift Blog",
+        "url": "https://spacelift.io/blog/hashicorp-vault-terraform"
+      }
+    ],
+    "score": 17.39
+  },
+  {
+    "id": "f6f5ecf828e191f1",
+    "title": "New Cryptanalytic Results Against ECC",
+    "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+    "summary": "<p>Eike Kiltz, a human cryptographer, just published a <a href=\"https://hexagonmath.org/pdf/2612.03048v1\">new cryptanalytic result</a> against ECC. He improved on <a href=\"https://hexagonmath.org/pdf/2612.02490v1\">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p>\n<p>Thomas Ptacek&#8217;s <a href=\"https://news.ycombinator.com/item?id=50926820\">comments</a>:</p>\n<blockquote><p>If this holds this is a huge result. The constant factor in Zhang&#8217;s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard&#8217;s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we&#8217;d be in &#8220;P-256 and secp256k1 are dead&#8221; terrain. But the bounds currently hide a huge constant factor that takes the attack off the table as stated...</p></blockquote>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-17T12:06:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "aab0c8c69177ce43",
+    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.\n\nThe appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\"\n\nThe flaw, tracked",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-17T08:36:28+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+      }
+    ],
+    "score": 19.97
+  },
+  {
+    "id": "d3168df7e4388863",
+    "title": "datasette-enrichments 0.7a0",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0\">datasette-enrichments 0.7a0</a></p>\n        <p>Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding.</p>\n<p>This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update and alter table work in Datasette core.</p>\n<p><img alt=\"A modal dialog that says Enrich data in places - 50 rows selected, OpenCage geocoded, Geocode to latitude/longitude points using OpenCage - a Geocode input field holds {{ address}} and there is an Enrich data button at the bottom.\" src=\"https://static.simonwillison.net/static/2026/enrich-ui.webp\" /></p>\n<p>Enrichments also now integrate with <a href=\"https://agent.datasette.io/\">Datasette Agent</a>. You can ask your",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-16T22:37:40+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "03af34166440a205",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "summary": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
+    "category": "ai",
+    "source_name": "OpenAI Blog",
+    "published": "2026-12-17T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/business/customer-stories/perfectted"
+      }
+    ],
+    "score": 16.63
+  },
+  {
+    "id": "9325390a7d1485aa",
+    "title": "Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50921547\">https://news.ycombinator.com/item?id=50921547</a></p>\n<p>Points: 713</p>\n<p># Comments: 328</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-16T16:03:28+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      },
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      },
+      {
+        "name": "DeepMind Blog",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      }
+    ],
+    "score": 24.26
+  },
+  {
+    "id": "d611ddb496524ebf",
+    "title": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection",
+    "url": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/cisco-openai-shirudo/en/headerimage/generatedHeaderImage-1797121755845.jpg\" /><p>Cisco and OpenAI have launched Shirudo, an open source security platform that provides runtime protections for Linux systems. The project targets the gap between the speed of AI driven attacks and the time it takes to roll out patches in production.</p> <i>By Matt Saunders</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-17T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 24.03
+  },
+  {
+    "id": "c30c0434681f4ac6",
+    "title": "X.Org Server 26.1 Released (First Major In Five Years)",
+    "url": "https://www.phoronix.com/news/X.Org-Server-26.1",
+    "summary": "<p><a href=\"https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-16T21:47:54+00:00",
+    "coverage_count": 5,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://www.phoronix.com/news/X.Org-Server-26.1"
+      },
+      {
+        "name": "Lobsters",
+        "url": "https://arxiv.org/abs/2612.23815"
+      },
+      {
+        "name": "Lobsters",
+        "url": "https://quin.fyi/posts/paperback-rust.html"
+      },
+      {
+        "name": "Lobsters",
+        "url": "https://00f.net/2026/12/09/post-quantum-jwt/"
+      },
+      {
+        "name": "Lobsters",
+        "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "59075044ff4fcfb3",
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "url": "https://github.com/saadkamal/opensky",
+    "summary": "<p>Article URL: <a href=\"https://github.com/saadkamal/opensky\">https://github.com/saadkamal/opensky</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50920909\">https://news.ycombinator.com/item?id=50920909</a></p>\n<p>Points: 534</p>\n<p># Comments: 139</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-16T15:19:06+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://seclists.org/oss-sec/2026/q4/1214"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/saadkamal/opensky"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://cloud-lab-lovis.vercel.app"
+      }
+    ],
+    "score": 22.76
+  },
+  {
+    "id": "f77e12d4ce3a5928",
+    "title": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
+    "url": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>Rust Anything is an open-source harness and MCP server that guides coding agents in porting code to Rust. It records existing application behavior and blocks deployment until the Rust version matches every recorded case. Benchmarks show large speedups for CLI and server workloads, but slower single calls because of FFI overhead. Some engineers criticized one-to-one ports.</p> <i>By Olimpiu Pop</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-17T06:06:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 21.8
+  },
+  {
+    "id": "4ba69dcbba33d1eb",
+    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "url": "https://news.ycombinator.com/item?id=50927980",
+    "summary": "<p>According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.<p>This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.<p>The bill was opposed by all opposing parties in Canada’s legislature.<p><a href=\"https://ccla.org/take-action/civil-liberties-alerts/bill-c-22-lawful-access-threatens-your-privacy-and-security/\" r",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-16T23:44:46+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://news.ycombinator.com/item?id=50927980"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "60af8b1f9eda5bdf",
+    "title": "I don't want your goddamn Claude output",
+    "url": "https://news.ycombinator.com/item?id=50927814",
+    "summary": "<p>Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet.<p>“Does this make sense?”<p>Fuck off. If you don’t understand what Claude wrote you shouldn’t even be part of the conversation.<p>“Is there anything here we should act on?”<p>Oh you want me to verify your multiple pages of bullshit? What makes you think your Claude gets to assign me work? We’re going in the wrong direction here.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50927814\">https://news.ycombinator.com/item?id=50927814</a></p>\n<p>Points: 1607</p>\n<p># Comments: 729</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-16T23:28:40+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://news.ycombinator.com/item?id=50927814"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "6adc0f607f70abde",
+    "title": "Skipping Cloud & SaaS Bills: Running a Global B2B Export Site on a Local NAS Behind Cloudflare Edge",
+    "url": "https://dev.to/wanshanqiu/skipping-cloud-saas-bills-running-a-global-b2b-export-site-on-a-local-nas-behind-cloudflare-edge-1no7",
+    "summary": "<p>Most web architecture recommendations for international brands start from an unspoken assumption: if buyers sit across three continents, the origin infrastructure must live on rented cloud VMs or inside an e-commerce SaaS platform. That assumption holds for consumer direct-to-consumer brands processing thousands of card checkouts per week. For a B2B agricultural or food manufacturer whose website publishes technical specifications, export certifications, and wholesale inquiry forms, renting multi-region cloud compute or consumer checkout SaaS solves the wrong problem at recurring monthly cost.</p>\n\n<p>When an overseas foodservice distributor or private-label importer evaluates a supplier, they rarely click \"Add to Cart\" for a metric ton of dried chilies or 3,000 custom glass jars. They inspect packaging tolerances, check HACCP and ISO 22000 compliance, verify shelf-life and mycotoxin testing, download a structured catalog, and submit an inquiry for port pricing or samples. Nearly ev",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-17T13:09:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/wanshanqiu/skipping-cloud-saas-bills-running-a-global-b2b-export-site-on-a-local-nas-behind-cloudflare-edge-1no7"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "af83b7d3d467f8d4",
+    "title": "Keyless Terraform CI on GitLab: OIDC roles for plan and apply",
+    "url": "https://dev.to/kubmeta/keyless-terraform-ci-on-gitlab-oidc-roles-for-plan-and-apply-4mci",
+    "summary": "<p>The most common way to run Terraform from CI is still an IAM user with admin rights and its access keys in CI/CD variables. It works, and it has three problems. The keys never expire, so a leaked key stays valid until someone notices. Anyone who can change the pipeline can use them: masking hides a value in the job log, not from a job that sends it somewhere else. And AWS cannot tell a plan from a feature branch from an apply on main, because both use the same admin keys.</p>\n\n<p>This article walks through the delivery flow our lead engineer built for a multi-team Terragrunt platform at an online gaming and crypto group (<a href=\"https://kubmeta.com/blog/aws-environment-30-minutes/\" rel=\"noopener noreferrer\">the platform story</a> covers the results):</p>\n\n<ul>\n<li>plan in every merge request, apply on merge to main;</li>\n<li>keyless AWS access through GitLab OIDC: a read-only role for plan, and an admin role for apply that only main can assume;</li>\n<li>semver releases with pinned ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-17T13:09:21+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/kubmeta/keyless-terraform-ci-on-gitlab-oidc-roles-for-plan-and-apply-4mci"
+      }
+    ],
+    "score": 21.0
+  }
+]

@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-16T06:11:06.873105+00:00",
+  "updated_at": "2026-12-17T13:28:13.154823+00:00",
   "configured_feeds": 242,
-  "editions_published": 44,
-  "headlines_published": 1966,
+  "editions_published": 45,
+  "headlines_published": 2016,
   "sources_credited": 115,
-  "latest_edition_date": "2026-12-16",
+  "latest_edition_date": "2026-12-17",
   "latest_headlines": 50,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 459
+      "headlines": 469
     },
     {
       "name": "InfoQ",
-      "headlines": 174
+      "headlines": 181
     },
     {
       "name": "The Hacker News",
-      "headlines": 143
+      "headlines": 148
     },
     {
       "name": "Hacker News (Best)",
-      "headlines": 142
+      "headlines": 147
     },
     {
       "name": "TechCrunch",
-      "headlines": 125
+      "headlines": 126
     },
     {
       "name": "The New Stack",
-      "headlines": 115
+      "headlines": 124
     },
     {
       "name": "Simon Willison",
-      "headlines": 64
+      "headlines": 65
     },
     {
       "name": "The Verge - Tech",
-      "headlines": 61
-    },
-    {
-      "name": "Lobsters",
-      "headlines": 54
+      "headlines": 62
     },
     {
       "name": "Real Python",
-      "headlines": 54
+      "headlines": 56
     },
     {
       "name": "Vercel Blog",
-      "headlines": 54
+      "headlines": 56
+    },
+    {
+      "name": "Lobsters",
+      "headlines": 55
     },
     {
       "name": "Wired",
@@ -57,15 +57,15 @@
     },
     {
       "name": "OpenAI Blog",
-      "headlines": 32
+      "headlines": 33
     },
     {
       "name": "Schneier on Security",
-      "headlines": 32
+      "headlines": 33
     },
     {
       "name": "JetBrains Blog",
-      "headlines": 27
+      "headlines": 28
     },
     {
       "name": "Freek Van der Herten",
@@ -73,19 +73,19 @@
     },
     {
       "name": "The Daily WTF",
-      "headlines": 22
+      "headlines": 23
+    },
+    {
+      "name": "CNCF Blog",
+      "headlines": 21
     },
     {
       "name": "Cloudflare Blog",
       "headlines": 20
     },
     {
-      "name": "CNCF Blog",
-      "headlines": 20
-    },
-    {
       "name": "Nvidia Developer Blog",
-      "headlines": 19
+      "headlines": 20
     },
     {
       "name": "Dark Reading",
@@ -93,7 +93,7 @@
     },
     {
       "name": "Laravel News",
-      "headlines": 17
+      "headlines": 18
     },
     {
       "name": "Grafana Blog",
@@ -152,6 +152,10 @@
       "headlines": 7
     },
     {
+      "name": "Zapier Engineering",
+      "headlines": 7
+    },
+    {
       "name": "Azure Blog",
       "headlines": 6
     },
@@ -168,10 +172,6 @@
       "headlines": 6
     },
     {
-      "name": "Zapier Engineering",
-      "headlines": 6
-    },
-    {
       "name": "Alex Xu (ByteByteGo)",
       "headlines": 5
     },
@@ -180,11 +180,23 @@
       "headlines": 5
     },
     {
+      "name": "DeepMind Blog",
+      "headlines": 5
+    },
+    {
+      "name": "Google AI Blog",
+      "headlines": 5
+    },
+    {
       "name": "Hugging Face Blog",
       "headlines": 5
     },
     {
       "name": "Netflix Tech Blog",
+      "headlines": 5
+    },
+    {
+      "name": "Spacelift Blog",
       "headlines": 5
     },
     {
@@ -197,10 +209,6 @@
     },
     {
       "name": "GitHub Blog",
-      "headlines": 4
-    },
-    {
-      "name": "Google AI Blog",
       "headlines": 4
     },
     {
@@ -220,10 +228,6 @@
       "headlines": 4
     },
     {
-      "name": "Spacelift Blog",
-      "headlines": 4
-    },
-    {
       "name": "Visual Studio Blog",
       "headlines": 4
     },
@@ -237,10 +241,6 @@
     },
     {
       "name": "Cloudinary Blog",
-      "headlines": 3
-    },
-    {
-      "name": "DeepMind Blog",
       "headlines": 3
     },
     {
@@ -277,6 +277,10 @@
     },
     {
       "name": "Smashing Magazine",
+      "headlines": 3
+    },
+    {
+      "name": "Supabase Blog",
       "headlines": 3
     },
     {
@@ -321,10 +325,6 @@
     },
     {
       "name": "PortSwigger Research",
-      "headlines": 2
-    },
-    {
-      "name": "Supabase Blog",
       "headlines": 2
     },
     {
@@ -471,31 +471,26 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1483
+      "headlines": 1521
     },
     {
       "name": "Security",
-      "headlines": 213
+      "headlines": 219
     },
     {
       "name": "AI/ML",
-      "headlines": 117
+      "headlines": 119
     },
     {
       "name": "Cloud",
-      "headlines": 79
+      "headlines": 81
     },
     {
       "name": "DevOps & SRE",
-      "headlines": 66
+      "headlines": 68
     }
   ],
   "history": [
-    {
-      "date": "2026-11-17",
-      "headlines": 50,
-      "sources": 22
-    },
     {
       "date": "2026-11-18",
       "headlines": 50,
@@ -640,6 +635,11 @@
       "date": "2026-12-16",
       "headlines": 50,
       "sources": 25
+    },
+    {
+      "date": "2026-12-17",
+      "headlines": 50,
+      "sources": 23
     }
   ]
 }

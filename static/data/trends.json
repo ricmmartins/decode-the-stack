@@ -1,37 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-16",
-      "tags": {
-        "api": 5,
-        "vercel": 1,
-        "sre": 1,
-        "phishing": 1,
-        "rust": 1,
-        "nvidia": 3,
-        "linux": 3,
-        "openai": 3,
-        "chatgpt": 1,
-        "claude": 6,
-        "javascript": 2,
-        "dotnet": 1,
-        "github": 5,
-        "aws": 3,
-        "copilot": 1,
-        "cve": 1,
-        "apple": 1,
-        "nginx": 1,
-        "amd": 1,
-        "open-source": 2,
-        "python": 2,
-        "golang": 2,
-        "uber": 1,
-        "cicd": 1,
-        "mysql": 1,
-        "anthropic": 1
-      }
-    },
-    {
       "date": "2026-11-17",
       "tags": {
         "nvidia": 1,
@@ -1150,6 +1119,54 @@
         "spotify": 1,
         "databricks": 1
       }
+    },
+    {
+      "date": "2026-12-17",
+      "tags": {
+        "python": 3,
+        "aws": 3,
+        "claude": 3,
+        "llm": 1,
+        "fastapi": 1,
+        "serverless": 1,
+        "api": 5,
+        "vercel": 2,
+        "gemini": 4,
+        "google": 5,
+        "sso": 1,
+        "mfa": 1,
+        "spring": 1,
+        "observability": 2,
+        "terraform": 2,
+        "hashicorp": 1,
+        "dotnet": 1,
+        "github": 4,
+        "openai": 4,
+        "chatgpt": 1,
+        "linux": 3,
+        "open-source": 7,
+        "rust": 4,
+        "cloudflare": 2,
+        "cicd": 1,
+        "gitlab": 1,
+        "docker": 2,
+        "sqlite": 1,
+        "cve": 2,
+        "typescript": 3,
+        "nextjs": 1,
+        "nodejs": 1,
+        "nvidia": 2,
+        "laravel": 1,
+        "php": 1,
+        "phishing": 1,
+        "anthropic": 1,
+        "react": 1,
+        "django": 1,
+        "flask": 1,
+        "neon": 1,
+        "zero-day": 1,
+        "kubernetes": 1
+      }
     }
   ],
   "top_tags": [
@@ -1158,9 +1175,9 @@
     "claude",
     "python",
     "microsoft",
+    "google",
     "nvidia",
     "dotnet",
-    "google",
     "open-source",
     "anthropic",
     "aws",
@@ -1171,7 +1188,7 @@
     "llm",
     "rust",
     "meta",
-    "azure",
-    "linux"
+    "gemini",
+    "cloudflare"
   ]
 }
