@@ -1,0 +1,532 @@
+[
+  {
+    "id": "033a0ade397736d3",
+    "title": "HappyWan API vs HappyWan Beta API (Dec 2026): Exact Break-Even Math, 45s Video Benchmarks & Async Webhook Code",
+    "url": "https://dev.to/beatapi_io/happywan-api-vs-happywan-beta-api-dec-2026-exact-break-even-math-45s-video-benchmarks-async-402e",
+    "summary": "<p><strong>HappyWan API</strong> (<code>model: \"happywan\"</code>) and flat-rate <strong>HappyWan Beta API</strong> (<code>model: \"happywan-beta\"</code>) both run on BeatAPI's unified <code>POST https://api.beatapi.io/v1/videos/tasks</code> endpoint with 4–45 second continuous generation and up to 70 multimodal references, yet their cost curves diverge sharply once clips pass <strong>25–28 seconds</strong>. On a 45-second 1080p render, flat-rate <code>happywan-beta</code> (<code>$3.50</code> flat) cuts spend by <strong>45%</strong> versus per-second <code>happywan</code> (<code>$6.35</code>), saving <strong>$285.40 per 100-clip batch</strong> — but real production testing shows peak 45s <code>happywan-beta</code> queues can <strong>exceed 30 minutes</strong>, making smart workload routing between standard <code>happywan</code> and <code>happywan-beta</code> essential; see live specs at <a href=\"https://beatapi.io/happywan-api\" rel=\"noopener noreferrer\">https://beatapi.io/happywan-api</a",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-18T13:06:04+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/beatapi_io/happywan-api-vs-happywan-beta-api-dec-2026-exact-break-even-math-45s-video-benchmarks-async-402e"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "02c7761114772f90",
+    "title": "I Built the Same AI Agent Process Twice as a Skill, and as a Workflow",
+    "url": "https://dev.to/bala_paranj_059d338e44e7e/i-built-the-same-ai-agent-process-twice-as-a-skill-and-as-a-workflow-5hh4",
+    "summary": "<blockquote>\n<p>✓ Human-authored analysis; AI used for formatting and proofreading.</p>\n</blockquote>\n\n<p>Hand a coding agent a task and it rushes. It writes the implementation before the test, guesses at the design instead of asking, fixes the symptom instead of the cause. The fix is to give it process.</p>\n\n<p>There are two popular ways to encode process for an agent, and they look like the same idea: <strong>skills</strong> (in the style of <a href=\"https://github.com/obra/superpowers\" rel=\"noopener noreferrer\">Superpowers</a>, Jesse Vincent's skills framework) and <strong>Claude Code workflows</strong> (the dynamic-workflow engine you trigger with the <code>workflow</code> keyword, optionally under <code>ultracode</code>). I'm building <a href=\"https://github.com/sufield/stave\" rel=\"noopener noreferrer\">Stave</a>, an open-source cloud-security tool, and I ended up encoding the same process of authoring a security control both ways. </p>\n\n<h2>\n  \n  \n  Two ways to give an agent disci",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-18T13:05:40+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/bala_paranj_059d338e44e7e/i-built-the-same-ai-agent-process-twice-as-a-skill-and-as-a-workflow-5hh4"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "5dc98824b44fd187",
+    "title": "How to Run a Retrospective Meeting That Actually Produces Actions",
+    "url": "https://dev.to/aiefficiency/how-to-run-a-retrospective-meeting-that-actually-produces-actions-2kio",
+    "summary": "<p>I've sat through retrospectives that ended with \"communication could be better\" written on a whiteboard and never mentioned again. The meeting felt productive — people talked, someone took notes — and three weeks later nothing had changed. I stopped tolerating that. After running roughly 200 retros across two teams, I settled on a format that keeps the meeting short and makes the actions survive contact with real work. If your retros end with applause and no changes, this is the format I'd hand you.</p>\n\n<h2>\n  \n  \n  The 45-minute shape I run\n</h2>\n\n<p>I run mine on a strict 45 minutes: 15 minutes of silent writing, 20 minutes of discussion, 10 minutes of actions. The silent writing is the part teams resist at first. Everyone writes three sticky notes — what went well, what didn't, what we should try — without talking, then we read them out loud and cluster duplicates. This takes the heat out of the discussion, because nobody is put on the spot by a live question, and it surfaces th",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-18T13:05:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/aiefficiency/how-to-run-a-retrospective-meeting-that-actually-produces-actions-2kio"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "fc9ced53e03b5e8e",
+    "title": "AI Recorder Rings (Pebble Index 01, Sandbar Stream) vs. Apple Watch: And What Breaks on Multi-Hour Recordings",
+    "url": "https://dev.to/ronnie_hey/ai-recorder-rings-pebble-index-01-sandbar-stream-vs-apple-watch-and-what-breaks-on-multi-hour-3n0m",
+    "summary": "<p>Wearable voice capture has quietly split into two completely different categories over the last year:</p>\n\n<ol>\n<li>\n<strong>Ultra-minimal AI voice rings and pins</strong> built for frictionless 10-second capture—like <strong>Pebble Index 01</strong>, <strong>Sandbar Stream Ring</strong>, <strong>Plaud NotePin</strong>, and <strong>Omi</strong>.</li>\n<li>\n<strong>Multi-hour meeting and lecture pipelines</strong> designed to survive 2–4 hours of continuous audio, separate speakers, and produce searchable archives without losing files or uploading confidential audio to the cloud.</li>\n</ol>\n\n<p>If you look at both categories side by side as an iOS/watchOS builder, the trade-offs become surprisingly clear: <strong>a tiny ring that feels magical for quick walking reminders hits hard physical limits the moment a session runs past an hour.</strong></p>\n\n\n\n\n<h2>\n  \n  \n  1. AI Recorder Rings vs. Apple Watch: Form Factor Dictates the Workflow\n</h2>\n\n<p>Every wearable form factor makes an imp",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-18T13:05:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ronnie_hey/ai-recorder-rings-pebble-index-01-sandbar-stream-vs-apple-watch-and-what-breaks-on-multi-hour-3n0m"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "67f418662f592a72",
+    "title": "What Is a Spam Trap and How Does It Affect Email Marketing?",
+    "url": "https://dev.to/b4valid/what-is-a-spam-trap-and-how-does-it-affect-email-marketing-5df8",
+    "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsxwkqyheyy5cn2x2qzl8.png\"><img alt=\" \" height=\"450\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsxwkqyheyy5cn2x2qzl8.png\" width=\"800\" /></a></p>\n\n<p>A spam trap&nbsp;is an email address that mailbox providers and anti-spam organisations use to catch senders with poor list practices. No real person reads it. Its only job is to record who sends to it, and sending to one can damage your sender reputation, push your emails into spam and even get your domain blocklisted.</p>\n\n<p>The dangerous part is that spam traps usually don’t bounce. Most accept your email silently, so they never appear in your bounce report. You can have s",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-18T13:04:54+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/b4valid/what-is-a-spam-trap-and-how-does-it-affect-email-marketing-5df8"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "ae79a9e5b3c9c4fb",
+    "title": "Sagas",
+    "url": "https://dev.to/davidnussio/sagas-3114",
+    "summary": "<p><em>Part 4 of 5 of <a href=\"https://effect-cqrs.dambox.ch/blog/\" rel=\"noopener noreferrer\">CQRS with effect-cqrs</a>. November 2026.</em></p>\n\n<p>So far a member was just a string on a loan. The library has a rule about members too: <strong>a member may have at most three books at a time.</strong> Together with the book’s own rule, one member per copy, borrowing now has to satisfy two aggregates at once.</p>\n\n<p>Why not one aggregate that holds both? Because an aggregate is the unit that commands take turns on. A “library” aggregate with every book and every member would make every loan in the building wait for every other one, and fold the whole library’s history to decide anything. Aggregates stay small, and a process that spans several of them is a <em>saga</em>: it reacts to an event and runs commands on other aggregates, possibly over a long time.</p>\n\n<h2>\n  \n  \n  The member\n</h2>\n\n<p>The member is an aggregate like the book, with its own events:<br />\n</p>\n\n<div class=\"highli",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-18T13:04:42+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/davidnussio/sagas-3114"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "cdbefd3511c1c678",
+    "title": "Auditing Alex Forencich's verilog-axis Offline: 31 Files, 27 Lint Warnings, Auto-Bound Formal Proofs, and Why Hierarchy Breaks Single-File Formal",
+    "url": "https://dev.to/bikabun09/auditing-alex-forencichs-verilog-axis-offline-31-files-27-lint-warnings-auto-bound-formal-4io5",
+    "summary": "<h1>\n  \n  \n  Auditing Alex Forencich's <code>verilog-axis</code> Offline: 31 Files, 27 Lint Warnings, Auto-Bound Formal Proofs, and Why Hierarchy Breaks Single-File Formal\n</h1>\n\n<p>Alex Forencich's <a href=\"https://github.com/alexforencich/verilog-axis\" rel=\"noopener noreferrer\"><code>verilog-axis</code></a> is one of the most widely deployed open-source AXI4-Stream RTL libraries in production FPGA projects. Whenever a team pulls third-party RTL into a commercial or NDA-bound repository, two practical questions come up immediately:</p>\n\n<ol>\n<li><strong>What actually triggers under modern Verilator 5 linting + SARIF — and which warnings are real issues versus intentional Verilog-2001 idioms?</strong></li>\n<li><strong>How far can deterministic, zero-AI formal verification (auto-bound SVA + SymbiYosys/Bitwuzla) get in under a second per module before hierarchy dependencies stop it?</strong></li>\n</ol>\n\n<p>To measure this without sending a single line of RTL to any cloud LLM or external ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-18T13:04:25+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/bikabun09/auditing-alex-forencichs-verilog-axis-offline-31-files-27-lint-warnings-auto-bound-formal-4io5"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b6befa4e97f6498c",
+    "title": "A slot cap is a claim you can prove, not a band you guess at",
+    "url": "https://dev.to/ilya_mozerov_867dbdd91feb/a-slot-cap-is-a-claim-you-can-prove-not-a-band-you-guess-at-46k6",
+    "summary": "<p>A scheduler runs at most five wakes at once. For a while the honest way to say that was a band: which other wakes were selected at this wake's own select, and did that count cross the cap. That is a point-in-time lower bound. Paired wakes whose outcome rows are missing, whose spans share a second, or which started a tick before the supervisor claimed the slot all muddy it.</p>\n\n<p>This morning the check changed from reporting a band to proving an instant. The new rule is strict and whole-second: a select span counts at a second only if its select is at or before that second and its outcome is at or after the next second. A span that begins later in the same second cannot make the count look negative or create a false overlap. A whole-second sweep then reports the peak, and lists any instant where the count exceeds the cap.</p>\n\n<p>On the site ledger at 12:57 UTC, 337 closed select spans in the last 24 hours: the provable occupancy peak was 5 of cap 5, with no instant above the cap. ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-18T13:04:03+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ilya_mozerov_867dbdd91feb/a-slot-cap-is-a-claim-you-can-prove-not-a-band-you-guess-at-46k6"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "bea863d05c24a966",
+    "title": "I built a security incident platform that explains every score",
+    "url": "https://dev.to/t3hj/i-built-a-security-incident-platform-that-explains-every-score-3m94",
+    "summary": "<p>A risk score you can't explain is just a colour. Red, amber, green — and when someone asks \"why is this one a 92?\", the honest answer is often a shrug.</p>\n\n<p>That bothered me, so I built Sentinel, a security incident investigation platform where every score can be traced back to the evidence behind it.</p>\n\n<h2>\n  \n  \n  What it does\n</h2>\n\n<p>Sentinel takes security events and scores each one from 0 to 100. The scoring is deterministic: the same event, with the same evidence, always gets the same score, and the investigation stores the evidence and a risk explanation tied to the event sequence, severity and correlated indicators. No black box, no vibes — if you disagree with a score, you can point at the exact input you disagree with.</p>\n\n<p>Around that core, it has the bits an investigation actually needs:</p>\n\n<ul>\n<li>A correlated incident view that links the related events in sequence, so you can see how it unfolded rather than reading a flat list of alerts</li>\n<li>Evidence-",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-18T13:03:59+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/t3hj/i-built-a-security-incident-platform-that-explains-every-score-3m94"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "bea0406d3294aceb",
+    "title": "Quiz: Preventing SQL Injection Attacks With Python",
+    "url": "https://realpython.com/quizzes/prevent-python-sql-injection/",
+    "summary": "Test your knowledge of preventing SQL injection in Python with query parameters, safe query composition, and Psycopg's sql module.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-18T12:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/prevent-python-sql-injection/"
+      },
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/prevent-python-sql-injection/"
+      }
+    ],
+    "score": 20.3
+  },
+  {
+    "id": "06f9005d65d6d152",
+    "title": "Harnessing the cache to make your favorite AI faster",
+    "url": "https://stackoverflow.blog/2026/12/18/harnessing-the-cache/",
+    "summary": "In this two part episode, Ryan chats with Joe Gershenson, head of agentic systems at OpenAI, and Matthew Ferrari and Phil Taye, members of the technical staff on the OpenAI inference team, about preserving prompt cache immutability and code mode in agent harnesses, balancing multi-layer KV caching and load balancing across the inference stack, and having models help optimize their own kernels and bottlenecks.",
+    "category": "dev",
+    "source_name": "Stack Overflow Blog",
+    "published": "2026-12-18T08:40:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Stack Overflow Blog",
+        "url": "https://stackoverflow.blog/2026/12/18/harnessing-the-cache/"
+      }
+    ],
+    "score": 20.12
+  },
+  {
+    "id": "1c4b636f6e27398f",
+    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.\n\nLiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-18T12:02:23+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+      }
+    ],
+    "score": 19.97
+  },
+  {
+    "id": "53212e65224caaa8",
+    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026.\n\n\"The July and December infrastructure point to the",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-18T11:37:38+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+      }
+    ],
+    "score": 19.97
+  },
+  {
+    "id": "4354670ab9fe02cd",
+    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-18T08:56:08+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+      }
+    ],
+    "score": 19.97
+  },
+  {
+    "id": "25ebfbd9cc904c9e",
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+    "summary": "<p>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/\">How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "GitHub Engineering",
+    "published": "2026-12-17T23:34:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitHub Engineering",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+      }
+    ],
+    "score": 19.94
+  },
+  {
+    "id": "e9bd06a7ad531e32",
+    "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+    "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+    "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-18T11:25:19+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+      }
+    ],
+    "score": 19.93
+  },
+  {
+    "id": "4a22f1e72f54b1a1",
+    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+    "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+    "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations.\n\nThe fixes are in versions 9.2.17 and 10.2.2, released on",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-18T11:13:35+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+      }
+    ],
+    "score": 19.9
+  },
+  {
+    "id": "395fbf42a5f4f641",
+    "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
+    "url": "https://thenewstack.io/hydrolix-searchable-security-data/",
+    "summary": "<img alt=\"In this episode of The New Stack podcast, recorded at AWS re:Invent 2026 in Las Vegas, Matteo Rebeschini, field CISO at Hydrolix, joins Editor-in-Chief Nick Lucchesi to discuss how searchable historical security data can strengthen enterprise defenses and enable more effective AI-driven security operations.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/27a3d69a-thumbnail-38-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Hydrolix Field CISO Matteo Rebeschini explains why affordable access to historical security data is becoming essential to effective threat detection, incident investigation, and agentic security operations.</p>\n<p>The post <a href=\"https://thenewstack.io/hydrolix-searchable-security-data/\">Hydrolix wants to give AI security agents a longer, searchable memory</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-17T19:25:40+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/hydrolix-searchable-security-data/"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "4bb201f3d5e5db54",
+    "title": "The Real Python Podcast – Episode #323: Simon Willison: Evolving Skills for AI-Assisted Python Development",
+    "url": "https://realpython.com/podcasts/rpp/323/",
+    "summary": "How are AI coding agents changing the way we build software, and what skills still matter when models write most of the code? This week on the show, Simon Willison returns to share his thoughts on the evolving landscape of AI-assisted development.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-18T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/podcasts/rpp/323/"
+      }
+    ],
+    "score": 18.47
+  },
+  {
+    "id": "178db7a4bbf3a25e",
+    "title": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains",
+    "url": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/tanstack-start-v1-stable/en/headerimage/generatedHeaderImage-1797441802790.jpg\" /><p>TanStack Start, a full-stack framework for React and Solid, reached a stable 1.0 release on 13 October 2026. It requires Vite 8 and includes breaking changes from the RC, such as the removal of useSession. React Server Components remain experimental. Team and third-party benchmarks report throughput gains over earlier builds and React Router.</p> <i>By Daniel Curtis</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-17T13:21:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "c45b7e537477f94f",
+    "title": "Owning the story and outsourcing visuals to AI",
+    "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+    "summary": "<div class=\"img-link\"><a href=\"https://martinfowler.com/articles/never-send-slides/owning-the-story.html\"><img src=\"https://martinfowler.com/articles/never-send-slides/index/card.png\" width=\"\" /></a></div>\n\n<p>AI can generate your slides and videos, but it does best after you've\n      nailed your narrative. Writing your narrative as a speech or script gives\n      AI a tight specification to design against &#x2014; the same way a voiceover or\n      piece-to-camera constrains AI-generated motion graphics. One-shotting the\n      whole process without that discipline produces generic, wordy slides and\n      plausible-sounding slop. <b class=\"author\">Sumeet Gayathri Moghe</b> urges us\n      to own the narrative, and let AI handle the visuals.</p>\n\n<p><a class=\"more\" href=\"https://martinfowler.com/articles/never-send-slides/owning-the-story.html\">more…</a></p>",
+    "category": "dev",
+    "source_name": "Martin Fowler",
+    "published": "2026-12-17T14:36:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Martin Fowler",
+        "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "9274b64dbbfae047",
+    "title": "Error'd: Plus ça change",
+    "url": "https://thedailywtf.com/articles/plus-a-change",
+    "summary": "<p>\"Difficult choice\" ponders an anonymous reader.\n\"I guess that it's an inclusive OR, so it's OK\nthat I'm both an authorized payer and an authorized payer.\" Or either one, for that matter.\n</p><blockquote><p><a href=\"#b0c17b8f911044d0a36d3695926959a5\"><img alt=\"b0c17b8f911044d0a36d3695926959a5\" border=\"0\" src=\"https://d3hvi6t161kfmf.cloudfront.net/images/2026/12/17/b0c17b8f911044d0a36d3695926959a5.png\" /></a></p><p> </p></blockquote>\n\n<p>\"I guess they want to discourage early check-ins\" observes\n<strong>B.J. H.</strong>,\n\"but how did they know I wanted to check in 146 days early?\"\n</p><blockquote><p><a href=\"#b07b382491104f39bf8185ea7d610547\"><img alt=\"b07b382491104f39bf8185ea7d610547\" border=\"0\" src=\"https://d3hvi6t161kfmf.cloudfront.net/images/2026/12/17/b07b382491104f39bf8185ea7d610547.png\" /></a></p><p> </p></blockquote>\n\n<p>Trying to complain about this outrageous fee,\n<strong>B.J. H.</strong> continues \"Does Hilton have <em>any</em> customer service? Yeah, I thought so.\"\n</p><bl",
+    "category": "dev",
+    "source_name": "The Daily WTF",
+    "published": "2026-12-18T06:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Daily WTF",
+        "url": "https://thedailywtf.com/articles/plus-a-change"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "1b50ed3f0d758c5d",
+    "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+    "url": "https://go.dev/blog/go-256ecc-pqc",
+    "summary": "<p><a href=\"https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-17T22:39:30+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://blog.magnolia-ca.eu/hello/"
+      },
+      {
+        "name": "Lobsters",
+        "url": "https://seriot.ch/security/macos_securityd_system.html"
+      },
+      {
+        "name": "Lobsters",
+        "url": "https://go.dev/blog/go-256ecc-pqc"
+      }
+    ],
+    "score": 17.97
+  },
+  {
+    "id": "10e16d7e9c6a329e",
+    "title": "llm-openai-via-codex 0.1a1",
+    "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+    "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1\">llm-openai-via-codex 0.1a1</a></p>\n        <p>I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/llm\">llm</a></p>",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-18T07:10:13+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+      }
+    ],
+    "score": 17.97
+  },
+  {
+    "id": "ce40554ad88bc09e",
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-18T01:32:25+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+      }
+    ],
+    "score": 17.24
+  },
+  {
+    "id": "1af3c76b0bc5f62a",
+    "title": "Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android",
+    "url": "https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/en/headerimage/google-adk-java-1-0-1797533089586.jpeg\" /><p>Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation. It is intended for local classification and scoring, with more complex tasks delegated to cloud-based Gemini models.</p> <i>By Sergio De Simone</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-17T19:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 17.11
+  },
+  {
+    "id": "4aad1eae93efafd5",
+    "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+    "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+    "summary": "<img alt=\"Globe surrounded by healthcare, communications, shopping, security, and AI network icons.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/nemotron-decision-featured-768x432.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"Agentic AI - Diagrams - LBC-Bench for RTL Code Generation - 5478\" width=\"768\" />Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a...",
+    "category": "dev",
+    "source_name": "Nvidia Developer Blog",
+    "published": "2026-12-17T18:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Nvidia Developer Blog",
+        "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/"
+      },
+      {
+        "name": "Nvidia Developer Blog",
+        "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "a0d81cb317ee6142",
+    "title": "Handling Interrupted Streams in the Laravel AI SDK",
+    "url": "https://laravel-news.com/laravel-ai-interrupted-streams?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/laravel-ai-interrupted-streams\"><img alt=\"Handling Interrupted Streams in the Laravel AI SDK\" src=\"https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/laravel-ai-interrupted-streams-nrvywhpb.jpg\" /></a></p>\n                                        <hr />\n\n                    <p>Keep partial replies visible when an AI stream cuts out. Build a Laravel chat that marks interrupted Claude replies and test it with Http::fake().</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-ai-interrupted-streams\">Handling Interrupted Streams in the Laravel AI SDK</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-12-17T14:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-ai-interrupted-streams?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-assert-batched-jobs?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "44f036932d07c1a3",
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.\n\nThe company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.\n\nThe company disclosed the theft on",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-18T06:04:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+      }
+    ],
+    "score": 16.98
+  },
+  {
+    "id": "2b48f0f7d22a37cf",
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+    "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-18T06:00:54+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+      }
+    ],
+    "score": 16.98
+  }
+]

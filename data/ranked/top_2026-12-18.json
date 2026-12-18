@@ -1,0 +1,422 @@
+[
+  {
+    "id": "8c2eede2126e048b",
+    "title": "Local Desktop Automation: Run Macros Without Uploading Your Workflow",
+    "url": "https://dev.to/macro8n/local-desktop-automation-run-macros-without-uploading-your-workflow-1pie",
+    "summary": "<p>Your spreadsheet of clients should not take a trip to someone else's cloud just to get typed.</p>\n\n<p>I keep coming back to that sentence, because it describes so many \"automation\" setups I see. Someone has a list of clients, invoices, or orders in a spreadsheet. The destination is a desktop program, an internal system, or an old web form with no import button and no API. So the data gets uploaded to a cloud automation service, sent through a queue on a server nobody on the team controls, and then typed back into the very computer it started on.</p>\n\n<p>It works. But it is worth asking a simple question first: did that data ever need to leave the building?</p>\n\n<h2>\n  \n  \n  Three signs the task should stay local\n</h2>\n\n<p><strong>1. The data is sensitive, but the task is simple.</strong><br />\nClient lists, invoices, internal records, support tickets — the typing is boring, but the content is not. If the only reason the data travels is that the automation tool lives somewhere else, ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-18T13:06:45+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/macro8n/local-desktop-automation-run-macros-without-uploading-your-workflow-1pie"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "d8d1850471d41bc0",
+    "title": "Which Password Manager Suits a Two-Person Startup in 2026?",
+    "url": "https://dev.to/guang_diyuzhi_74b0fec2c09/which-password-manager-suits-a-two-person-startup-in-2026-347",
+    "summary": "<p>Which Password Manager Suits a Two-Person Startup in 2026?</p>\n\n<p>A password manager shared by two people is a different problem from one used by one person, because rotation, offboarding, and audit trails all become real requirements.</p>\n\n<h2>\n  \n  \n  Quick Answer\n</h2>\n\n<p>For a two-person startup in 2026, a self-hosted manager is worth it when you want the credential database on infrastructure you control and your roles are simple. Bitwarden's self-hosted offerings and Vaultwarden are the common choices because they are mature and easy to operate; Proton Pass and 1Password's hosted plans are better if you would rather not run the server. With two people, the deciding factor is not features but whether you will actually maintain backups and rotate credentials after one person leaves. Hosted wins if the answer is no.</p>\n\n<h2>\n  \n  \n  Why This Matters in 2026\n</h2>\n\n<p>At two people, access control feel optional until the day someone departs with a shared master password in their",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-18T13:06:23+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/guang_diyuzhi_74b0fec2c09/which-password-manager-suits-a-two-person-startup-in-2026-347"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "61506461efbd453a",
+    "title": "I Scanned the 200 Most-Starred GitHub Repos Without Cloning a Single Line — 30.5% Surprised Me (Open Benchmark 🚀)",
+    "url": "https://dev.to/adamgraymon/i-scanned-the-200-most-starred-github-repos-without-cloning-a-single-line-305-surprised-me-56hf",
+    "summary": "<p>A few days ago I caught myself doing something I tell every developer <em>not</em> to do: about to <code>git clone</code> and run a handful of trending video-automation and AI agent repos on my own laptop without reading their scripts first.</p>\n\n<p>Before hitting Enter, I ran our zero-install pre-download scanner against the 7 repos I was looking at.</p>\n\n<p>Five were clean. One had a benign maintainer script. And one quietly mixed <code>execSync</code>, direct <code>process.env</code> access, and <code>Buffer.from(..., \"base64\")</code> inside three helper scripts. I didn't run it — I just kept the format ideas and walked away.</p>\n\n<p>Then curiosity took over: <strong>what happens if we run the exact same pre-download scan against the 200 most-starred GitHub repositories across 6 major sectors?</strong></p>\n\n<p>Not to scream \"malware!\" at famous open-source projects — spoiler: almost none of these are malicious — but to measure something AI agents actually struggle with every day:",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-18T13:06:16+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/adamgraymon/i-scanned-the-200-most-starred-github-repos-without-cloning-a-single-line-305-surprised-me-56hf"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "66c36c38e219e85c",
+    "title": "Workflow SDK now supports unlimited events per run",
+    "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+    "summary": "<p>Workflow SDK runs can now opt into the <a href=\"https://workflow-sdk.dev/docs/advanced/quickjs-runtime\">QuickJS runtime</a>, which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, and the default <a href=\"https://vercel.com/docs/workflows/pricing#workflow-run-limits\">25,000-event limit</a> on Vercel no longer applies.</p><p>This fits runs that accumulate events without a natural end, like agents and chat sessions that process one message at a time, or workflows that poll in a loop.</p><h3>Why durable execution engines cap event logs</h3><p>Durable execution engines have long limited how much history a single run can accumulate. On the default <code>node:vm</code> runtime, each resume replays the full event log. For a run that resumes after every event, the cumulative work of replaying that history grows quadratically.</p><h3>Snapshot and restore keep resume time roughly constant</h3><p>Once a run",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-17T20:12:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "84a32a6f74fe23ce",
+    "title": "Audited ZDR is now live on AI Gateway",
+    "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+    "summary": "<p><a href=\"https://vercel.com/docs/ai-gateway/security-and-compliance/audited-zdr\">Audited ZDR</a> is now live on <a href=\"https://vercel.com/ai-gateway\">AI Gateway</a>. This new tier adds the option to route and fail over requests only to providers with published, independent <a href=\"https://vercel.com/docs/ai-gateway/security-and-compliance/zdr\">zero data retention (ZDR)</a> audits.</p><p>Enable Audited ZDR for your team in <a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fai-gateway%2Fsettings&amp;title=AI+Gateway+Settings\">AI Gateway Settings</a> under <b>Restrictions</b> with two modes:</p><ul><li><p><b>Standard:</b> Includes independently audited providers, plus select cloud providers and frontier model developers with ZDR offerings.</p></li><li><p><b>Strict:</b> Limits routing and failover to providers with a published independent audit.</p></li></ul><p>Independent security firms test providers’ zero data retention claims against their code, infrastructure, and live traff",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-17T17:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway"
+      }
+    ],
+    "score": 14.0
+  },
+  {
+    "id": "8eecea0a347e1506",
+    "title": "Istio PQC Update",
+    "url": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update/",
+    "summary": "Discussion regarding the recent NSA advisory on post-quantum cryptography and its implications for Istio. The Istio Product Security Working Group (PSWG), Steering Committee and Technical Oversight Committee would like to acknowledge and discuss the recent NSA...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-12-18T12:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update/"
+      }
+    ],
+    "score": 18.63
+  },
+  {
+    "id": "a85e1634cd04796e",
+    "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+    "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+    "summary": "<p>AI/ML training, batch processing and other distributed workloads need the scheduler\nto treat a group of Pods as one unit:\nplace all of it or none of it, keep it close together on the network,\nand preempt it as a whole rather than Pod by Pod.\nSince Kubernetes v1.35, the Workload-Aware Scheduling (WAS) effort has been building\nthese capabilities into <code>kube-scheduler</code>, one release at a time.</p>\n<p>In Kubernetes v1.38, topology-aware scheduling and the CompositePodGroup API graduate to Beta.\nThey join gang scheduling and workload-aware preemption, which got there in v1.37,\nso for the first time the entire WAS core is in Beta.\nWorkload controllers get a common language for these features, too:\nthe building blocks they embed in their own APIs graduate alongside the core,\nso gang scheduling or a topology constraint looks the same on a Job, a Deployment,\nor any other workload whose controller adopts them.\nThe Job integration built on them is Beta, and the Deployment integration ",
+    "category": "devops",
+    "source_name": "Kubernetes Blog",
+    "published": "2026-12-17T18:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Kubernetes Blog",
+        "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/"
+      }
+    ],
+    "score": 14.0
+  },
+  {
+    "id": "56a29d4edf62c720",
+    "title": "AI Used to Recover Shredded Documents",
+    "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+    "summary": "<p>This technology isn&#8217;t new, but now it&#8217;s <a href=\"https://archive.codenewsletter.ai/2132926162313920640\">commonly available</a>:</p>\n<blockquote><p>6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!</p></blockquote>\n<p>The way I know this is done is that all the documents are put in a large clear-sided box and blown around, while a strobe-light camera takes photos. That eliminates the step of separating the pieces. I&#8217;m sure the model can deal with a few thousand photos as input as well...</p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-18T12:01:55+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "abe3df40f75563ed",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.\n\nThe project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-17T19:48:21+00:00",
+    "coverage_count": 4,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+      },
+      {
+        "name": "Node.js Blog",
+        "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0"
+      },
+      {
+        "name": "Node.js Blog",
+        "url": "https://nodejs.org/en/blog/release/v26.15.1"
+      },
+      {
+        "name": "Node.js Blog",
+        "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+      }
+    ],
+    "score": 23.95
+  },
+  {
+    "id": "3253c15ed1a5599a",
+    "title": "Vorstellung von North Code | Cohere",
+    "url": "https://cohere.com/de/blog/introducing-north-code",
+    "summary": "North Code: unsere souveräne KI-Plattform für die Softwareentwicklung in Unternehmen. Erstellen und verwalten Sie Code unter einer zentralen Governance-Ebene und stellen Sie ihn auf einer von Ihnen kontrollierten Infrastruktur bereit.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2026-12-17T14:00:00+00:00",
+    "coverage_count": 5,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/de/blog/introducing-north-code"
+      },
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/ko/blog/introducing-north-code"
+      },
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/blog/introducing-north-code"
+      },
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/ja/blog/introducing-north-code"
+      },
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/fr/blog/introducing-north-code"
+      }
+    ],
+    "score": 23.34
+  },
+  {
+    "id": "7fb1e48a959ab4bf",
+    "title": "Partenariat entre AMD et Cohere | Cohere",
+    "url": "https://cohere.com/fr/blog/video-interview-amd-cohere",
+    "summary": "AMD fournit des solutions de calcul accéléré et des logiciels ouverts qui alimentent les fonctionnalités de recherche et de récupération de Cohere Compass. Regardez notre vidéo avec Chris Smith (AMD) pour en savoir plus.",
+    "category": "ai",
+    "source_name": "Cohere Blog",
+    "published": "2026-12-17T16:15:00+00:00",
+    "coverage_count": 9,
+    "sources": [
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/nl/blog/video-interview-amd-cohere"
+      },
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/ar/blog/video-interview-amd-cohere"
+      },
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/pt/blog/video-interview-amd-cohere"
+      },
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/es/blog/video-interview-amd-cohere"
+      },
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/blog/video-interview-amd-cohere"
+      },
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/fr/blog/video-interview-amd-cohere"
+      },
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/ja/blog/video-interview-amd-cohere"
+      },
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/de/blog/video-interview-amd-cohere"
+      },
+      {
+        "name": "Cohere Blog",
+        "url": "https://cohere.com/it/blog/video-interview-amd-cohere"
+      }
+    ],
+    "score": 23.2
+  },
+  {
+    "id": "580a1f33cd1ee511",
+    "title": "How enterprises can close the data compliance gap in the age of AI",
+    "url": "https://thenewstack.io/data-masking-compliance-exceptions/",
+    "summary": "<img alt=\"Tangled orange and pink chain links on purple, an image for interconnected services and the CI/CD verification bottleneck.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/10/800c97d2-zyanya-citlalli-b0hmmckjpro-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Most large enterprises aren&#8217;t short on data privacy policy. They have formal mandates, established compliance programs, and leaders who understand</p>\n<p>The post <a href=\"https://thenewstack.io/data-masking-compliance-exceptions/\">How enterprises can close the data compliance gap in the age of AI</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-17T19:50:04+00:00",
+    "coverage_count": 4,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/opencode-rust-desktop-rewrite/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/data-masking-compliance-exceptions/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/letta-multi-model-swarm/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/elastic-metrics-cloud-outages/"
+      }
+    ],
+    "score": 28.0
+  },
+  {
+    "id": "59cf1f3d258a98b8",
+    "title": "Presentation: Use<’lifetimes> For<’what>",
+    "url": "https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/en/mediumimage/medium-1794403627435.jpg\" /><p>Ethan Brierley shares an origin-based model for mastering Rust lifetimes using Polonius and sets of loans. Moving beyond basic scope lines, he breaks down the mechanics of referencing, covariance, contravariance, and invariance across structs and function pointers. Learn how higher-ranked trait bounds (for<’a>) and DeserializeOwned enable safe, high-performance systems and robust API contracts.</p> <i>By Ethan Brierley</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-18T11:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "4452459dd60f08c7",
+    "title": "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
+    "url": "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/en/headerimage/header-1797332956006.jpg\" /><p>During a migration from WebSphere on Java 8 to Tomcat on OpenShift, sustained load testing revealed garbage collection pauses of about 500 ms and erratic p99 response times. The authors trace the problem to CompletableFuture fan-out without a dedicated executor, MDC context left on pooled threads, and a non-thread-safe HashSet, then walk through the three targeted fixes.</p> <i>By Raju Challagundla, Dharma Gorja</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-18T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "f87bc87ad29f08d1",
+    "title": "Grafana's Notebooks Put Investigation Evidence in One Document",
+    "url": "https://www.infoq.com/news/2026/12/grafana-notebooks/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/grafana-notebooks/en/headerimage/generatedHeaderImage-1797122649896.jpg\" /><p>Grafana Labs has released Notebooks, a feature that brings charts, queries and written findings together in a single shareable document. It is intended to deal with the frequent scenario where investigations often begin with a question about a deployment or an alert, resulting in a scattered troubleshooting approach over multiple different interfaces.</p> <i>By Matt Saunders</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-18T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/grafana-notebooks/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "0ad5293750f3cceb",
+    "title": "Podcast: Clear, Relevant, Actionable: Practical Tips For Technical Communicators",
+    "url": "https://www.infoq.com/podcasts/why-technical-people-struggle-communicate/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/podcasts/why-technical-people-struggle-communicate/en/smallimage/engineering-culture-500-1796649482455.jpg\" /><p>In this podcast, Shane Hastie, Lead Editor for Culture & Methods, spoke to Neil Thompson about what his research across hundreds of Teach the Geek Podcast interviews reveals about why technical people struggle to communicate, the communication maturity model from individual contributor to CTO, and practical tips for clear, relevant, and actionable presentations.</p> <i>By Neil Thompson</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-18T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/podcasts/why-technical-people-struggle-communicate/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "396f738f042149ca",
+    "title": "Grafana Cloud Agent Observability Reaches GA",
+    "url": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/grafana-ai-agent-observability/en/headerimage/generatedHeaderImage-1797502006633.jpg\" /><p>Grafana Labs has made Agent Observability generally available in Grafana Cloud. The service monitors and evaluates AI agents. It also provides guards and pre-release experiments. It accepts spans that follow OpenTelemetry’s generative AI semantic conventions, so teams with existing instrumentation do not need a proprietary SDK.</p> <i>By Claudio Masolo</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-18T10:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 24.94
+  },
+  {
+    "id": "e8dfdf3c89193484",
+    "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+    "url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/en/headerimage/generatedHeaderImage-1796885330044.jpg\" /><p>GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance.</p> <i>By Craig Risi</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-18T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 23.42
+  },
+  {
+    "id": "bd662652ab75558f",
+    "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+    "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+    "summary": "<p><strong><a href=\"https://datasette.io/videos/day-17-datasette-paper\">Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</a></strong></p>\nToday's <a href=\"https://datasette.io/advent\">Datasette Advent</a> video is the first by a guest presenter: frequent collaborator <a href=\"https://alexgarcia.xyz\">Alex Garcia</a> demonstrates his collaborative document editing plugin for Datasette, <a href=\"https://github.com/datasette/datasette-paper\">Datasette Paper</a>.</p>\n<p> </p>\n\n<p>This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries.</p>\n<p>The video ends by showing a <a href=\"https://gist.github.com/asg017/e1e9f2bd7ba57e8d246fa73dbf805db0\">custom embed plugin</a> that adds a custom Leaflet-p",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-17T21:14:21+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "a3f01cb6a99f11cb",
+    "title": "Quoting Hang Xu",
+    "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+    "summary": "<blockquote cite=\"https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/\"><p>Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]</p>\n<p><img alt=\"Meme comparing three software development approaches as rows of cartoon vehicles, each ending in the same plain pink four-door sedan. WATERFALL: a single wheel, then two wheels on an axle, then a pink chassis with wheels and no body, then the finished pink sedan. AGILE: a pink skateboard, then a scooter, then a bicycle, then a motorcycle, then the finished pink sedan. AI: a huge lime green car covered in fins, bubble domes, antennae and horns, driven by Homer Simpson - The Homer from The Simpsons - then a smaller pink version with the same excess features, then a pink sedan with just tail fins and an antenna, then the finished pink sedan.\" sr",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-18T08:03:51+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
+      }
+    ],
+    "score": 21.0
+  }
+]

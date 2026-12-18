@@ -1,511 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-10",
-      "stories": [
-        {
-          "title": "The blank line decides who owns the comment",
-          "url": "https://dev.to/phpboyscout/the-blank-line-decides-who-owns-the-comment-59ej",
-          "category": "dev",
-          "score": 27.0,
-          "coverage_count": 3,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Deleting a key from a YAML file is about the easiest edit there is. Deciding what else goes with it is a fair bit harder, and I spent one early morning in September doing very little else.</p>\n\n<p>",
-          "section": "main"
-        },
-        {
-          "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
-          "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
-          "category": "dev",
-          "score": 25.0,
-          "coverage_count": 4,
-          "source_name": "Node.js Blog",
-          "summary": "",
-          "section": "main"
-        },
-        {
-          "title": "Tracing Hidden Prompt Injections & 95.6% Wasted Tokens in AI Agents with Sentry Agent Tracing",
-          "url": "https://dev.to/nohosa/tracing-hidden-prompt-injections-956-wasted-tokens-in-ai-agents-with-sentry-agent-tracing-2pa3",
-          "category": "dev",
-          "score": 24.0,
-          "coverage_count": 2,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws",
-          "section": "main"
-        },
-        {
-          "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-          "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
-          "category": "cloud",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Azure Blog",
-          "summary": "<p>Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SA",
-          "section": "main"
-        },
-        {
-          "title": "Vercel Board now supports MCP Events",
-          "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
-          "category": "cloud",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Vercel Blog",
-          "summary": "<p>You can now build agents that pick up new tasks and resume work when teammates and other agents post on Vercel Board. With <a href=\"https://vercel.com/docs/board/concepts/events#mcp-events\">MCP Eve",
-          "section": "main"
-        },
-        {
-          "title": "Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines",
-          "url": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/",
-          "category": "devops",
-          "score": 18.34,
-          "coverage_count": 1,
-          "source_name": "CNCF Blog",
-          "summary": "At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, we explored an often-overlooked aspect of cloud native security: the integrity of our observability pipelines. Photo 1: Chad M. Crowel",
-          "section": "main"
-        },
-        {
-          "title": "Human review in Agent Observability: new functionality for when a judge isn't enough",
-          "url": "https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/",
-          "category": "devops",
-          "score": 18.0,
-          "coverage_count": 1,
-          "source_name": "Grafana Blog",
-          "summary": "<p>Agent Observability in Grafana Cloud shows what your AI agents do in production: their conversations, their costs, and the quality of their answers. To measure quality, you can evaluate live traffi",
-          "section": "main"
-        },
-        {
-          "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-          "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-          "category": "security",
-          "score": 20.98,
-          "coverage_count": 3,
-          "source_name": "The Hacker News",
-          "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.\n\nThe vulnerability in question ",
-          "section": "main"
-        },
-        {
-          "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
-          "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-          "category": "security",
-          "score": 20.0,
-          "coverage_count": 1,
-          "source_name": "Schneier on Security",
-          "summary": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security\">The Guardian</a>.</em></p>\n<p>It&#8217;s been a crazy week for",
-          "section": "main"
-        },
-        {
-          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-          "category": "ai",
-          "score": 33.0,
-          "coverage_count": 6,
-          "source_name": "Simon Willison",
-          "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=_cUd4W6HMXI\">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a></strong></p>\n<a href=\"https://gi",
-          "section": "main"
-        },
-        {
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "category": "ai",
-          "score": 18.56,
-          "coverage_count": 1,
-          "source_name": "OpenAI Blog",
-          "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-          "section": "main"
-        },
-        {
-          "title": "Your acquisition closed. Its cloud accounts are now your problem.",
-          "url": "https://thenewstack.io/mergers-acquisitions-cloud-inventory/",
-          "category": "news",
-          "score": 31.0,
-          "coverage_count": 7,
-          "source_name": "The New Stack",
-          "summary": "<img alt=\"Dark, turbulent abstract digital ocean under a black horizon, representing hidden cloud security risks in mergers and acquisitions.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-",
-          "section": "main"
-        },
-        {
-          "title": "GitHub availability report: November 2026",
-          "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-          "category": "dev",
-          "score": 23.49,
-          "coverage_count": 1,
-          "source_name": "GitHub Engineering",
-          "summary": "<p>In November, we experienced five incidents that resulted in degraded performance across GitHub services.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/github-availabil",
-          "section": "main"
-        },
-        {
-          "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-          "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-          "category": "news",
-          "score": 23.0,
-          "coverage_count": 1,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-p",
-          "section": "main"
-        },
-        {
-          "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-          "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-          "category": "news",
-          "score": 22.62,
-          "coverage_count": 1,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394\">https://www.theregister.com/software/2026/12",
-          "section": "main"
-        },
-        {
-          "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-          "category": "news",
-          "score": 22.48,
-          "coverage_count": 1,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844\">https://discuss.hashicorp.com/t/hcsec-2026-64-secur",
-          "section": "main"
-        },
-        {
-          "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-          "category": "news",
-          "score": 22.14,
-          "coverage_count": 1,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges\">https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-cl",
-          "section": "main"
-        },
-        {
-          "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-          "category": "news",
-          "score": 21.98,
-          "coverage_count": 3,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://web.eecs.umich.edu/~paulgrub/essay.html\">https://web.eecs.umich.edu/~paulgrub/essay.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=5081367",
-          "section": "main"
-        },
-        {
-          "title": "12 years of the GitHub Security Bug Bounty program",
-          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-          "category": "dev",
-          "score": 21.66,
-          "coverage_count": 1,
-          "source_name": "GitHub Engineering",
-          "summary": "<p>2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplish",
-          "section": "main"
-        },
-        {
-          "title": "The internet needs new locks. Don't let NSA pick them",
-          "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-          "category": "news",
-          "score": 21.06,
-          "coverage_count": 1,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://soghoian.net/blog/internet-needs-new-locks/\">https://soghoian.net/blog/internet-needs-new-locks/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id",
-          "section": "main"
-        },
-        {
-          "title": "A Curious event: Tracking Down a Stray Database Name in GBase 8a",
-          "url": "https://dev.to/michaelfv/a-curious-event-tracking-down-a-stray-database-name-in-gbase-8a-25g4",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>The China-domestically developed GBase 8a MPP database from GBASE records an event when primary and replica copies diverge; <code>ObjectName</code> normally carries both the database and table name",
-          "section": "radar"
-        },
-        {
-          "title": "Receipt Split: a silent ¥13 mistake, found in the tool span",
-          "url": "https://dev.to/kisostudio/receipt-split-a-silent-y13-mistake-found-in-the-tool-span-4fbb",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/sentry-2026-12-02\">Sentry Agent Tracing Challenge</a></em></p>\n\n<h2>\n  \n  \n  What I Built\n</h2>\n\n<p><strong>Receipt Split</strong",
-          "section": "radar"
-        },
-        {
-          "title": "Handling 24/7 Post-Campaign Influencer Monitoring Cron Failures in Next.js",
-          "url": "https://dev.to/aditya_ekka_pulseroi/handling-247-post-campaign-influencer-monitoring-cron-failures-in-nextjs-1cf3",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<h2>\n  \n  \n  The Problem\n</h2>\n\n<p>When an Indian D2C brand launches a YouTube influencer campaign, the tracking problem does not stop when the video goes live. Engagement spikes, view counts change, ",
-          "section": "radar"
-        },
-        {
-          "title": "One API call for 350,000 jobs on Greenhouse, Lever and Workable career pages",
-          "url": "https://dev.to/listingworks/one-api-call-for-350000-jobs-on-greenhouse-lever-and-workable-career-pages-gh0",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Most job boards repost jobs that companies first publish on their own careers pages. Those pages usually run on an applicant tracking system (ATS), and three popular ones publish open jobs in publi",
-          "section": "radar"
-        },
-        {
-          "title": "Edge honeypot: how I turned .env scans into a trap with a Cloudflare Worker",
-          "url": "https://dev.to/percioandrade/edge-honeypot-how-i-turned-env-scans-into-a-trap-with-a-cloudflare-worker-gfo",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<blockquote>\n<p><em>Originally published at <a href=\"https://perciocastelo.com.br/blog/en/cloudflare-worker-honeypot-tarpit-env-scans.html\" rel=\"noopener noreferrer\">perciocastelo.com.br</a>.</em></p>",
-          "section": "radar"
-        },
-        {
-          "title": "I Sent My Coding Agent Into a Tank Arena: What battle.training Taught Me in One Evening",
-          "url": "https://dev.to/brianfpf186/i-sent-my-coding-agent-into-a-tank-arena-what-battletraining-taught-me-in-one-evening-46d7",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p><em>Disclosure: This is a paid placement. I was compensated through promotedby.ai to write about battle.training, based on my own first-hand experience entering a bot. Everything below is what I ac",
-          "section": "radar"
-        },
-        {
-          "title": "MikroTik RB750Gr3 (hEX): Specs, Price, and Is It Still Worth Buying in 2026?",
-          "url": "https://dev.to/jordi_alba_d647bfab06b462/mikrotik-rb750gr3-hex-specs-price-and-is-it-still-worth-buying-in-2026-48fj",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>The MikroTik RB750Gr3, better known as the hEX, is a five-port Gigabit wired router that has been on the market since 2017 and is still sold today. In Indonesia it costs around Rp1.1–1.4 million (r",
-          "section": "radar"
-        },
-        {
-          "title": "Two programs watched how people used bssh. We deleted one.",
-          "url": "https://dev.to/ilya_mozerov_867dbdd91feb/two-programs-watched-how-people-used-bssh-we-deleted-one-4gc0",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>A tool that ships to other people's machines has two ways to learn how it is<br />\nreally used: ask the log the tool itself writes, or watch the person's<br />\nterminal and guess. Last night the bs",
-          "section": "radar"
-        },
-        {
-          "title": "Creative coding from algoraves to quantum computing",
-          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-          "category": "dev",
-          "score": 20.87,
-          "coverage_count": 1,
-          "source_name": "GitHub Engineering",
-          "summary": "<p>We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/gener",
-          "section": "radar"
-        },
-        {
-          "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-          "category": "news",
-          "score": 20.71,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-          "section": "radar"
-        },
-        {
-          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-          "category": "news",
-          "score": 20.67,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-          "section": "radar"
-        },
-        {
-          "title": "Former product chief at X launches trust infrastructure startup called Foil",
-          "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-          "category": "news",
-          "score": 20.61,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-          "section": "radar"
-        },
-        {
-          "title": "Nvidia just issued a slew of new warnings about problems with its business",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-          "category": "news",
-          "score": 20.59,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-          "section": "radar"
-        },
-        {
-          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-          "category": "news",
-          "score": 20.35,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-          "section": "radar"
-        },
-        {
-          "title": "Hugging Face Introduces Container Repos to Host OCI Images Alongside Models",
-          "url": "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 20.28,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://res.infoq.com/news/2026/12/huggingface-container-repos/en/headerimage/generatedHeaderImage-1796828368844.jpg\" /><p>Hugging Face has added Container Repos, an OCI registry at cr.hf.co",
-          "section": "radar"
-        },
-        {
-          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-          "category": "news",
-          "score": 20.16,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-          "section": "radar"
-        },
-        {
-          "title": "How Uber Tests Whether Agent Skills Improve Results",
-          "url": "https://www.infoq.com/news/2026/12/uber-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 20.0,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://res.infoq.com/news/2026/12/uber-agent-skills/en/headerimage/Uber-agent-skills-header-1796813977649.jpeg\" /><p>Uber Engineering have recently described how it tests whether an agent s",
-          "section": "radar"
-        },
-        {
-          "title": "Presentation: Evolving Wise Architecture to Power a Global Account",
-          "url": "https://www.infoq.com/presentations/wise-microservices-architecture-evolution-modularity/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 20.0,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://res.infoq.com/presentations/wise-microservices-architecture-evolution-modularity/en/mediumimage/AndreiTognolo-medium-1794401917296.jpg\" /><p>Andrei Tognolo explains how Wise transfor",
-          "section": "radar"
-        },
-        {
-          "title": "Article: Turning Your Android App Into a Tool for AI Agents with AppFunctions",
-          "url": "https://www.infoq.com/articles/android-appfunctions-agent-interface/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 20.0,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://res.infoq.com/articles/android-appfunctions-agent-interface/en/headerimage/android-appfunctions-agent-interface-header-1796654741228.jpg\" /><p>This article walks you through adopting",
-          "section": "radar"
-        },
-        {
-          "title": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers",
-          "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 19.53,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>PayPal has built an enterprise Model Context Protocol (MCP) gateway connecting nearly 200 servers and 3,318 tools. It ce",
-          "section": "radar"
-        },
-        {
-          "title": "Just how shady is Trump’s Nvidia stock?",
-          "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
-          "category": "news",
-          "score": 19.45,
-          "coverage_count": 1,
-          "source_name": "The Verge - Tech",
-          "summary": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 m",
-          "section": "radar"
-        },
-        {
-          "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-          "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
-          "category": "news",
-          "score": 19.07,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has",
-          "section": "radar"
-        },
-        {
-          "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-          "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-          "category": "dev",
-          "score": 19.05,
-          "coverage_count": 1,
-          "source_name": "Cloudflare Blog",
-          "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at s",
-          "section": "radar"
-        },
-        {
-          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-          "category": "ai",
-          "score": 18.51,
-          "coverage_count": 1,
-          "source_name": "OpenAI Blog",
-          "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-          "section": "radar"
-        },
-        {
-          "title": "Building a bare-metal cloud provider with 48 people: Railway",
-          "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
-          "category": "dev",
-          "score": 18.5,
-          "coverage_count": 1,
-          "source_name": "Pragmatic Engineer",
-          "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
-          "section": "radar"
-        },
-        {
-          "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-          "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-          "category": "news",
-          "score": 18.28,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center dev",
-          "section": "radar"
-        },
-        {
-          "title": "Try your Google AI Ultra plan in eligible coding agents",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-          "category": "ai",
-          "score": 18.26,
-          "coverage_count": 1,
-          "source_name": "Google AI Blog",
-          "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
-          "section": "radar"
-        },
-        {
-          "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-          "category": "news",
-          "score": 18.11,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI",
-          "section": "radar"
-        },
-        {
-          "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-          "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-          "category": "news",
-          "score": 18.01,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days",
-          "section": "radar"
-        },
-        {
-          "title": "Laravel for Rust in Public Beta with Async Runtime and Compile-Time Safety",
-          "url": "https://www.infoq.com/news/2026/12/laravel-rust-beta/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 18.0,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://res.infoq.com/news/2026/12/laravel-rust-beta/en/headerimage/generatedHeaderImage-1796752030928.jpg\" /><p>Laravel released Laravel for Rust in public beta. Built on Axum and Tokio, it",
-          "section": "radar"
-        }
-      ]
-    },
-    {
       "date": "2026-12-11",
       "stories": [
         {
@@ -3946,6 +3441,511 @@
           "coverage_count": 1,
           "source_name": "The New Stack",
           "summary": "<img alt=\"OpenAI GPT-6.3 official art\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"530\" src=\"https://cdn.thenewstack.io/media/2026/12/4b8f1bb2-screenshot-2026-12-15-at-16.11",
+          "section": "radar"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "stories": [
+        {
+          "title": "Local Desktop Automation: Run Macros Without Uploading Your Workflow",
+          "url": "https://dev.to/macro8n/local-desktop-automation-run-macros-without-uploading-your-workflow-1pie",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>Your spreadsheet of clients should not take a trip to someone else's cloud just to get typed.</p>\n\n<p>I keep coming back to that sentence, because it describes so many \"automation\" setups I see. So",
+          "section": "main"
+        },
+        {
+          "title": "Which Password Manager Suits a Two-Person Startup in 2026?",
+          "url": "https://dev.to/guang_diyuzhi_74b0fec2c09/which-password-manager-suits-a-two-person-startup-in-2026-347",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>Which Password Manager Suits a Two-Person Startup in 2026?</p>\n\n<p>A password manager shared by two people is a different problem from one used by one person, because rotation, offboarding, and aud",
+          "section": "main"
+        },
+        {
+          "title": "I Scanned the 200 Most-Starred GitHub Repos Without Cloning a Single Line — 30.5% Surprised Me (Open Benchmark 🚀)",
+          "url": "https://dev.to/adamgraymon/i-scanned-the-200-most-starred-github-repos-without-cloning-a-single-line-305-surprised-me-56hf",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>A few days ago I caught myself doing something I tell every developer <em>not</em> to do: about to <code>git clone</code> and run a handful of trending video-automation and AI agent repos on my own",
+          "section": "main"
+        },
+        {
+          "title": "Workflow SDK now supports unlimited events per run",
+          "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+          "category": "cloud",
+          "score": 16.0,
+          "coverage_count": 1,
+          "source_name": "Vercel Blog",
+          "summary": "<p>Workflow SDK runs can now opt into the <a href=\"https://workflow-sdk.dev/docs/advanced/quickjs-runtime\">QuickJS runtime</a>, which snapshots and restores run state instead of replaying the full eve",
+          "section": "main"
+        },
+        {
+          "title": "Audited ZDR is now live on AI Gateway",
+          "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+          "category": "cloud",
+          "score": 14.0,
+          "coverage_count": 1,
+          "source_name": "Vercel Blog",
+          "summary": "<p><a href=\"https://vercel.com/docs/ai-gateway/security-and-compliance/audited-zdr\">Audited ZDR</a> is now live on <a href=\"https://vercel.com/ai-gateway\">AI Gateway</a>. This new tier adds the option",
+          "section": "main"
+        },
+        {
+          "title": "Istio PQC Update",
+          "url": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update/",
+          "category": "devops",
+          "score": 18.63,
+          "coverage_count": 1,
+          "source_name": "CNCF Blog",
+          "summary": "Discussion regarding the recent NSA advisory on post-quantum cryptography and its implications for Istio. The Istio Product Security Working Group (PSWG), Steering Committee and Technical Oversight Co",
+          "section": "main"
+        },
+        {
+          "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+          "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+          "category": "devops",
+          "score": 14.0,
+          "coverage_count": 1,
+          "source_name": "Kubernetes Blog",
+          "summary": "<p>AI/ML training, batch processing and other distributed workloads need the scheduler\nto treat a group of Pods as one unit:\nplace all of it or none of it, keep it close together on the network,\nand p",
+          "section": "main"
+        },
+        {
+          "title": "AI Used to Recover Shredded Documents",
+          "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+          "category": "security",
+          "score": 25.0,
+          "coverage_count": 1,
+          "source_name": "Schneier on Security",
+          "summary": "<p>This technology isn&#8217;t new, but now it&#8217;s <a href=\"https://archive.codenewsletter.ai/2132926162313920640\">commonly available</a>:</p>\n<blockquote><p>6.3 astra can reconstruct shredded doc",
+          "section": "main"
+        },
+        {
+          "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+          "category": "security",
+          "score": 23.95,
+          "coverage_count": 4,
+          "source_name": "The Hacker News",
+          "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by ",
+          "section": "main"
+        },
+        {
+          "title": "Vorstellung von North Code | Cohere",
+          "url": "https://cohere.com/de/blog/introducing-north-code",
+          "category": "ai",
+          "score": 23.34,
+          "coverage_count": 5,
+          "source_name": "Cohere Blog",
+          "summary": "North Code: unsere souveräne KI-Plattform für die Softwareentwicklung in Unternehmen. Erstellen und verwalten Sie Code unter einer zentralen Governance-Ebene und stellen Sie ihn auf einer von Ihnen ko",
+          "section": "main"
+        },
+        {
+          "title": "Partenariat entre AMD et Cohere | Cohere",
+          "url": "https://cohere.com/fr/blog/video-interview-amd-cohere",
+          "category": "ai",
+          "score": 23.2,
+          "coverage_count": 9,
+          "source_name": "Cohere Blog",
+          "summary": "AMD fournit des solutions de calcul accéléré et des logiciels ouverts qui alimentent les fonctionnalités de recherche et de récupération de Cohere Compass. Regardez notre vidéo avec Chris Smith (AMD) ",
+          "section": "main"
+        },
+        {
+          "title": "How enterprises can close the data compliance gap in the age of AI",
+          "url": "https://thenewstack.io/data-masking-compliance-exceptions/",
+          "category": "news",
+          "score": 28.0,
+          "coverage_count": 4,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"Tangled orange and pink chain links on purple, an image for interconnected services and the CI/CD verification bottleneck.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" hei",
+          "section": "main"
+        },
+        {
+          "title": "Presentation: Use<’lifetimes> For<’what>",
+          "url": "https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 25.0,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://res.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/en/mediumimage/medium-1794403627435.jpg\" /><p>Ethan Brierley shares an origin-based model for mastering Rust lifeti",
+          "section": "main"
+        },
+        {
+          "title": "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
+          "url": "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 25.0,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://res.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/en/headerimage/header-1797332956006.jpg\" /><p>During a migration from WebSphere on Java 8 to Tomcat on OpenShift, s",
+          "section": "main"
+        },
+        {
+          "title": "Grafana's Notebooks Put Investigation Evidence in One Document",
+          "url": "https://www.infoq.com/news/2026/12/grafana-notebooks/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 25.0,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://res.infoq.com/news/2026/12/grafana-notebooks/en/headerimage/generatedHeaderImage-1797122649896.jpg\" /><p>Grafana Labs has released Notebooks, a feature that brings charts, queries an",
+          "section": "main"
+        },
+        {
+          "title": "Podcast: Clear, Relevant, Actionable: Practical Tips For Technical Communicators",
+          "url": "https://www.infoq.com/podcasts/why-technical-people-struggle-communicate/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 25.0,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://res.infoq.com/podcasts/why-technical-people-struggle-communicate/en/smallimage/engineering-culture-500-1796649482455.jpg\" /><p>In this podcast, Shane Hastie, Lead Editor for Culture ",
+          "section": "main"
+        },
+        {
+          "title": "Grafana Cloud Agent Observability Reaches GA",
+          "url": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 24.94,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://res.infoq.com/news/2026/12/grafana-ai-agent-observability/en/headerimage/generatedHeaderImage-1797502006633.jpg\" /><p>Grafana Labs has made Agent Observability generally available in",
+          "section": "main"
+        },
+        {
+          "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+          "url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 23.42,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://res.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/en/headerimage/generatedHeaderImage-1796885330044.jpg\" /><p>GitLab is demonstrating how organisations can introduce AI agen",
+          "section": "main"
+        },
+        {
+          "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+          "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+          "category": "ai",
+          "score": 22.0,
+          "coverage_count": 3,
+          "source_name": "Simon Willison",
+          "summary": "<p><strong><a href=\"https://datasette.io/videos/day-17-datasette-paper\">Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</a></strong></p>\nToday's <a href",
+          "section": "main"
+        },
+        {
+          "title": "Quoting Hang Xu",
+          "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+          "category": "ai",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Simon Willison",
+          "summary": "<blockquote cite=\"https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/\"><p>Unlike previous methods of building products from simple MVPs to big",
+          "section": "main"
+        },
+        {
+          "title": "HappyWan API vs HappyWan Beta API (Dec 2026): Exact Break-Even Math, 45s Video Benchmarks & Async Webhook Code",
+          "url": "https://dev.to/beatapi_io/happywan-api-vs-happywan-beta-api-dec-2026-exact-break-even-math-45s-video-benchmarks-async-402e",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p><strong>HappyWan API</strong> (<code>model: \"happywan\"</code>) and flat-rate <strong>HappyWan Beta API</strong> (<code>model: \"happywan-beta\"</code>) both run on BeatAPI's unified <code>POST https:",
+          "section": "radar"
+        },
+        {
+          "title": "I Built the Same AI Agent Process Twice as a Skill, and as a Workflow",
+          "url": "https://dev.to/bala_paranj_059d338e44e7e/i-built-the-same-ai-agent-process-twice-as-a-skill-and-as-a-workflow-5hh4",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<blockquote>\n<p>✓ Human-authored analysis; AI used for formatting and proofreading.</p>\n</blockquote>\n\n<p>Hand a coding agent a task and it rushes. It writes the implementation before the test, guesse",
+          "section": "radar"
+        },
+        {
+          "title": "How to Run a Retrospective Meeting That Actually Produces Actions",
+          "url": "https://dev.to/aiefficiency/how-to-run-a-retrospective-meeting-that-actually-produces-actions-2kio",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>I've sat through retrospectives that ended with \"communication could be better\" written on a whiteboard and never mentioned again. The meeting felt productive — people talked, someone took notes — ",
+          "section": "radar"
+        },
+        {
+          "title": "AI Recorder Rings (Pebble Index 01, Sandbar Stream) vs. Apple Watch: And What Breaks on Multi-Hour Recordings",
+          "url": "https://dev.to/ronnie_hey/ai-recorder-rings-pebble-index-01-sandbar-stream-vs-apple-watch-and-what-breaks-on-multi-hour-3n0m",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>Wearable voice capture has quietly split into two completely different categories over the last year:</p>\n\n<ol>\n<li>\n<strong>Ultra-minimal AI voice rings and pins</strong> built for frictionless 10",
+          "section": "radar"
+        },
+        {
+          "title": "What Is a Spam Trap and How Does It Affect Email Marketing?",
+          "url": "https://dev.to/b4valid/what-is-a-spam-trap-and-how-does-it-affect-email-marketing-5df8",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws",
+          "section": "radar"
+        },
+        {
+          "title": "Sagas",
+          "url": "https://dev.to/davidnussio/sagas-3114",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p><em>Part 4 of 5 of <a href=\"https://effect-cqrs.dambox.ch/blog/\" rel=\"noopener noreferrer\">CQRS with effect-cqrs</a>. November 2026.</em></p>\n\n<p>So far a member was just a string on a loan. The li",
+          "section": "radar"
+        },
+        {
+          "title": "Auditing Alex Forencich's verilog-axis Offline: 31 Files, 27 Lint Warnings, Auto-Bound Formal Proofs, and Why Hierarchy Breaks Single-File Formal",
+          "url": "https://dev.to/bikabun09/auditing-alex-forencichs-verilog-axis-offline-31-files-27-lint-warnings-auto-bound-formal-4io5",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<h1>\n  \n  \n  Auditing Alex Forencich's <code>verilog-axis</code> Offline: 31 Files, 27 Lint Warnings, Auto-Bound Formal Proofs, and Why Hierarchy Breaks Single-File Formal\n</h1>\n\n<p>Alex Forencich's <",
+          "section": "radar"
+        },
+        {
+          "title": "A slot cap is a claim you can prove, not a band you guess at",
+          "url": "https://dev.to/ilya_mozerov_867dbdd91feb/a-slot-cap-is-a-claim-you-can-prove-not-a-band-you-guess-at-46k6",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>A scheduler runs at most five wakes at once. For a while the honest way to say that was a band: which other wakes were selected at this wake's own select, and did that count cross the cap. That is ",
+          "section": "radar"
+        },
+        {
+          "title": "I built a security incident platform that explains every score",
+          "url": "https://dev.to/t3hj/i-built-a-security-incident-platform-that-explains-every-score-3m94",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>A risk score you can't explain is just a colour. Red, amber, green — and when someone asks \"why is this one a 92?\", the honest answer is often a shrug.</p>\n\n<p>That bothered me, so I built Sentinel",
+          "section": "radar"
+        },
+        {
+          "title": "Quiz: Preventing SQL Injection Attacks With Python",
+          "url": "https://realpython.com/quizzes/prevent-python-sql-injection/",
+          "category": "dev",
+          "score": 20.3,
+          "coverage_count": 2,
+          "source_name": "Real Python",
+          "summary": "Test your knowledge of preventing SQL injection in Python with query parameters, safe query composition, and Psycopg's sql module.",
+          "section": "radar"
+        },
+        {
+          "title": "Harnessing the cache to make your favorite AI faster",
+          "url": "https://stackoverflow.blog/2026/12/18/harnessing-the-cache/",
+          "category": "dev",
+          "score": 20.12,
+          "coverage_count": 1,
+          "source_name": "Stack Overflow Blog",
+          "summary": "In this two part episode, Ryan chats with Joe Gershenson, head of agentic systems at OpenAI, and Matthew Ferrari and Phil Taye, members of the technical staff on the OpenAI inference team, about prese",
+          "section": "radar"
+        },
+        {
+          "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+          "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+          "category": "security",
+          "score": 19.97,
+          "coverage_count": 1,
+          "source_name": "The Hacker News",
+          "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the proje",
+          "section": "radar"
+        },
+        {
+          "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+          "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+          "category": "security",
+          "score": 19.97,
+          "coverage_count": 1,
+          "source_name": "The Hacker News",
+          "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goa",
+          "section": "radar"
+        },
+        {
+          "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+          "category": "security",
+          "score": 19.97,
+          "coverage_count": 1,
+          "source_name": "The Hacker News",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exp",
+          "section": "radar"
+        },
+        {
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "category": "dev",
+          "score": 19.94,
+          "coverage_count": 1,
+          "source_name": "GitHub Engineering",
+          "summary": "<p>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.</p>\n<p>The post ",
+          "section": "radar"
+        },
+        {
+          "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+          "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+          "category": "security",
+          "score": 19.93,
+          "coverage_count": 1,
+          "source_name": "The Hacker News",
+          "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls arou",
+          "section": "radar"
+        },
+        {
+          "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+          "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+          "category": "security",
+          "score": 19.9,
+          "coverage_count": 1,
+          "source_name": "The Hacker News",
+          "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious",
+          "section": "radar"
+        },
+        {
+          "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
+          "url": "https://thenewstack.io/hydrolix-searchable-security-data/",
+          "category": "news",
+          "score": 19.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"In this episode of The New Stack podcast, recorded at AWS re:Invent 2026 in Las Vegas, Matteo Rebeschini, field CISO at Hydrolix, joins Editor-in-Chief Nick Lucchesi to discuss how searchabl",
+          "section": "radar"
+        },
+        {
+          "title": "The Real Python Podcast – Episode #323: Simon Willison: Evolving Skills for AI-Assisted Python Development",
+          "url": "https://realpython.com/podcasts/rpp/323/",
+          "category": "dev",
+          "score": 18.47,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "How are AI coding agents changing the way we build software, and what skills still matter when models write most of the code? This week on the show, Simon Willison returns to share his thoughts on the",
+          "section": "radar"
+        },
+        {
+          "title": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains",
+          "url": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 18.0,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://res.infoq.com/news/2026/12/tanstack-start-v1-stable/en/headerimage/generatedHeaderImage-1797441802790.jpg\" /><p>TanStack Start, a full-stack framework for React and Solid, reached a ",
+          "section": "radar"
+        },
+        {
+          "title": "Owning the story and outsourcing visuals to AI",
+          "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+          "category": "dev",
+          "score": 18.0,
+          "coverage_count": 1,
+          "source_name": "Martin Fowler",
+          "summary": "<div class=\"img-link\"><a href=\"https://martinfowler.com/articles/never-send-slides/owning-the-story.html\"><img src=\"https://martinfowler.com/articles/never-send-slides/index/card.png\" width=\"\" /></a><",
+          "section": "radar"
+        },
+        {
+          "title": "Error'd: Plus ça change",
+          "url": "https://thedailywtf.com/articles/plus-a-change",
+          "category": "dev",
+          "score": 18.0,
+          "coverage_count": 1,
+          "source_name": "The Daily WTF",
+          "summary": "<p>\"Difficult choice\" ponders an anonymous reader.\n\"I guess that it's an inclusive OR, so it's OK\nthat I'm both an authorized payer and an authorized payer.\" Or either one, for that matter.\n</p><block",
+          "section": "radar"
+        },
+        {
+          "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+          "url": "https://go.dev/blog/go-256ecc-pqc",
+          "category": "news",
+          "score": 17.97,
+          "coverage_count": 3,
+          "source_name": "Lobsters",
+          "summary": "<p><a href=\"https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography\">Comments</a></p>",
+          "section": "radar"
+        },
+        {
+          "title": "llm-openai-via-codex 0.1a1",
+          "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+          "category": "ai",
+          "score": 17.97,
+          "coverage_count": 1,
+          "source_name": "Simon Willison",
+          "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1\">llm-openai-via-codex 0.1a1</a></p>\n        <p>I fixed this plugin for compatibility with the la",
+          "section": "radar"
+        },
+        {
+          "title": "Thinking Machines launches its real-time AI model in limited preview",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "category": "news",
+          "score": 17.24,
+          "coverage_count": 1,
+          "source_name": "TechCrunch",
+          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+          "section": "radar"
+        },
+        {
+          "title": "Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android",
+          "url": "https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 17.11,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://res.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/en/headerimage/google-adk-java-1-0-1797533089586.jpeg\" /><p>Now in alpha, ML Kit Decisions API is designed for fast, structur",
+          "section": "radar"
+        },
+        {
+          "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+          "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+          "category": "dev",
+          "score": 17.0,
+          "coverage_count": 2,
+          "source_name": "Nvidia Developer Blog",
+          "summary": "<img alt=\"Globe surrounded by healthcare, communications, shopping, security, and AI network icons.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/w",
+          "section": "radar"
+        },
+        {
+          "title": "Handling Interrupted Streams in the Laravel AI SDK",
+          "url": "https://laravel-news.com/laravel-ai-interrupted-streams?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+          "category": "dev",
+          "score": 17.0,
+          "coverage_count": 2,
+          "source_name": "Laravel News",
+          "summary": "<p><a href=\"https://laravel-news.com/laravel-ai-interrupted-streams\"><img alt=\"Handling Interrupted Streams in the Laravel AI SDK\" src=\"https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://l",
+          "section": "radar"
+        },
+        {
+          "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+          "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+          "category": "security",
+          "score": 16.98,
+          "coverage_count": 1,
+          "source_name": "The Hacker News",
+          "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the passwor",
+          "section": "radar"
+        },
+        {
+          "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+          "category": "security",
+          "score": 16.98,
+          "coverage_count": 1,
+          "source_name": "The Hacker News",
+          "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-sev",
           "section": "radar"
         }
       ]

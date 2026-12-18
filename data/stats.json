@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-17T13:28:13.154823+00:00",
+  "updated_at": "2026-12-18T13:31:25.125835+00:00",
   "configured_feeds": 242,
-  "editions_published": 45,
-  "headlines_published": 2016,
+  "editions_published": 46,
+  "headlines_published": 2066,
   "sources_credited": 115,
-  "latest_edition_date": "2026-12-17",
+  "latest_edition_date": "2026-12-18",
   "latest_headlines": 50,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 469
+      "headlines": 481
     },
     {
       "name": "InfoQ",
-      "headlines": 181
+      "headlines": 189
     },
     {
       "name": "The Hacker News",
-      "headlines": 148
+      "headlines": 156
     },
     {
       "name": "Hacker News (Best)",
@@ -25,15 +25,15 @@
     },
     {
       "name": "TechCrunch",
-      "headlines": 126
+      "headlines": 127
     },
     {
       "name": "The New Stack",
-      "headlines": 124
+      "headlines": 126
     },
     {
       "name": "Simon Willison",
-      "headlines": 65
+      "headlines": 68
     },
     {
       "name": "The Verge - Tech",
@@ -41,15 +41,19 @@
     },
     {
       "name": "Real Python",
-      "headlines": 56
+      "headlines": 58
     },
     {
       "name": "Vercel Blog",
-      "headlines": 56
+      "headlines": 58
     },
     {
       "name": "Lobsters",
-      "headlines": 55
+      "headlines": 56
+    },
+    {
+      "name": "Schneier on Security",
+      "headlines": 34
     },
     {
       "name": "Wired",
@@ -60,23 +64,23 @@
       "headlines": 33
     },
     {
-      "name": "Schneier on Security",
-      "headlines": 33
-    },
-    {
       "name": "JetBrains Blog",
       "headlines": 28
+    },
+    {
+      "name": "The Daily WTF",
+      "headlines": 24
     },
     {
       "name": "Freek Van der Herten",
       "headlines": 23
     },
     {
-      "name": "The Daily WTF",
-      "headlines": 23
+      "name": "CNCF Blog",
+      "headlines": 22
     },
     {
-      "name": "CNCF Blog",
+      "name": "Nvidia Developer Blog",
       "headlines": 21
     },
     {
@@ -84,15 +88,11 @@
       "headlines": 20
     },
     {
-      "name": "Nvidia Developer Blog",
-      "headlines": 20
+      "name": "Laravel News",
+      "headlines": 19
     },
     {
       "name": "Dark Reading",
-      "headlines": 18
-    },
-    {
-      "name": "Laravel News",
       "headlines": 18
     },
     {
@@ -104,23 +104,23 @@
       "headlines": 12
     },
     {
+      "name": "GitHub Engineering",
+      "headlines": 10
+    },
+    {
       "name": "LangChain Blog",
       "headlines": 10
     },
     {
-      "name": "GitHub Engineering",
-      "headlines": 9
+      "name": "Martin Fowler",
+      "headlines": 10
     },
     {
-      "name": "Martin Fowler",
+      "name": "Stack Overflow Blog",
       "headlines": 9
     },
     {
       "name": "Microsoft 365 Developer Blog",
-      "headlines": 8
-    },
-    {
-      "name": "Stack Overflow Blog",
       "headlines": 8
     },
     {
@@ -216,6 +216,14 @@
       "headlines": 4
     },
     {
+      "name": "Kubernetes Blog",
+      "headlines": 4
+    },
+    {
+      "name": "Node.js Blog",
+      "headlines": 4
+    },
+    {
       "name": "Pragmatic Engineer",
       "headlines": 4
     },
@@ -244,11 +252,11 @@
       "headlines": 3
     },
     {
-      "name": "GoCardless Tech Blog",
+      "name": "Cohere Blog",
       "headlines": 3
     },
     {
-      "name": "Kubernetes Blog",
+      "name": "GoCardless Tech Blog",
       "headlines": 3
     },
     {
@@ -257,10 +265,6 @@
     },
     {
       "name": "Microsoft Edge Dev Blog",
-      "headlines": 3
-    },
-    {
-      "name": "Node.js Blog",
       "headlines": 3
     },
     {
@@ -357,10 +361,6 @@
     },
     {
       "name": "Cassidy Williams",
-      "headlines": 1
-    },
-    {
-      "name": "Cohere Blog",
       "headlines": 1
     },
     {
@@ -471,31 +471,26 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1521
+      "headlines": 1553
     },
     {
       "name": "Security",
-      "headlines": 219
+      "headlines": 228
     },
     {
       "name": "AI/ML",
-      "headlines": 119
+      "headlines": 124
     },
     {
       "name": "Cloud",
-      "headlines": 81
+      "headlines": 83
     },
     {
       "name": "DevOps & SRE",
-      "headlines": 68
+      "headlines": 70
     }
   ],
   "history": [
-    {
-      "date": "2026-11-18",
-      "headlines": 50,
-      "sources": 28
-    },
     {
       "date": "2026-11-19",
       "headlines": 50,
@@ -640,6 +635,11 @@
       "date": "2026-12-17",
       "headlines": 50,
       "sources": 23
+    },
+    {
+      "date": "2026-12-18",
+      "headlines": 50,
+      "sources": 20
     }
   ]
 }
