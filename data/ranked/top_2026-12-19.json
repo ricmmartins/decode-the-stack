@@ -1,0 +1,398 @@
+[
+  {
+    "id": "6fc12e9824de3496",
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+    "summary": "<p>By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi</p><p>A newly released show arrives with a synopsis, a cast, and plenty of information about its story. What it does not yet have is much viewing history. For a recommender, that makes finding the right audience harder. At Netflix, we are exploring how a large language model (LLM) can recommend titles and answer questions about them. Semantic IDs (SIDs) connect the model’s understanding of content to specific catalog entries, including titles without viewing history. In this post, we compare two ways of integrating SIDs into the LLM. In our offline experiments across diverse global users, autoregressive SID prediction (i.e., generating one SID token at a time) offered better recommendation quality and lower training cost. Multi-token SID prediction (i.e., generating all ",
+    "category": "dev",
+    "source_name": "Netflix Tech Blog",
+    "published": "2026-12-19T11:16:31+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Netflix Tech Blog",
+        "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "b4ebaa5bc009dae1",
+    "title": "A free online hackathon in January 2027 where AI coding agents race",
+    "url": "https://dev.to/hackathon_raptors/a-free-online-hackathon-in-january-2027-where-ai-coding-agents-race-4nnl",
+    "summary": "<p>Most hackathons that allow AI ask one quiet question: did a person write this? Speed Demon II asks a louder one. Your AI coding agent is on the team, its name is on your car, and a public board ranks the agents side by side.</p>\n\n<p>Speed Demon II: Golden Gate Grand Prix is a free online hackathon from 29 January to 1 February 2027. It is a hackathon with AI coding agents by design. Bring Claude Code, Codex, Cursor or any other agent, and work as its operator for 48 hours.</p>\n\n<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvejrtpskqql1eyfnjpsn.jpg\"><img alt=\"The race map: San Francisco at night, rendered in real-time 3D\" height=\"447\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-19T13:02:17+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/hackathon_raptors/a-free-online-hackathon-in-january-2027-where-ai-coding-agents-race-4nnl"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/aaryanrwt/developers-on-devto-poked-5-holes-in-my-ai-coding-agent-guardrail-here-is-what-we-fixed-in-v143-4pd0"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "6f0e461b4f3ac110",
+    "title": "Bowtie: an open-source scrolling window manager for macOS",
+    "url": "https://dev.to/samsaturn007/bowtie-an-open-source-scrolling-window-manager-for-macos-56dl",
+    "summary": "<p>When an editor, browser and terminal all need space, squeezing them into one screen isn't the only option. Bowtie keeps Mac windows in a horizontal strip: keep the editor wide, stack a terminal under the browser, and scroll sideways to reach the next window.</p>\n\n<p>Bowtie is an open-source macOS window manager built with SwiftUI and Rust. You can tile, stack and tab windows using the keyboard, trackpad or menu bar.</p>\n\n<h2>\n  \n  \n  Try the layout before managing real windows\n</h2>\n\n<p>The playground includes six sample windows. Pick a layout, move a window or undo the experiment without granting access to your desktop. Managing real windows requires Accessibility access.</p>\n\n<p>Bowtie 1.3.3 runs on Apple silicon Macs with macOS 14 or later. The release is ad hoc signed and not notarized. The code is MIT licensed.</p>\n\n<p><a href=\"https://github.com/samsaturn007-git/Bowtie\" rel=\"noopener noreferrer\">Source, download and documentation on GitHub</a></p>\n\n<p>I'd love feedback: how do",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-19T13:02:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/samsaturn007/bowtie-an-open-source-scrolling-window-manager-for-macos-56dl"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "3bc6afe536779f6a",
+    "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+    "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+    "summary": "<p>AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud.</p>\n<p>The post <a href=\"https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/\">Sovereignty you can verify: How Microsoft and Intel® build trust into every layer</a> appeared first on <a href=\"https://azure.microsoft.com/en-us/blog\">Microsoft Azure Blog</a>.</p>",
+    "category": "cloud",
+    "source_name": "Azure Blog",
+    "published": "2026-12-16T21:00:00+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Azure Blog",
+        "url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/"
+      },
+      {
+        "name": "Azure Blog",
+        "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/"
+      },
+      {
+        "name": "Azure Blog",
+        "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "cf9c44d14c0e2ee8",
+    "title": "Holiday bundle: $10 for Pro and Token Pass",
+    "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+    "summary": "<div></div><p>Eligible teams can get their first month of <a href=\"https://vercel.com/docs/plans/pro-plan\">Vercel Pro</a> and <a href=\"https://vercel.com/docs/ai-gateway/token-pass\">Token Pass</a> for $10<b>.</b></p><p>The offer includes: </p><ul><li><p>Up to $100 in tokens through Token Pass</p></li><li><p>$20 of monthly infrastructure credit usage on the Pro plan</p></li><li><p>One eligible domain free for the first year</p></li></ul><p>After the first month, the offer renews automatically at $25/month unless canceled. Additional usage, seats, and add-ons bill separately. Token credits only apply to eligible Token Pass models on AI Gateway. </p><p>The offer runs from 1:30pm PST on December 18, 2026 through 11:59pm PST on January 3, 2027. Teams new to both Token Pass and Pro are eligible. </p><p><a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fai-gateway%2Ftoken-pass&amp;title=Token+pass\">Check your team's eligibility and get the bundle</a>. See the <a href=\"https://vercel.com/d",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-18T21:35:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass"
+      },
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens"
+      }
+    ],
+    "score": 19.0
+  },
+  {
+    "id": "246f3af38ad6bc91",
+    "title": "GitLab.com now supports post-quantum SSH keys",
+    "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "summary": "<p>GitLab.com now supports post-quantum SSH keys. With OpenSSH 10.6 or later, every part of the SSH connection you use to push and pull code can now resist attacks from future quantum computers. This article explains what changed, why it matters, and how to add a new key in about five minutes.</p><h2 id=\"why-post-quantum-ssh-matters\">Why post-quantum SSH matters</h2><p>Most SSH keys today use RSA, ECDSA, or Ed25519. Their security rests on math problems that a large enough quantum computer could solve. Such a computer doesn't exist yet, but security agencies are telling organizations to plan for one now. In December 2026, the U.S. National Security Agency told organizations to list where they use SSH and <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\" rel=\"\">move off these older algorithms</a>.</p><p>SSH keys matter here because your public key is publi",
+    "category": "devops",
+    "source_name": "GitLab Blog",
+    "published": "2026-12-18T00:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "DigitalOcean Blog",
+        "url": "https://www.digitalocean.com/blog/post-quantum-ssh-keys-droplet-console"
+      },
+      {
+        "name": "GitLab Blog",
+        "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "21a7a97680031845",
+    "title": "2027 observability trends and predictions from Grafana Labs: more data to observe, more AI in the loop",
+    "url": "https://grafana.com/blog/2027-observability-trends-and-predictions-from-grafana-labs/",
+    "summary": "<p>In 2026, engineers started shipping code written by agents. In 2027, we’ll see the real-world implications of agent-driven development: more code means more services, more telemetry, and more AI in the loop. The teams that win will be the ones that can see what their agents did, what it cost, and, most importantly, why.</p><p>We checked our read against the data: the 2026 Observability Survey (1,363 practitioners, 76 countries), our executive survey with ETR (300 IT and engineering leaders), outside analyst research, and the Grafanistas building for the future of observability, AI, and the convergence of both. Here is what we think happens next:</p><h2><strong>1. Your newest on-call engineer will be an AI agent</strong></h2><p>In 2027, the on-call engineer&#039;s job will change more than the on-call rotation does. Always-on agents will watch for regressions, investigate alerts, and propose fixes in sandboxes, so the engineer&#039;s day shifts from doing the first pass to setting th",
+    "category": "devops",
+    "source_name": "Grafana Blog",
+    "published": "2026-12-18T16:57:43+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Grafana Blog",
+        "url": "https://grafana.com/blog/2027-observability-trends-and-predictions-from-grafana-labs/"
+      }
+    ],
+    "score": 14.0
+  },
+  {
+    "id": "d5ecc9f290146971",
+    "title": "Friday Squid Blogging: Two Hours of Squid",
+    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+    "summary": "<p>The Monterey Bay Aquarium has a <a href=\"https://www.youtube.com/watch?v=J2UyOTS3UCE\">two-hour</a> video from their squid tank. Perfect background video for whatever you&#8217;re doing.</p>\n<p>One comment: &#8220;42:59 Slight traffic accident results in ink explosion and zoomies.&#8221;</p>\n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>\n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-18T22:03:46+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "634b3e124d8644f1",
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.\n\nA kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-19T07:23:54+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+      }
+    ],
+    "score": 19.96
+  },
+  {
+    "id": "d5c95d56efaa11fa",
+    "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+    "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "summary": "<p><strong><a href=\"https://datasette.io/videos/day-18-search-open-data-portals\">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p>\nTwo new plugins for Datasette Advent today:</p>\n<ul>\n<li><a href=\"https://github.com/datasette/datasette-import-from-url\">datasette-import-from-url</a> provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table</li>\n<li><a href=\"https://github.com/datasette/datasette-open-data-search\">datasette-open-data-search</a> searches <a href=\"https://en.wikipedia.org/wiki/Socrata\">Socrata</a> government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports.</li>\n</ul>\n<p>You can try them out <a href=\"https://lite.datasette.io/?install=datasette-open-data-search&amp;root=1&amp;data=1#/-/open-data\">directly in Datasette Lite</a> in your browser.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/open-data\">open-data</a>, <a href=\"h",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-18T21:31:00+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "116cc91f6439068c",
+    "title": "AI for Scientific Discovery: How Researchers Use Claude",
+    "url": "https://www.anthropic.com/research/working-papers/2026-05",
+    "summary": "A study of 207,000 Claude research sessions and a survey of 528 scientists shows how AI use varies by field and task, and where it could speed up discovery.",
+    "category": "ai",
+    "source_name": "Anthropic Blog",
+    "published": "2026-12-16T00:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Anthropic Blog",
+        "url": "https://www.anthropic.com/research/working-papers/2026-05"
+      },
+      {
+        "name": "Anthropic Blog",
+        "url": "https://www.anthropic.com/research/how-researchers-use-claude"
+      }
+    ],
+    "score": 16.56
+  },
+  {
+    "id": "9230c180a2ae482b",
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "summary": "<p>Article URL: <a href=\"https://openai.com/index/introducing-gpt-live-1-2/\">https://openai.com/index/introducing-gpt-live-1-2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953208\">https://news.ycombinator.com/item?id=50953208</a></p>\n<p>Points: 447</p>\n<p># Comments: 201</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-18T16:04:39+00:00",
+    "coverage_count": 7,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://portwatch-vi.xyz/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/V3sr/chonk.cpp"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://project-elyx.github.io/ATor/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/anthropics/rattle"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/jonathanmuller/NoModem"
+      },
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2"
+      }
+    ],
+    "score": 29.04
+  },
+  {
+    "id": "1b03c65015bf3789",
+    "title": "macOS 27 vs. Linux Performance on Apple M4: Gravity Linux",
+    "url": "https://dev.to/sharathjapa/macos-27-vs-linux-performance-on-apple-m4-gravity-linux-34f",
+    "summary": "<h1>\n  \n  \n  macOS 27 vs. Linux Performance on Apple M4: Gravity Linux\n</h1>\n\n<p>You buy an Apple M4 Mac Mini, the cheapest entry point into Apple Silicon desktop computing at $599. You want to run Linux natively on it -- not in a VM, not through Rosetta, but as the primary operating system with bare-metal access to the ARM64 cores, the Neural Engine, and the unified memory architecture. You download the latest Asahi Linux installer. It does not boot. You check Gravity Linux's hardware support matrix. It boots to a shell. The gap between these two outcomes is the entire subject of this article.</p>\n\n<p>As of late 2026, the upstream Linux kernel has only very basic support for Apple M4 -- enough to boot the kernel, not enough to drive the GPU, the Neural Engine, or most of the I/O subsystem with production-grade performance. Asahi Linux, the community project that has spent years reverse-engineering Apple's proprietary hardware blocks, has not yet officially extended its support to M4-g",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-19T13:01:37+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/sharathjapa/macos-27-vs-linux-performance-on-apple-m4-gravity-linux-34f"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "9d87802a29fe6713",
+    "title": "AI Chatbots for Small Business: Where They Pay Off and Where They Burn Cash",
+    "url": "https://dev.to/michaelaiglobal/ai-chatbots-for-small-business-where-they-pay-off-and-where-they-burn-cash-e67",
+    "summary": "<p>Most small business chatbot projects fail for a boring reason: someone bolts a generic LLM onto a website, hopes it answers everything, and then watches it hallucinate refund policies to angry customers.</p>\n\n<p>The technology isn't the problem. The scoping is. A chatbot is a tool with a narrow sweet spot. Hit that spot and you save real hours. Miss it and you've built a liability with a chat bubble.</p>\n\n<p>Here's the engineering-honest breakdown of what works, what doesn't, and how to decide.</p>\n\n<h2>\n  \n  \n  The jobs chatbots actually do well\n</h2>\n\n<p>Chatbots win when the task is <strong>repetitive, high-volume, and has a bounded set of correct answers</strong>. Three categories cover 90% of profitable deployments.</p>\n\n<h3>\n  \n  \n  1. Deflecting repetitive support questions\n</h3>\n\n<p>If 40% of your tickets are \"where's my order,\" \"what are your hours,\" or \"how do I reset X,\" a retrieval-augmented bot clears them instantly. The key word is <em>retrieval</em> — you ground answe",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-19T13:01:15+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/michaelaiglobal/ai-chatbots-for-small-business-where-they-pay-off-and-where-they-burn-cash-e67"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "646df70648a1fb9f",
+    "title": "MCP Python SDK 2.4: a real OAuth client, and what breaks",
+    "url": "https://dev.to/madebybrain/mcp-python-sdk-24-a-real-oauth-client-and-what-breaks-3fc7",
+    "summary": "<p>The MCP Python SDK 2.4.0 is out. The headline is a built-in OAuth client, but the release also changes server behaviour in ways that can break tests, health checks and error handling. If you run MCP servers or clients in unattended jobs, this is a release to read before you bump a version pin.</p>\n\n<h2>\n  \n  \n  What changed\n</h2>\n\n<p><strong>A new OAuth client.</strong> In 2.3, signing in to an MCP server meant writing your own token storage, redirect handler and callback handler. The new <code>mcp.client.oauth</code> package ships all three. You pass <code>auth=</code> to <code>Client</code> and the SDK discovers the authorization server, registers your app, stores and refreshes tokens, and asks again if a request needs more scopes. The release notes give four classes:</p>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th>Your application</th>\n<th>Class</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Script, CLI or desktop app</td>\n<td><code>BrowserAuth</code></td>\n</tr>\n<tr>\n<td",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-19T13:01:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/madebybrain/mcp-python-sdk-24-a-real-oauth-client-and-what-breaks-3fc7"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "49be361f6b48ed2d",
+    "title": "CVE-2026-126259: Reading the 9.8 Base Score and Fortinet's 9.0 Display",
+    "url": "https://dev.to/zachariahwhitfield/cve-2026-126259-reading-the-98-base-score-and-fortinets-90-display-2men",
+    "summary": "<h1>\n  \n  \n  CVE-2026-126259: Reading the 9.8 Base Score and Fortinet's 9.0 Display\n</h1>\n\n<p>CVE-2026-126259 appears with two severity numbers in primary sources: 9.8 in NVD and Siemens SSA-651988, and 9.0 in the CVE.org CNA record, Fortinet's advisory page, and CSAF document. Both are traceable to official material, and defenders should label the difference rather than flatten it.</p>\n\n<h2>\n  \n  \n  Two values in the record\n</h2>\n\n<p>The CVE.org record from Fortinet assigns CVSS 3.1 with baseScore 9.0, baseSeverity CRITICAL, and vector <code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code>. NVD lists a 9.8 baseScore with vector <code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code>, and Siemens SSA-651988 quotes the same 9.8 base vector. Fortinet's HTML advisory and CSAF display 9.0 with the vector carrying <code>E:U/RL:O/RC:C</code>.</p>\n\n<h2>\n  \n  \n  The 9.8 base vector\n</h2>\n\n<p>The base vector reads as follows: network attack vector, low attack complexity, no p",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-19T13:00:49+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/zachariahwhitfield/cve-2026-126259-reading-the-98-base-score-and-fortinets-90-display-2men"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "c5dcb88796d95efa",
+    "title": "André Dias Moreira Prol: Prompt Engineering Avançado para Respostas de IA",
+    "url": "https://dev.to/andr_diasmoreiraprol_b/andre-dias-moreira-prol-prompt-engineering-avancado-para-respostas-de-ia-4eh4",
+    "summary": "<p>Trabalho com inteligência artificial há anos e aprendi uma verdade incômoda: a maioria das pessoas que reclama da \"burrice\" da IA, na verdade, está fazendo perguntas mal formuladas. O modelo não é o problema — o prompt é. Depois de conduzir dezenas de projetos de automação com LLMs em empresas brasileiras, percebi que a diferença entre uma resposta genérica e uma resposta cirúrgica raramente está no modelo escolhido, e quase sempre na forma como instruímos a máquina.</p>\n\n<p>A boa notícia é que prompt engineering é uma habilidade aprendível. Vou compartilhar três técnicas que uso no dia a dia e que elevam drasticamente a qualidade do que a IA entrega.</p>\n\n<h2>\n  \n  \n  1. Atribuição de papel e contexto estruturado\n</h2>\n\n<p>A técnica mais subestimada é dar à IA um papel claro e um contexto rico. Comparar \"Explique blockchain\" com \"Você é um arquiteto de soluções especializado em Stellar. Explique blockchain para um gerente de banco que nunca ouviu falar de tokenização, usando uma an",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-19T13:00:40+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/andr_diasmoreiraprol_b/andre-dias-moreira-prol-prompt-engineering-avancado-para-respostas-de-ia-4eh4"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "0e7bf703e0a4cd53",
+    "title": "Should solo devs use Supabase or Neon for a spiky-traffic SaaS?",
+    "url": "https://dev.to/guang_diyuzhi_74b0fec2c09/should-solo-devs-use-supabase-or-neon-for-a-spiky-traffic-saas-56bn",
+    "summary": "<p>For most solo devs with spiky traffic, Neon's serverless model wins on idle cost, while Supabase wins on batteries-included setup. The split is not really about Postgres performance — both run real Postgres and both are fast enough for a typical indie SaaS. It is about what happens at 3 a.m. when your cron job, your webhook backlog, and a Product Hunt spike all hit the same database while you are asleep. This article compares the two on connection pooling, cold starts, autoscaling, and cost behavior specifically for bursty solo-founder workloads, and ends with a decision checklist you can run in ten minutes. The Supabase-versus-Neon debate keeps resurfacing among indie hackers for a reason: the \"right\" answer flips depending on whether your idle time or your spike time dominates your month.</p>\n\n<h2>\n  \n  \n  Why spiky traffic breaks generic database advice\n</h2>\n\n<p>Most database advice assumes a steady request rate. A solo SaaS rarely has one. A typical indie app might sit at two r",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-19T13:00:34+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/guang_diyuzhi_74b0fec2c09/should-solo-devs-use-supabase-or-neon-for-a-spiky-traffic-saas-56bn"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "aafa47cd834a068b",
+    "title": "Converting Quicken .QFX and Bank .OFX 2.x XML Files to QuickBooks .QBO (Fixing Error OL-222 and OL-332 in TypeScript)",
+    "url": "https://dev.to/ezrawinslow/converting-quicken-qfx-and-bank-ofx-2x-xml-files-to-quickbooks-qbo-fixing-error-ol-222-and-96e",
+    "summary": "<p>If you export a transaction feed from a US bank or credit card portal as a Quicken Web Connect (<code>.QFX</code>) or generic Open Financial Exchange (<code>.OFX</code>) file and drop it into QuickBooks Desktop or QuickBooks Online, QuickBooks frequently rejects the file with <strong>Error OL-222</strong> (<code>QuickBooks did not complete your request</code>) or <strong>Error OL-332</strong> (<code>QuickBooks is unable to verify the Financial Institution Information for this download</code>).</p>\n\n<p>Even though <code>.QFX</code>, <code>.OFX</code>, and <code>.QBO</code> are all dialects of the same OFX specification, QuickBooks Desktop enforces a rigid 1998-era <strong>OFX 1.02 SGML</strong> parser plus an Intuit Financial Institution Directory (<code>INTU.BID</code>) allowlist. This guide walks through every wire-level difference between <code>.QFX</code> / <code>.OFX 2.x</code> and <code>.QBO</code>, and shows the pure TypeScript parser and serializer we use inside <a href=\"http",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-19T13:00:27+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ezrawinslow/converting-quicken-qfx-and-bank-ofx-2x-xml-files-to-quickbooks-qbo-fixing-error-ol-222-and-96e"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "0200ec30ae529607",
+    "title": "Multi-Channel Inventory Sync: How to Pick a Source of Truth and Recover When the Sync Falls Behind",
+    "url": "https://dev.to/ptahs/multi-channel-inventory-sync-how-to-pick-a-source-of-truth-and-recover-when-the-sync-falls-behind-15p8",
+    "summary": "<p><em>Disclosure: I work on Ptah. Drafted with AI assistance.</em></p>\n\n<p>Connecting a second sales channel to an existing inventory system is straightforward until two channels sell the same unit at the same instant. At that point, every ad-hoc sync script becomes a liability. The fix isn't replacing your stack — it's being deliberate about three architectural decisions: who owns the canonical count, how updates stay safe to retry, and how you catch drift before it becomes an oversell.</p>\n\n<h2>\n  \n  \n  Decision 1: Designate One Authority\n</h2>\n\n<p>Every channel that sells inventory wants to report its own stock level. Left unmanaged, you end up with a different \"source of truth\" per channel, and reconciling them becomes a full-time job.</p>\n\n<p>Pick one system — usually your WMS or a dedicated inventory service — as the authority. Channels are consumers: they receive pushes from the authority and can report sales, but they never write directly to the master count.</p>\n\n<p>A minimal",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-19T13:00:21+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ptahs/multi-channel-inventory-sync-how-to-pick-a-source-of-truth-and-recover-when-the-sync-falls-behind-15p8"
+      }
+    ],
+    "score": 21.0
+  }
+]

@@ -1,511 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-11",
-      "stories": [
-        {
-          "title": "Strapi Tutorial: A Content API Without a Custom Backend",
-          "url": "https://dev.to/practicaldevblog/strapi-tutorial-a-content-api-without-a-custom-backend-1c47",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Originally published at <a href=\"https://practicaldevblog.blogspot.com/2026/12/strapi-content-api-tutorial.html\" rel=\"noopener noreferrer\">https://practicaldevblog.blogspot.com/2026/12/strapi-conte",
-          "section": "main"
-        },
-        {
-          "title": "Guideline 4.2 Minimum Functionality: Fix a Wrapper Rejection",
-          "url": "https://dev.to/extensionbooster/guideline-42-minimum-functionality-fix-a-wrapper-rejection-c7m",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p><em>Originally published on <a href=\"https://extensionbooster.net/blog/app-store-guideline-4-2-minimum-functionality/?ref=devto\" rel=\"noopener noreferrer\">ExtensionBooster</a>.</em></p>\n\n<p>Guideli",
-          "section": "main"
-        },
-        {
-          "title": "Why AI Video Generators Still Need an Editor",
-          "url": "https://dev.to/vasanikrish/why-ai-video-generators-still-need-an-editor-3b43",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>AI video generators can make a clip in seconds. That speed is real, and it is also the reason the output still needs an editor.</p>\n\n<p>A generator follows a prompt, not a goal</p>\n\n<ul>\n<li>It doe",
-          "section": "main"
-        },
-        {
-          "title": "How to turn your LinkedIn analytics into a year in review",
-          "url": "https://render.com/blog/how-to-turn-your-linkedin-analytics-into-a-year-in-review",
-          "category": "cloud",
-          "score": 14.59,
-          "coverage_count": 1,
-          "source_name": "Render Blog",
-          "summary": "Create your LinkedIn year in review with Wrapped for LinkedIn. Turn your analytics into a shareable recap of impressions, new followers, top posts, and badges.",
-          "section": "main"
-        },
-        {
-          "title": "GitHub SHA-256 repositories are now supported on Vercel",
-          "url": "https://vercel.com/changelog/github-sha-256-repositories-are-now-supported-on-vercel",
-          "category": "cloud",
-          "score": 13.0,
-          "coverage_count": 1,
-          "source_name": "Vercel Blog",
-          "summary": "<p>Vercel now supports deploying <a href=\"https://vercel.com/docs/git\">GitHub repositories</a> that use the SHA-256 object format, with no additional configuration.</p><p>SHA-256 is a more secure alte",
-          "section": "main"
-        },
-        {
-          "title": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
-          "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
-          "category": "devops",
-          "score": 16.0,
-          "coverage_count": 1,
-          "source_name": "Grafana Blog",
-          "summary": "<p><em>LGTM, meet your model.</em></p><p>Whether you&#039;re building a dashboard or investigating an incident, sometimes the hard part is knowing where to begin. But in today&#039;s AI era, you shoul",
-          "section": "main"
-        },
-        {
-          "title": "Introducing Grafana Gavel-1: a decision model for observing your AI agents in Grafana Cloud and beyond",
-          "url": "https://grafana.com/blog/introducing-gavel-1/",
-          "category": "devops",
-          "score": 16.0,
-          "coverage_count": 1,
-          "source_name": "Grafana Blog",
-          "summary": "<p>Traditional system failures are often hard to miss, with floods of alerts and a cascade of user complaints. But that&#039;s not always the case with AI agents, which can confidently churn out bad r",
-          "section": "main"
-        },
-        {
-          "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
-          "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-          "category": "security",
-          "score": 19.89,
-          "coverage_count": 1,
-          "source_name": "The Hacker News",
-          "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-10551",
-          "section": "main"
-        },
-        {
-          "title": "Character.ai Wants to Sell Its Personal Data",
-          "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
-          "category": "security",
-          "score": 18.96,
-          "coverage_count": 1,
-          "source_name": "Schneier on Security",
-          "summary": "<p>The company Character.ai, now in bankruptcy proceedings, wants to <a href=\"https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664\">sell</a> millions ",
-          "section": "main"
-        },
-        {
-          "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-          "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-          "category": "ai",
-          "score": 21.0,
-          "coverage_count": 2,
-          "source_name": "Simon Willison",
-          "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=cHWTj4e5B2Q\">sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</a></strong></p>\nI added database ",
-          "section": "main"
-        },
-        {
-          "title": "Playground is expanding to more countries and languages around the world.",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-          "category": "ai",
-          "score": 19.56,
-          "coverage_count": 3,
-          "source_name": "Google AI Blog",
-          "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\" />Google Playground expands to 30+ new countries and 40+ languages. Build and s",
-          "section": "main"
-        },
-        {
-          "title": "Why Fivetran thinks your AI agents need a dictionary",
-          "url": "https://thenewstack.io/anjan-kundavaram-fivetran-interview/",
-          "category": "news",
-          "score": 33.0,
-          "coverage_count": 10,
-          "source_name": "The New Stack",
-          "summary": "<img alt=\"In this episode of The New Stack Podcast, recorded at AWS re:Invent in Las Vegas, Nick Lucchesi speaks with Anjan Kundavaram, chief product officer of Fivetran, about how the merger of Fivet",
-          "section": "main"
-        },
-        {
-          "title": ".NET Framework flaw lets unauthenticated attackers run code",
-          "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
-          "category": "news",
-          "score": 28.44,
-          "coverage_count": 8,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce\">https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce</a></p>\n<p>Comments URL: <a href",
-          "section": "main"
-        },
-        {
-          "title": "Gemini Transcribe 1",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-          "category": "news",
-          "score": 22.88,
-          "coverage_count": 2,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-tr",
-          "section": "main"
-        },
-        {
-          "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
-          "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 22.0,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://res.infoq.com/news/2026/12/anthropic-agent-harnesses/en/headerimage/generatedHeaderImage-1796924865388.jpg\" /><p>Anthropic has released \"Unhobbling Agent Harnesses,\". It argues that ",
-          "section": "main"
-        },
-        {
-          "title": "Cloudflare now creates 500,000 Git repositories a day — and AI agents are driving the surge",
-          "url": "https://thenewstack.io/cloudflare-artifacts-git-repos/",
-          "category": "news",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "The New Stack",
-          "summary": "<img alt=\"Individual buildings connected by a larger network\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"588\" src=\"https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mik",
-          "section": "main"
-        },
-        {
-          "title": "Amazon ECR Public: One registry for free and premium container content",
-          "url": "https://thenewstack.io/ecr-public-premium-repositories/",
-          "category": "news",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "The New Stack",
-          "summary": "<img alt=\"Abstract 3D render of orange and coral tiles stacked in shifting layers, evoking modular container image layers\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" s",
-          "section": "main"
-        },
-        {
-          "title": "SWR Tutorial: React Data Fetching Without the Spinners",
-          "url": "https://dev.to/practicaldevblog/swr-tutorial-react-data-fetching-without-the-spinners-42km",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Originally published at <a href=\"https://practicaldevblog.blogspot.com/2026/12/swr-react-data-fetching-tutorial.html\" rel=\"noopener noreferrer\">https://practicaldevblog.blogspot.com/2026/12/swr-rea",
-          "section": "main"
-        },
-        {
-          "title": "Inside 36k-Star context-mode (881 Files): 99.4% Byte Claim vs 25%–38% Real Dollar Savings",
-          "url": "https://dev.to/tomtoptomtop/inside-36k-star-context-mode-881-files-994-byte-claim-vs-25-38-real-dollar-savings-5dba",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Every developer feed this week has been sharing <strong><code>mksglu/context-mode</code></strong>. The repo now sits at <strong>36k GitHub stars, 2.5k forks, and 1.1M npm downloads</strong>. Its RE",
-          "section": "main"
-        },
-        {
-          "title": "Merge intervals for coding interviews, explained",
-          "url": "https://dev.to/gowthampotureddi/merge-intervals-for-coding-interviews-explained-51g3",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<h2>\n  \n  \n  Merge intervals for coding interviews, explained\n</h2>\n\n<p>You are given a list of intervals — meeting times, booked ranges, version windows — and asked to combine the ones that touch int",
-          "section": "main"
-        },
-        {
-          "title": "TypeORM Tutorial: SQL in TypeScript Without the Strings",
-          "url": "https://dev.to/practicaldevblog/typeorm-tutorial-sql-in-typescript-without-the-strings-6bj",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Originally published at <a href=\"https://practicaldevblog.blogspot.com/2026/12/typeorm-typescript-sql-tutorial.html\" rel=\"noopener noreferrer\">https://practicaldevblog.blogspot.com/2026/12/typeorm-",
-          "section": "radar"
-        },
-        {
-          "title": "How to Add /llms.txt, /.well-known/agent-commerce.json, and Direct Base USDC Checkout to a Static Storefront",
-          "url": "https://dev.to/ledgerandloom/how-to-add-llmstxt-well-knownagent-commercejson-and-direct-base-usdc-checkout-to-a-static-2fhp",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Most e-commerce sites still force AI agents to scrape bloated React DOMs, fight cookie banners, and fail at checkout.</p>\n\n<p>When I built <strong><a href=\"https://ledger-and-loom.vercel.app/\" rel=",
-          "section": "radar"
-        },
-        {
-          "title": "I Checked the 555 Number Range Every US Test Suite Gets Wrong",
-          "url": "https://dev.to/qinjiexu2/i-checked-the-555-number-range-every-us-test-suite-gets-wrong-2imp",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<h1>\n  \n  \n  I Checked the 555 Number Range Every US Test Suite Gets Wrong\n</h1>\n\n<p>By Jerry Thomas — a QA engineer who writes about test data, form validation, and the small format details that brea",
-          "section": "radar"
-        },
-        {
-          "title": "My AI agents work like a 2015 dev team, and that's the point",
-          "url": "https://dev.to/rafalpienkowski/my-ai-agents-work-like-a-2015-dev-team-and-thats-the-point-4jp2",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<h2>\n  \n  \n  Introduction\n</h2>\n\n<p>Today my free iPhone weather app: <strong><a href=\"https://apps.apple.com/app/id6838388566\" rel=\"noopener noreferrer\">Meteogram</a></strong>, is available in the Ap",
-          "section": "radar"
-        },
-        {
-          "title": "Antigravity vs Claude Code: I Ran 18 Tests and My First Result Was Wrong",
-          "url": "https://dev.to/vladimir_beskorovainyi/antigravity-vs-claude-code-i-ran-18-tests-and-my-first-result-was-wrong-3ci9",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p><em>I gave Google's Antigravity CLI and Claude Code the same three coding tasks, three runs each, with the same permissions and tests neither agent could see. My first attempt showed a clear winner",
-          "section": "radar"
-        },
-        {
-          "title": "Union-Find (disjoint sets) for coding interviews, explained",
-          "url": "https://dev.to/gowthampotureddi/union-find-disjoint-sets-for-coding-interviews-explained-92e",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<h2>\n  \n  \n  Union-Find (disjoint sets) for coding interviews, explained\n</h2>\n\n<p>You are handed a list of edges and asked a deceptively small question: are these two nodes in the same group? Do it t",
-          "section": "radar"
-        },
-        {
-          "title": "Update on the May 2026 GitHub security incident",
-          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-          "category": "dev",
-          "score": 20.63,
-          "coverage_count": 1,
-          "source_name": "GitHub Engineering",
-          "summary": "<p>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.</p>\n<p>The post <a href=\"https://blog.github.com/security/update-on-the-m",
-          "section": "radar"
-        },
-        {
-          "title": "Nvidia’s stock gives back its Huang bump entirely",
-          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-          "category": "news",
-          "score": 20.55,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-          "section": "radar"
-        },
-        {
-          "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
-          "url": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 20.55,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://res.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/en/headerimage/header-1796767694696.jpeg\" /><p>LinkedIn has described its self-managed Kubernetes platform across more than ",
-          "section": "radar"
-        },
-        {
-          "title": "Rust Tokio Mutex vs Std Mutex: It's not about performance",
-          "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
-          "category": "news",
-          "score": 20.01,
-          "coverage_count": 3,
-          "source_name": "Lobsters",
-          "summary": "<p><a href=\"https://lobste.rs/s/fkkro7/rust_tokio_mutex_vs_std_mutex_it_s_not_about\">Comments</a></p>",
-          "section": "radar"
-        },
-        {
-          "title": "Preact 11 Reaches Stable with Finalised Migration Path and Expanded preact/compat Surface",
-          "url": "https://www.infoq.com/news/2026/12/preact-11-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 20.0,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://res.infoq.com/news/2026/12/preact-11-stable/en/headerimage/generatedHeaderImage-1796898947791.jpg\" /><p>Preact 11 reached stable release on 29 September 2026, with Hydration 2.0, def",
-          "section": "radar"
-        },
-        {
-          "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-          "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-          "category": "dev",
-          "score": 19.82,
-          "coverage_count": 2,
-          "source_name": "Cloudflare Blog",
-          "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
-          "section": "radar"
-        },
-        {
-          "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-          "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-          "category": "news",
-          "score": 19.13,
-          "coverage_count": 1,
-          "source_name": "The Verge - Tech",
-          "summary": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.",
-          "section": "radar"
-        },
-        {
-          "title": "Laravel PHP's dimensions Rule Now Rejects SVG Uploads by Default",
-          "url": "https://laravel-news.com/laravel-dimensions-rule-svg?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
-          "category": "dev",
-          "score": 19.0,
-          "coverage_count": 2,
-          "source_name": "Laravel News",
-          "summary": "<p><a href=\"https://laravel-news.com/laravel-dimensions-rule-svg\"><img alt=\"Laravel PHP&#039;s dimensions Rule Now Rejects SVG Uploads by Default\" src=\"https://picperf.io/https://laravelnews.s3.amazon",
-          "section": "radar"
-        },
-        {
-          "title": "A few lines of Go made a payment outage worse. The clue was in the timing.",
-          "url": "https://thenewstack.io/ai-go-payment-outage/",
-          "category": "news",
-          "score": 19.0,
-          "coverage_count": 1,
-          "source_name": "The New Stack",
-          "summary": "<img alt=\"Tangled glowing orange threads converging in dark space, illustrating concurrent process collisions in a Go payment outage.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" he",
-          "section": "radar"
-        },
-        {
-          "title": "AI is rewriting the rules of open source. Here’s what 10 tech leaders told us.",
-          "url": "https://thenewstack.io/ai-rewriting-open-source/",
-          "category": "news",
-          "score": 19.0,
-          "coverage_count": 1,
-          "source_name": "The New Stack",
-          "summary": "<img alt=\"Abstract glowing white jagged lines distorted behind dark fluted glass, symbolizing AI rewriting the rules of open source.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" hei",
-          "section": "radar"
-        },
-        {
-          "title": "Qwen4-35B-A3B vs. Qwen3.8-27B: Same scores a third of the time, and a 50x smaller bill",
-          "url": "https://thenewstack.io/qwen4-qwen38-coding-comparison/",
-          "category": "news",
-          "score": 19.0,
-          "coverage_count": 1,
-          "source_name": "The New Stack",
-          "summary": "<img alt=\"Two red 3D rings side by side, each holding a small sphere inside, on a matching red-orange background\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https",
-          "section": "radar"
-        },
-        {
-          "title": "How Software Developers Can Invest in Fundamentals to Grow and Remain Effective",
-          "url": "https://www.infoq.com/news/2026/12/software-developers-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 18.0,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://res.infoq.com/news/2026/12/software-developers-fundamentals/en/headerimage/header-1796382081145.jpg\" /><p>Waves in programming haven't eliminated the need to understand problems; typ",
-          "section": "radar"
-        },
-        {
-          "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
-          "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
-          "category": "dev",
-          "score": 18.0,
-          "coverage_count": 1,
-          "source_name": "Meta Engineering",
-          "summary": "<p>As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a use",
-          "section": "radar"
-        },
-        {
-          "title": "Anticipating complexity without overengineering your .NET applications",
-          "url": "https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/",
-          "category": "dev",
-          "score": 18.0,
-          "coverage_count": 1,
-          "source_name": "Visual Studio Blog",
-          "summary": "<p>Imagine building a new .NET application that will manage core business operations for a small but growing company. The initial requirements are straightforward enough: manage customer records, gene",
-          "section": "radar"
-        },
-        {
-          "title": "Reducing friction when deploying Office Add-ins to enterprises: Office.js now available on .microsoft",
-          "url": "https://devblogs.microsoft.com/microsoft365dev/reducing-friction-when-deploying-office-add-ins-to-enterprises-office-js-now-available-on-microsoft/",
-          "category": "dev",
-          "score": 18.0,
-          "coverage_count": 1,
-          "source_name": "Microsoft 365 Developer Blog",
-          "summary": "<p>Office.js is now available from a new CDN endpoint on the .microsoft domain with more secure defaults, helping simplify allow list coordination with IT admins and making it easier to deploy add-ins",
-          "section": "radar"
-        },
-        {
-          "title": "Full-Stack Monitoring for Heroku and Beyond Using the Hosted Graphite Add-On",
-          "url": "https://www.heroku.com/blog/full-stack-monitoring-using-the-hosted-graphite-add-on/",
-          "category": "dev",
-          "score": 18.0,
-          "coverage_count": 1,
-          "source_name": "Heroku Engineering",
-          "summary": "<p>Heroku Partner Guest Post from Hosted Graphite Heroku provides developers with a quick way to get their code into production, and once an application is live, teams can build on that foundation wit",
-          "section": "radar"
-        },
-        {
-          "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-          "category": "news",
-          "score": 17.92,
-          "coverage_count": 1,
-          "source_name": "Ars Technica",
-          "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-          "section": "radar"
-        },
-        {
-          "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-          "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
-          "category": "news",
-          "score": 17.72,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
-          "section": "radar"
-        },
-        {
-          "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-          "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-          "category": "news",
-          "score": 17.5,
-          "coverage_count": 1,
-          "source_name": "Wired",
-          "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-          "section": "radar"
-        },
-        {
-          "title": "Gemini in Chrome can now automatically apply saved AI skills",
-          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-          "category": "news",
-          "score": 17.4,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-          "section": "radar"
-        },
-        {
-          "title": "Allstate’s website is down again, while agents complain of continued outages",
-          "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
-          "category": "news",
-          "score": 17.2,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
-          "section": "radar"
-        },
-        {
-          "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-          "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-          "category": "news",
-          "score": 17.11,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
-          "section": "radar"
-        },
-        {
-          "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-          "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-          "category": "security",
-          "score": 16.96,
-          "coverage_count": 1,
-          "source_name": "The Hacker News",
-          "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.\n\nTracked as CVE-2026-147577 (CVSS score: 9.6), the",
-          "section": "radar"
-        },
-        {
-          "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-          "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-          "category": "security",
-          "score": 16.96,
-          "coverage_count": 1,
-          "source_name": "The Hacker News",
-          "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop mal",
-          "section": "radar"
-        }
-      ]
-    },
-    {
       "date": "2026-12-12",
       "stories": [
         {
@@ -3946,6 +3441,511 @@
           "coverage_count": 1,
           "source_name": "The Hacker News",
           "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-sev",
+          "section": "radar"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "stories": [
+        {
+          "title": "Generative Recommendation at Netflix with Semantic IDs",
+          "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+          "category": "dev",
+          "score": 25.0,
+          "coverage_count": 1,
+          "source_name": "Netflix Tech Blog",
+          "summary": "<p>By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, ",
+          "section": "main"
+        },
+        {
+          "title": "A free online hackathon in January 2027 where AI coding agents race",
+          "url": "https://dev.to/hackathon_raptors/a-free-online-hackathon-in-january-2027-where-ai-coding-agents-race-4nnl",
+          "category": "dev",
+          "score": 24.0,
+          "coverage_count": 2,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>Most hackathons that allow AI ask one quiet question: did a person write this? Speed Demon II asks a louder one. Your AI coding agent is on the team, its name is on your car, and a public board ran",
+          "section": "main"
+        },
+        {
+          "title": "Bowtie: an open-source scrolling window manager for macOS",
+          "url": "https://dev.to/samsaturn007/bowtie-an-open-source-scrolling-window-manager-for-macos-56dl",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>When an editor, browser and terminal all need space, squeezing them into one screen isn't the only option. Bowtie keeps Mac windows in a horizontal strip: keep the editor wide, stack a terminal und",
+          "section": "main"
+        },
+        {
+          "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+          "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+          "category": "cloud",
+          "score": 22.0,
+          "coverage_count": 3,
+          "source_name": "Azure Blog",
+          "summary": "<p>AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is wo",
+          "section": "main"
+        },
+        {
+          "title": "Holiday bundle: $10 for Pro and Token Pass",
+          "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+          "category": "cloud",
+          "score": 19.0,
+          "coverage_count": 2,
+          "source_name": "Vercel Blog",
+          "summary": "<div></div><p>Eligible teams can get their first month of <a href=\"https://vercel.com/docs/plans/pro-plan\">Vercel Pro</a> and <a href=\"https://vercel.com/docs/ai-gateway/token-pass\">Token Pass</a> for",
+          "section": "main"
+        },
+        {
+          "title": "GitLab.com now supports post-quantum SSH keys",
+          "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+          "category": "devops",
+          "score": 16.0,
+          "coverage_count": 2,
+          "source_name": "GitLab Blog",
+          "summary": "<p>GitLab.com now supports post-quantum SSH keys. With OpenSSH 10.6 or later, every part of the SSH connection you use to push and pull code can now resist attacks from future quantum computers. This ",
+          "section": "main"
+        },
+        {
+          "title": "2027 observability trends and predictions from Grafana Labs: more data to observe, more AI in the loop",
+          "url": "https://grafana.com/blog/2027-observability-trends-and-predictions-from-grafana-labs/",
+          "category": "devops",
+          "score": 14.0,
+          "coverage_count": 1,
+          "source_name": "Grafana Blog",
+          "summary": "<p>In 2026, engineers started shipping code written by agents. In 2027, we’ll see the real-world implications of agent-driven development: more code means more services, more telemetry, and more AI in",
+          "section": "main"
+        },
+        {
+          "title": "Friday Squid Blogging: Two Hours of Squid",
+          "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+          "category": "security",
+          "score": 20.0,
+          "coverage_count": 1,
+          "source_name": "Schneier on Security",
+          "summary": "<p>The Monterey Bay Aquarium has a <a href=\"https://www.youtube.com/watch?v=J2UyOTS3UCE\">two-hour</a> video from their squid tank. Perfect background video for whatever you&#8217;re doing.</p>\n<p>One ",
+          "section": "main"
+        },
+        {
+          "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+          "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+          "category": "security",
+          "score": 19.96,
+          "coverage_count": 1,
+          "source_name": "The Hacker News",
+          "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result sh",
+          "section": "main"
+        },
+        {
+          "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+          "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+          "category": "ai",
+          "score": 22.0,
+          "coverage_count": 3,
+          "source_name": "Simon Willison",
+          "summary": "<p><strong><a href=\"https://datasette.io/videos/day-18-search-open-data-portals\">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p>\nTwo new plugins for ",
+          "section": "main"
+        },
+        {
+          "title": "AI for Scientific Discovery: How Researchers Use Claude",
+          "url": "https://www.anthropic.com/research/working-papers/2026-05",
+          "category": "ai",
+          "score": 16.56,
+          "coverage_count": 2,
+          "source_name": "Anthropic Blog",
+          "summary": "A study of 207,000 Claude research sessions and a survey of 528 scientists shows how AI use varies by field and task, and where it could speed up discovery.",
+          "section": "main"
+        },
+        {
+          "title": "GPT‑Live‑1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "category": "news",
+          "score": 29.04,
+          "coverage_count": 7,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://openai.com/index/introducing-gpt-live-1-2/\">https://openai.com/index/introducing-gpt-live-1-2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=5",
+          "section": "main"
+        },
+        {
+          "title": "macOS 27 vs. Linux Performance on Apple M4: Gravity Linux",
+          "url": "https://dev.to/sharathjapa/macos-27-vs-linux-performance-on-apple-m4-gravity-linux-34f",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<h1>\n  \n  \n  macOS 27 vs. Linux Performance on Apple M4: Gravity Linux\n</h1>\n\n<p>You buy an Apple M4 Mac Mini, the cheapest entry point into Apple Silicon desktop computing at $599. You want to run Li",
+          "section": "main"
+        },
+        {
+          "title": "AI Chatbots for Small Business: Where They Pay Off and Where They Burn Cash",
+          "url": "https://dev.to/michaelaiglobal/ai-chatbots-for-small-business-where-they-pay-off-and-where-they-burn-cash-e67",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>Most small business chatbot projects fail for a boring reason: someone bolts a generic LLM onto a website, hopes it answers everything, and then watches it hallucinate refund policies to angry cust",
+          "section": "main"
+        },
+        {
+          "title": "MCP Python SDK 2.4: a real OAuth client, and what breaks",
+          "url": "https://dev.to/madebybrain/mcp-python-sdk-24-a-real-oauth-client-and-what-breaks-3fc7",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>The MCP Python SDK 2.4.0 is out. The headline is a built-in OAuth client, but the release also changes server behaviour in ways that can break tests, health checks and error handling. If you run MC",
+          "section": "main"
+        },
+        {
+          "title": "CVE-2026-126259: Reading the 9.8 Base Score and Fortinet's 9.0 Display",
+          "url": "https://dev.to/zachariahwhitfield/cve-2026-126259-reading-the-98-base-score-and-fortinets-90-display-2men",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<h1>\n  \n  \n  CVE-2026-126259: Reading the 9.8 Base Score and Fortinet's 9.0 Display\n</h1>\n\n<p>CVE-2026-126259 appears with two severity numbers in primary sources: 9.8 in NVD and Siemens SSA-651988, a",
+          "section": "main"
+        },
+        {
+          "title": "André Dias Moreira Prol: Prompt Engineering Avançado para Respostas de IA",
+          "url": "https://dev.to/andr_diasmoreiraprol_b/andre-dias-moreira-prol-prompt-engineering-avancado-para-respostas-de-ia-4eh4",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>Trabalho com inteligência artificial há anos e aprendi uma verdade incômoda: a maioria das pessoas que reclama da \"burrice\" da IA, na verdade, está fazendo perguntas mal formuladas. O modelo não é ",
+          "section": "main"
+        },
+        {
+          "title": "Should solo devs use Supabase or Neon for a spiky-traffic SaaS?",
+          "url": "https://dev.to/guang_diyuzhi_74b0fec2c09/should-solo-devs-use-supabase-or-neon-for-a-spiky-traffic-saas-56bn",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>For most solo devs with spiky traffic, Neon's serverless model wins on idle cost, while Supabase wins on batteries-included setup. The split is not really about Postgres performance — both run real",
+          "section": "main"
+        },
+        {
+          "title": "Converting Quicken .QFX and Bank .OFX 2.x XML Files to QuickBooks .QBO (Fixing Error OL-222 and OL-332 in TypeScript)",
+          "url": "https://dev.to/ezrawinslow/converting-quicken-qfx-and-bank-ofx-2x-xml-files-to-quickbooks-qbo-fixing-error-ol-222-and-96e",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>If you export a transaction feed from a US bank or credit card portal as a Quicken Web Connect (<code>.QFX</code>) or generic Open Financial Exchange (<code>.OFX</code>) file and drop it into Quick",
+          "section": "main"
+        },
+        {
+          "title": "Multi-Channel Inventory Sync: How to Pick a Source of Truth and Recover When the Sync Falls Behind",
+          "url": "https://dev.to/ptahs/multi-channel-inventory-sync-how-to-pick-a-source-of-truth-and-recover-when-the-sync-falls-behind-15p8",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p><em>Disclosure: I work on Ptah. Drafted with AI assistance.</em></p>\n\n<p>Connecting a second sales channel to an existing inventory system is straightforward until two channels sell the same unit a",
+          "section": "main"
+        },
+        {
+          "title": "One TypeScript codebase as an Apify batch Actor and a Standby MCP server",
+          "url": "https://dev.to/mrwolf-dev/one-typescript-codebase-as-an-apify-batch-actor-and-a-standby-mcp-server-3k7g",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p><em>I build Actors on Apify; the example here is mine (<code>mr.wolf/seo-audit-mcp-server</code>, MIT, source linked at the end). Code excerpts are copied from the repository as of 28 November 2026",
+          "section": "radar"
+        },
+        {
+          "title": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
+          "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
+          "category": "news",
+          "score": 19.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/e01107de-muse_glimmer_1.5_blogheader-1024x576.png\" style=\"display:",
+          "section": "radar"
+        },
+        {
+          "title": "Why JetBrains is betting on a future beyond the IDE",
+          "url": "https://thenewstack.io/jetbrains-ai-technical-debt/",
+          "category": "news",
+          "score": 19.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"In this episode of The New Stack podcast, recorded at AWS re:Invent 2026, Anastasia Zemskova, vice president of strategy at JetBrains, joins Editor-in-Chief Nick Lucchesi to discuss the evol",
+          "section": "radar"
+        },
+        {
+          "title": "Cybersecurity leaders are not alright",
+          "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+          "category": "news",
+          "score": 18.05,
+          "coverage_count": 1,
+          "source_name": "TechCrunch",
+          "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to ",
+          "section": "radar"
+        },
+        {
+          "title": "Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "category": "news",
+          "score": 18.0,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/int",
+          "section": "radar"
+        },
+        {
+          "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
+          "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 18.0,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://res.infoq.com/news/2026/12/agent-identity-authorization/en/headerimage/wang-header-1200x630-1797448082374.jpg\" /><p>At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at ",
+          "section": "radar"
+        },
+        {
+          "title": "Quiz: Django Migrations: A Primer",
+          "url": "https://realpython.com/quizzes/django-migrations-a-primer/",
+          "category": "dev",
+          "score": 17.48,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Test your understanding of Django migrations. Practice creating, applying, listing, naming, and unapplying migrations to keep your database in sync.",
+          "section": "radar"
+        },
+        {
+          "title": "Quiz: Continuous Integration With Python: An Introduction",
+          "url": "https://realpython.com/quizzes/python-continuous-integration/",
+          "category": "dev",
+          "score": 17.47,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Test your understanding of continuous integration in Python, from automated builds and unit tests to staging environments and deployable artifacts.",
+          "section": "radar"
+        },
+        {
+          "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "category": "news",
+          "score": 17.05,
+          "coverage_count": 1,
+          "source_name": "Wired",
+          "summary": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS.",
+          "section": "radar"
+        },
+        {
+          "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
+          "url": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 17.04,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>LinkedIn introduced Database Pin, a per-entity routing mechanism for migrating financial systems from Oracle to MySQL wi",
+          "section": "radar"
+        },
+        {
+          "title": "Fail Queued Notifications Without Retries in Laravel PHP",
+          "url": "https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+          "category": "dev",
+          "score": 17.0,
+          "coverage_count": 2,
+          "source_name": "Laravel News",
+          "summary": "<p><a href=\"https://laravel-news.com/laravel-fail-queued-notifications\"><img alt=\"Fail Queued Notifications Without Retries in Laravel PHP\" src=\"https://cdn.laravel-news.com/cdn-cgi/image/format=auto/",
+          "section": "radar"
+        },
+        {
+          "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
+          "url": "https://thenewstack.io/openai-gpt-live-video/",
+          "category": "news",
+          "score": 17.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"Emergency stop\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/12/78741cb7-getty-images-slvq1x1uxoe-unsplash-1024x683.",
+          "section": "radar"
+        },
+        {
+          "title": "How to choose the best coding LLM for your team",
+          "url": "https://thenewstack.io/choose-best-coding-llm/",
+          "category": "news",
+          "score": 17.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"Dark abstract 3D wireframe terrain with metallic peaks illustrating coding LLM evaluation.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"731\" src=\"https://cdn.thene",
+          "section": "radar"
+        },
+        {
+          "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI",
+          "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/",
+          "category": "news",
+          "score": 17.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"ChatGPT logo\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/12/768a08a4-dima-solomin-nm3243n4ssy-unsplash-1024x683.jp",
+          "section": "radar"
+        },
+        {
+          "title": "DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost",
+          "url": "https://thenewstack.io/deepseek-v4-1-flash-1214-vs-claude-haiku-5-5/",
+          "category": "news",
+          "score": 17.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"719\" src=\"https://cdn.thenewstack.io/media/2026/12/cd5ede80-ardian-pranomo-yqi_skjpoo8-unsplash-1024x719.jpg\" style=\"",
+          "section": "radar"
+        },
+        {
+          "title": "Perplexity’s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark",
+          "url": "https://thenewstack.io/perplexity-engineering-coding-agent/",
+          "category": "news",
+          "score": 17.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"Illustration containing two computer terminals.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"879\" src=\"https://cdn.thenewstack.io/media/2026/12/33ff8535-guilherme-",
+          "section": "radar"
+        },
+        {
+          "title": "Cost observability is the missing link between your AI pipeline and your CFO",
+          "url": "https://thenewstack.io/ai-cost-observability-cfo/",
+          "category": "news",
+          "score": 17.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"Glowing neon line spiking upward across a dark digital grid, symbolizing surging AI infrastructure costs.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"ht",
+          "section": "radar"
+        },
+        {
+          "title": "GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost",
+          "url": "https://thenewstack.io/gpt-6-3-astra-vs-claude-fable-5-2/",
+          "category": "news",
+          "score": 17.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"731\" src=\"https://cdn.thenewstack.io/media/2026/12/04d1e2fa-beatriz-camaleao-wycth50evsk-unsplash-1024x731.png\" style",
+          "section": "radar"
+        },
+        {
+          "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+          "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+          "category": "security",
+          "score": 16.98,
+          "coverage_count": 1,
+          "source_name": "The Hacker News",
+          "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"T",
+          "section": "radar"
+        },
+        {
+          "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+          "category": "security",
+          "score": 16.92,
+          "coverage_count": 1,
+          "source_name": "The Hacker News",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (",
+          "section": "radar"
+        },
+        {
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+          "category": "dev",
+          "score": 16.19,
+          "coverage_count": 1,
+          "source_name": "GitHub Engineering",
+          "summary": "<p>Learn how to configure options in the advanced setup and add custom CodeQL queries.</p>\n<p>The post <a href=\"https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/\">Adding ",
+          "section": "radar"
+        },
+        {
+          "title": "Gemini Helium now available on AI Gateway",
+          "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
+          "category": "cloud",
+          "score": 16.0,
+          "coverage_count": 2,
+          "source_name": "Vercel Blog",
+          "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/google/gemini-helium\">Gemini Helium</a> from Google (<code>google/gemini-helium</code>) is now available on AI Gateway. It succeeds Gemini Hydrogen as ",
+          "section": "radar"
+        },
+        {
+          "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+          "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+          "category": "dev",
+          "score": 16.0,
+          "coverage_count": 1,
+          "source_name": "Google Developers Blog",
+          "summary": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tun",
+          "section": "radar"
+        },
+        {
+          "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+          "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+          "category": "dev",
+          "score": 16.0,
+          "coverage_count": 1,
+          "source_name": "Google Developers Blog",
+          "summary": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content w",
+          "section": "radar"
+        },
+        {
+          "title": "Progressive web apps are great for deploying some kinds of software",
+          "url": "https://nullprogram.com/blog/2026/12/18/",
+          "category": "dev",
+          "score": 16.0,
+          "coverage_count": 1,
+          "source_name": "null program (Chris Wellons)",
+          "summary": "<p>I’ve been excited about WebAssembly (Wasm) ever since <a href=\"/blog/2025/04/04/\">getting into it a\ncouple years ago</a>. Despite its name, the key is to not think of it\nas a web technology, but as",
+          "section": "radar"
+        },
+        {
+          "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+          "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+          "category": "news",
+          "score": 15.78,
+          "coverage_count": 1,
+          "source_name": "Ars Technica",
+          "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+          "section": "radar"
+        },
+        {
+          "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+          "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+          "category": "dev",
+          "score": 15.61,
+          "coverage_count": 1,
+          "source_name": "Google Developers Blog",
+          "summary": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migra",
+          "section": "radar"
+        },
+        {
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "category": "news",
+          "score": 15.56,
+          "coverage_count": 1,
+          "source_name": "TechCrunch",
+          "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+          "section": "radar"
+        },
+        {
+          "title": "Observing BGP during an RPKI outage",
+          "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+          "category": "dev",
+          "score": 15.28,
+          "coverage_count": 1,
+          "source_name": "Cloudflare Blog",
+          "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest",
+          "section": "radar"
+        },
+        {
+          "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+          "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+          "category": "news",
+          "score": 14.61,
+          "coverage_count": 1,
+          "source_name": "The Verge - Tech",
+          "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile brow",
           "section": "radar"
         }
       ]

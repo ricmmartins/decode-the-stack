@@ -1,48 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-18",
-      "tags": {
-        "dotnet": 3,
-        "netflix": 1,
-        "react": 2,
-        "microsoft": 5,
-        "api": 3,
-        "vercel": 2,
-        "openai": 3,
-        "azure": 4,
-        "kubernetes": 2,
-        "copilot": 1,
-        "github": 5,
-        "java": 5,
-        "cve": 2,
-        "chatgpt": 1,
-        "mysql": 1,
-        "aws": 1,
-        "typescript": 2,
-        "vue": 2,
-        "svelte": 1,
-        "cassandra": 1,
-        "nvidia": 4,
-        "php": 2,
-        "laravel": 1,
-        "claude": 1,
-        "llm": 1,
-        "golang": 2,
-        "spring": 1,
-        "mfa": 1,
-        "flask": 1,
-        "open-source": 1,
-        "jenkins": 1,
-        "amd": 1,
-        "intel": 1,
-        "ruby": 1,
-        "wasm": 1,
-        "google": 1,
-        "python": 1
-      }
-    },
-    {
       "date": "2026-11-19",
       "tags": {
         "rust": 3,
@@ -1158,6 +1116,49 @@
         "laravel": 1,
         "linux": 1
       }
+    },
+    {
+      "date": "2026-12-19",
+      "tags": {
+        "llm": 3,
+        "netflix": 1,
+        "claude": 5,
+        "rust": 1,
+        "github": 3,
+        "apple": 3,
+        "open-source": 2,
+        "azure": 1,
+        "microsoft": 1,
+        "intel": 1,
+        "vercel": 2,
+        "gitlab": 1,
+        "grafana": 1,
+        "observability": 2,
+        "google": 4,
+        "linux": 4,
+        "dotnet": 1,
+        "openai": 5,
+        "python": 2,
+        "oauth": 1,
+        "cve": 1,
+        "supabase": 1,
+        "postgresql": 1,
+        "neon": 2,
+        "serverless": 1,
+        "typescript": 2,
+        "meta": 2,
+        "aws": 1,
+        "gemini": 3,
+        "django": 1,
+        "mysql": 1,
+        "php": 1,
+        "laravel": 1,
+        "chatgpt": 1,
+        "deepseek": 1,
+        "anthropic": 1,
+        "mfa": 2,
+        "wasm": 1
+      }
     }
   ],
   "top_tags": [
@@ -1165,8 +1166,8 @@
     "api",
     "claude",
     "python",
-    "nvidia",
     "google",
+    "nvidia",
     "dotnet",
     "microsoft",
     "open-source",
@@ -1180,6 +1181,6 @@
     "rust",
     "gemini",
     "meta",
-    "azure"
+    "linux"
   ]
 }
