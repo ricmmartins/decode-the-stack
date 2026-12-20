@@ -1,49 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-19",
-      "tags": {
-        "rust": 3,
-        "nvidia": 2,
-        "vercel": 2,
-        "api": 4,
-        "grafana": 3,
-        "open-source": 4,
-        "openai": 1,
-        "chatgpt": 1,
-        "claude": 2,
-        "slack": 1,
-        "neon": 1,
-        "containers": 1,
-        "kubernetes": 2,
-        "docker": 1,
-        "dotnet": 2,
-        "microsoft": 2,
-        "anthropic": 4,
-        "meta": 3,
-        "wasm": 1,
-        "google": 3,
-        "amd": 1,
-        "microservices": 1,
-        "cve": 2,
-        "azure": 1,
-        "copilot": 1,
-        "github": 3,
-        "aws": 1,
-        "cicd": 1,
-        "snowflake": 1,
-        "graphql": 1,
-        "prometheus": 1,
-        "javascript": 1,
-        "apple": 2,
-        "gemini": 2,
-        "react": 1,
-        "php": 1,
-        "pulumi": 1,
-        "laravel": 1
-      }
-    },
-    {
       "date": "2026-11-20",
       "tags": {
         "golang": 2,
@@ -1159,6 +1116,38 @@
         "mfa": 2,
         "wasm": 1
       }
+    },
+    {
+      "date": "2026-12-20",
+      "tags": {
+        "vercel": 2,
+        "claude": 4,
+        "meta": 1,
+        "dotnet": 3,
+        "github": 2,
+        "typescript": 1,
+        "api": 3,
+        "anthropic": 2,
+        "javascript": 1,
+        "bun": 1,
+        "cloudflare": 1,
+        "kotlin": 1,
+        "nvidia": 1,
+        "golang": 3,
+        "gemini": 1,
+        "google": 1,
+        "linux": 1,
+        "python": 6,
+        "hugging-face": 1,
+        "open-source": 1,
+        "openai": 1,
+        "rust": 4,
+        "observability": 1,
+        "django": 1,
+        "redis": 1,
+        "php": 3,
+        "laravel": 3
+      }
     }
   ],
   "top_tags": [
@@ -1167,20 +1156,20 @@
     "claude",
     "python",
     "google",
-    "nvidia",
     "dotnet",
+    "nvidia",
     "microsoft",
     "open-source",
     "anthropic",
     "openai",
     "vercel",
     "aws",
-    "cve",
     "golang",
+    "cve",
     "llm",
     "rust",
     "gemini",
-    "meta",
-    "linux"
+    "linux",
+    "meta"
   ]
 }

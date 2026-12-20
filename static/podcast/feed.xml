@@ -9,7 +9,7 @@
     <link>https://decodethestack.com/</link>
     <language>en-US</language>
     <description>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 13:29:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:11:07 +0000</lastBuildDate>
     <atom:link href="https://decodethestack.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Decode the Stack</itunes:author>
     <itunes:summary>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</itunes:summary>
@@ -28,6 +28,20 @@
       <title>Decode the Stack</title>
       <link>https://decodethestack.com/</link>
     </image>
+    <item>
+      <title>AI models, queue design, and security take center stage</title>
+      <description>The day’s most resonant thread is the push for smarter, safer engineering: from AI‑augmented coding assistants and massive new foundation models to concrete patterns that keep user‑facing systems reliable. At the same time, security leaders are racing to…</description>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://decodethestack.com/podcast/audio/2026-12-20.mp3?v=121de927f9bf" length="10764269" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://decodethestack.com/podcast/audio/2026-12-20.mp3</guid>
+      <link>https://decodethestack.com/posts/2026-12-20-daily/</link>
+      <itunes:author>Decode the Stack</itunes:author>
+      <itunes:summary>The day’s most resonant thread is the push for smarter, safer engineering: from AI‑augmented coding assistants and massive new foundation models to concrete patterns that keep user‑facing systems reliable. At the same time, security leaders are racing to…</itunes:summary>
+      <itunes:duration>897</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://decodethestack.com/podcast/chapters/2026-12-20.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>AI moves deeper into everyday engineering</title>
       <description>Across today’s stories, AI is moving from a feature developers experiment with to a participant in recommendations, research, coding, and operations. The practical questions are less about novelty than about control: what evidence supports the benefits,…</description>

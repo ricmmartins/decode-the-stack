@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-19T13:28:22.286639+00:00",
+  "updated_at": "2026-12-20T18:10:04.686792+00:00",
   "configured_feeds": 242,
-  "editions_published": 47,
-  "headlines_published": 2116,
-  "sources_credited": 115,
-  "latest_edition_date": "2026-12-19",
-  "latest_headlines": 50,
+  "editions_published": 48,
+  "headlines_published": 2137,
+  "sources_credited": 116,
+  "latest_edition_date": "2026-12-20",
+  "latest_headlines": 21,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 492
+      "headlines": 494
     },
     {
       "name": "InfoQ",
-      "headlines": 191
+      "headlines": 192
     },
     {
       "name": "The Hacker News",
@@ -21,11 +21,11 @@
     },
     {
       "name": "Hacker News (Best)",
-      "headlines": 149
+      "headlines": 151
     },
     {
       "name": "The New Stack",
-      "headlines": 136
+      "headlines": 139
     },
     {
       "name": "TechCrunch",
@@ -33,15 +33,15 @@
     },
     {
       "name": "Simon Willison",
-      "headlines": 69
+      "headlines": 70
+    },
+    {
+      "name": "Real Python",
+      "headlines": 67
     },
     {
       "name": "The Verge - Tech",
       "headlines": 63
-    },
-    {
-      "name": "Real Python",
-      "headlines": 60
     },
     {
       "name": "Vercel Blog",
@@ -49,7 +49,7 @@
     },
     {
       "name": "Lobsters",
-      "headlines": 56
+      "headlines": 58
     },
     {
       "name": "Schneier on Security",
@@ -68,12 +68,12 @@
       "headlines": 28
     },
     {
-      "name": "The Daily WTF",
-      "headlines": 24
+      "name": "Freek Van der Herten",
+      "headlines": 25
     },
     {
-      "name": "Freek Van der Herten",
-      "headlines": 23
+      "name": "The Daily WTF",
+      "headlines": 24
     },
     {
       "name": "CNCF Blog",
@@ -466,12 +466,16 @@
     {
       "name": "Wise Engineering",
       "headlines": 1
+    },
+    {
+      "name": "Wix Engineering",
+      "headlines": 1
     }
   ],
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1592
+      "headlines": 1612
     },
     {
       "name": "Security",
@@ -479,7 +483,7 @@
     },
     {
       "name": "AI/ML",
-      "headlines": 126
+      "headlines": 127
     },
     {
       "name": "Cloud",
@@ -491,11 +495,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-20",
-      "headlines": 50,
-      "sources": 22
-    },
     {
       "date": "2026-11-21",
       "headlines": 50,
@@ -640,6 +639,11 @@
       "date": "2026-12-19",
       "headlines": 50,
       "sources": 25
+    },
+    {
+      "date": "2026-12-20",
+      "headlines": 21,
+      "sources": 9
     }
   ]
 }

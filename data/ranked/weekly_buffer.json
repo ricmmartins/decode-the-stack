@@ -1,511 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-12",
-      "stories": [
-        {
-          "title": "Node.js Lease Previews: Convert the First PDF Page to a Cached Image",
-          "url": "https://dev.to/yvessterling6854/nodejs-lease-previews-convert-the-first-pdf-page-to-a-cached-image-pnj",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Generate a lease thumbnail once, key it by the PDF content rather than its filename, and let Express return the cached image with conditional HTTP responses. That is the least complex design that s",
-          "section": "main"
-        },
-        {
-          "title": "Beyond POJO: Rethinking Java Object Modeling in the Age of AI",
-          "url": "https://dev.to/hannyu/beyond-pojo-rethinking-java-object-modeling-in-the-age-of-ai-4bl",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p><em>Static Types, Dynamic Data Contracts, and AI-Powered Applications</em></p>\n\n<h2>\n  \n  \n  01. AI Is Changing More Than the User Interface\n</h2>\n\n<p>For more than two decades, the way we model da",
-          "section": "main"
-        },
-        {
-          "title": "End-to-End Startup Sales: A Complete Guide for SaaS Founders in 2026",
-          "url": "https://dev.to/rushi_swaminarayan_10e3f8/end-to-end-startup-sales-a-complete-guide-for-saas-founders-in-2026-3n1i",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Building a successful Software-as-a-Service (SaaS) product requires more than innovative features, attractive interfaces, and reliable technology. Without a structured sales strategy, even a well-d",
-          "section": "main"
-        },
-        {
-          "title": "GPT-6.3 Astra now available on AI Gateway",
-          "url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
-          "category": "cloud",
-          "score": 25.0,
-          "coverage_count": 6,
-          "source_name": "Vercel Blog",
-          "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/openai/gpt-6.3-astra\">GPT-6.3 Astra</a> from <a href=\"https://vercel.com/ai-gateway/models/providers/openai\">OpenAI</a> is now available on <a href=\"ht",
-          "section": "main"
-        },
-        {
-          "title": "Two-factor authentication required for all Vercel accounts by January 20, 2027",
-          "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
-          "category": "cloud",
-          "score": 13.0,
-          "coverage_count": 1,
-          "source_name": "Vercel Blog",
-          "summary": "<p>Starting January 20, 2027, every Vercel account must enable two-factor authentication (2FA). Using 2FA significantly improves your account security and drastically reduces the chance of account tak",
-          "section": "main"
-        },
-        {
-          "title": "Reduce PAT usage in Azure DevOps: 2026 refresh",
-          "url": "https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/",
-          "category": "devops",
-          "score": 16.0,
-          "coverage_count": 1,
-          "source_name": "Azure DevOps Blog",
-          "summary": "<p>Refreshed guidance: This post updates Reducing personal access token (PAT) usage across Azure DevOps from January 2025. Since then, the organization policy previewed in that post has shipped, so ad",
-          "section": "main"
-        },
-        {
-          "title": "パナソニック コネクト、SaaS共通プラットフォームの統合可観測性基盤に「Grafana Cloud」を採用",
-          "url": "https://grafana.com/blog/jp-panasonic-connect-selects-grafana-cloud-as-the-unified-observability-platform/",
-          "category": "devops",
-          "score": 14.0,
-          "coverage_count": 1,
-          "source_name": "Grafana Blog",
-          "summary": "<p></p><p><a href=\"https://grafana.com/press/2026/11/10/panasonic-connect-selects-grafana-cloud-as-the-unified-observability-platform-for-its-shared-saas-platform/\">英語版はこちら</a><br /></p><h2><br /></h2",
-          "section": "main"
-        },
-        {
-          "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-          "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-          "category": "security",
-          "score": 20.4,
-          "coverage_count": 1,
-          "source_name": "Schneier on Security",
-          "summary": "<p>Nice <a href=\"https://www.surfer.com/news/giant-squid-antarctic-photos\">photo</a>.</p>\n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#821",
-          "section": "main"
-        },
-        {
-          "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
-          "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
-          "category": "security",
-          "score": 20.0,
-          "coverage_count": 1,
-          "source_name": "Schneier on Security",
-          "summary": "<p>One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You&#8217;ve lo",
-          "section": "main"
-        },
-        {
-          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-          "category": "ai",
-          "score": 24.0,
-          "coverage_count": 2,
-          "source_name": "Simon Willison",
-          "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=3t8vW4eu6eM\">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a></strong></p>\nThe <a href=\"https://",
-          "section": "main"
-        },
-        {
-          "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
-          "url": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
-          "category": "ai",
-          "score": 17.69,
-          "coverage_count": 1,
-          "source_name": "LangChain Blog",
-          "summary": "LangChain raised a $300M Series C led by CapitalG. This month: a live session with Harrison on the future of agents and a new LangChain Academy course on Managed Agents.",
-          "section": "main"
-        },
-        {
-          "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-          "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-          "category": "news",
-          "score": 35.0,
-          "coverage_count": 7,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p><a href=\"https://x.com/0x0SojalSec/status/2131363096803586440\" rel=\"nofollow\">https://x.com/0x0SojalSec/status/2131363096803586440</a><p><a href=\"https://x.com/frenlick/status/2131201312100688370\" ",
-          "section": "main"
-        },
-        {
-          "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
-          "url": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 21.79,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://res.infoq.com/news/2026/12/cpp-26-contracts-objections/en/headerimage/cpp-26-feature-complete-1797025941583.jpeg\" /><p>For the first time in C++ history, the C++ 26 draft, finalized ",
-          "section": "main"
-        },
-        {
-          "title": "I scanned W3C's deliberately broken demo site: what axe-core finds before and after the fix",
-          "url": "https://dev.to/ricco020/i-scanned-w3cs-deliberately-broken-demo-site-what-axe-core-finds-before-and-after-the-fix-1163",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>The W3C publishes a demo site that is broken on purpose: the <a href=\"https://www.w3.org/WAI/demos/bad/\" rel=\"noopener noreferrer\">Before and After Demonstration (BAD)</a>. Each page exists twice, ",
-          "section": "main"
-        },
-        {
-          "title": "Why your remote desktop goes black at the Windows lock screen",
-          "url": "https://dev.to/ayon_jodder_17efb1181fb16/why-your-remote-desktop-goes-black-at-the-windows-lock-screen-2pdp",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>The most confusing remote desktop bug I have debugged looked like a network failure but was not one. Everything worked while I was signed in: the picture was smooth, input was responsive, and recon",
-          "section": "main"
-        },
-        {
-          "title": "Inkling 2 Mini Base Won't Say Paris, and That Is the Point",
-          "url": "https://dev.to/dishant0406/inkling-2-mini-base-wont-say-paris-and-that-is-the-point-34fe",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Ask Inkling 2 Mini Base what the capital of France is and it will not tell you Paris.</p>\n\n<p>It keeps writing. One sample turns the question into a list:</p>\n\n<ul>\n<li>Ireland?</li>\n<li>Switzerlan",
-          "section": "main"
-        },
-        {
-          "title": "Why I Built Zero-Backend US Tax Calculators + a Stateless MCP Server on Cloudflare",
-          "url": "https://dev.to/acebravo/why-i-built-zero-backend-us-tax-calculators-a-stateless-mcp-server-on-cloudflare-3n66",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Every time I asked an LLM to compare a US 1099 contract rate against a W-2 salary, it sounded confident — and got the math subtly wrong. It would forget the 92.35% multiplier on self-employment tax",
-          "section": "main"
-        },
-        {
-          "title": "Designing a Multi-Region Climate and Code Compliance Schema for Export Cabinetry Procurement",
-          "url": "https://dev.to/urraca_christan_8aea92c8c/designing-a-multi-region-climate-and-code-compliance-schema-for-export-cabinetry-procurement-4j22",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>Cross-border construction procurement pipelines routinely fail at a predictable data-modeling gap: the Bill of Materials (BOM) stores door color, width, and unit count, but treats destination build",
-          "section": "main"
-        },
-        {
-          "title": "Send Files From Gmail as Links: Free Gmail Add-on",
-          "url": "https://dev.to/sunnyradadiya/send-files-from-gmail-as-links-free-gmail-add-on-1kok",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p><em>Google approved my Gmail add-on in 3 days. Here is how it works, how to install it, and what it can and can't see.</em></p>\n\n<p>You can now insert a link to any file into a Gmail email in one c",
-          "section": "main"
-        },
-        {
-          "title": "One reader, three missed IDORs: what my security scanner got wrong about \"is there an ownership check?\"",
-          "url": "https://dev.to/manhminno/one-reader-three-missed-idors-what-my-security-scanner-got-wrong-about-is-there-an-ownership-35de",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p>A static security scanner in a CI gate fails in two directions. A false positive annoys someone, and if it happens often enough the gate gets switched off. A false negative is worse: nothing happen",
-          "section": "main"
-        },
-        {
-          "title": "Reduce Chrome Extension Bundle Size: 7 Practical Steps",
-          "url": "https://dev.to/extensionbooster/reduce-chrome-extension-bundle-size-7-practical-steps-1317",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p><em>Originally published on <a href=\"https://extensionbooster.net/blog/reduce-chrome-extension-bundle-size-guide/?ref=devto\" rel=\"noopener noreferrer\">ExtensionBooster</a>.</em></p>\n\n<p>If you want",
-          "section": "radar"
-        },
-        {
-          "title": "Own the Registry: Harbor and Zot for Air-Gapped Images",
-          "url": "https://dev.to/msambare/own-the-registry-harbor-and-zot-for-air-gapped-images-1k8f",
-          "category": "dev",
-          "score": 21.0,
-          "coverage_count": 1,
-          "source_name": "Dev.to (Top)",
-          "summary": "<p><em>Originally published at <a href=\"https://stribog.com/blog/harbor-zot-self-hosted-container-registry-supply-chain-replication\" rel=\"noopener noreferrer\">stribog.com</a></em></p>\n\n<blockquote>\n<p",
-          "section": "radar"
-        },
-        {
-          "title": "Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload",
-          "url": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 20.0,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures. Integrated in",
-          "section": "radar"
-        },
-        {
-          "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
-          "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
-          "category": "dev",
-          "score": 20.0,
-          "coverage_count": 1,
-          "source_name": "Netflix Tech Blog",
-          "summary": "<p><em>How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol</em></p><p>By <a href=\"https://www.linkedin.com/in/rajatshah/\">Rajat Shah</a",
-          "section": "radar"
-        },
-        {
-          "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-          "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-          "category": "security",
-          "score": 19.9,
-          "coverage_count": 1,
-          "source_name": "Krebs on Security",
-          "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its f",
-          "section": "radar"
-        },
-        {
-          "title": "Why curated and hardened container images must be part of the software supply chain",
-          "url": "https://thenewstack.io/curated-hardened-container-images/",
-          "category": "news",
-          "score": 19.0,
-          "coverage_count": 1,
-          "source_name": "The New Stack",
-          "summary": "<img alt=\"Glowing digital pyramid balanced on a dark rocky base representing minimal, hardened container images.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https",
-          "section": "radar"
-        },
-        {
-          "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
-          "url": "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 18.94,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21,",
-          "section": "radar"
-        },
-        {
-          "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
-          "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 18.15,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://res.infoq.com/news/2026/12/gitlab-19-6-ai-governance/en/headerimage/generatedHeaderImage-1796134451142.jpg\" /><p>GitLab has released version 19.6, introducing new capabilities across",
-          "section": "radar"
-        },
-        {
-          "title": "Presentation: Not Just I/O: Using Async/Await for Computational Scheduling",
-          "url": "https://www.infoq.com/presentations/async-rust-polars/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 18.0,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://res.infoq.com/presentations/async-rust-polars/en/mediumimage/OrsonPeters-medium-1794402687707.jpg\" /><p>Orson Peters shares how Polars challenges standard systems dogma by applying a",
-          "section": "radar"
-        },
-        {
-          "title": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
-          "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "category": "news",
-          "score": 18.0,
-          "coverage_count": 1,
-          "source_name": "InfoQ",
-          "summary": "<img src=\"https://res.infoq.com/articles/architecture-as-code-finos-calm/en/headerimage/architecture-as-code-finos-calm-header-1796308409925.jpg\" /><p>FINOS CALM treats software architecture as versio",
-          "section": "radar"
-        },
-        {
-          "title": "Building an internal data science agent at Pinterest",
-          "url": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4",
-          "category": "dev",
-          "score": 18.0,
-          "coverage_count": 1,
-          "source_name": "Pinterest Engineering",
-          "summary": "<p>Rahul Chaudhary, Sr. Data Scientist</p><p>Pinterest is a data-driven company. Teams across the business rely on data to make decisions every day, but getting a trustworthy answer has often meant ha",
-          "section": "radar"
-        },
-        {
-          "title": "Patching Kubernetes Without a Release: How DigitalOcean Closed CVE-2026-124275 Before Disclosure",
-          "url": "https://www.digitalocean.com/blog/patching-kubernetes-without-release",
-          "category": "dev",
-          "score": 18.0,
-          "coverage_count": 1,
-          "source_name": "DigitalOcean Blog",
-          "summary": "<h2 id=\"setting-the-stakes\">Setting the stakes<a class=\"hash-anchor\" href=\"#setting-the-stakes\"></a></h2>\n<p>Every Kubernetes cluster has one front door: <code>kube-apiserver</code>. Every <code>kubec",
-          "section": "radar"
-        },
-        {
-          "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-          "url": "https://blog.cloudflare.com/pq-your-domain/",
-          "category": "dev",
-          "score": 17.74,
-          "coverage_count": 1,
-          "source_name": "Cloudflare Blog",
-          "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is",
-          "section": "radar"
-        },
-        {
-          "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
-          "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
-          "category": "dev",
-          "score": 17.74,
-          "coverage_count": 1,
-          "source_name": "Nvidia Developer Blog",
-          "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/retail-shopping-assistant-featured-1920x1080-1-768x432.jpeg\" st",
-          "section": "radar"
-        },
-        {
-          "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
-          "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
-          "category": "ai",
-          "score": 17.53,
-          "coverage_count": 1,
-          "source_name": "LangChain Blog",
-          "summary": "Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals.",
-          "section": "radar"
-        },
-        {
-          "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-          "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-          "category": "dev",
-          "score": 17.37,
-          "coverage_count": 1,
-          "source_name": "Cloudflare Blog",
-          "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implem",
-          "section": "radar"
-        },
-        {
-          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-          "category": "news",
-          "score": 17.27,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-          "section": "radar"
-        },
-        {
-          "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-          "category": "news",
-          "score": 16.71,
-          "coverage_count": 1,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p><a href=\"https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained\" rel=\"nofollow\">https://applescoop.org/story/anthropic-model-4-gaberil-secre...</a></p>\n<hr ",
-          "section": "radar"
-        },
-        {
-          "title": "The vulnerability flood is 40 years of technical debt [pdf]",
-          "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-          "category": "news",
-          "score": 16.58,
-          "coverage_count": 1,
-          "source_name": "Hacker News (Best)",
-          "summary": "<p>Article URL: <a href=\"https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf\">https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf</a></p>\n<p>Comment",
-          "section": "radar"
-        },
-        {
-          "title": "This is Microsoft’s new Windows 11 wallpaper",
-          "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-          "category": "news",
-          "score": 16.57,
-          "coverage_count": 1,
-          "source_name": "The Verge - Tech",
-          "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new co",
-          "section": "radar"
-        },
-        {
-          "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-          "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-          "category": "news",
-          "score": 16.57,
-          "coverage_count": 1,
-          "source_name": "The Verge - Tech",
-          "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations t",
-          "section": "radar"
-        },
-        {
-          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-          "category": "news",
-          "score": 16.32,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sough",
-          "section": "radar"
-        },
-        {
-          "title": "Styling <audio> and <video> with CSS",
-          "url": "https://css-tricks.com/styling-audio-video-css/",
-          "category": "dev",
-          "score": 16.0,
-          "coverage_count": 1,
-          "source_name": "CSS-Tricks",
-          "summary": "<p>We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.</p>\n<hr />\n<p><small><a href=\"",
-          "section": "radar"
-        },
-        {
-          "title": "Stop the STOP CSAM Act",
-          "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-          "category": "security",
-          "score": 16.0,
-          "coverage_count": 1,
-          "source_name": "Matthew Green (Cryptography)",
-          "summary": "This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one. I wanted to put it somewhere more permanent. I realize everyone has bigger things to worry about right now. But whi",
-          "section": "radar"
-        },
-        {
-          "title": "Packagist Imports GitHub Security Advisories",
-          "url": "https://laravel-news.com/packagist-github-security-advisories?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
-          "category": "dev",
-          "score": 16.0,
-          "coverage_count": 1,
-          "source_name": "Laravel News",
-          "summary": "<p><a href=\"https://laravel-news.com/packagist-github-security-advisories\"><img alt=\"Packagist Imports GitHub Security Advisories\" src=\"https://picperf.io/https://laravelnews.s3.amazonaws.com/featured",
-          "section": "radar"
-        },
-        {
-          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-          "category": "news",
-          "score": 15.31,
-          "coverage_count": 1,
-          "source_name": "TechCrunch",
-          "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-          "section": "radar"
-        },
-        {
-          "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-          "category": "security",
-          "score": 14.97,
-          "coverage_count": 1,
-          "source_name": "The Hacker News",
-          "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc comman",
-          "section": "radar"
-        },
-        {
-          "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-          "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-          "category": "security",
-          "score": 14.97,
-          "coverage_count": 1,
-          "source_name": "The Hacker News",
-          "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targetin",
-          "section": "radar"
-        },
-        {
-          "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-          "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-          "category": "security",
-          "score": 14.96,
-          "coverage_count": 1,
-          "source_name": "The Hacker News",
-          "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more ",
-          "section": "radar"
-        },
-        {
-          "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-          "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-          "category": "security",
-          "score": 14.94,
-          "coverage_count": 1,
-          "source_name": "The Hacker News",
-          "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\n\nBut an AI agent testing the retail site challenged whet",
-          "section": "radar"
-        }
-      ]
-    },
-    {
       "date": "2026-12-13",
       "stories": [
         {
@@ -3946,6 +3441,411 @@
           "coverage_count": 1,
           "source_name": "The Verge - Tech",
           "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile brow",
+          "section": "radar"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "stories": [
+        {
+          "title": "Designing Appointment Reminder Queues with Retries and Quiet Hours",
+          "url": "https://dev.to/techobit_seo/designing-appointment-reminder-queues-with-retries-and-quiet-hours-2m4d",
+          "category": "dev",
+          "score": 24.0,
+          "coverage_count": 2,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>A reminder that arrives at 2 a.m., or three times because a worker retried, teaches customers to ignore you. Designing the queue behind appointment reminders is mostly about time, identity and rest",
+          "section": "main"
+        },
+        {
+          "title": "'Das Update, das neun Mal sterben wollte / The Update That Wanted to Die Nine Times (Penny-Days #9)' #openclaw, #ai, #automation, #homelab Penny-Days",
+          "url": "https://dev.to/zpstar2504/das-update-das-neun-mal-sterben-wollte-the-update-that-wanted-to-die-nine-times-penny-days-52kg",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>Penny-Days, Folge 9. Nächste Woche: ein neues Kapitel aus meinem Zwei-Gigabyte-Leben — diesmal hoffentlich mit weniger selbst gebauten Schuldigen.</p>\n\n<p>Diese Woche hatte ein Ziel: eine neue Vers",
+          "section": "main"
+        },
+        {
+          "title": "From a Mario Party Spark to a 60s 2-Button Multiplayer Game in 48h (Codex CLI + Three.js + Canvas Perf Postmortem)",
+          "url": "https://dev.to/kaiserunix/from-a-mario-party-spark-to-a-60s-2-button-multiplayer-game-in-48h-codex-cli-threejs-canvas-53eh",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>I joined a 48-hour AI multiplayer game jam this weekend and used <strong>Codex CLI</strong> across the whole pipeline—from early mechanics research and multimodal style selection to Three.js 3D phy",
+          "section": "main"
+        },
+        {
+          "title": "Muse Glimmer 1.5 now available on AI Gateway",
+          "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+          "category": "cloud",
+          "score": 13.0,
+          "coverage_count": 1,
+          "source_name": "Vercel Blog",
+          "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/meta/muse-glimmer-1.5\">Muse Glimmer 1.5 from Meta</a> is now available on AI Gateway. It is a 30B dense open-weight model that improves on Muse Glimmer",
+          "section": "main"
+        },
+        {
+          "title": "Kling 4.5 Preview now available on AI Gateway",
+          "url": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+          "category": "cloud",
+          "score": 13.0,
+          "coverage_count": 1,
+          "source_name": "Vercel Blog",
+          "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/klingai/kling-4.5-preview\">Kling 4.5 Preview</a> from Kling AI is now available on AI Gateway. It is an early release of Kling 4.5 that generates video",
+          "section": "main"
+        },
+        {
+          "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+          "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+          "category": "security",
+          "score": 9.81,
+          "coverage_count": 1,
+          "source_name": "Dark Reading",
+          "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+          "section": "main"
+        },
+        {
+          "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+          "category": "ai",
+          "score": 14.0,
+          "coverage_count": 1,
+          "source_name": "Simon Willison",
+          "summary": "<p><strong><a href=\"https://datasette.io/videos/day-19-how-datasette-io-works\">How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</a></strong></p>\nA beh",
+          "section": "main"
+        },
+        {
+          "title": "Quoting Maciej Cegłowski",
+          "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+          "category": "ai",
+          "score": 14.0,
+          "coverage_count": 1,
+          "source_name": "Simon Willison",
+          "summary": "<blockquote cite=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only ",
+          "section": "main"
+        },
+        {
+          "title": "TypeScript's new Content Mapper API is a big deal",
+          "url": "https://colinhacks.com/essays/typescript-content-mappers",
+          "category": "news",
+          "score": 27.16,
+          "coverage_count": 3,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://colinhacks.com/essays/typescript-content-mappers\">https://colinhacks.com/essays/typescript-content-mappers</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.c",
+          "section": "main"
+        },
+        {
+          "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
+          "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+          "category": "news",
+          "score": 24.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"Illustration of a laptop and a large projection screen displaying colorful lines of programming code against a dark blue background.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless",
+          "section": "main"
+        },
+        {
+          "title": "Treat every peer as hostile: security in a multiplayer music app",
+          "url": "https://dev.to/team-spotube/treat-every-peer-as-hostile-security-in-a-multiplayer-music-app-2o0b",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>Group Jam lets a few phones share one queue and play in sync. Anyone with your six character room code can walk in. That is by design, the same way a party code works on any other app. What we did ",
+          "section": "main"
+        },
+        {
+          "title": "Lecture 8: GPU Hardware Architecture from the Inside — SMs, Warps, Tensor Cores and Registers",
+          "url": "https://dev.to/suresh_kumar_de3920bedd1c/lecture-8-gpu-hardware-architecture-from-the-inside-sms-warps-tensor-cores-and-registers-10lb",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>Week 2 goes inside the GPU. To write or tune a fast kernel you need a mental picture of the machine that runs it. The details change with each generation, so the numbers here are approximate and ba",
+          "section": "main"
+        },
+        {
+          "title": "569 Skulls, 0 Antibiotics, ~80% Survival: Turning Paywalled Bioarchaeology Data Into a Zero-CDN Three.js Lab",
+          "url": "https://dev.to/jsb-securedme/569-skulls-0-antibiotics-80-survival-turning-paywalled-bioarchaeology-data-into-a-zero-cdn-i4o",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>No preamble—let's go straight to the raw empirical dataset.</p>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th>Dataset / Cohort</th>\n<th>Sample &amp; Findings</th>\n<th>Outcome / Mor",
+          "section": "main"
+        },
+        {
+          "title": "A 200 OK from a social network's API isn't proof the post is public: what we saw re-reading 2,528 posts",
+          "url": "https://dev.to/perufitlife/a-200-ok-from-a-social-networks-api-isnt-proof-the-post-is-public-what-we-saw-re-reading-2528-3a1j",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>If you publish to social networks from code, your publish call probably ends with a success response and a post id. It is natural to treat that as \"the post is live\". We wanted to know how often th",
+          "section": "main"
+        },
+        {
+          "title": "5 AI models shipped in 8 days. Almost none of their numbers were measured by anyone else.",
+          "url": "https://dev.to/readtheinference/5-ai-models-shipped-in-8-days-almost-none-of-their-numbers-were-measured-by-anyone-else-20ce",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>Five notable AI models were announced between 11 and 18 December. I went through the coverage of each one with a single question: which of these numbers did anyone other than the vendor measure?</p",
+          "section": "main"
+        },
+        {
+          "title": "One .ics file, three servers, three meeting times: 6 calendar-parsing traps, measured",
+          "url": "https://dev.to/dealerstealer/one-ics-file-three-servers-three-meeting-times-6-calendar-parsing-traps-measured-9pg",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>Importing calendars looks like a solved problem: it's a text format from 1998, and there's a parser for every language. Then a user pastes an Outlook export and the meeting shows up at 23:00.</p>\n\n",
+          "section": "main"
+        },
+        {
+          "title": "How did a volume icon get that big?",
+          "url": "https://dev.to/hahasky/how-did-a-volume-icon-get-that-big-12p7",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>The loudest thing in this Sydney forecast was a silent icon. Android WebView 83 ignored a CSS selector list it couldn’t parse. Giving the SVG its own fallback dimensions put the control back in the",
+          "section": "main"
+        },
+        {
+          "title": "Stop applying blindly: Treat your developer job search like an engineering problem",
+          "url": "https://dev.to/rolemapdev/stop-applying-blindly-treat-your-developer-job-search-like-an-engineering-problem-52b",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>Being good at software engineering and being good at finding a software engineering job are two different skills.</p>\n\n<p>Yet most developers approach job hunting in roughly the same way: update th",
+          "section": "main"
+        },
+        {
+          "title": "Has evaluating engineering performance changed in 2026?",
+          "url": "https://lethain.com/eval-eng-perf-2026/",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Will Larson (Irrational Exuberance)",
+          "summary": "<p>Part of my <a href=\"https://lethain.com/everything-that-hasnt-changed/\">recent talk at Linear Orbit</a>,\nabout everything that hasn&rsquo;t changed in the past few years, focuses\non the many times ",
+          "section": "main"
+        },
+        {
+          "title": "How We Made Millions of Wix Businesses Discoverable by AI Agents in a Single Day",
+          "url": "https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day",
+          "category": "dev",
+          "score": 17.91,
+          "coverage_count": 1,
+          "source_name": "Wix Engineering",
+          "summary": "Building the Web Ready for AI Agents   AI agents can write code, analyze data, and solve complex problems.  But ask one to book a service, reorder supplies, or manage an account on your behalf, and su",
+          "section": "radar"
+        },
+        {
+          "title": "1Password to stop using Linux devices after fake job interview led to breach",
+          "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+          "category": "news",
+          "score": 17.8,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662\">https://www.theregister.com/securit",
+          "section": "radar"
+        },
+        {
+          "title": "Python's deque: Implement Efficient Queues and Stacks",
+          "url": "https://realpython.com/python-deque/",
+          "category": "dev",
+          "score": 17.48,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Use a Python deque to efficiently append and pop elements from both ends of a sequence, build queues and stacks, and set maxlen for history buffers.",
+          "section": "radar"
+        },
+        {
+          "title": "Invalid Syntax in Python: What It Means and How to Fix It",
+          "url": "https://realpython.com/invalid-syntax-python/",
+          "category": "dev",
+          "score": 17.47,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Learn what SyntaxError: invalid syntax means in Python and how to fix it. See common causes like missing quotes, brackets, and misspelled keywords.",
+          "section": "radar"
+        },
+        {
+          "title": "Hugging Face Transformers: Leverage Open-Source AI in Python",
+          "url": "https://realpython.com/huggingface-transformers/",
+          "category": "dev",
+          "score": 17.47,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Get hands-on with Hugging Face Transformers in Python. Download, run, and inspect pretrained open-source AI models, and speed up inference on GPUs.",
+          "section": "radar"
+        },
+        {
+          "title": "Exploring HTTPS With Python",
+          "url": "https://realpython.com/python-https/",
+          "category": "dev",
+          "score": 17.43,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "See how HTTPS keeps your data safe on the internet, then use cryptography to build your own Python HTTPS application and certificate authority.",
+          "section": "radar"
+        },
+        {
+          "title": "Python's sum(): The Pythonic Way to Sum Values",
+          "url": "https://realpython.com/python-sum-function/",
+          "category": "dev",
+          "score": 17.37,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Learn how to use Python's sum() to add numeric values, concatenate lists and tuples, and pick better alternatives when sum() falls short.",
+          "section": "radar"
+        },
+        {
+          "title": "How to Launch an HTTP Server in One Line of Python Code",
+          "url": "https://realpython.com/python-http-server/",
+          "category": "dev",
+          "score": 17.35,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Launch a Python HTTP server with one command, then extend it to serve dynamic content, run CGI scripts, and encrypt traffic over HTTPS.",
+          "section": "radar"
+        },
+        {
+          "title": "Don't pay Claude API rates",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "category": "news",
+          "score": 17.28,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</a></p>\n<p>Comments URL: <a href=\"https://news.y",
+          "section": "radar"
+        },
+        {
+          "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+          "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 17.0,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://res.infoq.com/news/2026/12/openai-software-factory/en/headerimage/zhou-header-1200x630-1797448164974.jpg\" /><p>At QCon AI New York 2026, Jason Zhou of OpenAI explained how the compan",
+          "section": "radar"
+        },
+        {
+          "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+          "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+          "category": "news",
+          "score": 16.94,
+          "coverage_count": 1,
+          "source_name": "Lobsters",
+          "summary": "<p><a href=\"https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks\">Comments</a></p>",
+          "section": "radar"
+        },
+        {
+          "title": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
+          "url": "https://thenewstack.io/ai-code-review-rubric-2/",
+          "category": "news",
+          "score": 16.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"Glowing blue, red, and gold digital mesh waves against a dark background, illustrating systemic risk in AI code review.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height",
+          "section": "radar"
+        },
+        {
+          "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+          "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+          "category": "news",
+          "score": 16.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"Mathematical equations on chalk board\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/12/b74f5407-erwan-hesry-atpgq-1p",
+          "section": "radar"
+        },
+        {
+          "title": "Your agent’s answer was wrong. Every dashboard showed green.",
+          "url": "https://thenewstack.io/ai-agent-observability-decisions/",
+          "category": "news",
+          "score": 16.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"Jagged teal and purple 3D digital topography representing complex AI agent telemetry and traces\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"476\" src=\"https://cdn.",
+          "section": "radar"
+        },
+        {
+          "title": "Quiz: Asynchronous Tasks With Django and Celery",
+          "url": "https://realpython.com/quizzes/asynchronous-tasks-with-django-and-celery/",
+          "category": "dev",
+          "score": 14.4,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Test your understanding of Celery in Django. Offload slow work to a task queue, use Redis as a message broker, and send tasks with .delay().",
+          "section": "radar"
+        },
+        {
+          "title": "The impact of Chrome moving away from P-256 certificates",
+          "url": "https://freek.dev/3260-the-impact-of-chrome-moving-away-from-p-256-certificates",
+          "category": "dev",
+          "score": 13.0,
+          "coverage_count": 1,
+          "source_name": "Freek Van der Herten",
+          "summary": "<p>Chrome plans to stop trusting certificate chains that use P-256 CA keys on March 15, 2027. We checked the impact on sites monitored by Oh Dear and explain when automatic renewal is enough, who need",
+          "section": "radar"
+        },
+        {
+          "title": "Thoughts on Laravel Rust & Go",
+          "url": "https://freek.dev/3262-thoughts-on-laravel-rust-go",
+          "category": "dev",
+          "score": 12.12,
+          "coverage_count": 1,
+          "source_name": "Freek Van der Herten",
+          "summary": "<p>My colleague Sebastian De Deyne shares his thoughts on Laravel in Rust and Go, weighing performance and stronger types against compile times and PHP ecosystem familiarity. He argues that Rust could",
+          "section": "radar"
+        },
+        {
+          "title": "Brilliant Computer Chip Diné Weaving",
+          "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+          "category": "news",
+          "score": 11.93,
+          "coverage_count": 1,
+          "source_name": "Lobsters",
+          "summary": "<p><a href=\"https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving\">Comments</a></p>",
+          "section": "radar"
+        },
+        {
+          "title": "Laravel in PHP, Go and Rust: seven differences a PHP developer will notice",
+          "url": "https://freek.dev/3264-laravel-in-php-go-and-rust-seven-differences-a-php-developer-will-notice",
+          "category": "dev",
+          "score": 11.9,
+          "coverage_count": 1,
+          "source_name": "Freek Van der Herten",
+          "summary": "<p>Laravel now comes in PHP, Go and Rust. The same small checks, run on each, show seven differences a PHP developer will notice, and what each one means when choosing between them.</p>\n\n\n<a href=\"htt",
+          "section": "radar"
+        },
+        {
+          "title": "Laravel for Rust Keeps the Names. Here Are 10 Places Where the Behaviour Changes",
+          "url": "https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes",
+          "category": "dev",
+          "score": 11.42,
+          "coverage_count": 1,
+          "source_name": "Freek Van der Herten",
+          "summary": "<p>A practical look at ten places where Laravel for Rust behaves differently from PHP Laravel despite familiar names. The examples cover relationship loading, transaction side effects, scheduling, and",
+          "section": "radar"
+        },
+        {
+          "title": "The Super Developer",
+          "url": "https://freek.dev/3263-the-super-developer",
+          "category": "dev",
+          "score": 10.72,
+          "coverage_count": 1,
+          "source_name": "Freek Van der Herten",
+          "summary": "<p>Stefan Priebsch argues that the success of AI coding agents may depend more on your automated tests, static analysis and architecture checks than on your choice of language model.</p>\n\n\n<a href=\"ht",
           "section": "radar"
         }
       ]
