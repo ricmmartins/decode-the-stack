@@ -1,0 +1,390 @@
+[
+  {
+    "id": "65cdbe4bf1d6bf01",
+    "title": "Building a Real-Time Ads Entity Graph",
+    "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+    "summary": "<p>By: <a href=\"https://www.linkedin.com/in/thegerardtaylor/\"><em>Gerard Taylor</em></a><em>, </em><a href=\"https://www.linkedin.com/in/gpesma/\"><em>George Pesmazoglou</em></a><em>, </em><a href=\"https://www.linkedin.com/in/quesadaalejandro/\"><em>Alejandro Quesada</em></a><em> and </em><a href=\"https://www.linkedin.com/in/nathaniel-navarro/\"><em>Nathaniel Navarro</em></a></p><p>Everything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts, each account holds campaigns (the contracts that say what the advertiser has bought), and each campaign breaks down into line items, the units that are targeted, priced and delivered. Any one of these entities is easy to describe on their own. Often the most important questions span across them:</p><ul><li><em>Which line items under this advertiser are pacing behind plan this quarter?</em></li><li><em>Which advertisers have line items at ",
+    "category": "dev",
+    "source_name": "Netflix Tech Blog",
+    "published": "2026-12-21T18:20:37+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Netflix Tech Blog",
+        "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "9bbba9e556555340",
+    "title": "Fragments: December 21",
+    "url": "https://martinfowler.com/fragments/2026-12-21.html",
+    "summary": "<p>Here’s a second batch of notes from the <a href=\"https://martinfowler.com/bliki/FutureOfSoftwareDevelopment.html\">Thoughtworks Future of Software Development Retreat</a> in Rishikesh.</p>\n\n<p>In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy. In the 60’s and 70’s Formula 1 cars had powerful engines, but the safety measures didn’t keep up. So during that period a couple of drivers a year were killed, until the sport got safety under control. We seem to be in this mindset at the moment, engines full-steam ahead, but little care about the consequences. While I’m generally wary about regulation, I do think something is needed when we consider how dangerous these tools can be. Until then, our situation feels rather like <a href=\"https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/the-far-side-wings-fall-off.jpg\">this classic cartoon</a>.</p>\n\n<p",
+    "category": "dev",
+    "source_name": "Martin Fowler",
+    "published": "2026-12-21T20:38:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Martin Fowler",
+        "url": "https://martinfowler.com/fragments/2026-12-21.html"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "bbf724f2d9583dd4",
+    "title": "These are the Copilot skills GitHub employees use every day",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+    "summary": "<p>Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/\">These are the Copilot skills GitHub employees use every day</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "GitHub Engineering",
+    "published": "2026-12-21T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitHub Engineering",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
+      }
+    ],
+    "score": 23.85
+  },
+  {
+    "id": "7a21e9daa7e8a500",
+    "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+    "url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+    "summary": "<p><a href=\"https://vercel.com/docs/ci\">Vercel CI</a> tasks can now access AWS, Google Cloud, and Azure with short-lived <a href=\"https://vercel.com/docs/oidc\">OIDC</a> tokens, so you no longer have to store cloud access keys as CI secrets.</p><p>Tag a task with <code>ci:oidc:aws</code>, <code>ci:oidc:gcp</code>, or <code>ci:oidc:azure</code>. Before the task runs, Vercel CI exchanges its token for that cloud and writes credentials where the cloud's SDKs and CLIs already look: an AWS profile, Google Application Default Credentials, or an Azure federated token file.</p><div></div><p>Each token lasts one hour and identifies your team, repository, branch, and task, so your cloud's trust settings decide which runs get access. For other services that accept OIDC, such as HashiCorp Vault or a package registry, tag the task <code>ci:oidc:token</code> and exchange <code>VERCEL_OIDC_TOKEN</code> for the audience you need.</p><p>Read the <a href=\"https://vercel.com/docs/ci/oidc\">documentation</a",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-21T13:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "a1c7ffec86629c2f",
+    "title": "Old Systems, New Pressure: Why the Outages Keep Coming by John DiLullo",
+    "url": "https://www.pagerduty.com/blog/ai/old-systems-new-pressure-why-the-outages-keep-coming/",
+    "summary": "<p>My house was originally built in 1952. When we were inking the purchase agreement, my wife and I comforted each other by saying, “It’s old,...</p>\n<p>The post <a href=\"https://www.pagerduty.com/blog/ai/old-systems-new-pressure-why-the-outages-keep-coming/\">Old Systems, New Pressure: Why the Outages Keep Coming</a> appeared first on <a href=\"https://www.pagerduty.com\">PagerDuty</a>.</p>",
+    "category": "cloud",
+    "source_name": "PagerDuty Blog",
+    "published": "2026-12-21T14:00:02+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "PagerDuty Blog",
+        "url": "https://www.pagerduty.com/blog/ai/old-systems-new-pressure-why-the-outages-keep-coming/"
+      }
+    ],
+    "score": 16.91
+  },
+  {
+    "id": "a2f8c16ba2827577",
+    "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+    "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+    "summary": "<p>Kubernetes has always been rather strict when it comes to backwards compatibility.\nYou can read about it in the <a href=\"https://kubernetes.io/releases/version-skew-policy/#kubectl\">version skew policy</a>\nor in the <a href=\"https://kubernetes.io/docs/reference/deprecation-policy/#deprecating-a-flag-or-cli\">deprecation policy</a>.\nOn the one hand, this strong guarantee ensures that our users can always rely on\nkubectl's behavior to be consistent across versions. At the same time, this puts\na lot of pressure on the kubectl maintainers to ensure that this statement remains\ntrue. Unfortunately, sometimes this means not being able to introduce breaking\nchanges, even when they would protect users from unintentional deletions.\n<code>kuberc</code> solves this by letting each user opt into safer behavior, without breaking\nanyone else's scripts. That's why, on behalf of Kubernetes SIG CLI, I'm excited\nto announce that kubectl user preferences (<code>kuberc</code>) are graduating to stable\nin",
+    "category": "devops",
+    "source_name": "Kubernetes Blog",
+    "published": "2026-12-21T18:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Kubernetes Blog",
+        "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "5c537250145127f4",
+    "title": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+    "url": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/",
+    "summary": "Platform teams know how to run stateless microservices and long-lived stateful databases on Kubernetes. Autonomous AI agents behave like neither. An AI agent, whether a coding assistant, a research workflow, or a stateful Model Context Protocol...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-12-21T17:59:47+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/"
+      }
+    ],
+    "score": 18.47
+  },
+  {
+    "id": "767d618c83a5583a",
+    "title": "Meta Spies on Muse Conversations",
+    "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+    "summary": "<p>Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220;<a href=\"https://muse.ai/blog/muse-interests-connector\">interests</a>&#8220;:</p>\n<blockquote><p>We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta&#8217;s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations.</p></blockquote>\n<p>Basically, they will use your Muse conversations to target ads.</p>\n<p>Their announcement talks a lot about putting users in control, but we know how that goes. The controls will be hard to find, and the defaults will change. Right now this feature is default off for existing users, but default on for new users...</p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-21T12:02:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "fed5ed53defcfeda",
+    "title": "Weekly Update 535: Live From Oslo With Stefán",
+    "url": "https://www.troyhunt.com/weekly-update-535/",
+    "summary": "<p>Every year - at least once - we spend some time with Stef&#xe1;n planning how to best run Have I Been Pwned. A really dominant theme throughout the official 2026 HIBP All Hands Offsite (ugh!) was how we&apos;re using AI to build code. That&apos;s the dominant</p>",
+    "category": "security",
+    "source_name": "Troy Hunt",
+    "published": "2026-12-21T17:40:04+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Troy Hunt",
+        "url": "https://www.troyhunt.com/weekly-update-535/"
+      }
+    ],
+    "score": 21.66
+  },
+  {
+    "id": "7bbebd467f850b6a",
+    "title": "Datasette Files (Datasette Advent Day 21)",
+    "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+    "summary": "<p><strong><a href=\"https://datasette.io/videos/day-21-datasette-files\">Datasette Files (Datasette Advent Day 21)</a></strong></p>\n<a href=\"https://github.com/datasette/datasette-files\">datasette-files</a> is a plugin that adds file storage and management to Datasette.</p>\n<p>File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like <a href=\"https://github.com/datasette/datasette-files-s3\">datasette-files-s3</a>.</p>\n<p>Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch.</p>\n<p>You can <a href=\"https://lite.datasette.io/?install=datasette/datasette-files@37b8563&amp;root=1&amp;data=1#/-/files\">preview it in your browser</a> using Datasette Lite.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a><",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-21T20:27:51+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/21/datasette-files/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "a61a081ffa100472",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "summary": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>",
+    "category": "ai",
+    "source_name": "OpenAI Blog",
+    "published": "2026-12-21T06:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+      },
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/gpt-ada-physics"
+      }
+    ],
+    "score": 19.62
+  },
+  {
+    "id": "014762967c88e177",
+    "title": "Scanning more won’t save security teams from the AI vulnerability surge",
+    "url": "https://thenewstack.io/beyond-scanning-ai-vulnerabilities/",
+    "summary": "<img alt=\"Abstract jagged monochrome explosion framed by dark teal edges representing software vulnerability management and risk prioritization.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/12/2ea228cb-susan-wilkinson-eetghkchzhi-unsplash-1024x683.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Today the sheer number of vulnerabilities is exploding. Software is being developed and deployed much faster. An enormous share of</p>\n<p>The post <a href=\"https://thenewstack.io/beyond-scanning-ai-vulnerabilities/\">Scanning more won&#8217;t save security teams from the AI vulnerability surge</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-21T15:30:00+00:00",
+    "coverage_count": 6,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/gpt62-cyber-binary-scanning/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/anthropic-opus-sonnet-5-6/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/claude-3d-builds-cad/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/mcp-server-security-checks/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/beyond-scanning-ai-vulnerabilities/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/1password-agents-standing-access/"
+      }
+    ],
+    "score": 33.0
+  },
+  {
+    "id": "8faf76a74f9e2185",
+    "title": "It's already too late",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+    "summary": "<p>Article URL: <a href=\"https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html\">https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50978627\">https://news.ycombinator.com/item?id=50978627</a></p>\n<p>Points: 888</p>\n<p># Comments: 826</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-20T16:41:00+00:00",
+    "coverage_count": 6,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://twitter.com/hanoverr56/status/2134663585133412667"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/deepseek-ai/3fs"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"
+      }
+    ],
+    "score": 28.66
+  },
+  {
+    "id": "8a83077bcd6af3f3",
+    "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
+    "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/java-news-roundup-dec14-2026/en/headerimage/java-news-roundup-1797877176157.jpeg\" /><p>This week's Java roundup for December 14th, 2026, features news highlighting: the December 2026 edition of Oracle CSPUs; introducing jitNN, Eclipse Conatia and Grails Micronaut; point releases of LangChain4j CDI, Apache Grails, JNoSQL and Eclipse Store/Serializer; the second milestone release of JNoSQL 2.0; and the second release candidate of Hibernate Reactive 5.1.</p> <i>By Michael Redlich</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-21T18:20:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "d2609227a1d791a9",
+    "title": "Deploying durable Kubernetes in the AI era",
+    "url": "https://thenewstack.io/kubernetes-cluster-maintenance-nutanix/",
+    "summary": "<img alt=\"In this episode of The New Stack podcast, Paul Zerdilas Herrera of Nutanix discusses the complexities of Kubernetes management, the importance of staying close to upstream Kubernetes and the benefits of running containers and virtual machines (VMs) on shared infrastructure.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/396f9085-paul-zerdilas-herrera_-cloud-native-ai-architect-1024x576.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>You&#8217;ve installed Kubernetes. Now comes everything else. On The New Stack&#8217;s podcast, we sat down with Nutanix&#8217;s Paul Zerdilas Herrera</p>\n<p>The post <a href=\"https://thenewstack.io/kubernetes-cluster-maintenance-nutanix/\">Deploying durable Kubernetes in the AI era</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-21T20:22:23+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/kubernetes-cluster-maintenance-nutanix/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "04d4533308383158",
+    "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
+    "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
+    "summary": "<img alt=\"The Qwen4-35B-A3B model from Alibaba on Hugging Face\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/e4f1d35c-screenshot-tool-20261221145829-1024x576.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>JFrog reseachers found hidden prompt injection attacks in a repackaged Qwen4 model on Hugging Face. What you need to know.</p>\n<p>The post <a href=\"https://thenewstack.io/qwen4-hugging-face-malware/\">Malicious Qwen4 model on Hugging Face targets coding agents</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-21T20:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/qwen4-hugging-face-malware/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "8d954e5e6ea9c4f6",
+    "title": "JetBrains says the IDE is “going away.” Here’s what it’s building instead.",
+    "url": "https://thenewstack.io/jetbrains-agentic-sdlc-announcement/",
+    "summary": "<img alt=\"JetBrains logo on an office building in Amsterdam.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"768\" src=\"https://cdn.thenewstack.io/media/2026/12/a3711a08-img_4255-edit-1024x768.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>JetBrains says that the IDE “as most people think of it, is going away.” Here's what it's building to keep up.</p>\n<p>The post <a href=\"https://thenewstack.io/jetbrains-agentic-sdlc-announcement/\">JetBrains says the IDE is “going away.” Here’s what it’s building instead.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-21T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/jetbrains-agentic-sdlc-announcement/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "b7c433d083af2ae9",
+    "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+    "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+    "summary": "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message &#8220;Production is rolling. Next up: your turn to [&#8230;]",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-21T21:31:09+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+      }
+    ],
+    "score": 22.54
+  },
+  {
+    "id": "7742743051ea4b7a",
+    "title": "Azure Functions Hosted Skills, Meet The Squish",
+    "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/",
+    "summary": "<p>Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic.</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/\">Azure Functions Hosted Skills, Meet The Squish</a> appeared first on <a href=\"https://devblogs.microsoft.com\">Microsoft for Developers</a>.</p>",
+    "category": "dev",
+    "source_name": "Microsoft DevBlogs",
+    "published": "2026-12-21T20:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Microsoft DevBlogs",
+        "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/"
+      }
+    ],
+    "score": 22.52
+  },
+  {
+    "id": "928983aba8267e95",
+    "title": "Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI",
+    "url": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/storybook-11-agent-skills/en/headerimage/generatedHeaderImage-1797856844919.jpg\" /><p>Chromatic has released Storybook 11, which adds support for AI coding agents. It includes four agent skills, a headless CLI, stable CSF 4 type-safe stories, and improved docgen across major frameworks. A vendor benchmark reported faster tasks and fewer tokens, but results may not generalize. Upgrading requires replacing @storybook/test-runner with the Vitest addon.</p> <i>By Daniel Curtis</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-21T15:39:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  }
+]
