@@ -1,0 +1,516 @@
+[
+  {
+    "id": "7112c0783c9d0b32",
+    "title": "Are we in the middle of the next crypto war?",
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-22T15:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+      }
+    ],
+    "score": 21.05
+  },
+  {
+    "id": "ef04511b25c7aced",
+    "title": "Gambito de Dama y Deep Blue: Minimax Alpha-Beta y Árboles de Decisión en Python",
+    "url": "https://dev.to/datalaria/gambito-de-dama-y-deep-blue-minimax-alpha-beta-y-arboles-de-decision-en-python-1152",
+    "summary": "<blockquote>\n<p><em>Publicado originalmente en <a href=\"https://datalaria.com/es/posts/gambito-de-dama-deep-blue-minimax-alpha-beta-arboles-decision/?utm_source=devto&amp;utm_medium=syndication&amp;utm_campaign=gambito-de-dama-deep-blue-minimax-alpha-beta-arboles-decision&amp;utm_content=canonical_attribution\" rel=\"noopener noreferrer\">Datalaria</a>.</em></p>\n</blockquote>\n\n<p>En una de las secuencias más recordadas de <strong><em>Gambito de Dama</em></strong> (<em>The Queen's Gambit</em>, Netflix, 2020), Beth Harmon observa el techo de su dormitorio en penumbra y proyecta sobre él un tablero gigante. Las piezas flotan boca abajo y se desplazan sin esfuerzo aparente mientras descarta variantes enteras antes siquiera de tocar la madera. No calcula millones de ramas por fuerza bruta: <strong>comprime el caos combinatorio en patrones tácticos</strong> y solo profundiza en dos o tres jugadas candidatas.</p>\n\n<p>Treinta años después del ficticio enfrentamiento de Beth en Moscú, el <strong>1",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-22T19:49:36+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/datalaria/gambito-de-dama-y-deep-blue-minimax-alpha-beta-y-arboles-de-decision-en-python-1152"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "1a628d50f0fbcf3d",
+    "title": "Best Snowflake Data Modeling Tools (2026): SQLDBM, dbt, ER/Studio & Hackolade Compared",
+    "url": "https://dev.to/teova/best-snowflake-data-modeling-tools-2026-sqldbm-dbt-erstudio-hackolade-compared-1i64",
+    "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F45ipzxa493chioomqke3.png\"><img alt=\"header\" height=\"533\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F45ipzxa493chioomqke3.png\" width=\"800\" /></a></p>\n\n<p>Snowflake has turned into the default cloud warehouse for a huge chunk of the data world, and that shift has changed what a \"data modeling tool\" even means in 2026. It is no longer enough to draw pretty entity-relationship diagrams. You need something that understands Dynamic Tables, Iceberg, Hybrid Tables, VARIANT columns, dbt YAML, Git, and increasingly, a semantic layer that AI agents and BI tools can actually trust.</p>\n\n<p>I spent a few weeks putting the main contend",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-22T19:49:07+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/teova/best-snowflake-data-modeling-tools-2026-sqldbm-dbt-erstudio-hackolade-compared-1i64"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "f19e194739be8609",
+    "title": "Keep test evidence separate from an acceptance decision",
+    "url": "https://dev.to/extraprobytrustfall/keep-test-evidence-separate-from-an-acceptance-decision-4e34",
+    "summary": "<p>By Dwight | ExtraPRO</p>\n\n<p>A small handover tracker can accidentally make a test result stand in for an approval. These are separate facts: a test records what happened under defined conditions; acceptance records an authorised decision about a scope.</p>\n\n<h2>\n  \n  \n  Model two records\n</h2>\n\n<p>A test record can contain a test ID, configuration revision, operating scene, observation, evidence location and observer. An acceptance record can reference the test ID while adding the accepted scope, decision, reviewer and decision date. Do not put the reviewer’s decision inside a reusable observation field.</p>\n\n<p>This is an illustrative data shape, not a record from an installation. A null decision means no acceptance decision has been recorded; it must not silently mean approved or rejected.</p>\n\n<h2>\n  \n  \n  Keep changes traceable\n</h2>\n\n<p>When a configuration changes, create a new test record for the affected scope. Keep the earlier evidence and its revision so a reader can unde",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-22T19:48:59+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/extraprobytrustfall/keep-test-evidence-separate-from-an-acceptance-decision-4e34"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "3cf8cc4bbc2449f9",
+    "title": "Why iOS System Data Won't Budge in One Pass (and How I Built a Multi-Pass APFS Cleaner in SwiftUI)",
+    "url": "https://dev.to/maurizio_pizzolante_54c8b/why-ios-system-data-wont-budge-in-one-pass-and-how-i-built-a-multi-pass-apfs-cleaner-in-swiftui-16na",
+    "summary": "<p>If you have ever stared at <strong>Settings → General → iPhone Storage</strong> and watched <strong>System Data</strong> sit at 15–30 GB with no clear way to reclaim it, you know how opaque iOS storage management can be.</p>\n\n<p>Apple's sandbox strictly forbids third-party apps from reading or deleting another app's caches or iOS system caches directly. And honestly, that is the right security boundary. Yet iOS <em>does</em> maintain a built-in daemon (<code>CacheDelete</code>) that purges stale caches, temporary containers, and locally cached iCloud copies whenever the volume enters real disk-pressure territory.</p>\n\n<p>While building <strong><a href=\"https://apps.apple.com/app/id6849937698\" rel=\"noopener noreferrer\">Pulizia: Storage Cleaner</a></strong> — a $3 one-time, zero-subscription SwiftUI utility for iPhone, iPad, and Mac — I hit an engineering problem on my own iPhone that taught me a lot about how APFS and <code>CacheDelete</code> actually behave in production.</p>\n\n\n\n\n<h",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-22T19:48:22+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/maurizio_pizzolante_54c8b/why-ios-system-data-wont-budge-in-one-pass-and-how-i-built-a-multi-pass-apfs-cleaner-in-swiftui-16na"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "377daba25599af12",
+    "title": "How the agents in TypeScript Factory work",
+    "url": "https://dev.to/topeomot/how-the-agents-in-typescript-factory-work-4m68",
+    "summary": "<p>In <a href=\"https://topeomot.com/articles/why-i-built-a-software-factory-just-for-typescript/\" rel=\"noopener noreferrer\">part 1</a>, I explained why I built <a href=\"https://github.com/topeomot2/tx-factory\" rel=\"noopener noreferrer\">tx-factory</a>, a software factory just for TypeScript. The idea behind it is that any decision you can make outside the agent makes the agent better. Choosing the language was the first of those decisions.</p>\n\n<p>This part is about the agents: how many there are, what each one may do, where they run, and how much I let them do without me.</p>\n\n<h2>\n  \n  \n  One planner and one critic\n</h2>\n\n<p>The factory has four agents: a planner, a critic, an implementer and a reviewer.</p>\n\n<p>I didn't start there. My first design had two planners working separately on the same issue, and a judge that compared their plans and wrote the final one. It made sense to me at the time. If two planners disagreed, the issue was probably unclear, and I wanted to know that ear",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-22T19:48:03+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/topeomot/how-the-agents-in-typescript-factory-work-4m68"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "767897ddcad00d7a",
+    "title": "Removing a Group Grant in MonkeyAI: What the Editor Can't Tell You",
+    "url": "https://dev.to/kwamebello612/removing-a-group-grant-in-monkeyai-what-the-editor-cant-tell-you-1o3n",
+    "summary": "<p>A reviewer asks: if a team removes a group from a model's grant list, who loses access? In MonkeyAI, the model editor can show two grant lists, but that screen is not the access decision. The practical takeaway is to use the editor to plan the list change, then verify access with a server-side check or a controlled sign-in; do not turn a list edit into a revocation claim.</p>\n\n<p>The model editor maps <code>authorization.group_ids</code> to <code>groupIds</code> and <code>authorization.user_ids</code> to <code>memberIds</code>, uses <code>[]</code> for a missing list, and reads <code>enabled</code> separately. The same source states that these fields describe the editor state, not the server's access-control decision (<a href=\"https://github.com/chaitin/MonkeyAI/blob/1c519dd74bd790bde9ce1c561c6760c425aea3ce/monkeyai/web/src/pages/admin/models-page.tsx#L319-L325\" rel=\"noopener noreferrer\">models-page.tsx</a>). The self-host setup guide also treats adding a member in System → Members ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-22T19:48:01+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/kwamebello612/removing-a-group-grant-in-monkeyai-what-the-editor-cant-tell-you-1o3n"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "474f096de9401089",
+    "title": "How I Track Indexing Issues with a Search Console MCP Server",
+    "url": "https://dev.to/jbobbink/how-i-track-indexing-issues-with-a-search-console-mcp-server-4d22",
+    "summary": "<p>The indexing problems that cost the most traffic are rarely dramatic. A docs page gets a wrong canonical after a template change, a pricing page picks up a <code>noindex</code> that was only meant for the staging build, or a batch of new blog posts sits in \"Discovered - currently not indexed\" for a month while everyone assumes they are fine. Search Console does report all of these in the end, but the Page indexing report runs days behind, it groups everything into reasons with a sample of example URLs, and it does not know which of your pages you actually care about. By the time you notice, the traffic has already gone.</p>\n\n<p>This post describes how I track indexing now, with my coding agent connected to Search Console through an MCP server. I build the server I use here, <a href=\"https://www.gscwizard.com/google-search-console-mcp.html\" rel=\"noopener noreferrer\">GSC Wizard</a>, so keep that in mind as you read, but the workflow itself (find the suspects, inspect them, put the imp",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-22T19:47:47+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/jbobbink/how-i-track-indexing-issues-with-a-search-console-mcp-server-4d22"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "83704f84dc964c22",
+    "title": "Why I built a software factory just for TypeScript",
+    "url": "https://dev.to/topeomot/why-i-built-a-software-factory-just-for-typescript-2nd0",
+    "summary": "<p>I understand why people are excited about software factories. You describe what you want, AI agents plan it, build it and review it, and you get a pull request at the end. I wanted that too. What I didn't want was one general factory for everything.</p>\n\n<p>So this is me trying to build one myself, to see what it entails. I believe each project will need its own factory, different from the next one.</p>\n\n<p>I tried the general route first, and I kept wanting something more specific. A general factory has to leave a lot open, because it doesn't know what you are building or what you are building it with. So the agent has to decide. Which test runner? Where do the tests go? How does the frontend know what the backend returns? It answers those questions again on every task, and it may not answer them the same way twice.</p>\n\n<p>I believe that any decision you can make outside the agent makes the agent better. If I already know the answer, the agent shouldn't be spending its attention o",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-22T19:47:19+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/topeomot/why-i-built-a-software-factory-just-for-typescript-2nd0"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "bcec7e607f8083b0",
+    "title": "Claude+ update: your live usage decides how many subagents run",
+    "url": "https://dev.to/dylemofficial/claude-update-your-live-usage-decides-how-many-subagents-run-2678",
+    "summary": "<p>Claude Code can start helpers (subagents) that work side by side. More helpers finish sooner, but they also use up your 5-hour limit sooner. Too many and your work stops early. Too few and the limit resets half used.</p>\n\n<p>I kept guessing a fixed number, and it was always wrong. So <a href=\"https://github.com/quantumstudent190-netizen/claude-plus\" rel=\"noopener noreferrer\">Claude+</a> now works it out.</p>\n\n<h2>\n  \n  \n  What it does\n</h2>\n\n<p>Type <code>/account</code>, press the sliders button, and pick:</p>\n\n<ul>\n<li>\n<strong>Use the 5-hour limit up in</strong>: 5 hours makes one account last to the reset. If you have two accounts, 2.5 hours each leaves no gap.</li>\n<li>\n<strong>Most helpers at once</strong>: your own ceiling.</li>\n<li>\n<strong>Stop when the week is at</strong>: no new helpers after that much of the weekly limit.</li>\n</ul>\n\n<p>A graph shows what is used, where it is going, and your goal. A new helper waits when you are going too fast. Running ones are never sto",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-22T19:46:27+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/dylemofficial/claude-update-your-live-usage-decides-how-many-subagents-run-2678"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "549eb969796e620a",
+    "title": "P vs NP não foi resolvido — mas out–nov/2026 mudou a complexidade para sempre",
+    "url": "https://dev.to/samuelfmedeiros/p-vs-np-nao-foi-resolvido-mas-out-nov2026-mudou-a-complexidade-para-sempre-1nod",
+    "summary": "<h1>\n  \n  \n  P vs NP não foi resolvido — mas out–nov/2026 mudou a complexidade para sempre\n</h1>\n\n\n\n\n<p>Um vídeo recente em inglês, gravado durante o Natal na Itália, explica P vs NP e comenta os papers de IA em complexidade que saíram \"em outubro e dezembro de 2026\". O vídeo acerta a intuição principal — algo grande está acontecendo — mas erra três pontos que fazem toda a diferença entre acompanhar o assunto e entender o que realmente mudou. Vou corrigir esses três pontos com fontes primárias e, no fim, mostrar onde há uma oportunidade concreta (e de custo zero) para quem trabalha com tecnologia no Brasil.</p>\n\n<h2>\n  \n  \n  Recapitulação curta: o que é P vs NP\n</h2>\n\n<p>P é o conjunto de problemas de decisão cuja <strong>solução</strong> pode ser encontrada em tempo polinomial (o custo cresce como N, N², N³…). NP é o conjunto em que, <strong>dada uma resposta pronta</strong>, dá para verificá-la em tempo polinomial. Todo problema em P está em NP; a pergunta do milhão do Clay Mathemati",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-22T19:46:15+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/samuelfmedeiros/p-vs-np-nao-foi-resolvido-mas-out-nov2026-mudou-a-complexidade-para-sempre-1nod"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "7853c5e6ab6028df",
+    "title": "Renewal Deadline Alerts — 3 Checks for Public HTTPS Webhook Queue Push or Polling",
+    "url": "https://dev.to/carterhughes6853/renewal-deadline-alerts-3-checks-for-public-https-webhook-queue-push-or-polling-paa",
+    "summary": "<p>The page says a customer-support renewal reminder is past its business deadline, leaving a small SaaS operator to inspect a public HTTPS webhook receiving queue push delivery or a polling worker. In this design exercise, the on-call sees an overdue reminder record, repeated delivery attempts, and no durable confirmation that the reminder was sent. Those signals leave an uncomfortable ambiguity: the work may be waiting, or an earlier attempt may have reached the sender before its acknowledgment was lost. Retrying immediately can turn one late reminder into two customer messages.</p>\n\n<p>Short answer: for a small SaaS, choose queue push delivery when the application already has a stable public HTTPS webhook worker; choose a polling consumer when a background worker is the natural deployment or inbound access is unavailable. Both require idempotent processing. For the renewal reminder, the useful operating signal is the time remaining before the business deadline, coupled with evidence",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-22T19:46:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/carterhughes6853/renewal-deadline-alerts-3-checks-for-public-https-webhook-queue-push-or-polling-paa"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "eb793d9b9b2c8dfb",
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "url": "https://news.ycombinator.com/item?id=51002896",
+    "summary": "<p>For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?<p>Thanks!</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002896\">https://news.ycombinator.com/item?id=51002896</a></p>\n<p>Points: 1036</p>\n<p># Comments: 446</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-22T07:21:28+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://news.ycombinator.com/item?id=51002896"
+      }
+    ],
+    "score": 20.95
+  },
+  {
+    "id": "ea428da70dc18a6e",
+    "title": "Creating a Hash Table in Python Using TDD",
+    "url": "https://realpython.com/courses/creating-hash-table-python-tdd/",
+    "summary": "Build a hash table in Python from scratch with test-driven development, from hash functions to collisions and resizing by the load factor.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-22T14:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/courses/creating-hash-table-python-tdd/"
+      },
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/creating-hash-table-python-tdd/"
+      }
+    ],
+    "score": 20.38
+  },
+  {
+    "id": "24f111f9b2bf1488",
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-22T15:45:15+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+      }
+    ],
+    "score": 20.3
+  },
+  {
+    "id": "00c1d29b9255e558",
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-22T16:41:50+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+      }
+    ],
+    "score": 20.25
+  },
+  {
+    "id": "efb3f10938fae460",
+    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.\n\nThe discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-22T17:31:20+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+      }
+    ],
+    "score": 19.92
+  },
+  {
+    "id": "526172b64279a4df",
+    "title": "What’s Fixed and Improved in PyCharm 2026.3.1",
+    "url": "https://blog.jetbrains.com/pycharm/2026/12/what-s-fixed-and-improved-in-pycharm-2026-3-1/",
+    "summary": "PyCharm 2026.3.1 is here! The first bug-fix release for PyCharm 2026.3 includes hundreds of fixes and improvements, with a particular focus on performance, Django support, type inference, and more reliable Python environments. Many of these improvements started with a freeze report, an exception, or a CPU snapshot you shared with us. Here are some of [&#8230;]",
+    "category": "dev",
+    "source_name": "JetBrains Blog",
+    "published": "2026-12-22T15:30:15+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "JetBrains Blog",
+        "url": "https://blog.jetbrains.com/pycharm/2026/12/what-s-fixed-and-improved-in-pycharm-2026-3-1/"
+      }
+    ],
+    "score": 19.62
+  },
+  {
+    "id": "a97fafeccdd7266c",
+    "title": "Datalore 2026.5: Agentic AI Chats, Data Apps, SharePoint and OneDrive Integration, and More",
+    "url": "https://blog.jetbrains.com/datalore/2026/12/22/datalore-2026-5/",
+    "summary": "Datalore 2026.5 introduces agentic AI chats and Data Apps. AI chats let you explore data and build notebooks, reports, and apps outside of a single notebook. Data Apps let you host web applications in Datalore as a new format alongside reports. This release also adds SharePoint and OneDrive integration and reworked navigation. All updates except [&#8230;]",
+    "category": "dev",
+    "source_name": "JetBrains Blog",
+    "published": "2026-12-22T14:06:20+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "JetBrains Blog",
+        "url": "https://blog.jetbrains.com/datalore/2026/12/22/datalore-2026-5/"
+      }
+    ],
+    "score": 19.57
+  },
+  {
+    "id": "4195b76b61f098f6",
+    "title": "Coding agents are giving everyone decision fatigue",
+    "url": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/",
+    "summary": "With much of a software engineer’s time moving from writing code to structuring prompts and reviewing code, the workday is getting denser and more intense. Can AI solve the problems it&#x27;s causing?",
+    "category": "dev",
+    "source_name": "Stack Overflow Blog",
+    "published": "2026-12-22T15:14:37+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Stack Overflow Blog",
+        "url": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "8ab834d9700075af",
+    "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+    "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+    "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+    "category": "news",
+    "source_name": "Wired",
+    "published": "2026-12-22T18:00:43+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
+      }
+    ],
+    "score": 17.85
+  },
+  {
+    "id": "0605dc49e51d36f5",
+    "title": "Build and Submit HTML Forms With Django – Part 4",
+    "url": "https://realpython.com/django-social-forms-4/",
+    "summary": "Finish your social network by building Django forms in this tutorial. You'll submit dweets, display helpful error messages, and set up dynamic URLs.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-22T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/django-social-forms-4/"
+      }
+    ],
+    "score": 17.48
+  },
+  {
+    "id": "a3ad28227511e131",
+    "title": "Build a Social Network With Django – Part 1",
+    "url": "https://realpython.com/django-social-network-1/",
+    "summary": "Build a Django social network for your portfolio. You'll extend the User model with profiles, tailor the admin, and create profiles with signals.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-22T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/django-social-network-1/"
+      }
+    ],
+    "score": 17.45
+  },
+  {
+    "id": "630dddba629d1d41",
+    "title": "Draw the Mandelbrot Set in Python",
+    "url": "https://realpython.com/mandelbrot-set-python/",
+    "summary": "Visualize the famous Mandelbrot set with Python's Matplotlib and Pillow, and learn to draw the fractal in black and white, grayscale, and color.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-22T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/mandelbrot-set-python/"
+      }
+    ],
+    "score": 17.44
+  },
+  {
+    "id": "c610ab40e5b87e49",
+    "title": "Build a Django Front End With Bulma – Part 2",
+    "url": "https://realpython.com/django-social-front-end-2/",
+    "summary": "Continue building a Django social network with routing, views, and templates, then style the Django front end using the Bulma CSS framework.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-22T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/django-social-front-end-2/"
+      }
+    ],
+    "score": 17.4
+  },
+  {
+    "id": "69de334cb608c8c3",
+    "title": "Build a Command-Line To-Do App With Python and Typer",
+    "url": "https://realpython.com/python-typer-cli/",
+    "summary": "Create a command-line to-do app with Python and Typer. You'll learn the basics of Typer, a versatile library for building CLI applications.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-22T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-typer-cli/"
+      }
+    ],
+    "score": 17.39
+  },
+  {
+    "id": "4f938eb1cc1bba90",
+    "title": "Build and Handle POST Requests in Django – Part 3",
+    "url": "https://realpython.com/django-social-post-3/",
+    "summary": "Handle Django POST requests with follow and unfollow buttons, then add a model for short text posts to the social network you're building.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-22T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/django-social-post-3/"
+      }
+    ],
+    "score": 17.38
+  },
+  {
+    "id": "db61dcdeb0af43c7",
+    "title": "Django Templates: Implementing Custom Tags and Filters",
+    "url": "https://realpython.com/django-template-custom-tags-filters/",
+    "summary": "Write your own Django template custom tags and filters, including simple tags, inclusion tags, block tags, and autoescape-aware filters.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-22T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/django-template-custom-tags-filters/"
+      }
+    ],
+    "score": 17.36
+  },
+  {
+    "id": "d29ce2cec7d7109c",
+    "title": "Using the Python defaultdict Type for Handling Missing Keys",
+    "url": "https://realpython.com/python-defaultdict/",
+    "summary": "Learn how the Python defaultdict type handles missing keys, and use it to group, count, and accumulate values in your dictionaries.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-22T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-defaultdict/"
+      }
+    ],
+    "score": 17.31
+  },
+  {
+    "id": "ab34c9209effa9b6",
+    "title": "Building The Spark: A Composable Particle System, Rebuilt for WebGPU",
+    "url": "https://tympanus.net/codrops/2026/12/22/the-spark/",
+    "summary": "Rebuilding The Monolith's composable particle system with WebGPU compute and TSL, and what a full interactive short needed from it.",
+    "category": "dev",
+    "source_name": "Codrops",
+    "published": "2026-12-22T16:20:18+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Codrops",
+        "url": "https://tympanus.net/codrops/2026/12/22/the-spark/"
+      }
+    ],
+    "score": 17.31
+  }
+]

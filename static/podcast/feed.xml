@@ -9,7 +9,7 @@
     <link>https://decodethestack.com/</link>
     <language>en-US</language>
     <description>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 21:46:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:07:35 +0000</lastBuildDate>
     <atom:link href="https://decodethestack.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Decode the Stack</itunes:author>
     <itunes:summary>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</itunes:summary>
@@ -28,6 +28,20 @@
       <title>Decode the Stack</title>
       <link>https://decodethestack.com/</link>
     </image>
+    <item>
+      <title>AI agents reshape dev, cloud, and security landscapes</title>
+      <description>On Tuesday, 2026‑12‑22 the software industry saw a surge of AI‑powered agents moving from experimental demos into production‑grade tooling: spanning Laravel release notifications, GitHub analytics, and enterprise code review. At the same time, cloud…</description>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://decodethestack.com/podcast/audio/2026-12-22.mp3?v=094d32173d75" length="10875550" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://decodethestack.com/podcast/audio/2026-12-22.mp3</guid>
+      <link>https://decodethestack.com/posts/2026-12-22-daily/</link>
+      <itunes:author>Decode the Stack</itunes:author>
+      <itunes:summary>On Tuesday, 2026‑12‑22 the software industry saw a surge of AI‑powered agents moving from experimental demos into production‑grade tooling: spanning Laravel release notifications, GitHub analytics, and enterprise code review. At the same time, cloud…</itunes:summary>
+      <itunes:duration>906</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://decodethestack.com/podcast/chapters/2026-12-22.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>AI, Infra, and Safety: Monday’s Key Tech Shifts</title>
       <description>Monday’s headlines circle around three intertwined currents: AI is moving from experimental code to production‑grade tooling, cloud‑native infrastructure is being hardened against ever‑faster change, and the industry is wrestling with the societal impact…</description>

@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-21T21:45:22.596314+00:00",
+  "updated_at": "2026-12-22T20:06:42.059756+00:00",
   "configured_feeds": 242,
-  "editions_published": 49,
-  "headlines_published": 2149,
+  "editions_published": 50,
+  "headlines_published": 2161,
   "sources_credited": 117,
-  "latest_edition_date": "2026-12-21",
+  "latest_edition_date": "2026-12-22",
   "latest_headlines": 12,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 495
+      "headlines": 501
     },
     {
       "name": "InfoQ",
@@ -25,11 +25,11 @@
     },
     {
       "name": "The New Stack",
-      "headlines": 141
+      "headlines": 142
     },
     {
       "name": "TechCrunch",
-      "headlines": 129
+      "headlines": 130
     },
     {
       "name": "Simon Willison",
@@ -45,7 +45,7 @@
     },
     {
       "name": "Vercel Blog",
-      "headlines": 60
+      "headlines": 61
     },
     {
       "name": "Lobsters",
@@ -73,7 +73,7 @@
     },
     {
       "name": "The Daily WTF",
-      "headlines": 24
+      "headlines": 25
     },
     {
       "name": "CNCF Blog",
@@ -105,7 +105,7 @@
     },
     {
       "name": "GitHub Engineering",
-      "headlines": 11
+      "headlines": 12
     },
     {
       "name": "LangChain Blog",
@@ -200,6 +200,10 @@
       "headlines": 5
     },
     {
+      "name": "Pragmatic Engineer",
+      "headlines": 5
+    },
+    {
       "name": "Spacelift Blog",
       "headlines": 5
     },
@@ -221,10 +225,6 @@
     },
     {
       "name": "Node.js Blog",
-      "headlines": 4
-    },
-    {
-      "name": "Pragmatic Engineer",
       "headlines": 4
     },
     {
@@ -479,7 +479,7 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1622
+      "headlines": 1632
     },
     {
       "name": "Security",
@@ -491,7 +491,7 @@
     },
     {
       "name": "Cloud",
-      "headlines": 86
+      "headlines": 87
     },
     {
       "name": "DevOps & SRE",
@@ -499,11 +499,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-22",
-      "headlines": 40,
-      "sources": 16
-    },
     {
       "date": "2026-11-23",
       "headlines": 50,
@@ -648,6 +643,11 @@
       "date": "2026-12-21",
       "headlines": 12,
       "sources": 9
+    },
+    {
+      "date": "2026-12-22",
+      "headlines": 12,
+      "sources": 7
     }
   ]
 }

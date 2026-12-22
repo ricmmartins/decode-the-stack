@@ -1,0 +1,398 @@
+[
+  {
+    "id": "3f2c3833e51118ed",
+    "title": "Send GitHub Release Alerts with Laravel Rust (Part 4)",
+    "url": "https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/laravel-rust-release-notifications\"><img alt=\"Send GitHub Release Alerts with Laravel Rust (Part 4)\" src=\"https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/Laravel Rust (Part 4) Email Alerts for GitHub Releases-LN.png\" /></a></p>\n                                        <hr />\n\n                    <p>Schedule GitHub release checks in Laravel Rust, track the last tag in SQLite, and test email notifications locally with the log mailer.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-rust-release-notifications\">Send GitHub Release Alerts with Laravel Rust (Part 4)</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-12-22T14:00:00+00:00",
+    "coverage_count": 4,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-rust-go-0-5-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-rust-go-ai-sdk?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-rust-release-notifications?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/pest-5-5-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ],
+    "score": 30.0
+  },
+  {
+    "id": "8d635424ad583d0a",
+    "title": "The Math Behind Sleep Calculators: Exponential Caffeine Decay, 90-Minute Cycles & Circadian Phase Shifting",
+    "url": "https://dev.to/aitoolgraveyard/the-math-behind-sleep-calculators-exponential-caffeine-decay-90-minute-cycles-circadian-phase-28ki",
+    "summary": "<p>Sleep calculators look simple: type a wake-up time, get bedtimes. Under the hood they combine clock arithmetic, exponential decay, and a few physiological assumptions. This post breaks down the math behind common sleep and circadian tools with small, dependency-free JavaScript and Python implementations.</p>\n\n<p>All examples use minutes-since-midnight internally, so crossing midnight is modular arithmetic.</p>\n\n<h2>\n  \n  \n  1. Time arithmetic that survives midnight\n</h2>\n\n<p>The most common bug in bedtime tools is negative times, such as subtracting 7.5 hours from 06:30. Modular arithmetic fixes it:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight javascript\"><code><span class=\"kd\">const</span> <span class=\"no\">DAY</span> <span class=\"o\">=</span> <span class=\"mi\">24</span> <span class=\"o\">*</span> <span class=\"mi\">60</span><span class=\"p\">;</span>\n\n<span class=\"c1\">// Normalize any minute value into [0, 1440)</span>\n<span class=\"k\">export</span> <span clas",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-22T19:49:35+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/aitoolgraveyard/the-math-behind-sleep-calculators-exponential-caffeine-decay-90-minute-cycles-circadian-phase-28ki"
+      },
+      {
+        "name": "The Daily WTF",
+        "url": "https://thedailywtf.com/articles/zero-purpose"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "aa2a39d600eff2f0",
+    "title": "What if your data analytics agent can learn in between requests?",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+    "summary": "<p>This is a first step toward a self-improving analytics agent.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/\">What if your data analytics agent can learn in between requests?</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "GitHub Engineering",
+    "published": "2026-12-22T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitHub Engineering",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+      }
+    ],
+    "score": 23.57
+  },
+  {
+    "id": "31d3399491c8a5b4",
+    "title": "Updates to Vercel Agent Investigations in Observability Plus",
+    "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+    "summary": "<p>For teams created on or after December 22, <a href=\"https://vercel.com/docs/observability/observability-plus\">Observability Plus</a> will no longer include 10 <a href=\"https://vercel.com/docs/agent/investigation\">Vercel Agent Investigations</a> per billing cycle. Existing teams keep their current allowance and pricing.</p><p>For new teams, <a href=\"https://vercel.com/docs/agent/pricing\">standard Vercel Agent pricing</a> applies from the first investigation, whether it runs automatically or or is started manually.</p><p>With Observability Plus and Vercel Agent enabled, Vercel Agent automatically investigates alerts with an initial severity of High or above by default. </p><p>In <a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fsettings%2Fagent&amp;title=Go+to+Agent+settings\">Agent settings</a>, you can choose which projects and alert severities trigger investigations or turn off <b>Investigate Anomalies</b> altogether. You can also <a href=\"https://vercel.com/docs/agent/investig",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-22T22:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b5523b6c3c15a77b",
+    "title": "Web Analytics custom events now support up to 64 properties",
+    "url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+    "summary": "<p><a href=\"https://vercel.com/docs/analytics/custom-events\">Custom events</a> in Vercel <a href=\"https://vercel.com/docs/analytics\">Web Analytics</a> now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). </p><p>Properties are the context an event records, such as the page section a click came from, the number of items in a cart, or the plan a signed-in user is on. Higher limits let a single event describe a richer interaction, instead of splitting that detail across several events or leaving it out.</p><p>A custom event that exceeds its property limit is discarded rather than truncated. Each event's data is capped at 4,096 bytes (4 KB). </p><p>Reporting custom events requires a Pro or Enterprise plan with Web Analytics enabled on the project. </p><p>Learn more in the <a href=\"https://vercel.com/docs/analytics/limits-and-pricing\">Web Analytics limits and pricing</a> documentation.</p>\n         ",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-22T16:26:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "550114cfc5eaeab6",
+    "title": "My 2026 in Agents",
+    "url": "https://www.docker.com/blog/my-2026-in-agents/",
+    "summary": "In March, I told a colleague: \"We won't give AI write access to our GitHub repos. Full stop.\" Now, in December, my team of agents pushes signed commits to my repos every day, and my part is mostly decisions. I changed my mind. In March, the only way I knew to keep an agent in...",
+    "category": "devops",
+    "source_name": "Docker Blog",
+    "published": "2026-12-22T17:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Docker Blog",
+        "url": "https://www.docker.com/blog/my-2026-in-agents/"
+      }
+    ],
+    "score": 18.79
+  },
+  {
+    "id": "c57623902950908f",
+    "title": "5 takeaways from the State of Software Delivery Q4 Pulse report",
+    "url": "https://circleci.com/blog/five-takeaways-2026-q4-pulse/",
+    "summary": "",
+    "category": "devops",
+    "source_name": "CircleCI Blog",
+    "published": "2026-12-22T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CircleCI Blog",
+        "url": "https://circleci.com/blog/five-takeaways-2026-q4-pulse/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "b6eabe7c154cf88d",
+    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline.\n\nThe",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-22T14:53:38+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+      }
+    ],
+    "score": 19.97
+  },
+  {
+    "id": "4ece601040c0c251",
+    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+    "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.\n\nThe attacker got in late last week and moved through internal systems for 32 hours before being cut off.\n\nThe attacker also read or",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-22T17:42:41+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+      }
+    ],
+    "score": 19.92
+  },
+  {
+    "id": "135b4e4e2b37e1b4",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>",
+    "category": "ai",
+    "source_name": "OpenAI Blog",
+    "published": "2026-12-22T19:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates"
+      }
+    ],
+    "score": 21.84
+  },
+  {
+    "id": "bc873dd872975b53",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "summary": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>",
+    "category": "ai",
+    "source_name": "OpenAI Blog",
+    "published": "2026-12-22T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/openai-safety-cases-update"
+      }
+    ],
+    "score": 18.48
+  },
+  {
+    "id": "76639c021b4abb9f",
+    "title": "Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027",
+    "url": "https://thenewstack.io/claude-code-antigravity-codex-open-source/",
+    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/970aaec5-torn-paper-collage-with-a-cline-logo-1024x576.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Codex, Antigravity and Grok Build are the big names, and four more are open source. In one new study, the same model cost less than half as much in Pi as it did in Claude Code.</p>\n<p>The post <a href=\"https://thenewstack.io/claude-code-antigravity-codex-open-source/\">Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-22T17:13:30+00:00",
+    "coverage_count": 5,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/deepmind-security-oversight-agent/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/replit-billing-agent-swarms/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/claude-code-antigravity-codex-open-source/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/enterprise-ai-shifts-2027/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/acquisition-data-debt-ai/"
+      }
+    ],
+    "score": 36.0
+  },
+  {
+    "id": "151084638dc4c6f7",
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "url": "https://news.ycombinator.com/item?id=51000903",
+    "summary": "<p>Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914<p>\"Opus 5.6's safeguards stopped the response above\"</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000903\">https://news.ycombinator.com/item?id=51000903</a></p>\n<p>Points: 817</p>\n<p># Comments: 123</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-22T02:25:42+00:00",
+    "coverage_count": 7,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://aurorasilicon.org/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://news.ycombinator.com/item?id=51000903"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.jonat.li/writing/share-your-traces"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://commontraces.org/"
+      }
+    ],
+    "score": 31.47
+  },
+  {
+    "id": "15ca1275f3e37601",
+    "title": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
+    "url": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/ai-code-review/en/headerimage/generatedHeaderImage-1797945627209.jpg\" /><p>Anthropic redesigned code review after pull request volume surged. It built Claude Approvals, a beta policy engine that routes changes to zero, one, or two human reviewers and runs daily audits of production outcomes. By November 2026, 96 per cent of changes needed one reviewer or fewer, reverts fell from 4.9 to 1.6 per 1000 merges, and approval waits shortened.</p> <i>By Olimpiu Pop</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-22T14:14:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "8a3b649a320952bc",
+    "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+    "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+    "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+    "category": "dev",
+    "source_name": "Cloudflare Blog",
+    "published": "2026-12-22T17:10:18+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+      }
+    ],
+    "score": 22.09
+  },
+  {
+    "id": "f49511f30cc7d5d5",
+    "title": "Inside Honeycomb's Move From Lambda Functions to Managed Instances",
+    "url": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/honeycomb-lambda-functions/en/headerimage/generatedHeaderImage-1797807794139.jpg\" /><p>Honeycomb, the observability vendor, has published an account of moving the bulk of its query compute from AWS Lambda Functions to AWS Lambda Managed Instances, which runs Lambda execution environments on EC2 capacity chosen by the customer. The post, Outgrowing Lambda Functions, Not Lambda, was written by Liz Fong-Jones, Technical Fellow at Honeycomb. This reduced costs by up to 56%.</p> <i>By Matt Saunders</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-22T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "2d642177020581b7",
+    "title": "How we built UDP flood protection for Cloudflare Realtime",
+    "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+    "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+    "category": "dev",
+    "source_name": "Cloudflare Blog",
+    "published": "2026-12-22T18:28:16+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/dos-protection-stun-turn/"
+      }
+    ],
+    "score": 21.97
+  },
+  {
+    "id": "fa230586acc13b62",
+    "title": "Chrome 157 Ships HTML-in-Canvas: Letting Live DOM Render Inside 2D, WebGL and WebGPU Scenes",
+    "url": "https://www.infoq.com/news/2026/12/chrome-html-in-canvas/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/chrome-html-in-canvas/en/headerimage/generatedHeaderImage-1797870372076.jpg\" /><p>Chrome 157 ships the HTML-in-Canvas API by default, letting developers draw live, interactive HTML inside canvas elements in 2D, WebGL and WebGPU. Drawn content stays accessible and supports text selection and Find in Page. Edge follows through Chromium. Firefox and Safari lack support, and Mozilla has raised fingerprinting concerns.</p> <i>By Daniel Curtis</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-22T08:23:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/chrome-html-in-canvas/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 21.9
+  },
+  {
+    "id": "8f69e733221f94a5",
+    "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+    "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+    "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers &#8211; plus links to 36 more essays by hands-on software professionals",
+    "category": "dev",
+    "source_name": "Pragmatic Engineer",
+    "published": "2026-12-22T15:35:03+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Pragmatic Engineer",
+        "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2"
+      }
+    ],
+    "score": 21.85
+  },
+  {
+    "id": "011c0838e37738f7",
+    "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
+    "url": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/strands-harness-optimizer/en/headerimage/generatedHeaderImage-1797775067249.jpg\" /><p>AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints. By applying the optimizer on a baseline agent, AWS showed it improved pass rate and token usage on τ²-bench telecom and other benchmarks.</p> <i>By Anthony Alford</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-22T13:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 21.75
+  }
+]
