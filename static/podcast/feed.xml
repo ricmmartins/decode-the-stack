@@ -9,7 +9,7 @@
     <link>https://decodethestack.com/</link>
     <language>en-US</language>
     <description>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 20:07:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:50:03 +0000</lastBuildDate>
     <atom:link href="https://decodethestack.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Decode the Stack</itunes:author>
     <itunes:summary>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</itunes:summary>
@@ -28,6 +28,20 @@
       <title>Decode the Stack</title>
       <link>https://decodethestack.com/</link>
     </image>
+    <item>
+      <title>AI‑driven code, observability upgrades and rising security pressure reshape dev work</title>
+      <description>On Wednesday, developers saw a surge of practical guidance for taming AI‑generated artifacts: from a checklist that prunes flaky tests to a full‑project workflow that keeps Claude Code’s output honest. At the same time, cloud platforms such as Vercel added…</description>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://decodethestack.com/podcast/audio/2026-12-23.mp3?v=5252a102da7c" length="10532615" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://decodethestack.com/podcast/audio/2026-12-23.mp3</guid>
+      <link>https://decodethestack.com/posts/2026-12-23-daily/</link>
+      <itunes:author>Decode the Stack</itunes:author>
+      <itunes:summary>On Wednesday, developers saw a surge of practical guidance for taming AI‑generated artifacts: from a checklist that prunes flaky tests to a full‑project workflow that keeps Claude Code’s output honest. At the same time, cloud platforms such as Vercel added…</itunes:summary>
+      <itunes:duration>878</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://decodethestack.com/podcast/chapters/2026-12-23.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>AI agents reshape dev, cloud, and security landscapes</title>
       <description>On Tuesday, 2026‑12‑22 the software industry saw a surge of AI‑powered agents moving from experimental demos into production‑grade tooling: spanning Laravel release notifications, GitHub analytics, and enterprise code review. At the same time, cloud…</description>

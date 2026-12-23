@@ -1,39 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-22",
-      "tags": {
-        "python": 4,
-        "kubernetes": 1,
-        "api": 4,
-        "open-source": 1,
-        "linux": 3,
-        "rust": 2,
-        "dotnet": 3,
-        "github": 3,
-        "gemini": 1,
-        "llm": 1,
-        "neon": 1,
-        "claude": 4,
-        "postgresql": 1,
-        "oauth": 1,
-        "google": 1,
-        "aws": 1,
-        "meta": 1,
-        "slack": 1,
-        "cloudflare": 1,
-        "javascript": 1,
-        "cve": 2,
-        "amd": 1,
-        "php": 1,
-        "laravel": 1,
-        "observability": 1,
-        "nvidia": 2,
-        "anthropic": 1,
-        "langchain": 1
-      }
-    },
-    {
       "date": "2026-11-23",
       "tags": {
         "microsoft": 1,
@@ -1134,6 +1101,41 @@
         "microsoft": 1,
         "django": 6
       }
+    },
+    {
+      "date": "2026-12-23",
+      "tags": {
+        "claude": 9,
+        "open-source": 5,
+        "vercel": 2,
+        "observability": 1,
+        "kubernetes": 1,
+        "anthropic": 4,
+        "golang": 2,
+        "dotnet": 2,
+        "containers": 2,
+        "api": 1,
+        "llm": 1,
+        "rag": 1,
+        "terraform": 1,
+        "hashicorp": 1,
+        "github": 1,
+        "gemini": 1,
+        "aws": 1,
+        "python": 11,
+        "docker": 1,
+        "chatgpt": 2,
+        "cloudflare": 2,
+        "meta": 1,
+        "rust": 2,
+        "laravel": 1,
+        "mongodb": 1,
+        "cve": 1,
+        "grafana": 1,
+        "php": 1,
+        "slack": 1,
+        "django": 1
+      }
     }
   ],
   "top_tags": [
@@ -1144,13 +1146,13 @@
     "google",
     "dotnet",
     "nvidia",
-    "microsoft",
     "open-source",
-    "openai",
+    "microsoft",
     "anthropic",
-    "aws",
+    "openai",
     "vercel",
     "golang",
+    "aws",
     "llm",
     "rust",
     "cve",

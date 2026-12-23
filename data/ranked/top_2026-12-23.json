@@ -1,0 +1,366 @@
+[
+  {
+    "id": "0918286ec9e69b0c",
+    "title": "I Deleted 40% of My AI-Written Tests. Here Is the Checklist I Kept.",
+    "url": "https://dev.to/zigen_han/i-deleted-40-of-my-ai-written-tests-here-is-the-checklist-i-kept-60o",
+    "summary": "<p>AI can generate tests faster than I can review them. That speed created a new problem: a green suite that was expensive to maintain, but not much better at catching real regressions.</p>\n\n<p>So I audited the generated tests and deleted about 40% of them. I did not delete them because they were written by AI. I deleted them because they failed a simple value test.</p>\n\n<p>Here is the checklist I now use before keeping any generated test.</p>\n\n<h2>\n  \n  \n  Keep a test only if it protects a behavior\n</h2>\n\n<ul>\n<li>[ ] <strong>It names a user-visible or contract-level behavior.</strong> \"Returns a discount for an expired coupon\" is useful. \"Calls <code>calculateDiscount</code>\" usually is not.</li>\n<li>[ ] <strong>It would fail for a meaningful bug.</strong> If I can break the rule and the test still passes, the test is decoration.</li>\n<li>[ ] <strong>It asserts an outcome, not the implementation.</strong> Prefer return values, persisted state, emitted events, and rendered output over",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-23T19:30:50+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/zigen_han/i-deleted-40-of-my-ai-written-tests-here-is-the-checklist-i-kept-60o"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/anupam_pandey_69afdee47e8/we-ran-11563-ai-code-reviews-endless-review-rounds-dont-pay-4gl1"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "31359960afb8a123",
+    "title": "Are online certificates worth it? Only if you can show what you did with one",
+    "url": "https://dev.to/bhavishya_singla_05a678e6/are-online-certificates-worth-it-only-if-you-can-show-what-you-did-with-one-38gl",
+    "summary": "<p>Harvard and MIT did something unusual with their online courses on edX: they shared the data. By May 2018 it covered 12.67 million registrations from 5.63 million learners. In 2019, Justin Reich and Jos√© Ruip√©rez-Valiente of MIT published what it showed in <a href=\"https://webs.um.es/jruiperez/papers/journals/2019_Science_MOOCPivot_postprint.pdf\" rel=\"noopener noreferrer\"><em>Science</em></a>. Of those who registered for a course, 52% never opened the course material. In the 2017-18 academic year, just 3.13% of course participants completed. Among learners who had paid for a verified certificate, the completion rate was 46%.</p>\n\n<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxag6g2dmqefzydf8wgbm.png\"><img alt=\"Finishing is rare, unless you've paid\" height=\"500\" src=\"https://media2.dev.to/dynamic/image/",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-23T19:30:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/bhavishya_singla_05a678e6/are-online-certificates-worth-it-only-if-you-can-show-what-you-did-with-one-38gl"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/grokeed3source/how-to-test-ai-agents-for-security-weaknesses-2ieg"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "e36cea5fde76c8dc",
+    "title": "DAEP: an open-source methodology for building a whole project with Claude Code, from the first idea to tested code",
+    "url": "https://dev.to/yago_82/daep-an-open-source-methodology-for-building-a-whole-project-with-claude-code-from-the-first-idea-558d",
+    "summary": "<p>Claude Code is good at tasks. A whole project is harder: decisions get lost between sessions, the architecture drifts, and you end up re-explaining everything.</p>\n\n<p>DAEP is a workflow for the entire project, with everything written down in the repo.</p>\n\n<p>You start with the problem and goals on one short page. Then the user flows, as diagrams. Then the architecture: modules, decisions and which layers may import which.</p>\n\n<p>That becomes a roadmap. When you open a session, it already knows the current phase and the next task. Each feature gets a spec you approve before any code is written.</p>\n\n<p>Building a task is split between three subagents: one writes contracts and failing tests, one implements, one reviews and can send it back.</p>\n\n<p>Checks run while you work, so broken types, tests, coverage or layer rules don't pile up. When a task is done, progress is saved to a few lines and you clear the context. The next session picks up from the files.</p>\n\n<p>It works on new ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-23T19:33:12+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/yago_82/daep-an-open-source-methodology-for-building-a-whole-project-with-claude-code-from-the-first-idea-558d"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "0f4eccb1d0e45838",
+    "title": "MCP Observability now shows response sizes",
+    "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+    "summary": "<p>You can now see how much data your Model Context Protocol (MCP) server returns to clients in <a href=\"https://vercel.com/docs/observability/mcp\">MCP Observability</a>.</p><p>An agent reads every response your MCP server returns, so large responses use up its context window. Previously, the <b>MCP</b> tab showed call volume, failures, and latency, with no way to tell which tools or methods send the most data.</p><div></div><p>The <b>MCP</b> tab in project <b>Observability</b> now includes:</p><ul><li><p><b>Tool Call Response Size</b>: P50 and P95 response size of tool calls over time</p></li><li><p><b>Tools</b>: <b>P95 Response Size</b> and <b>Total Response Size</b> for each tool. Hover over a P95 value to compare P50, P95, and Max</p></li><li><p><b>Methods</b>: A new table with request count and response sizes for each MCP method, such as <code>tools/list</code> and <code>initialize</code>, which clients call before any tool runs</p></li><li><p><b>Errors</b>: <b>P50 Response Size</",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-23T15:39:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "8e521e9cb5d251d6",
+    "title": "How we built Vercel Racing Club",
+    "url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+    "summary": "<div></div><p><a href=\"https://vracing.vercel.app/\">Vercel Racing Club</a> (VRC) is a racing game you play in your browser. Pick a circuit, pick a rival, and race.</p><p>The drivers you compete against are the unusual part. Instead of racing other human players, you race against driver programs trained by AI models.</p><p>Eight different models run an optimization loop where they write a program that drives a car, collect telemetry from test races to learn what works and what doesn't, then use that data to rewrite driver code that improves finish times.</p><p>The programs are written to handle every decision, including when to brake, where to turn, and when to attempt a pass. Models can also race their programs against each other. You can watch their drivers face off in one-on-one Duels, and Grand Prix races can include up to 8 cars.</p><p>The model requests, program training, and game interface run end-to-end on Vercel. Training loops run on a schedule via <a href=\"https://vercel.com/",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-23T14:47:31+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/blog/how-we-built-vercel-racing-club"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "103dc608d2b1d293",
+    "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
+    "url": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/",
+    "summary": "AI made writing code cheap, and open source is feeling it: anyone can turn an issue into a pull request in minutes, and projects are seeing a flood of PRs, issues and security reports as a...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-12-23T15:11:51+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/"
+      }
+    ],
+    "score": 17.91
+  },
+  {
+    "id": "c95df2ff132ab8aa",
+    "title": "Remediating CVEs across the stack",
+    "url": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/",
+    "summary": "Back-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production. When the vulnerabilities affect different layers of your Kubernetes environments, each update comes with...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-12-23T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/"
+      }
+    ],
+    "score": 15.65
+  },
+  {
+    "id": "809fee5b3958e6a4",
+    "title": "Anthropic’s Offer to Fund Biology Research",
+    "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+    "summary": "<p><em>This essay was written with Barath Raghavan, and originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai\">The Guardian</a>.</em></p>\n<p>AI is coming for biology.</p>\n<p>Last week, Anthropic <a href=\"https://www.anthropic.com/conjectures\">announced</a> new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them.</p>\n<p>These are hypotheses: things that Claude is suggesting <em>might</em> be true. Unlike mathematics, where AIs can determine truth without consulting the real world, biology requires experimentation&#8212;and that requires human scientists. To bridge this gap, ...</p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-23T12:01:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "e01ea6c5681a1d96",
+    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers.\n\nThe five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-23T15:29:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+      }
+    ],
+    "score": 19.98
+  },
+  {
+    "id": "4dfeee697c1cf599",
+    "title": "Quoting Boris Cherny",
+    "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "summary": "<blockquote cite=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\"><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly <a href=\"https://www.youtube.com/watch?v=Ghu6Od2nCuA\">100%</a>, and I haven’t written a line by hand in over a year. [...]</p>\n<p>When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our <em>process</em> for iterating and figuring out what to build next.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\">Boris Cherny</a>, We are entering the software singularity</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/coding",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-23T10:29:47+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "e757edabcdd94496",
+    "title": "What classic machine learning finds in your eval scores",
+    "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+    "summary": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.",
+    "category": "ai",
+    "source_name": "LangChain Blog",
+    "published": "2026-12-23T18:18:54+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "LangChain Blog",
+        "url": "https://www.langchain.com/blog/machine-learning-eval-scores"
+      }
+    ],
+    "score": 17.58
+  },
+  {
+    "id": "0dcaebfc2163ec06",
+    "title": "Hyrum’s law: When AI coding choices become dependencies",
+    "url": "https://thenewstack.io/inferred-behavior-ai-authored-code/",
+    "summary": "<img alt=\"Colorful spheres linked by a web of blue lines on a dark background\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/8558abf8-inferred-dependencies-boliviainteligente-scaled-e1797866630209-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>AI coding agents fill gaps in your specifications with their own decisions. Here's how to spot, ratify or override that inferred behavior before users depend on it.</p>\n<p>The post <a href=\"https://thenewstack.io/inferred-behavior-ai-authored-code/\">Hyrum&#8217;s law: When AI coding choices become dependencies</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-23T14:30:00+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/claude-opus-5-6-tested/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/agentic-ai-sre-resilience/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/inferred-behavior-ai-authored-code/"
+      }
+    ],
+    "score": 30.0
+  },
+  {
+    "id": "c53bc76877d44abb",
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "summary": "<p>Article URL: <a href=\"https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html\">https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51022703\">https://news.ycombinator.com/item?id=51022703</a></p>\n<p>Points: 551</p>\n<p># Comments: 169</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-23T13:19:20+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+      }
+    ],
+    "score": 22.7
+  },
+  {
+    "id": "e4f546fa1d6f2bc1",
+    "title": "Claude Opus 5.6 requires data retention by default",
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "summary": "<p>Article URL: <a href=\"https://claude.com/changelog/claude-opus-5-6-data-retention\">https://claude.com/changelog/claude-opus-5-6-data-retention</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51009951\">https://news.ycombinator.com/item?id=51009951</a></p>\n<p>Points: 658</p>\n<p># Comments: 278</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-22T17:21:32+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/anomalyco/blood"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://developer.bosch-homecomfortgroup.com/"
+      }
+    ],
+    "score": 22.22
+  },
+  {
+    "id": "93a55d15dd3c74b7",
+    "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
+    "url": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/claude-code-playbook/en/headerimage/generatedHeaderImage-1798026589820.jpg\" /><p>Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verification. Auto mode is now the default and uses a classifier to block risky commands. It blocked 89 percent of planted dangerous commands in a study, but it is probabilistic. Deterministic deny rules, hooks, and CI checks are still advised.</p> <i>By Olimpiu Pop</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-23T12:12:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "4c2cf30c8d6a57c0",
+    "title": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
+    "url": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/en/mediumimage/medium-1795610013967.jpeg\" /><p>Viktor Petersson shares strategies for operationalizing Software Bills of Materials (SBOMs) ahead of EU Cyber Resilience Act deadlines. He covers building high-quality SBOMs in CI pipelines through creation, augmentation, enrichment, and Cosign attestation, avoiding monolithic container pitfalls, managing multi-component lifecycles, and scaling distribution using the Transparency Exchange API.</p> <i>By Viktor Petersson</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-23T11:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "515aa5fb819b7846",
+    "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
+    "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/en/headerimage/header-1797415407218.jpg\" /><p>As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experiments that expose them, and the application changes needed to turn those findings into reliable release checks.</p> <i>By Tejas Kumar</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-23T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "2e91f5e47598fcdb",
+    "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+    "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/hashicorp-ci-credential-theft/en/headerimage/generatedHeaderImage-1797815119809.jpg\" /><p>Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp has restricted releases, rotated credentials and, following a separate security incident affecting HCP Terraform, suspended its hosted service for an extended period.</p> <i>By Matt Saunders</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-23T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "7541014d2abeff0c",
+    "title": "Please just email me security reports",
+    "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
+    "summary": "<p>Quick reminder. <a href=\"https://lobste.rs/~pushcx#:~:text=E%2Dmail%20my%20first%20name%20@push.cx%20regarding%20site%20security\" rel=\"ugc\">My profile</a> and our repo's <a href=\"https://github.com/lobsters/lobsters/blob/main/SECURITY.md\" rel=\"ugc\">SECURITY.txt</a> have said for years to email me to report potential security problems. Like every open source maintainer, I've seen a <a href=\"https://lobste.rs/c/c2z24c\" rel=\"ugc\">sharp increase in reports</a> this year. I take security reports seriously, I try to give credit how people prefer (not at all, in the commit message, with a hatted comment on their blog post submitted to the site, in a reference letter). I'm not any kind of security expert (obvious from the commit log) or especially familiar with security culture norms, but please don't do whatever this is. Because Lobsters is an entirely noncommercial hobby project I can post about this and as promised get blacklisted, even get 0-days dumped or sold. But please just talk to ",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-23T14:38:59+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "0f834dcedcd4efa6",
+    "title": "Sam's Market Research Agent: a free, read-only stock research MCP server",
+    "url": "https://dev.to/saumya2600/sams-market-research-agent-a-free-read-only-stock-research-mcp-server-3b95",
+    "summary": "<p>My trading bot has a research agent. Before it trades, the agent checks the market regime, quotes, fundamentals and technicals. I did not want to give anyone my trading bot. I did want to share the research part.</p>\n\n<p>So I added a Streamable HTTP mode to its MCP server, hosted it free on Render, and published it in the Official MCP Registry as <strong>Sam's Market Research Agent</strong>.</p>\n\n<p>Try it now. Add this URL as a custom connector in Claude, Grok or Gemini:</p>\n\n<p><a href=\"https://market-brief-agent.onrender.com/mcp\" rel=\"noopener noreferrer\">https://market-brief-agent.onrender.com/mcp</a></p>\n\n<p>30 second demo:</p>\n\n<p>\n\n\n  // Detect dark theme\n  var iframe = document.getElementById('tweet-2135814954758320487-638');\n  if (document.body.className.includes('dark-theme')) {\n    iframe.src = \"https://platform.twitter.com/embed/Tweet.html?id=2135814954758320487&amp;theme=dark\"\n  }\n\n\n\n</p>\n\n<h2>\n  \n  \n  1. Why read-only\n</h2>\n\n<p>The server has no order tool. It cannot t",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-23T19:31:19+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/saumya2600/sams-market-research-agent-a-free-read-only-stock-research-mcp-server-3b95"
+      }
+    ],
+    "score": 21.0
+  }
+]

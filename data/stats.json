@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22T20:06:42.059756+00:00",
+  "updated_at": "2026-12-23T19:49:11.526955+00:00",
   "configured_feeds": 242,
-  "editions_published": 50,
-  "headlines_published": 2161,
+  "editions_published": 51,
+  "headlines_published": 2180,
   "sources_credited": 117,
-  "latest_edition_date": "2026-12-22",
-  "latest_headlines": 12,
+  "latest_edition_date": "2026-12-23",
+  "latest_headlines": 19,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 501
+      "headlines": 511
     },
     {
       "name": "InfoQ",
@@ -17,7 +17,7 @@
     },
     {
       "name": "The Hacker News",
-      "headlines": 159
+      "headlines": 162
     },
     {
       "name": "Hacker News (Best)",
@@ -29,7 +29,7 @@
     },
     {
       "name": "TechCrunch",
-      "headlines": 130
+      "headlines": 132
     },
     {
       "name": "Simon Willison",
@@ -65,7 +65,7 @@
     },
     {
       "name": "JetBrains Blog",
-      "headlines": 28
+      "headlines": 29
     },
     {
       "name": "Freek Van der Herten",
@@ -84,12 +84,12 @@
       "headlines": 21
     },
     {
-      "name": "Nvidia Developer Blog",
+      "name": "Laravel News",
       "headlines": 21
     },
     {
-      "name": "Laravel News",
-      "headlines": 20
+      "name": "Nvidia Developer Blog",
+      "headlines": 21
     },
     {
       "name": "Dark Reading",
@@ -172,6 +172,10 @@
       "headlines": 7
     },
     {
+      "name": "Pragmatic Engineer",
+      "headlines": 6
+    },
+    {
       "name": "Troy Hunt",
       "headlines": 6
     },
@@ -197,10 +201,6 @@
     },
     {
       "name": "Hugging Face Blog",
-      "headlines": 5
-    },
-    {
-      "name": "Pragmatic Engineer",
       "headlines": 5
     },
     {
@@ -479,11 +479,11 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1632
+      "headlines": 1647
     },
     {
       "name": "Security",
-      "headlines": 232
+      "headlines": 235
     },
     {
       "name": "AI/ML",
@@ -499,11 +499,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23",
-      "headlines": 50,
-      "sources": 23
-    },
     {
       "date": "2026-11-24",
       "headlines": 50,
@@ -648,6 +643,11 @@
       "date": "2026-12-22",
       "headlines": 12,
       "sources": 7
+    },
+    {
+      "date": "2026-12-23",
+      "headlines": 19,
+      "sources": 6
     }
   ]
 }

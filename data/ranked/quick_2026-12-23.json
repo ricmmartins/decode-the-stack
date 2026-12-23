@@ -1,0 +1,520 @@
+[
+  {
+    "id": "807f91f0cfe5c083",
+    "title": "Building a Zero-Dependency Python Pre-Commit Scanner to Catch Leaked Secrets",
+    "url": "https://dev.to/commander7x404/building-a-zero-dependency-python-pre-commit-scanner-to-catch-leaked-secrets-4np3",
+    "summary": "<p>Most credential leaks do not stem from sophisticated breaches. They usually happen during routine debugging—someone hardcodes a staging database URI or an AWS access key to test a connection, forgets to revert the change, and pushes the commit. Automated bots monitoring public repositories often harvest those tokens within seconds.</p>\n\n<p>While full-featured scanners like Gitleaks or TruffleHog work well in CI pipelines, they often require external binaries, Docker containers, or YAML configurations just to run locally. When auditing smaller repositories or setting up quick local <code>pre-commit</code> checks, a lightweight script using only Python's standard library is often faster to deploy and easier to inspect.</p>\n\n<p>Here is how I structured a zero-dependency secret scanner in Python, focusing on the edge cases that usually break naive regex scripts.</p>\n\n<h2>\n  \n  \n  1. Avoiding False Positives and Binary Stalls\n</h2>\n\n<p>A common mistake when writing file scanners is runni",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-23T19:30:47+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/commander7x404/building-a-zero-dependency-python-pre-commit-scanner-to-catch-leaked-secrets-4np3"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "2148da7f69d40b3e",
+    "title": "SEO vs. AEO vs. GEO: A Layman's Guide",
+    "url": "https://dev.to/thenomadevel/seo-vs-aeo-vs-geo-a-laymans-guide-186l",
+    "summary": "<p>Hey everyone, it's <a href=\"https://x.com/thenomadevel\" rel=\"noopener noreferrer\">Nomadev</a> here!</p>\n\n<p>A while ago I wrote <a href=\"https://dev.to/thenomadevel/ai-vs-ml-vs-dl-vs-ds-a-laymans-guide-355a\">AI vs. ML vs. DL vs. DS: A Layman's Guide</a>, because everybody was throwing those words around and nobody was explaining them.</p>\n\n<p>Well, it's happening again. This time it's SEO, AEO and GEO. Half of my feed says SEO is dead, and the other half wants to sell me a course about it.</p>\n\n<p>So let's do the same thing as last time. First in normal words, then for the techies. And to keep it simple, let's say you just opened a small coffee shop. It's called Cafe Undefined, because that's what ChatGPT knows about it right now.</p>\n\n<p>This one is longer than the last guide, because I also want to show you what happens when somebody asks an AI a question. If you only want the to-do list, there are 10 steps at the end.</p>\n\n\n\n\n<h2>\n  \n  \n  What is SEO?\n</h2>\n\n<p><strong>For the la",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-23T19:30:19+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/thenomadevel/seo-vs-aeo-vs-geo-a-laymans-guide-186l"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "bff8fa2a9a47acaf",
+    "title": "Gate enterprise model deploys on data lineage",
+    "url": "https://dev.to/conorbronsdon/gate-enterprise-model-deploys-on-data-lineage-44n2",
+    "summary": "<p>Treat enterprise model choice as a small portfolio. Match each task to a size, an architecture, and a license, and respect the hardware limits of the regions where it will run. Keep more than one model available. Before any deploy, record the model version, the data version, and, for each constituent dataset or row, whether that portion was synthetic or real. If one of those fields is empty, block the release.</p>\n\n<p>In April 2025, Dr. <a href=\"https://chainofthought.show/guests/maryam-ashoori/\" rel=\"noopener noreferrer\">Maryam Ashoori</a>, VP of Product and Engineering, watsonx.governance, IBM, described a market she had watched for about twenty-four months. In 2023 and early 2024, most of the market was still looking for a wow moment. She saw the majority of the enterprise market moving toward production and scale.</p>\n\n<h2>\n  \n  \n  What three problems should model choice solve?\n</h2>\n\n<p>Ashoori used three recurring problems as the design constraints for her platform. First is a",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-23T19:30:07+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/conorbronsdon/gate-enterprise-model-deploys-on-data-lineage-44n2"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "a0e07dbd93f840e1",
+    "title": "Confluence Cloud: how to use global variables (define a value once, reuse it everywhere)",
+    "url": "https://dev.to/ritompuzari/confluence-cloud-how-to-use-global-variables-define-a-value-once-reuse-it-everywhere-2mnb",
+    "summary": "<p>Your docs mention the current product version on forty pages. Every release, someone searches and edits each one, and two pages always get missed. Confluence Cloud has no global variables.</p>\n\n<p>The request, <a href=\"https://jira.atlassian.com/browse/CONFCLOUD-3999\" rel=\"noopener noreferrer\">CONFCLOUD-3999</a>, has about 325 votes, and a related one for template variables, <a href=\"https://jira.atlassian.com/browse/CONFCLOUD-30567\" rel=\"noopener noreferrer\">CONFCLOUD-30567</a>, has about 510.</p>\n\n<p>Here are the options, cheapest first.</p>\n\n<h2>\n  \n  \n  1. Excerpt and Insert excerpt\n</h2>\n\n<p>Make one page, for example \"Shared values\". Put each value in its own named Excerpt macro. On every other page, add Insert excerpt and pick the page and excerpt name. Change the value once and every page shows the new one.</p>\n\n<p>This is the standard native answer and it works. It gets awkward with many values: each one is a block macro, inline use inside a sentence is fiddly, and there is",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-23T19:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ritompuzari/confluence-cloud-how-to-use-global-variables-define-a-value-once-reuse-it-everywhere-2mnb"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "a1cb263578097dbc",
+    "title": "I Audited 15 Top Tech Sites for AI Search (GEO/AEO): Who Blocks GPTBot, Who Ships /llms.txt, and Who Hit 100/100",
+    "url": "https://dev.to/zumuuser/i-audited-15-top-tech-sites-for-ai-search-geoaeo-who-blocks-gptbot-who-ships-llmstxt-and-122b",
+    "summary": "<p>Most SEO audits still check only Googlebot, meta descriptions, and Core Web Vitals. In late 2026, a huge share of developer discovery starts inside ChatGPT Search, Perplexity, Claude, and agentic MCP workflows — which rely on <strong>AI crawler permissions in <code>robots.txt</code></strong>, <strong><code>/llms.txt</code> site indexes</strong>, and <strong>clean JSON-LD structured data</strong>.</p>\n\n<p>I built a zero-browser <strong>GEO/AEO &amp; Technical SEO Auditor</strong> running on Cloudflare Workers (single URL) and Apify (bulk 10K URLs) and ran a live audit across <strong>15 major developer &amp; SaaS homepages on December 23, 2026</strong>.</p>\n\n<h2>\n  \n  \n  The Live Benchmark Table (15 Top Tech Homepages)\n</h2>\n\n<p>Every row below was measured live via RFC 9309 <code>robots.txt</code> wildcard evaluation across <strong>12 AI crawlers</strong> (<code>GPTBot</code>, <code>OAI-SearchBot</code>, <code>ChatGPT-User</code>, <code>ClaudeBot</code>, <code>PerplexityBot</code>, <",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-23T19:29:41+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/zumuuser/i-audited-15-top-tech-sites-for-ai-search-geoaeo-who-blocks-gptbot-who-ships-llmstxt-and-122b"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "65d87a7e40b94c03",
+    "title": "Inserting CSS into HTML for a WKWebView without decoding it",
+    "url": "https://dev.to/puritanic/inserting-css-into-html-for-a-wkwebview-without-decoding-it-5207",
+    "summary": "<p>A <code>WKURLSchemeHandler</code> lets an app serve its own HTML to a <code>WKWebView</code>, and it's also a handy place for adding a stylesheet to a page on its way there. I use it like that in an iOS app for reading books, where the pages come from EPUB files, which can be old and written in pretty much any encoding, and the ones that weren't UTF-8 came up blank, because the step which adds the CSS read every page as UTF-8 and went on with an empty string when that failed.</p>\n\n<blockquote>\n<p>TLDR: instead of decoding the page, read its bytes as ISO 8859-1, insert only ASCII, write them back the same way and send no charset with the response, so that WebKit can decode the page by its own declaration. UTF-16 has to be converted first, and both the converted pages and the UTF-8 pages that declare nothing need a UTF-8 byte order mark in front.</p>\n</blockquote>\n\n<p>If your CSS can come after the page's own styles, you may not need any of this, because a <code>WKUserScript</code> ca",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-23T19:29:35+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/puritanic/inserting-css-into-html-for-a-wkwebview-without-decoding-it-5207"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "2b44600367012f92",
+    "title": "Oxleaf Is an Open Source CMS for Laravel Rust",
+    "url": "https://laravel-news.com/oxleaf-laravel-rust-cms?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/oxleaf-laravel-rust-cms\"><img alt=\"Oxleaf Is an Open Source CMS for Laravel Rust\" src=\"https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/2026-12-20-oxleaf-laravel-rust-cms-rkfefssx.png\" /></a></p>\n                                        <hr />\n\n                    <p>Oxleaf builds CMS forms from Rust structs in your Laravel Rust app. See how to define article fields and let AI agents draft translations for review.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/oxleaf-laravel-rust-cms\">Oxleaf Is an Open Source CMS for Laravel Rust</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-12-23T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/oxleaf-laravel-rust-cms?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "94fc20ac4ae20a55",
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-23T16:43:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      }
+    ],
+    "score": 20.47
+  },
+  {
+    "id": "5eb551bf6386a4fa",
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-23T18:12:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+      }
+    ],
+    "score": 20.19
+  },
+  {
+    "id": "28c7d01c8c930db8",
+    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+    "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\n\nMongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.\n\nOps Manager is",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-23T16:09:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      }
+    ],
+    "score": 19.95
+  },
+  {
+    "id": "37a2f084675e33c3",
+    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+    "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\n\"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-23T16:50:51+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+      }
+    ],
+    "score": 19.94
+  },
+  {
+    "id": "2c9da2f7931ec785",
+    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+    "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+    "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday.\n\nThe flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-23T15:43:25+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+      }
+    ],
+    "score": 19.86
+  },
+  {
+    "id": "a9769062c102b9aa",
+    "title": "Small Talk With Andrew Tolesnikov, Founder of Soul Studios",
+    "url": "https://blog.jetbrains.com/startups/2026/12/small-talk-soul-studios/",
+    "summary": "What is Small Talk? Small Talk is our short Q&#38;A with founders from the JetBrains Startup Program. They answer a handful of questions in their own words about what they&#8217;re building, why they started, and what they&#8217;ve figured out along the way. No pitch, no polish – just a two-minute read to meet the person [&#8230;]",
+    "category": "dev",
+    "source_name": "JetBrains Blog",
+    "published": "2026-12-23T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "JetBrains Blog",
+        "url": "https://blog.jetbrains.com/startups/2026/12/small-talk-soul-studios/"
+      }
+    ],
+    "score": 19.32
+  },
+  {
+    "id": "445b488cdc0043ac",
+    "title": "The Pragmatic Engineer in 2026",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+    "summary": "This year&#8217;s most popular articles and podcast episodes &#8211; plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
+    "category": "dev",
+    "source_name": "Pragmatic Engineer",
+    "published": "2026-12-23T13:02:41+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Pragmatic Engineer",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026"
+      }
+    ],
+    "score": 18.6
+  },
+  {
+    "id": "268fe4aa59f86da1",
+    "title": "Mind the gap: Closing the AI trust gap for developers",
+    "url": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+    "summary": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
+    "category": "dev",
+    "source_name": "Stack Overflow Blog",
+    "published": "2026-12-23T16:59:22+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Stack Overflow Blog",
+        "url": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/"
+      }
+    ],
+    "score": 18.53
+  },
+  {
+    "id": "166dcb0bb63a398b",
+    "title": "★ Spatie 2026 year in review",
+    "url": "https://freek.dev/3271-spatie-2026-year-in-review",
+    "summary": "<p>One last dispatch for the year: what we've done and what's next.</p>\n<!--more-->\n<h2 id=\"2026-in-numbers\">2026 in numbers</h2>\n<ul>\n<li>1 new product: There There</li>\n<li>2 people joined our team: Nick &amp; Nico</li>\n<li>3 names now start with \"Nic\": annoying on Slack</li>\n<li>4 is the latest Ray major version: rewritten in Rust</li>\n</ul>\n<p>Let's fast forward:</p>\n<ul>\n<li>21 new PHP packages</li>\n<li>51 packages ported to Go</li>\n<li>67 packages ported to Rust</li>\n<li>1,869 releases across all languages</li>\n</ul>\n<p>More numbers? Alex gathered a bunch of stats to answer those stirring questions that have kept you up at night. How long is the average commit message? What time are people committing at? Which effect did AI have on all these numbers? All answered in <a href=\"https://spatie.be/blog/our-open-source-year-in-review-2026\">our 2026 open source year in review</a>.</p>\n<h2 id=\"2026-in-words\">2026 in words</h2>\n<p>2026 has been a pivotal year for most people reading this.",
+    "category": "dev",
+    "source_name": "Freek Van der Herten",
+    "published": "2026-12-23T09:33:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Freek Van der Herten",
+        "url": "https://freek.dev/3271-spatie-2026-year-in-review"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "f488553d917a1341",
+    "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+    "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+    "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-12-23T17:05:31+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza"
+      }
+    ],
+    "score": 17.62
+  },
+  {
+    "id": "94e8df76f1e20521",
+    "title": "Shaping how AI tools save files: Building the MCP upload standard with Claude",
+    "url": "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp",
+    "summary": "How Dropbox helped shape a draft standard for saving files from AI apps, put it to work with Claude, and proposed a way to make large uploads more reliable.",
+    "category": "dev",
+    "source_name": "Dropbox Tech",
+    "published": "2026-12-23T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dropbox Tech",
+        "url": "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp"
+      }
+    ],
+    "score": 17.56
+  },
+  {
+    "id": "e49a32ccb35fb1df",
+    "title": "How current models misbehave",
+    "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+    "summary": "We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out.",
+    "category": "ai",
+    "source_name": "LangChain Blog",
+    "published": "2026-12-23T18:07:52+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "LangChain Blog",
+        "url": "https://www.langchain.com/blog/how-current-models-misbehave"
+      }
+    ],
+    "score": 17.54
+  },
+  {
+    "id": "219cfb7547618fe4",
+    "title": "Quiz: AI Agent Memory in Python: A Primer",
+    "url": "https://realpython.com/quizzes/ai-agent-memory/",
+    "summary": "Test your understanding of AI agent memory in Python, from short-term and long-term memory to letting an agent save, update, and forget its own facts.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-23T12:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/ai-agent-memory/"
+      },
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/ai-agent-memory/"
+      }
+    ],
+    "score": 17.5
+  },
+  {
+    "id": "8f1dd7c12660a23f",
+    "title": "Build a Platform Game in Python With Arcade",
+    "url": "https://realpython.com/platformer-python-arcade/",
+    "summary": "Build a platform game with the Python arcade library. You'll design levels, source game assets, and add advanced features like enemies and joysticks.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-23T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/platformer-python-arcade/"
+      }
+    ],
+    "score": 17.49
+  },
+  {
+    "id": "5d15a85240b1ac32",
+    "title": "Python's all(): Check Your Iterables for Truthiness",
+    "url": "https://realpython.com/python-all/",
+    "summary": "Learn how to use Python's all() function to check if all the items in an iterable are truthy, and explore practical examples and common use cases.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-23T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-all/"
+      }
+    ],
+    "score": 17.46
+  },
+  {
+    "id": "c5e612bddaed8049",
+    "title": "Quiz: Null in Python: Understanding Python's NoneType Object",
+    "url": "https://realpython.com/quizzes/null-in-python/",
+    "summary": "Learn how None works as the null in Python, when to use it as a default parameter, how to test for it, and what NoneType means in your traceback.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-23T12:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/null-in-python/"
+      },
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/null-in-python/"
+      }
+    ],
+    "score": 17.45
+  },
+  {
+    "id": "f659d6a03170bbb5",
+    "title": "Prettify Your Data Structures With Pretty Print in Python",
+    "url": "https://realpython.com/python-pretty-print/",
+    "summary": "Use Python's pprint module to pretty print dictionaries, lists, and JSON data, and tune the output with parameters like depth, indent, and width.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-23T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-pretty-print/"
+      }
+    ],
+    "score": 17.45
+  },
+  {
+    "id": "af6638b66a8d92a8",
+    "title": "Modulo String Formatting in Python",
+    "url": "https://realpython.com/python-modulo-string-formatting/",
+    "summary": "Use the Python modulo operator for string formatting to convert values, align output, and understand the % syntax you'll find in older codebases.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-23T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-modulo-string-formatting/"
+      }
+    ],
+    "score": 17.45
+  },
+  {
+    "id": "4f9c2ba3f5df1ccf",
+    "title": "Providing Multiple Constructors in Your Python Classes",
+    "url": "https://realpython.com/python-multiple-constructors/",
+    "summary": "Learn how to give your Python classes multiple constructors using optional arguments, type checks, class methods, and single-dispatch methods.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-23T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-multiple-constructors/"
+      }
+    ],
+    "score": 17.42
+  },
+  {
+    "id": "c964fc5561ace270",
+    "title": "Python's zipapp: Build Executable Zip Applications",
+    "url": "https://realpython.com/python-zipapp/",
+    "summary": "Learn what Python Zip applications are, build them with zipapp from the standard library, and compare third-party tools such as pex and shiv.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-23T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-zipapp/"
+      }
+    ],
+    "score": 17.41
+  },
+  {
+    "id": "c2f6f516484388de",
+    "title": "Python Zip Imports: Distribute Modules and Packages Quickly",
+    "url": "https://realpython.com/python-zip-import/",
+    "summary": "Learn how Python Zip imports work, how to bundle modules and packages into importable ZIP files, and how to load that code with zipimport.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-23T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-zip-import/"
+      }
+    ],
+    "score": 17.38
+  },
+  {
+    "id": "5b5ef74c15f0dfed",
+    "title": "Manage Your To-Do Lists Using Python and Django",
+    "url": "https://realpython.com/django-todo-lists/",
+    "summary": "Build a Django to-do list app step by step. You'll design a data model, use the admin interface, and create, update, and delete items.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-23T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/django-todo-lists/"
+      }
+    ],
+    "score": 17.34
+  },
+  {
+    "id": "f9bb0a82bce0ee92",
+    "title": "Everything You Need to Take an Agent to Production",
+    "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+    "summary": "A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for.",
+    "category": "ai",
+    "source_name": "LangChain Blog",
+    "published": "2026-12-23T18:32:38+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "LangChain Blog",
+        "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production"
+      }
+    ],
+    "score": 17.26
+  }
+]
