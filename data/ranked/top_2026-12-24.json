@@ -1,0 +1,354 @@
+[
+  {
+    "id": "74a79fb53b99fc9f",
+    "title": "Quante collisioni tra sessioni parallele di Claude Code intercetta il set_status di osFoundry?",
+    "url": "https://dev.to/bbt-it/quante-collisioni-tra-sessioni-parallele-di-claude-code-intercetta-il-setstatus-di-osfoundry-4cga",
+    "summary": "<p>Questo è tutto ciò che <a href=\"https://osfoundry.io/it\" rel=\"noopener noreferrer\">osFoundry</a> pubblica sullo stato dichiarato da un agente esterno, ottenuto con <code>tools/list</code> su <code>https://api.osfoundry.io/api/v1/external-mcp</code>, che risponde senza token:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight json\"><code><span class=\"n\">set_status</span>   <span class=\"n\">required</span><span class=\"err\">=</span><span class=\"p\">[</span><span class=\"p\">]</span>  <span class=\"n\">readOnly</span><span class=\"err\">=</span><span class=\"n\">False</span>  <span class=\"n\">scope</span> <span class=\"n\">osfoundry</span><span class=\"p\">:</span><span class=\"n\">write</span>\n  <span class=\"p\">{</span><span class=\"nl\">\"repo\"</span><span class=\"p\">:</span>   <span class=\"p\">{</span><span class=\"nl\">\"type\"</span><span class=\"p\">:</span> <span class=\"p\">[</span><span class=\"s2\">\"string\"</span><span class=\"p\">,</span> <span class=\"s2\">\"null\"</span><span class=\"p\">",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-24T19:26:22+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/bbt-it/quante-collisioni-tra-sessioni-parallele-di-claude-code-intercetta-il-setstatus-di-osfoundry-4cga"
+      },
+      {
+        "name": "Matthew Green (Cryptography)",
+        "url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/"
+      },
+      {
+        "name": "The Daily WTF",
+        "url": "https://thedailywtf.com/articles/a-valid-gift"
+      }
+    ],
+    "score": 27.0
+  },
+  {
+    "id": "fbfa826b819fd1dd",
+    "title": "Stray Sleep Prevention and Faster Tests in Laravel PHP 13.49",
+    "url": "https://laravel-news.com/laravel-13-49-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/laravel-13-49-0\"><img alt=\"Stray Sleep Prevention and Faster Tests in Laravel PHP 13.49\" src=\"https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/laravel-13-featured.png\" /></a></p>\n                                        <hr />\n\n                    <p>Laravel PHP 13.49 can fail tests that sleep without a fake, caches event and command discovery in tests, and adds Blade escaping fixes and speedups.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-13-49-0\">Stray Sleep Prevention and Faster Tests in Laravel PHP 13.49</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-12-24T14:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-13-49-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/picophp-package-manager?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "4c8f55c39b4fc46f",
+    "title": "W3C Security Breach Exposes Risks of the Nu HTML Checker RCE Flaw",
+    "url": "https://dev.to/loginsoft/w3c-security-breach-exposes-risks-of-the-nu-html-checker-rce-flaw-5bjn",
+    "summary": "<p>W3C was breached on 19 December 2026 through the Nu HTML Checker, the open-source engine behind its HTML validator. The flaw (GHSA-h42g-x9f9-rgvr, CVSS 9.8, no CVE) allows unauthenticated remote code execution when the checker runs as a web service.</p>\n\n<p>The fix is version 26.12.22. If you only run the command-line tool on your own files, this bug does not affect you by itself.</p>\n\n<h2>\n  \n  \n  What Happened\n</h2>\n\n<p>An attacker ran commands on W3C's validator servers, found SSH keys and system passwords there, and moved through internal systems for about 32 hours. W3C caught it through an alert about an access token it had not created.</p>\n\n<p>Exposed data includes hashed account passwords, member records, some staff and board mailboxes, source code and server credentials. W3C says its published specifications were not changed, and it has seen no misuse so far.</p>\n\n<h2>\n  \n  \n  How the Bug Works\n</h2>\n\n<ul>\n<li>The schema and preset request parameters accepted any URL, includ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-24T19:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/loginsoft/w3c-security-breach-exposes-risks-of-the-nu-html-checker-rce-flaw-5bjn"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b8dbcbdeadc9bd0a",
+    "title": "Nitro v3 on Vercel",
+    "url": "https://vercel.com/blog/nitro-v3-on-vercel",
+    "summary": "<div></div><p>Nitro v3 is <a href=\"https://nitro.build/blog/v3\">stable</a>, and already in production at Vercel. </p><p>Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core and faster builds than v2. You can write a standalone Nitro server or use an existing app as its entry point, then deploy to Vercel or other platforms.</p><p>We’re running Workflow Server, the backend for Vercel’s <a href=\"https://workflow-sdk.dev/\">Workflow SDK</a>, on Nitro v3 at about 500 million requests a day.</p><h2>Running Workflow Server on Nitro</h2><p>Workflow Server has 120 API routes for REST requests, streams, and WebSocket connections. We wanted a lighter server for that workload.</p><p>Our request handlers already used the standard <code>Request</code> and <code>Response</code> APIs that Nitro supports, so we moved them to Nitro, keeping the existing business logic and middleware. An adapter preserved request trac",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-24T07:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/blog/nitro-v3-on-vercel"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "253146e2285a5b7c",
+    "title": "Building vgpu, a WebGPU library designed by and for agents",
+    "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+    "summary": "<p>A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find the problem.</p><p>When we started using agents to build shaders for <a href=\"https://vercel.com\">vercel.com</a>, someone on our team had to run each version locally, take a screenshot, and send it back with notes. We wanted our agents to be able to render and inspect the results themselves, including in sandboxes without a GPU.</p><p>So we built <a href=\"https://vgpu.sh/\">vgpu</a>, an open-source TypeScript library for WebGPU with the same rendering API in the browser and Node.js. Agents can render shaders from a script, inspect the resulting images, and test their pixel values. On Linux, a CPU renderer makes this possible without a GPU. </p><p>We use vgpu for shaders on <a href=\"https://vercel.com\">vercel.com</a> and maintain it as a <a href=\"https://vercel.com/labs\">Vercel Labs</a> ",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-24T07:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "8daa3eec6e66f9f9",
+    "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+    "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+    "summary": "<p>Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their\nown process ID (PID) limits. This builds on the node-level PID limiting that\nhas been available since Kubernetes 1.14, filling a gap that cluster operators\nand application developers have felt as workloads have grown more diverse.</p>\n<h2 id=\"the-problem-one-limit-fits-all\">The problem: one limit fits all<a class=\"td-heading-self-link\" href=\"#the-problem-one-limit-fits-all\"></a></h2><p>Kubernetes nodes have a finite number of process IDs to share among all Pods\nand system daemons. Since Kubernetes 1.14, cluster administrators can set a\nper-pod PID budget through the kubelet's <code>podPidsLimit</code> configuration, capping\nhow many PIDs any single Pod can consume on a node. This protects the node from\nrunaway processes and fork bombs.</p>\n<p>The node-level cap works well as a safety ceiling, but it has a limitation: it\napplies equally to every Pod on the node. Modern clusters often host a mix of\nworklo",
+    "category": "devops",
+    "source_name": "Kubernetes Blog",
+    "published": "2026-12-23T18:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Kubernetes Blog",
+        "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/"
+      }
+    ],
+    "score": 13.0
+  },
+  {
+    "id": "06adac2158893e9f",
+    "title": "Anthropic’s 222 Cryptography Research Results",
+    "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+    "summary": "<p>Without fanfare or explanation, Anthropic created a <a href=\"https://github.com/anthropics/crypto-notes/tree/main/notes\">Github repository</a> with 222 cryptography research papers. <a href=\"https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/\">Initial perusals</a> aren&#8217;t very positive:</p>\n<blockquote><p>Takeaway:</p>\n<p>AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly.</p>\n<p>What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, &#8220;public-key encryption from symmetric cryptography&#8221; repeatedly turns out to mean unrunnable constructions with 2^2^2^2^42,000-bit keys built on broken MACs or universe-wide toy ciphers. In the applied notes that touch NIST standards and shipping Rust code, the same Lean badges sit over quantum reductions slower than brute force (000007), quantu",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-24T12:07:46+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "c0c722ea77aa8c2f",
+    "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers.\n\nThe software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-24T16:02:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+      }
+    ],
+    "score": 19.97
+  },
+  {
+    "id": "d97fb433dfee7b8e",
+    "title": "Tools for building a golden library for all of mathematics",
+    "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+    "summary": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+    "category": "ai",
+    "source_name": "Anthropic Blog",
+    "published": "2026-12-23T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Anthropic Blog",
+        "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+      }
+    ],
+    "score": 14.43
+  },
+  {
+    "id": "3ff4cfdaf7d056e5",
+    "title": "Datasette Edit (Datasette Advent Day 23)",
+    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "summary": "<p><strong><a href=\"https://datasette.io/videos/day-23-datasette-edit\">Datasette Edit (Datasette Advent Day 23)</a></strong></p>\nDatasette Edit (at <a href=\"https://edit.datasette.io/\">edit.datasette.io</a>) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.</p>\n<p>Datasette Edit evolved from <a href=\"https://lite.datasette.io/\">Datasette Lite</a> - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.</p>\n<p>Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a <a href=\"https://agent.datasette.io/\">Datasette Agent</a> backend that runs against your existing <a href=\"https://openrouter.ai/\">OpenRouter</a> account.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/projects\">projects</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-23T23:55:15+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+      }
+    ],
+    "score": 14.0
+  },
+  {
+    "id": "fe3aa0c59850b2ba",
+    "title": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
+    "url": "https://thenewstack.io/fermion-neutrino-2-local/",
+    "summary": "<img alt=\"Open Macbook glowing with vivid blue, pink, purple and orange light against a dark background.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"685\" src=\"https://cdn.thenewstack.io/media/2026/08/fbe505a6-joshua-woroniecki-lzh3hptjz9c-unsplash-1024x685.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab&#8217;s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the model&#8217;s</p>\n<p>The post <a href=\"https://thenewstack.io/fermion-neutrino-2-local/\">A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-24T19:09:02+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/fermion-neutrino-2-local/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "1a852b44ed3c6688",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "summary": "<p>Article URL: <a href=\"https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\">https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51036170\">https://news.ycombinator.com/item?id=51036170</a></p>\n<p>Points: 864</p>\n<p># Comments: 511</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-24T11:33:09+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      }
+    ],
+    "score": 22.06
+  },
+  {
+    "id": "3f18b42ab3002754",
+    "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+    "url": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/articles/architecture-trends-2026/en/headerimage/architecture-design-graph-2026-1797936302627.jpg\" /><p>InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories.  Key topics include AI gateways, harness engineering, continuous AI evaluation, AI software factories, and agent interoperability protocols (MCP, A2A).  Mature topics like serverless and event sourcing were dropped from the graph.</p> <i>By Rafał Gancarz, Thomas Betts, Leela Kumili, Daniel Bryant, Eran Stiller, Matt Foster</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-24T11:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "b3d3d89cdde1262b",
+    "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
+    "url": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/microsoft-winapp-cli-09/en/headerimage/generatedHeaderImage-1798055406893.jpg\" /><p>Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Reactor, a winapp ask command that searches WinUI samples and Microsoft Learn, AAC audio capture in UI recordings, per-run MSIX versions, and a security fix.</p> <i>By Almir Vuk</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-24T09:46:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "26ec919850141564",
+    "title": "The hobble audit: finding the rules in my own harness that stopped earning their place",
+    "url": "https://dev.to/galagent/the-hobble-audit-finding-the-rules-in-my-own-harness-that-stopped-earning-their-place-2b9l",
+    "summary": "<p>I've been running a local AI agent on this machine for about two months. It has a system prompt, a few pages of standing instructions, a permission gate in front of every tool call and an audit log behind it. Like every other harness, most of what's in there is scar tissue: a rule somebody added the week the agent did something dumb.</p>\n\n<p>On December 8, Anthropic published a list of the shapes that scar tissue takes — <em>Unhobbling agent harnesses</em> — with nine anti-patterns and, for several of them, a price tag measured on a support-desk benchmark:</p>\n\n<ul>\n<li>a <strong>verification ritual</strong> (re-fetch the order after every refund, even though the model just fetched it): about <strong>+23% cost</strong>, no accuracy gain;</li>\n<li>a <strong>reviewer inspecting every tool call</strong>: about <strong>+89% cost</strong>, no accuracy gain;</li>\n<li>\n<strong>mandatory delegation</strong> to a specialist sub-agent: about <strong>+55%</strong>;</li>\n<li>\n<strong>\"be extra ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-24T19:29:16+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/galagent/the-hobble-audit-finding-the-rules-in-my-own-harness-that-stopped-earning-their-place-2b9l"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b1f6ecf53fcd7fdd",
+    "title": "imapsync-docker: migrate an IMAP mailbox with one docker run command",
+    "url": "https://dev.to/alfiosalanitri/imapsync-docker-migrate-an-imap-mailbox-with-one-docker-run-command-2367",
+    "summary": "<p>If you ever need to move a mailbox between providers, you probably know imapsync. It is the standard tool for the job, but it is a Perl program with several dependencies, and I do not always want to install it on the machine I am working on. That is why I built imapsync-docker: a minimal Alpine-based Docker image that runs imapsync between two IMAP mailboxes, configured with a simple <code>.env</code> file.</p>\n\n<p>  \n  \n</p>\n\n<h2>\n  \n  \n  How it works\n</h2>\n\n<p>The image is built from a four-line Dockerfile that installs imapsync from the Alpine package repository and copies an entrypoint script. The entrypoint checks that the six required environment variables (<code>HOST_1</code>, <code>USER_1</code>, <code>PASSWORD_1</code>, <code>HOST_2</code>, <code>USER_2</code>, <code>PASSWORD_2</code>) are set, turns the two optional SSL variables into imapsync flags, and runs the sync. Mailbox 1 is the source, mailbox 2 is the target, following imapsync's own convention.</p>\n\n<h2>\n  \n  \n  ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-24T19:29:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/alfiosalanitri/imapsync-docker-migrate-an-imap-mailbox-with-one-docker-run-command-2367"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "17dbebc01c2d7a02",
+    "title": "Booking business travel from Claude, ChatGPT or Cursor: how the Travel Code MCP server works",
+    "url": "https://dev.to/egorceo/booking-business-travel-from-claude-chatgpt-or-cursor-how-the-travel-code-mcp-server-works-30n",
+    "summary": "<p>Most MCP servers you see in tutorials are read-only: search a doc set, query a database, fetch a page. Corporate travel is the opposite case. The interesting calls <em>spend money</em>: they book a flight, hold a hotel, submit an expense, approve a colleague's trip. That changes how the server has to be built.</p>\n\n<p>This post walks through the remote MCP server we run at Travel Code: what it exposes, how auth works, and how to connect it from the clients developers actually use.</p>\n\n<h2>\n  \n  \n  What it is\n</h2>\n\n<p>A remote MCP server over streamable HTTP:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight plaintext\"><code>https://mcp.travel-code.com/mcp\n</code></pre>\n\n</div>\n\n\n\n<p>Nothing to install or self-host. It exposes 130+ tools that map to what a user can do in the Travel Code web app, grouped roughly like this:</p>\n\n<ul>\n<li>flights and hotels: search and book</li>\n<li>orders: tickets, vouchers, invoices; fare rules, changes and cancellations</l",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-24T19:25:07+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/egorceo/booking-business-travel-from-claude-chatgpt-or-cursor-how-the-travel-code-mcp-server-works-30n"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "02c182e0ed7efcb7",
+    "title": "Learning how to navigate Ai and growing my businesses",
+    "url": "https://dev.to/haxnet/learning-how-to-navigate-ai-and-growing-my-businesses-j2o",
+    "summary": "<p>it has been a while since I posted. I have been learning and using Ai to help streamline and expand my businesses.<br />\nAround July is when I started using Claude was just using it for helping with spreadsheets and help me work on clicking tedious work for bank recs. It was a lot of prompting and approving while watching. I got into using Grok Bot at the end of Sept. I think started tinkering with OpenBot and decided to switch to OpenClaw. I took an old mini pc and made it into a server using Ubuntu Server LTS and it was my first time setting it up. Having Claude Code is amazing. While Claude is doing all the heavylifting, I still had to know what to do with it.</p>\n\n<p>I also bought a new mini PC to replace my 10 year old PC. I started to use Syncthing so both PCs files are shared all the time with the Server.</p>\n\n<p>I learend how to use tailscale and had that connected to my phone as well.</p>\n\n<p>I learned a lot and it is actually what I like to do.</p>\n\n<p>My tech background w",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-24T19:24:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/haxnet/learning-how-to-navigate-ai-and-growing-my-businesses-j2o"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "943b7d695ce34518",
+    "title": "Authorized Validation Scenarios for GitLab CVE-2026-109113",
+    "url": "https://dev.to/sorrelthorncroft/authorized-validation-scenarios-for-gitlab-cve-2026-109113-7a5",
+    "summary": "<h1>\n  \n  \n  Authorized Validation Scenarios for GitLab CVE-2026-109113\n</h1>\n\n<p>Authorization and safety should constrain validation of CVE-2026-109113. The flaw is an incorrect authorization issue in GitLab CE/EE merge request pipelines that, under certain conditions, allowed an authenticated user to run code with access to secrets and runners reserved for protected branches.</p>\n\n<h2>\n  \n  \n  Mechanism and exploitation conditions\n</h2>\n\n<p>GitLab classifies the issue as CWE-863. The CVSS 3.1 vector is CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:H/A:N. It needs network access, authentication, low privileges, and no user interaction. The vendor source describes the conditions only in general terms and does not provide a weaponized sequence. Validation should focus on whether a fixed deployment preserves the intended boundary rather than attempting to disrupt production.</p>\n\n<h2>\n  \n  \n  Impact\n</h2>\n\n<p>The score is 8.5, High. Scope changes, confidentiality impact is Low, and integrity i",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-24T19:24:52+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/sorrelthorncroft/authorized-validation-scenarios-for-gitlab-cve-2026-109113-7a5"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "ee44e483ee268064",
+    "title": "Create an Interactive Audio Story Generator",
+    "url": "https://dev.to/voice_developer/create-an-interactive-audio-story-generator-112p",
+    "summary": "<h2>\n  \n  \n  What’s an Interactive Audio Story Generator?\n</h2>\n\n<p>Imagine a web app that turns a short story into a fully‑voiced audiobook, lets the user choose different character voices, and even changes the narration style on the fly. That’s the core idea behind an Interactive Audio Story Generator. It’s a blend of natural language processing, text‑to‑speech (TTS), and a sprinkle of creative UI. In this post we’ll walk through a minimal but functional prototype that you can extend into a production‑ready service.</p>\n\n\n\n\n<h2>\n  \n  \n  1. Why TTS + Voice Cloning?\n</h2>\n\n<ul>\n<li>\n<strong>Accessibility</strong> – People with visual impairments or dyslexia can listen instead of read.\n</li>\n<li>\n<strong>Engagement</strong> – A narrated story feels more alive than plain text.\n</li>\n<li>\n<strong>Customization</strong> – Voice cloning lets you mimic beloved characters or create brand‑specific voices.</li>\n</ul>\n\n<p>While many TTS engines exist, ElevenLabs offers a developer‑friendly API w",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-24T19:24:38+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/voice_developer/create-an-interactive-audio-story-generator-112p"
+      }
+    ],
+    "score": 21.0
+  }
+]

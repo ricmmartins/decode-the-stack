@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-23T19:49:11.526955+00:00",
+  "updated_at": "2026-12-24T19:38:34.926170+00:00",
   "configured_feeds": 242,
-  "editions_published": 51,
-  "headlines_published": 2180,
+  "editions_published": 52,
+  "headlines_published": 2190,
   "sources_credited": 117,
-  "latest_edition_date": "2026-12-23",
-  "latest_headlines": 19,
+  "latest_edition_date": "2026-12-24",
+  "latest_headlines": 10,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 511
+      "headlines": 520
     },
     {
       "name": "InfoQ",
@@ -68,11 +68,11 @@
       "headlines": 29
     },
     {
-      "name": "Freek Van der Herten",
-      "headlines": 25
+      "name": "The Daily WTF",
+      "headlines": 26
     },
     {
-      "name": "The Daily WTF",
+      "name": "Freek Van der Herten",
       "headlines": 25
     },
     {
@@ -80,11 +80,11 @@
       "headlines": 22
     },
     {
-      "name": "Cloudflare Blog",
-      "headlines": 21
+      "name": "Laravel News",
+      "headlines": 22
     },
     {
-      "name": "Laravel News",
+      "name": "Cloudflare Blog",
       "headlines": 21
     },
     {
@@ -324,6 +324,10 @@
       "headlines": 2
     },
     {
+      "name": "Matthew Green (Cryptography)",
+      "headlines": 2
+    },
+    {
       "name": "Microsoft DevBlogs",
       "headlines": 2
     },
@@ -420,10 +424,6 @@
       "headlines": 1
     },
     {
-      "name": "Matthew Green (Cryptography)",
-      "headlines": 1
-    },
-    {
       "name": "Medium Engineering",
       "headlines": 1
     },
@@ -479,7 +479,7 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1647
+      "headlines": 1657
     },
     {
       "name": "Security",
@@ -499,11 +499,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-24",
-      "headlines": 50,
-      "sources": 20
-    },
     {
       "date": "2026-11-25",
       "headlines": 50,
@@ -648,6 +643,11 @@
       "date": "2026-12-23",
       "headlines": 19,
       "sources": 6
+    },
+    {
+      "date": "2026-12-24",
+      "headlines": 10,
+      "sources": 4
     }
   ]
 }
