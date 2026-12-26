@@ -1,0 +1,244 @@
+[
+  {
+    "id": "c8cf13d36fd7724b",
+    "title": "A practical test lab for rhythm-synced Android animations",
+    "url": "https://dev.to/oleg_dudar_eymro/a-practical-test-lab-for-rhythm-synced-android-animations-i37",
+    "summary": "<p>When a visualizer reacts to music, its frame rate and beat timing are different things. A higher frame rate doesn't necessarily make a dance look synchronized.</p>\n\n<p>I'm building a separate motion-testing environment for EYMRO. One of the current review clips is an eight-second hip-hop sequence at 112 BPM and 30 FPS. The lab lets me inspect both the character and its skeleton, and replay the sequence before accepting it.</p>\n\n<p>My proposed test process is:</p>\n\n<ol>\n<li>Compare foot contacts and movement accents with the beat grid.</li>\n<li>Inspect transitions between sequences for unnatural jumps.</li>\n<li>Test the same sequence at different BPM values.</li>\n<li>Check performance and playback timing on physical Android devices before considering it ready.</li>\n</ol>\n\n<p>Build 28 improves preliminary BPM analysis, playback diagnostics and adaptive frame rates. Physical-device validation of every new animation is still ongoing.</p>\n\n<p>Keeping this research separate from the offli",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-26T17:58:08+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/oleg_dudar_eymro/a-practical-test-lab-for-rhythm-synced-android-animations-i37"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "2cefaa1bc423d67b",
+    "title": "Fluent Forms saved the entry. Why is FluentCRM missing a contact?",
+    "url": "https://dev.to/leadassurance/fluent-forms-saved-the-entry-why-is-fluentcrm-missing-a-contact-2mh4",
+    "summary": "<p>A quote form has three entries and two matching email addresses. Before replaying the third entry, ask which record should exist. If two requests came from the same address, counting contacts will give you the wrong answer.</p>\n\n<h2>\n  \n  \n  Trace one entry\n</h2>\n\n<p>Pick the entry that looks wrong. In the FluentCRM integration feed, identify the field mapped to email. A quote form might collect both a requester address and a billing address. Search all contacts for the mapped value with list and status filters cleared.</p>\n\n<p>Check the entry log against the feed conditions. If the feed only runs for a checked opt-in box, an unchecked entry may be behaving exactly as intended. No log by itself proves very little.</p>\n\n<h2>\n  \n  \n  Split the investigation\n</h2>\n\n<ul>\n<li>No match. Check the mapping, feed outcome and processing time. A deleted record and a failed sync can look identical in a later snapshot.</li>\n<li>Pending. The contact exists. Check double opt-in and trace the confi",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-26T17:57:14+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/leadassurance/fluent-forms-saved-the-entry-why-is-fluentcrm-missing-a-contact-2mh4"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "9fd1f9b50e81352c",
+    "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+    "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/en/headerimage/generatedHeaderImage-1797174792261.jpg\" /><p>AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underutilized volumes. Multi-AZ volumes synchronously replicate data across two Availability Zones, providing zero data loss in the event of a failover.</p> <i>By Renato Losio</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-26T05:09:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "b3ade687eedb5a5f",
+    "title": "C-Portify: USB-B to USB-C conversion kit",
+    "url": "https://github.com/1c3d1v3r/C-Portify",
+    "summary": "<p>Article URL: <a href=\"https://github.com/1c3d1v3r/C-Portify\">https://github.com/1c3d1v3r/C-Portify</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51047663\">https://news.ycombinator.com/item?id=51047663</a></p>\n<p>Points: 261</p>\n<p># Comments: 87</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-25T09:12:35+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/daedlock/hyperbox"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/1c3d1v3r/C-Portify"
+      }
+    ],
+    "score": 18.77
+  },
+  {
+    "id": "4f15b59ec4e59f54",
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "summary": "<p>Just read through Anthropic’s privacy policy<p><a href=\"https://www.anthropic.com/legal/privacy\" rel=\"nofollow\">https://www.anthropic.com/legal/privacy</a><p>Section 10 says about my inputs and outputs:\nTo improve the Services and conduct research (excluding model training)<p>Section 2 says:\n...to train and improve Anthropic AI models, unless you opt out through your account settings.<p>Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine?<p>That would explain these subsidized $20/$200 subscriptions.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050528\">https://news.ycombinator.com/item?id=51050528</a></p>\n<p>Points: 337</p>\n<p># Comments: 228</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-25T15:34:21+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://news.ycombinator.com/item?id=51050528"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "b5d8a722bd2e94a4",
+    "title": "Kimi K3.2 Flash Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-kimi-k3-2-flash/",
+    "summary": "Explore Kimi K3.2 Flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-26T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/ai-benchmark-kimi-k3-2-flash/"
+      }
+    ],
+    "score": 17.66
+  },
+  {
+    "id": "89e4338e85a9a30b",
+    "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+    "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+    "summary": "<p>Article URL: <a href=\"https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0\">https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51049698\">https://news.ycombinator.com/item?id=51049698</a></p>\n<p>Points: 204</p>\n<p># Comments: 72</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-25T14:05:26+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0"
+      }
+    ],
+    "score": 16.35
+  },
+  {
+    "id": "fa9578fd0be5c558",
+    "title": "KFC Japan breach exposes up to 17.45M app accounts",
+    "url": "https://japan.kfc.co.jp/news_release/8208",
+    "summary": "<p>Article URL: <a href=\"https://japan.kfc.co.jp/news_release/8208\">https://japan.kfc.co.jp/news_release/8208</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51048325\">https://news.ycombinator.com/item?id=51048325</a></p>\n<p>Points: 255</p>\n<p># Comments: 189</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-25T11:12:12+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://japan.kfc.co.jp/news_release/8208"
+      }
+    ],
+    "score": 15.86
+  },
+  {
+    "id": "73170aa9b8d2e9a0",
+    "title": "You’ll Need to Update Your Phone More Often Now",
+    "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+    "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+    "category": "news",
+    "source_name": "Wired",
+    "published": "2026-12-26T10:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+      }
+    ],
+    "score": 14.88
+  },
+  {
+    "id": "a07314484b275f46",
+    "title": "Quiz: 13 Project Ideas for Intermediate Python Developers",
+    "url": "https://realpython.com/quizzes/intermediate-python-project-ideas/",
+    "summary": "Test your grasp of Python project ideas for intermediate developers, from web and GUI apps to command-line tools and the libraries behind them.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-26T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/intermediate-python-project-ideas/"
+      }
+    ],
+    "score": 14.43
+  },
+  {
+    "id": "5fce2b09514ebb74",
+    "title": "10-411: Compilers for Machine Learning",
+    "url": "https://10-411.com/",
+    "summary": "<p>Instructor: George Hotz</p>\n<p><a href=\"https://lobste.rs/s/jgumtv/10_411_compilers_for_machine_learning\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-26T11:55:25+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://10-411.com/"
+      }
+    ],
+    "score": 14.25
+  },
+  {
+    "id": "b4fa9f69930325bb",
+    "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+    "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+    "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+    "category": "news",
+    "source_name": "Wired",
+    "published": "2026-12-26T10:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+      }
+    ],
+    "score": 13.72
+  },
+  {
+    "id": "6bf7e449ff363dd7",
+    "title": "Comparing parallel functional array languages: Programming and performance",
+    "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+    "summary": "<p><a href=\"https://lobste.rs/s/nwenxs/comparing_parallel_functional_array\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-26T04:50:51+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X"
+      }
+    ],
+    "score": 11.92
+  },
+  {
+    "id": "6bdf3cb2da4da05b",
+    "title": "\"impress me\"",
+    "url": "https://swizec.com/blog/impress-me",
+    "summary": "I bet your level of ambition is the biggest limit on what your coding agents can do. Lately I've started dumping my product thoughts and feelings into chat and adding \"impress me\".",
+    "category": "dev",
+    "source_name": "Swizec Teller",
+    "published": "2026-12-26T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Swizec Teller",
+        "url": "https://swizec.com/blog/impress-me"
+      }
+    ],
+    "score": 10.8
+  }
+]

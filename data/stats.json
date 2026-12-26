@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-26T00:23:56.247633+00:00",
+  "updated_at": "2026-12-26T18:12:49.157532+00:00",
   "configured_feeds": 242,
-  "editions_published": 53,
-  "headlines_published": 2201,
-  "sources_credited": 117,
-  "latest_edition_date": "2026-12-25",
-  "latest_headlines": 11,
+  "editions_published": 54,
+  "headlines_published": 2221,
+  "sources_credited": 118,
+  "latest_edition_date": "2026-12-26",
+  "latest_headlines": 20,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 525
+      "headlines": 533
     },
     {
       "name": "InfoQ",
-      "headlines": 196
+      "headlines": 197
     },
     {
       "name": "The Hacker News",
@@ -21,7 +21,7 @@
     },
     {
       "name": "Hacker News (Best)",
-      "headlines": 151
+      "headlines": 155
     },
     {
       "name": "The New Stack",
@@ -37,26 +37,26 @@
     },
     {
       "name": "Real Python",
-      "headlines": 67
+      "headlines": 69
     },
     {
       "name": "The Verge - Tech",
       "headlines": 63
     },
     {
+      "name": "Lobsters",
+      "headlines": 62
+    },
+    {
       "name": "Vercel Blog",
       "headlines": 61
     },
     {
-      "name": "Lobsters",
-      "headlines": 60
+      "name": "Wired",
+      "headlines": 37
     },
     {
       "name": "Schneier on Security",
-      "headlines": 35
-    },
-    {
-      "name": "Wired",
       "headlines": 35
     },
     {
@@ -452,6 +452,10 @@
       "headlines": 1
     },
     {
+      "name": "Swizec Teller",
+      "headlines": 1
+    },
+    {
       "name": "Thoughtbot Blog",
       "headlines": 1
     },
@@ -479,7 +483,7 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1666
+      "headlines": 1686
     },
     {
       "name": "Security",
@@ -499,11 +503,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-26",
-      "headlines": 50,
-      "sources": 23
-    },
     {
       "date": "2026-11-27",
       "headlines": 49,
@@ -648,6 +647,11 @@
       "date": "2026-12-25",
       "headlines": 11,
       "sources": 5
+    },
+    {
+      "date": "2026-12-26",
+      "headlines": 20,
+      "sources": 7
     }
   ]
 }

@@ -3434,6 +3434,351 @@
           "section": "radar"
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "stories": [
+        {
+          "title": "Don't check that the action completed. Check that the world changed.",
+          "url": "https://dev.to/debatora/dont-check-that-the-action-completed-check-that-the-world-changed-2of",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>Two weeks ago I spent four days confidently adding beta testers to a closed-testing list that nobody was actually being added to. The console flow had three steps — fill the form, click save, confi",
+          "section": "main"
+        },
+        {
+          "title": "Pandas for AI/ML: Data Manipulation and Analysis in Python",
+          "url": "https://dev.to/manislab96/pandas-for-aiml-data-manipulation-and-analysis-in-python-2h72",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<h2>\n  \n  \n  1. Introduction\n</h2>\n\n<p>Pandas is one of the most important Python libraries used in Artificial Intelligence (AI), Machine Learning (ML), and Data Science. It provides powerful tools fo",
+          "section": "main"
+        },
+        {
+          "title": "What AI agents on GitHub are actually good for",
+          "url": "https://dev.to/bitilia/what-ai-agents-on-github-are-actually-good-for-o00",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p><strong>TL;DR</strong> AI agents on GitHub are particularly helpful for work around the code, such as running checks, reading tests, fixing minor errors, and documenting problems that others can fi",
+          "section": "main"
+        },
+        {
+          "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+          "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+          "category": "security",
+          "score": 16.98,
+          "coverage_count": 1,
+          "source_name": "The Hacker News",
+          "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers",
+          "section": "main"
+        },
+        {
+          "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+          "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+          "category": "security",
+          "score": 16.87,
+          "coverage_count": 1,
+          "source_name": "The Hacker News",
+          "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to li",
+          "section": "main"
+        },
+        {
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "category": "ai",
+          "score": 16.0,
+          "coverage_count": 1,
+          "source_name": "Simon Willison",
+          "summary": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. Thi",
+          "section": "main"
+        },
+        {
+          "title": "datasette-sparklines 0.1",
+          "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+          "category": "ai",
+          "score": 13.0,
+          "coverage_count": 1,
+          "source_name": "Simon Willison",
+          "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-sparklines/releases/tag/0.1\">datasette-sparklines 0.1</a></p>\n        <p>The plugin I built while recording <a href=\"https:",
+          "section": "main"
+        },
+        {
+          "title": "Everyone is building something and no one is using anything",
+          "url": "https://news.ycombinator.com/item?id=51061881",
+          "category": "news",
+          "score": 26.0,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installi",
+          "section": "main"
+        },
+        {
+          "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+          "category": "news",
+          "score": 24.29,
+          "coverage_count": 2,
+          "source_name": "TechCrunch",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a not",
+          "section": "main"
+        },
+        {
+          "title": "Lost our home in Georgia to eminent domain for a data center",
+          "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+          "category": "news",
+          "score": 24.24,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://twitter.com/Ansleysgarden/status/2135831753877016946\">https://twitter.com/Ansleysgarden/status/2135831753877016946</a></p>\n<p>Comments URL: <a href=\"https://news.ycomb",
+          "section": "main"
+        },
+        {
+          "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
+          "url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
+          "category": "news",
+          "score": 24.0,
+          "coverage_count": 1,
+          "source_name": "The New Stack",
+          "summary": "<img alt=\"Artistic drawing of cheetah\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"559\" src=\"https://cdn.thenewstack.io/media/2026/12/f5e03689-getty-images-gqt9thjodyc-unspl",
+          "section": "main"
+        },
+        {
+          "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+          "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 22.0,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://res.infoq.com/news/2026/12/cloudflare-infire-rust-inference/en/headerimage/claude-code-creator-workflow-1798278977502.jpeg\" /><p>Cloudflare open-sourced Infire, a Rust-based LLM infe",
+          "section": "main"
+        },
+        {
+          "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+          "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 21.79,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://res.infoq.com/news/2026/12/cloudflare-radar-2026/en/headerimage/hCloudflare2026-1798266198109.jpg\" /><p>Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of ",
+          "section": "main"
+        },
+        {
+          "title": "JetBrains Brings Go by GoLand LSP to VS Code and Cursor in Free Public Preview",
+          "url": "https://dev.to/mango7777/jetbrains-brings-go-by-goland-lsp-to-vs-code-and-cursor-in-free-public-preview-c23",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p><em>Image: Renée French via Wikimedia Commons, CC BY 3.0</em></p>\n\n<p>Go developers who love GoLand's project-wide refactoring and code intelligence often face an awkward trade-off when their team ",
+          "section": "main"
+        },
+        {
+          "title": "Always-On AI Agents: Dots, Muse, Grok Bot Explained (2026)",
+          "url": "https://dev.to/taskade/always-on-ai-agents-dots-muse-grok-bot-explained-2026-1f90",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p><em>Originally published on <a href=\"https://www.taskade.com/blog/always-on-ai-agents\" rel=\"noopener noreferrer\">Taskade Blog</a>.</em></p>\n\n<p><em>Last reviewed 29 September 2026. The taxonomy, co",
+          "section": "main"
+        },
+        {
+          "title": "How to Scrape Facebook Page Data in Python: Email, Phone, Followers (No Login)",
+          "url": "https://dev.to/tablewiseapps/how-to-scrape-facebook-page-data-in-python-email-phone-followers-no-login-17ml",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>You have a list of Facebook Pages, say the hotels, shops or museums in a CRM, and you want one row for each: category, followers, phone, email, website, address, rating, and some sign that the Page",
+          "section": "main"
+        },
+        {
+          "title": "Cara melacak DSCR yang salah di pitch deck buatan Claude sebelum masuk osFoundry",
+          "url": "https://dev.to/bbt-id/cara-melacak-dscr-yang-salah-di-pitch-deck-buatan-claude-sebelum-masuk-osfoundry-5678",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p><code>DSCR of 2.7x</code> adalah baris terbaik di deck itu. Letaknya di slide 4, di bawah \"Financial Highlights\", dan isinya memberi tahu bank bahwa sebuah toko roti kecil menghasilkan hampir tiga ",
+          "section": "main"
+        },
+        {
+          "title": "HTML5 for Beginners in 2027: Learn HTML from Scratch and Build Your First Website",
+          "url": "https://dev.to/codeglints/html5-for-beginners-in-2027-learn-html-from-scratch-and-build-your-first-website-1a2d",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<h1>\n  \n  \n  HTML5 for Beginners in 2027: Learn HTML from Scratch and Build Your First Website\n</h1>\n\n<p>If you want to become a web developer in 2027, there is one technology you should learn before ",
+          "section": "main"
+        },
+        {
+          "title": "3 Small Laravel & MySQL Habits That Improved My Daily Code Quality",
+          "url": "https://dev.to/shahinalam-dev/3-small-laravel-mysql-habits-that-improved-my-daily-code-quality-1b5c",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>After working with <strong>PHP, Laravel, and MySQL</strong> on real web applications for over a year, I noticed that clean code rarely comes from big rewrites. It usually comes from a few small dai",
+          "section": "main"
+        },
+        {
+          "title": "Integrating ElevenLabs with Next.js: Step-by-Step Guide",
+          "url": "https://dev.to/voice_developer/integrating-elevenlabs-with-nextjs-step-by-step-guide-1a8",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<h2>\n  \n  \n  Introduction\n</h2>\n\n<p>If you’ve been hunting for a way to give your Next.js application a natural, human‑like voice, you’ve probably heard about ElevenLabs. Their API gives you high‑qual",
+          "section": "main"
+        },
+        {
+          "title": "A practical test lab for rhythm-synced Android animations",
+          "url": "https://dev.to/oleg_dudar_eymro/a-practical-test-lab-for-rhythm-synced-android-animations-i37",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>When a visualizer reacts to music, its frame rate and beat timing are different things. A higher frame rate doesn't necessarily make a dance look synchronized.</p>\n\n<p>I'm building a separate motio",
+          "section": "radar"
+        },
+        {
+          "title": "Fluent Forms saved the entry. Why is FluentCRM missing a contact?",
+          "url": "https://dev.to/leadassurance/fluent-forms-saved-the-entry-why-is-fluentcrm-missing-a-contact-2mh4",
+          "category": "dev",
+          "score": 21.0,
+          "coverage_count": 1,
+          "source_name": "Dev.to (Top)",
+          "summary": "<p>A quote form has three entries and two matching email addresses. Before replaying the third entry, ask which record should exist. If two requests came from the same address, counting contacts will ",
+          "section": "radar"
+        },
+        {
+          "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+          "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "category": "news",
+          "score": 20.0,
+          "coverage_count": 1,
+          "source_name": "InfoQ",
+          "summary": "<img src=\"https://res.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/en/headerimage/generatedHeaderImage-1797174792261.jpg\" /><p>AWS has introduced two new features for Amazon EBS: Adaptive Volumes (",
+          "section": "radar"
+        },
+        {
+          "title": "C-Portify: USB-B to USB-C conversion kit",
+          "url": "https://github.com/1c3d1v3r/C-Portify",
+          "category": "news",
+          "score": 18.77,
+          "coverage_count": 2,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://github.com/1c3d1v3r/C-Portify\">https://github.com/1c3d1v3r/C-Portify</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51047663\">https://news.ycom",
+          "section": "radar"
+        },
+        {
+          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "category": "news",
+          "score": 18.0,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Just read through Anthropic’s privacy policy<p><a href=\"https://www.anthropic.com/legal/privacy\" rel=\"nofollow\">https://www.anthropic.com/legal/privacy</a><p>Section 10 says about my inputs and out",
+          "section": "radar"
+        },
+        {
+          "title": "Kimi K3.2 Flash Draws a Python Reading a Book",
+          "url": "https://realpython.com/ai-benchmark-kimi-k3-2-flash/",
+          "category": "dev",
+          "score": 17.66,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Explore Kimi K3.2 Flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.",
+          "section": "radar"
+        },
+        {
+          "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+          "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+          "category": "news",
+          "score": 16.35,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0\">https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0</a></p>\n<p>Comments URL: <a href=\"https:",
+          "section": "radar"
+        },
+        {
+          "title": "KFC Japan breach exposes up to 17.45M app accounts",
+          "url": "https://japan.kfc.co.jp/news_release/8208",
+          "category": "news",
+          "score": 15.86,
+          "coverage_count": 1,
+          "source_name": "Hacker News (Best)",
+          "summary": "<p>Article URL: <a href=\"https://japan.kfc.co.jp/news_release/8208\">https://japan.kfc.co.jp/news_release/8208</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51048325\">https://n",
+          "section": "radar"
+        },
+        {
+          "title": "You’ll Need to Update Your Phone More Often Now",
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "category": "news",
+          "score": 14.88,
+          "coverage_count": 1,
+          "source_name": "Wired",
+          "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+          "section": "radar"
+        },
+        {
+          "title": "Quiz: 13 Project Ideas for Intermediate Python Developers",
+          "url": "https://realpython.com/quizzes/intermediate-python-project-ideas/",
+          "category": "dev",
+          "score": 14.43,
+          "coverage_count": 1,
+          "source_name": "Real Python",
+          "summary": "Test your grasp of Python project ideas for intermediate developers, from web and GUI apps to command-line tools and the libraries behind them.",
+          "section": "radar"
+        },
+        {
+          "title": "10-411: Compilers for Machine Learning",
+          "url": "https://10-411.com/",
+          "category": "news",
+          "score": 14.25,
+          "coverage_count": 1,
+          "source_name": "Lobsters",
+          "summary": "<p>Instructor: George Hotz</p>\n<p><a href=\"https://lobste.rs/s/jgumtv/10_411_compilers_for_machine_learning\">Comments</a></p>",
+          "section": "radar"
+        },
+        {
+          "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+          "category": "news",
+          "score": 13.72,
+          "coverage_count": 1,
+          "source_name": "Wired",
+          "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+          "section": "radar"
+        },
+        {
+          "title": "Comparing parallel functional array languages: Programming and performance",
+          "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+          "category": "news",
+          "score": 11.92,
+          "coverage_count": 1,
+          "source_name": "Lobsters",
+          "summary": "<p><a href=\"https://lobste.rs/s/nwenxs/comparing_parallel_functional_array\">Comments</a></p>",
+          "section": "radar"
+        },
+        {
+          "title": "\"impress me\"",
+          "url": "https://swizec.com/blog/impress-me",
+          "category": "dev",
+          "score": 10.8,
+          "coverage_count": 1,
+          "source_name": "Swizec Teller",
+          "summary": "I bet your level of ambition is the biggest limit on what your coding agents can do. Lately I've started dumping my product thoughts and feelings into chat and adding \"impress me\".",
+          "section": "radar"
+        }
+      ]
     }
   ]
 }
