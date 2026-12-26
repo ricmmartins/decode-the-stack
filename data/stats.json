@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-24T19:38:34.926170+00:00",
+  "updated_at": "2026-12-26T00:23:56.247633+00:00",
   "configured_feeds": 242,
-  "editions_published": 52,
-  "headlines_published": 2190,
+  "editions_published": 53,
+  "headlines_published": 2201,
   "sources_credited": 117,
-  "latest_edition_date": "2026-12-24",
-  "latest_headlines": 10,
+  "latest_edition_date": "2026-12-25",
+  "latest_headlines": 11,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 520
+      "headlines": 525
     },
     {
       "name": "InfoQ",
-      "headlines": 194
+      "headlines": 196
     },
     {
       "name": "The Hacker News",
-      "headlines": 162
+      "headlines": 164
     },
     {
       "name": "Hacker News (Best)",
@@ -49,7 +49,7 @@
     },
     {
       "name": "Lobsters",
-      "headlines": 59
+      "headlines": 60
     },
     {
       "name": "Schneier on Security",
@@ -76,11 +76,11 @@
       "headlines": 25
     },
     {
-      "name": "CNCF Blog",
-      "headlines": 22
+      "name": "Laravel News",
+      "headlines": 23
     },
     {
-      "name": "Laravel News",
+      "name": "CNCF Blog",
       "headlines": 22
     },
     {
@@ -479,11 +479,11 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1657
+      "headlines": 1666
     },
     {
       "name": "Security",
-      "headlines": 235
+      "headlines": 237
     },
     {
       "name": "AI/ML",
@@ -499,11 +499,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-25",
-      "headlines": 50,
-      "sources": 24
-    },
     {
       "date": "2026-11-26",
       "headlines": 50,
@@ -648,6 +643,11 @@
       "date": "2026-12-24",
       "headlines": 10,
       "sources": 4
+    },
+    {
+      "date": "2026-12-25",
+      "headlines": 11,
+      "sources": 5
     }
   ]
 }

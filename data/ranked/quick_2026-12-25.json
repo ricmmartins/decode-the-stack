@@ -1,0 +1,516 @@
+[
+  {
+    "id": "0fc0a9ae62ce4882",
+    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\nThe five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-25T22:10:54+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+      }
+    ],
+    "score": 19.93
+  },
+  {
+    "id": "c4f08c7e454db967",
+    "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+    "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/aurora-database-cluster-groups/en/headerimage/generatedHeaderImage-1797707525184.jpg\" /><p>AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades, maintenance, telemetry, and backups, including point-in-time recovery across clusters.</p> <i>By Renato Losio</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-25T07:09:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 19.56
+  },
+  {
+    "id": "e3a0148193668f66",
+    "title": "Dev Mystery Hunt",
+    "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
+    "summary": "<p>Hey all! I'm excited to announce Dev Mystery Hunt!</p>\n<p>It is a set of eight leisurely programming puzzles set in a silly retro MMO world, which you can solve in any programming language you want, in any order you want.</p>\n<p>Difficulty: I hand-crafted the puzzles to be below the difficulty level of Advent of Code.</p>\n<p>AI: I made the game without the use of AI and the general idea is that people would enjoy the puzzles without outsourcing them to AI as well.</p>\n<p>Available at <a href=\"https://devmysteryhunt.lamdera.app\" rel=\"ugc\">https://devmysteryhunt.lamdera.app</a>, opening on January 1st, 2027 at 18:00 UTC. IRC chatroom at #devmysteryhunt on Libera.Chat.</p>\n<p>See you there!</p>\n<p><a href=\"https://lobste.rs/s/psr9vz/dev_mystery_hunt\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-25T18:02:55+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://www.youtube.com/watch?v=GLnhonvVacE"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "c3e4fd62459872a4",
+    "title": "Prevent Stray Sleeps in Laravel PHP Tests",
+    "url": "https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/laravel-prevent-stray-sleeping\"><img alt=\"Prevent Stray Sleeps in Laravel PHP Tests\" src=\"https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/laravel-prevent-stray-sleeping-featured.png\" /></a></p>\n                                        <hr />\n\n                    <p>Sleep::preventStraySleeping() makes Laravel PHP tests throw when code sleeps without a fake, so retries, locks, and login checks stop slowing your suite.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-prevent-stray-sleeping\">Prevent Stray Sleeps in Laravel PHP Tests</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-12-25T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "638c6fc9fe86a0f2",
+    "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+    "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking changes, and ALP and ColumnWriter remain experimental.</p> <i>By Olimpiu Pop</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-25T06:06:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 17.59
+  },
+  {
+    "id": "125bff095593925d",
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships.\n\nUpdating the usual",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-25T15:53:47+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+      }
+    ],
+    "score": 16.98
+  },
+  {
+    "id": "db17dcb2954d709b",
+    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\n\nIt called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.\n\n\"Earlier this morning we detected a deposit processing bug that was exploited",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-25T17:19:21+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+      }
+    ],
+    "score": 16.97
+  },
+  {
+    "id": "423d3e91f6a66618",
+    "title": "Quiz: Python's Magic Methods: Leverage Their Power in Your Classes",
+    "url": "https://realpython.com/quizzes/python-magic-methods/",
+    "summary": "In this quiz, you'll test your understanding of Python's magic methods. These special methods are fundamental to object-oriented programming in Python, allowing you to customize the behavior of your classes.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-25T12:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-magic-methods/"
+      },
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/python-magic-methods/"
+      }
+    ],
+    "score": 16.07
+  },
+  {
+    "id": "cdcdf2557934b4ad",
+    "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL Outperforming its Qwen3.5-4 Foundation",
+    "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/openfrognano-4b-coding-agent/en/headerimage/openfrognano-4b-1798142675192.jpeg\" /><p>OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness.</p> <i>By Sergio De Simone</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-24T21:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 16.01
+  },
+  {
+    "id": "7f4d57348b61d042",
+    "title": "National Lampoon's Christmas in the Server Room 4",
+    "url": "https://thedailywtf.com/articles/national-lampoon-s-christmas-in-the-server-room-4",
+    "summary": "<p>Last night, Santa broke into your house and left presents- or coal. Knowing this crowd, probably coal. But there's one more thing he hid in our stockings, and that's a new installment of <a href=\"https://thedailywtf.com/articles/christmas-in-the-server-room-iii-the-search-for-santa\">Christmas in the Server Room</a>.</p>\n<p>As always, we're going to rate our Christmas movies and specials and songs based on how accurately they represent the experience of IT workers. One 💾 would be as realistic as Weird Science, where they somehow make an attractive genie using a computer, and 💾 💾 💾 💾 💾  would be as realistic as a Grace Hopper biopic.</p>\n<h2 id=\"national-lampoons-christmas-vacation\">National Lampoon's Christmas Vacation</h2>\n<p>Clark wants to make the perfect Christmas for his family, there's just a few problems: his family is insane, he's not doing too great either, and oh, he floated a check based on an expected Christmas bonus that isn't coming, back in an era where people still wr",
+    "category": "dev",
+    "source_name": "The Daily WTF",
+    "published": "2026-12-25T06:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Daily WTF",
+        "url": "https://thedailywtf.com/articles/national-lampoon-s-christmas-in-the-server-room-4"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "006da1a1d644f103",
+    "title": "AI is becoming a second brain at the expense of your first one",
+    "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+    "summary": "The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether.",
+    "category": "dev",
+    "source_name": "Stack Overflow Blog",
+    "published": "2026-12-25T15:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Stack Overflow Blog",
+        "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/"
+      }
+    ],
+    "score": 15.14
+  },
+  {
+    "id": "f0b46c1a541b49c4",
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-25T09:15:38+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+      }
+    ],
+    "score": 14.97
+  },
+  {
+    "id": "2eab8ed35eb224e6",
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.\n\nResearch by the",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-25T06:53:34+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+      }
+    ],
+    "score": 14.96
+  },
+  {
+    "id": "4e01bb13d04a8860",
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.\n\n\"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-25T10:01:01+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+      }
+    ],
+    "score": 14.9
+  },
+  {
+    "id": "8fbd9c8a95167b36",
+    "title": "How to Format Floats Within F-Strings in Python",
+    "url": "https://realpython.com/how-to-python-f-string-format-float/",
+    "summary": "In this tutorial, you'll learn how to use Python format specifiers within an f-string to allow you to neatly format a float to your required precision.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-25T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/how-to-python-f-string-format-float/"
+      }
+    ],
+    "score": 14.51
+  },
+  {
+    "id": "876cfaffb38959e7",
+    "title": "Python Sequences: A Comprehensive Guide",
+    "url": "https://realpython.com/python-sequences/",
+    "summary": "Learn what makes an object a Python sequence, which operations and special methods sequences share, and how to create your own user-defined sequences.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-25T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-sequences/"
+      }
+    ],
+    "score": 14.5
+  },
+  {
+    "id": "b1ad6d21b7ff5d92",
+    "title": "Anthropic's New AI Models Can Break Apps Built on Old Models",
+    "url": "https://realpython.com/ai-news-weekly-2026-12-25/",
+    "summary": "Real Python's weekly AI news for December 19–25, 2026, explained in plain language: New Claude Models, a Hidden Password Stealer, and Gemini Helium.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-25T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/ai-news-weekly-2026-12-25/"
+      }
+    ],
+    "score": 14.48
+  },
+  {
+    "id": "0b24bf47b844dc22",
+    "title": "How to Move a Django Model to Another App",
+    "url": "https://realpython.com/move-django-model/",
+    "summary": "Learn how to move a Django model from one app to another with migrations. Explore three techniques and how to pick the best one for your project.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-25T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/move-django-model/"
+      }
+    ],
+    "score": 14.45
+  },
+  {
+    "id": "1943f81e38b3702c",
+    "title": "Build a JavaScript Front End for a Flask API",
+    "url": "https://realpython.com/flask-javascript-frontend-for-rest-api/",
+    "summary": "Build a Flask JavaScript front end for your REST API. Create an interactive single-page web app with HTML, CSS, and Ajax requests, step by step.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-25T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/flask-javascript-frontend-for-rest-api/"
+      }
+    ],
+    "score": 14.44
+  },
+  {
+    "id": "75eaaa887fe1e57e",
+    "title": "Python's unittest: Writing Unit Tests for Your Code",
+    "url": "https://realpython.com/python-unittest/",
+    "summary": "Learn to use the Python unittest framework to write and run unit tests for your code with test cases, fixtures, test suites, and assert methods.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-25T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-unittest/"
+      }
+    ],
+    "score": 14.44
+  },
+  {
+    "id": "279887ba7e9f47ba",
+    "title": "Python Callables: Make Objects Callable With .__call__()",
+    "url": "https://realpython.com/python-callable-instances/",
+    "summary": "Learn what makes functions and objects callable in Python, then add .__call__() to your own classes to build counters, caches, and decorators.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-25T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-callable-instances/"
+      }
+    ],
+    "score": 14.42
+  },
+  {
+    "id": "1220ed030c1a0551",
+    "title": "Python Stacks, Queues, and Priority Queues in Practice",
+    "url": "https://realpython.com/queue-in-python/",
+    "summary": "Learn how to build a queue in Python, choose between FIFO, LIFO, and priority queues, and use thread-safe, async, and distributed queues.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-25T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/queue-in-python/"
+      }
+    ],
+    "score": 14.37
+  },
+  {
+    "id": "b90b9b4fc114afae",
+    "title": "Sorting Algorithms in Python",
+    "url": "https://realpython.com/sorting-algorithms-python/",
+    "summary": "Learn five sorting algorithms in Python, from bubble sort to Timsort, and see how Big O notation and recursion shape their performance.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-25T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/sorting-algorithms-python/"
+      }
+    ],
+    "score": 14.35
+  },
+  {
+    "id": "eae53c82670a77f4",
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-25T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+      }
+    ],
+    "score": 14.02
+  },
+  {
+    "id": "3814dfb7366464ed",
+    "title": "What makes a Quantum Programming Language?",
+    "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+    "summary": "<p><a href=\"https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-25T17:32:22+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/"
+      }
+    ],
+    "score": 13.96
+  },
+  {
+    "id": "ffcf1940df5935a5",
+    "title": "The Grug Brained AI-Developer: An LLM appendix",
+    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "summary": "<p><a href=\"https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-25T15:10:08+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
+      }
+    ],
+    "score": 13.95
+  },
+  {
+    "id": "dd9796ef7b25844e",
+    "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
+    "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+    "summary": "<p><a href=\"https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-25T15:02:41+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+      }
+    ],
+    "score": 13.91
+  },
+  {
+    "id": "7e2bc9e4f62158a5",
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\n\nThe modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-25T05:46:28+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+      }
+    ],
+    "score": 12.96
+  },
+  {
+    "id": "b8943a4595bd26fa",
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-25T06:09:38+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+      }
+    ],
+    "score": 12.92
+  },
+  {
+    "id": "eb5377b3071aec1c",
+    "title": "This Is What a Quantum Guitar Sounds Like",
+    "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+    "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+    "category": "news",
+    "source_name": "Wired",
+    "published": "2026-12-25T10:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/"
+      }
+    ],
+    "score": 12.46
+  }
+]

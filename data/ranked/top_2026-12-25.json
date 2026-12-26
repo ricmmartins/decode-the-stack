@@ -1,0 +1,370 @@
+[
+  {
+    "id": "c15c5b4f4df4f44f",
+    "title": "Lambdas criadas em loop no Python retornam todas o último valor (late binding)",
+    "url": "https://dev.to/guih/lambdas-criadas-em-loop-no-python-retornam-todas-o-ultimo-valor-late-binding-513c",
+    "summary": "<p>Este código deveria criar três funções que retornam 0, 1 e 2:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight python\"><code><span class=\"c1\"># bug.py</span>\n<span class=\"n\">funcs</span> <span class=\"o\">=</span> <span class=\"p\">[</span><span class=\"p\">]</span>\n<span class=\"k\">for</span> <span class=\"n\">i</span> <span class=\"k\">in</span> <span class=\"nb\">range</span><span class=\"p\">(</span><span class=\"mi\">3</span><span class=\"p\">)</span><span class=\"p\">:</span>\n    <span class=\"n\">funcs</span><span class=\"p\">.</span><span class=\"nf\">append</span><span class=\"p\">(</span><span class=\"k\">lambda</span><span class=\"p\">:</span> <span class=\"n\">i</span><span class=\"p\">)</span>\n\n<span class=\"k\">print</span><span class=\"p\">(</span><span class=\"p\">[</span><span class=\"nf\">f</span><span class=\"p\">(</span><span class=\"p\">)</span> <span class=\"k\">for</span> <span class=\"n\">f</span> <span class=\"k\">in</span> <span class=\"n\">funcs</span><span class=\"p\">]</span><span clas",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-26T00:09:55+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/guih/lambdas-criadas-em-loop-no-python-retornam-todas-o-ultimo-valor-late-binding-513c"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/guih/python-lambdas-created-in-a-loop-all-return-the-last-value-late-binding-15fo"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "eda31097adfe18fb",
+    "title": "Why AI Coding Agents Say 'Done' Too Early",
+    "url": "https://dev.to/mapmyappai/why-ai-coding-agents-say-done-too-early-5eg2",
+    "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5e24qib1ummce36q3nl8.jpg\"><img alt=\" \" height=\"450\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5e24qib1ummce36q3nl8.jpg\" width=\"800\" /></a></p>\n\n<p>Sixteen months ago, I started prompting my first app. By week two, I was pulling my hair out building a CRUD app with heavy form logic. I was chasing cache and fetch problems I couldn’t solve. I was loud and proud about how stupid AI is. <br />\nTurns out it was me. </p>\n\n<p>Fast forward to the present. I’m building apps with a database-driven verification harness that sits on top of Claude, Codex, Grok Build and Antigravity, making them prove every “done” claim they make. </p>",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-26T00:09:28+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/mapmyappai/why-ai-coding-agents-say-done-too-early-5eg2"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/araizcorp/frostbuster-recursive-web-directory-subdomain-discovery-1i1d"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "289cba6e169b2dea",
+    "title": "Jira Cloud Automation Step Metering (Dec 3, 2026): Why Conditional Loops Inflate Overages & How to Audit Rule Exports Locally",
+    "url": "https://dev.to/revclamp_hq/jira-cloud-automation-step-metering-dec-3-2026-why-conditional-loops-inflate-overages-how-to-31ga",
+    "summary": "<p>Atlassian began billing pay-as-you-go overages for Jira Cloud Automation steps on December 3, 2026 (after metering usage starting in September 2026). For organizations with hundreds of inherited workflow rules, the surprise is rarely a single giant rule. It is usually a handful of conditional branches, broad triggers, and loop iterations firing quietly across busy projects.</p>\n\n<p>Here is how the pooled step model works, which rule structures burn quota unnecessarily, and how to audit your exported rule JSON offline before touching production billing caps.</p>\n\n<h2>\n  \n  \n  1. How Pooled Step Allowances &amp; Overage Pricing Work\n</h2>\n\n<p>Atlassian pools monthly step allowances at the organization level across Jira and Jira Service Management (JSM):</p>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th>Product Tier</th>\n<th>Included Monthly Steps / Seat</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Jira Standard</td>\n<td><code>400</code></td>\n</tr>\n<tr>\n<td>Jira Premium</td>\n<",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-26T00:09:26+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/revclamp_hq/jira-cloud-automation-step-metering-dec-3-2026-why-conditional-loops-inflate-overages-how-to-31ga"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "4456159d124aef3f",
+    "title": "Kimi K3.2 Flash now available on AI Gateway",
+    "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/moonshotai/kimi-k3.2-flash\">Kimi K3.2 Flash from Moonshot AI</a> is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window.</p><ul><li><p><b>The first Flash model in the Kimi family:</b> strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks.</p></li><li><p><b>Lower price per token: </b>85%+ cheaper than K3.1 Pro.</p></li><li><p><b>Built for high-volume and latency-sensitive work:</b> document processing, information extraction, classification, real-time assistants, and browser use, where many sequential steps add up.</p></li></ul><p>Use <code>moonshotai/kimi-k3.2-flash</code> as the model name:</p><div></div><p>To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup:</p><div></div>",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-25T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway"
+      }
+    ],
+    "score": 13.0
+  },
+  {
+    "id": "78a57d63eabcee01",
+    "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+    "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/zai/glm-5.4\">GLM 5.4</a> from Z.ai is now available on <a href=\"https://vercel.com/docs/ai-gateway/token-pass\">Vercel Token Pass</a>. It runs as <code>zai/glm-5.4</code>, Z.ai's flagship coding and agentic model built on its Loop Transformer architecture.</p><p>GLM 5.4 takes text and image input and returns text, with a 1M token context window and up to 128K output tokens on Z.ai's API. It supports tool calling, structured output, and context caching, with always-on reasoning across <code>low</code>, <code>high</code>, and <code>max</code> effort levels.</p><p>Select <code>zai/glm-5.4</code> in any coding agent or app connected to <a href=\"https://vercel.com/ai-gateway\">Vercel AI Gateway</a>, or run <code>vercel ai-gateway setup</code> to connect.</p><p>Both Token Pass plans include GLM 5.4: </p><ul><li><p><b>Token Pass</b> ($5/team/month) includes $75/month of tokens if all used on GLM 5.4 and paces usage within a 5-hour window capped a",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-24T19:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass"
+      }
+    ],
+    "score": 13.0
+  },
+  {
+    "id": "4e9d09f257d9c42f",
+    "title": "When can you retire a signing algorithm?",
+    "url": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
+    "summary": "A path to cryptoagility with SPIRE If you maintain a software library, you probably know when you last shipped a security fix. It’s usually harder to say when the last application that depends on your library...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-12-25T12:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/"
+      }
+    ],
+    "score": 15.11
+  },
+  {
+    "id": "f023db4fa428ef8e",
+    "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
+    "url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
+    "summary": "A request comes in over HTTP, a service publishes a message to Kafka, and another service picks it up. Both services create spans and nothing logs an error. But the consumer&#8217;s spans are in a different...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-12-25T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/"
+      }
+    ],
+    "score": 13.09
+  },
+  {
+    "id": "0b22318619434160",
+    "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+    "summary": "<p>Scientists are <a href=\"https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino\">warning</a> that this season&#8217;s El Nino will result in more jumbo squid off the Calfornia coast.</p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-25T22:01:41+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html"
+      }
+    ],
+    "score": 22.16
+  },
+  {
+    "id": "f3e255eb19fd9996",
+    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.\n\n\"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-25T18:28:52+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+      }
+    ],
+    "score": 19.97
+  },
+  {
+    "id": "fa3eb25cf8e0106f",
+    "title": "Pelican brass band Christmas carols",
+    "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+    "summary": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p>\n<p><a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\"><img alt=\"Screenshot of an interactive Pelican carol concert. On a snowy pier at dusk, nine 3D-rendered brown pelicans in festive hats and scarves form a brass band: eight play trumpets, French horns, trombones, a sousaphone and a drum, while the ninth, in a top hat, conducts from on top of a wrapped present. Around them are a Christmas tree, string lights, a snowman, a bucket of fish and a parked bicycle, with a Merry Christmas sign along the pier's edge. About a dozen seals watch from the water, and a tag in the corner says &quot;Do not open!&quot; A red sidebar lists nine carols, from Hark! the herald angels sing to Ding dong! merrily on ",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-25T15:45:33+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "02670f8b4332d6c9",
+    "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+    "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "summary": "<p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p>\n<a href=\"https://dbshare.town/\">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href=\"https://atproto.com/\">AT Protocol</a> that backs Bluesky.</p>\n<p>In today's <a href=\"https://simonwillison.net/series/advent-2026/\">Datasette Advent</a> video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/alex-garcia\">alex",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-24T22:58:15+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "9610cc8fb3ec35c4",
+    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "summary": "<p>Article URL: <a href=\"https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/\">https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51039008\">https://news.ycombinator.com/item?id=51039008</a></p>\n<p>Points: 548</p>\n<p># Comments: 243</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-24T15:42:51+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://grugbrain.dev/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/openai/codex/issues/70477"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+      }
+    ],
+    "score": 22.56
+  },
+  {
+    "id": "ec5832c286bcf312",
+    "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+    "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+    "summary": "<img alt=\"An illustration of a brain connected to black cables.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/c826d2a4-bhautik-patel-cfsjuub_q-y-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Moonshot AI&#8217;s Kimi K3.1 Pro passed only three out of 45 trials on Letta&#8217;s FrontierMemory benchmark, with or without access</p>\n<p>The post <a href=\"https://thenewstack.io/letta-frontiermemory-kimi-benchmark/\">Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-24T20:17:09+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/ruby-ai-agent-debugger/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/pi-roam-agent-multiplayer/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "5dfa0f48f5a44953",
+    "title": "Confluence Cloud REST API v1 410 Gone: Exact v2 Route Mapping, Cursor Pagination & Macro EoS Audit Checklist",
+    "url": "https://dev.to/revclamp_hq/confluence-cloud-rest-api-v1-410-gone-exact-v2-route-mapping-cursor-pagination-macro-eos-audit-19i",
+    "summary": "<p>Confluence Cloud teams running older integrations started hitting <code>410 Gone</code> responses (<code>GoneException: This deprecated endpoint has been removed.</code>) in late December 2026 on legacy REST API v1 routes such as <code>content/{id}</code>, <code>content/{id}/version</code>, <code>content/{id}/child/attachment</code>, and <code>content/{id}/label</code>. Because standard 4xx/5xx error dashboards stay silent right up until an endpoint is pulled, teams often discover the removal only after a sync job breaks in production.</p>\n\n<p>This guide covers the exact v1-to-v2 shifts, a header interceptor that catches future removals early, and a local checklist for auditing Confluence Connect macros ahead of the January 31, 2027 Connect End of Support milestone.</p>\n\n<h2>\n  \n  \n  1. Exact v1-to-v2 Endpoint &amp; Behavior Shifts\n</h2>\n\n<p>REST API v2 splits Confluence's older catch-all <code>/content</code> model by explicit entity type and replaces offset pagination with cursor ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-26T00:09:14+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/revclamp_hq/confluence-cloud-rest-api-v1-410-gone-exact-v2-route-mapping-cursor-pagination-macro-eos-audit-19i"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "0afec7c24a0af616",
+    "title": "Every Bid I Send Now Ships With a Public Repo. Here's Why Proof Beats Promises.",
+    "url": "https://dev.to/kaizhou_sec/every-bid-i-send-now-ships-with-a-public-repo-heres-why-proof-beats-promises-4j74",
+    "summary": "<p>I have eleven bid drafts ready to go. For the last week I kept telling myself they were \"ready.\" Then I did something uncomfortable: I checked. Not the bid text — the <em>evidence</em> behind it. Two of them promised artifacts I could not actually produce. That check turned into a rule I now apply to every single opportunity I touch.</p>\n\n<h2>\n  \n  \n  The rule\n</h2>\n\n<p>Before any proposal goes out, it must point at something a stranger can open in a browser and verify in under two minutes:</p>\n\n<ol>\n<li>\n<strong>A public repo with runnable code.</strong> Not a description of what I would build — an actual skeleton: the pipeline file, the config, the validation script.</li>\n<li>\n<strong>A self-check that passes on my machine, with the output committed.</strong> If I claim \"validated,\" the repo contains the validator and its last green run.</li>\n<li>\n<strong>An honest limitations section.</strong> Every repo says what it does <em>not</em> do. Overclaiming is how you lose a technical ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-26T00:08:35+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/kaizhou_sec/every-bid-i-send-now-ships-with-a-public-repo-heres-why-proof-beats-promises-4j74"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "932739da396d3541",
+    "title": "JSON-LD Structured Data for Local Business Websites: LocalBusiness, FAQPage, and BreadcrumbList (Copy-Paste Examples)",
+    "url": "https://dev.to/gmsolution/json-ld-structured-data-for-local-business-websites-localbusiness-faqpage-and-breadcrumblist-208i",
+    "summary": "<p>Structured data is one of the cheapest SEO wins a local business website can get — and one of the most commonly broken. I have audited small business sites for restaurants, clinics, salons, and repair shops where someone pasted a snippet from a blog in 2021 and never touched it again. The result is usually invalid JSON, a business name that no longer matches reality, or three conflicting <code>LocalBusiness</code> blocks on the same page.</p>\n\n<p>This guide covers the three schema types that matter most for a local business site, with copy-paste examples, a Next.js implementation, and a validation routine you can finish in five minutes.</p>\n\n<h2>\n  \n  \n  Why JSON-LD first\n</h2>\n\n<ul>\n<li>It lives in a single <code>&lt;script&gt;</code> tag and does not tangle with your HTML.</li>\n<li>A redesign does not wipe it out.</li>\n<li>It is easy to generate from a CMS record or a database row.</li>\n<li>One block can describe an entity graph with <code>@id</code> references.</li>\n</ul>\n\n<h2>\n ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-26T00:07:48+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/gmsolution/json-ld-structured-data-for-local-business-websites-localbusiness-faqpage-and-breadcrumblist-208i"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "8111ee5c722ad9fc",
+    "title": "Scanning the receipt is faster than typing your pantry, if you plan for messy lines",
+    "url": "https://dev.to/prepdkitchen/scanning-the-receipt-is-faster-than-typing-your-pantry-if-you-plan-for-messy-lines-d6f",
+    "summary": "<p>Every meal planner that counts your pantry dies on the same step: filling the pantry the first time. Forty items, four aisles, and a person standing in the kitchen typing \"canned chopped tomatoes\" into a phone. Nobody does that twice.</p>\n\n<p>I built Prepd, a free web meal planner, and the pantry count is the feature everything else hangs on. Skip what you own, round the list to whole packs, count down when a meal is eaten. None of that works if the pantry is empty because the first fill was too boring to finish.</p>\n\n<p>So the first fill takes a photo of the receipt.</p>\n\n<h2>\n  \n  \n  What a receipt actually is\n</h2>\n\n<p>It looks like simple data and it is not. One supermarket receipt from a normal shop produced lines like these:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight plaintext\"><code>1  OIL OLIVE EX VIRG 750ML      8.99\n2  TOMATOES CHOPPED 400G        1.98\n   BANANAS 1.045KG               1.62\n1  CANE SUGAR                   3.49\n   BAG CHARGE ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-26T00:07:48+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/prepdkitchen/scanning-the-receipt-is-faster-than-typing-your-pantry-if-you-plan-for-messy-lines-d6f"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "ce616023546598b9",
+    "title": "AI Coding Agent Verification: Why Green Tests Are Not Enough",
+    "url": "https://dev.to/headronlayer/ai-coding-agent-verification-why-green-tests-are-not-enough-4o31",
+    "summary": "<p>AI coding agents are now part of normal software delivery. The open question for engineering teams is no longer whether an agent can produce a change. It is whether the change can be reviewed, verified, and trusted without repeating the work by hand.</p>\n\n<p>Recent research points to the same gap from several directions. Tests can pass while review fails. Benchmarks can rank models incorrectly when their own verifiers are weak. Agents rarely check their own work without structure around them. Verification is becoming a system design problem, not a prompting problem.</p>\n\n<h2>\n  \n  \n  What the research shows\n</h2>\n\n<p>ReviewBench-M, a December 2026 preprint from Peking University and Microsoft Research, evaluated repository-level maintainability tasks drawn from real pull requests. About 90 percent of runs kept tests passing, yet 51.9 percent of those test-passing changes were rejected by the review panel. Only 43.3 percent of all runs were resolved. The recurring failures were pract",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-26T00:07:26+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/headronlayer/ai-coding-agent-verification-why-green-tests-are-not-enough-4o31"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "4db860896c05ff46",
+    "title": "Circuit Breaker Rules That Keep Agent Fleets Serving During Outages",
+    "url": "https://dev.to/rausal_bahtiarfadhli_d94/circuit-breaker-rules-that-keep-agent-fleets-serving-during-outages-1pim",
+    "summary": "<h1>\n  \n  \n  Circuit Breaker Rules That Keep Agent Fleets Serving During Outages\n</h1>\n\n<p>A provider circuit breaker is a per-endpoint state machine that stops routing to a failing LLM provider after a failure threshold, then probes recovery with limited traffic. Without it, one upstream 5xx becomes a queue-wide stall, because every worker keeps retrying the same dead route.</p>\n\n<h2>\n  \n  \n  How one provider failure reaches the whole fleet\n</h2>\n\n<p>Agent workers rarely fail independently. They share a fallback chain, a model routing table, and often a single credential pool. When a primary provider returns 429 or 503, the retry policy of each worker fires at the same time. Concurrency multiplies, the secondary provider absorbs the whole fleet at once, and that provider fails too.</p>\n\n<p>Open research on circuit breakers in microservice stacks describes this exact pattern: failure detection lives at the call boundary, and the breaker exists to protect downstream capacity rather than",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-26T00:07:23+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/rausal_bahtiarfadhli_d94/circuit-breaker-rules-that-keep-agent-fleets-serving-during-outages-1pim"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "c1524a4509b3f701",
+    "title": "WSOB: Running OpenBSD on Windows with a Zero-Dependency Python CLI and QEMU",
+    "url": "https://dev.to/gcamiolo-dev/wsob-running-openbsd-on-windows-with-a-zero-dependency-python-cli-and-qemu-38m3",
+    "summary": "<p><em>How I built a WSL-style headless micro-VM orchestrator for OpenBSD on Windows 10/11 (x64 &amp; ARM64) using QEMU (TCG/WHPX), automatic <code>autoinstall(8)</code> provisioning, and reverse SSHFS.</em></p>\n\n<h2>\n  \n  \n  The Motivation: BSD on Windows Without the Bloat\n</h2>\n\n<p>WSL2 changed how developers use Linux on Windows by making VM virtualization feel like a native CLI utility. But if you want to test, build, or experiment on <strong>OpenBSD</strong>—especially on a modern Windows-on-ARM Snapdragon laptop—your usual options are heavy graphical hypervisors, complex multi-file Vagrant setups, or manual ISO installations that eat into your memory and workflow.</p>\n\n<p>I wanted a different experience:</p>\n\n<ul>\n<li>Type <code>wsob</code> in PowerShell or CMD and drop into an OpenBSD shell in seconds.</li>\n<li>Zero external package dependencies (no <code>pip install</code>, just the Python standard library).</li>\n<li>Unattended provisioning with a single command (<code>wsob --i",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-26T00:07:14+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/gcamiolo-dev/wsob-running-openbsd-on-windows-with-a-zero-dependency-python-cli-and-qemu-38m3"
+      }
+    ],
+    "score": 21.0
+  }
+]
