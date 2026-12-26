@@ -196,6 +196,12 @@ def _call_groq(system_prompt, user_prompt, label="", max_tokens=6000, temperatur
             max_tokens=max_tokens,
         )
         content = response.choices[0].message.content
+        if not content or len(content.strip()) < 20:
+            # gpt-oss can spend the whole budget on reasoning and return an
+            # empty or stub answer ("{}" broke the 2026-12-25 edition);
+            # treat it as a provider failure so the next provider runs.
+            print(f"[WARN]  [{label}] Groq returned unusable content ({len(content or '')} chars)")
+            return None
         tokens = response.usage.total_tokens
         print(f"[OK] [{label}] Groq complete ({len(content)} chars, {tokens} tokens)")
         return content
