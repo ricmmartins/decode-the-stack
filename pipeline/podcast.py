@@ -418,7 +418,7 @@ def generate_podcast_script(synthesis_content, checkpoint_path=None):
         )
         accepted = None
         feedback = ""
-        for attempt in range(4):
+        for attempt in range(6):
             candidate = _call_llm(
                 prompt + feedback,
                 source,
@@ -430,7 +430,7 @@ def generate_podcast_script(synthesis_content, checkpoint_path=None):
             try:
                 candidate = _decode_script_section(_sanitize_script(candidate))
             except ValueError as error:
-                if attempt == 3:
+                if attempt == 5:
                     raise
                 feedback = (
                     f"\nThe previous draft was rejected: {error}. "
