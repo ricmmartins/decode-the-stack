@@ -185,7 +185,7 @@ Pedro: Let us look at the engineering trade-offs."""
             self.assertRaisesRegex(ValueError, "required 300-450"),
         ):
             podcast.generate_podcast_script(synthesis)
-        self.assertEqual(call.call_count, 4)
+        self.assertEqual(call.call_count, 6)
 
     def test_final_section_adapts_to_prior_lengths_without_weakening_total(self):
         synthesis = "\n\n".join(f"### Story {i}\nVerified reporting." for i in range(6))
@@ -224,12 +224,12 @@ Pedro: Let us look at the engineering trade-offs."""
             with (
                 patch.dict("sys.modules", {"synthesize": synthesize}),
                 patch.object(synthesize, "_call_llm", side_effect=[
-                    *[self.dialogue(380)] * 3, *[self.dialogue(467)] * 4,
+                    *[self.dialogue(380)] * 3, *[self.dialogue(467)] * 6,
                 ]) as call,
                 self.assertRaisesRegex(ValueError, "section 4.*467.*300-450"),
             ):
                 podcast.generate_podcast_script(synthesis, checkpoint)
-            self.assertEqual(call.call_count, 7)
+            self.assertEqual(call.call_count, 9)
             self.assertEqual(len(json.loads(checkpoint.read_text())["sections"]), 3)
             with (
                 patch.dict("sys.modules", {"synthesize": synthesize}),
@@ -321,7 +321,7 @@ Pedro: Let us look at the engineering trade-offs."""
             self.assertRaisesRegex(ValueError, "unrecognized dialogue line"),
         ):
             podcast.generate_podcast_script(synthesis)
-        self.assertEqual(call.call_count, 4)
+        self.assertEqual(call.call_count, 6)
 
     def test_tts_fallback_restarts_entire_three_host_episode(self):
         def partial_openai(segments, directory):
