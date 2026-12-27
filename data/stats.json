@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-26T18:12:49.157532+00:00",
+  "updated_at": "2026-12-27T18:36:36.320771+00:00",
   "configured_feeds": 242,
-  "editions_published": 54,
-  "headlines_published": 2221,
+  "editions_published": 55,
+  "headlines_published": 2234,
   "sources_credited": 118,
-  "latest_edition_date": "2026-12-26",
-  "latest_headlines": 20,
+  "latest_edition_date": "2026-12-27",
+  "latest_headlines": 13,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 533
+      "headlines": 535
     },
     {
       "name": "InfoQ",
-      "headlines": 197
+      "headlines": 200
     },
     {
       "name": "The Hacker News",
@@ -32,12 +32,12 @@
       "headlines": 132
     },
     {
-      "name": "Simon Willison",
-      "headlines": 71
+      "name": "Real Python",
+      "headlines": 74
     },
     {
-      "name": "Real Python",
-      "headlines": 69
+      "name": "Simon Willison",
+      "headlines": 73
     },
     {
       "name": "The Verge - Tech",
@@ -356,6 +356,10 @@
       "headlines": 2
     },
     {
+      "name": "Wix Engineering",
+      "headlines": 2
+    },
+    {
       "name": "Airbnb Engineering",
       "headlines": 1
     },
@@ -474,16 +478,12 @@
     {
       "name": "Wise Engineering",
       "headlines": 1
-    },
-    {
-      "name": "Wix Engineering",
-      "headlines": 1
     }
   ],
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1686
+      "headlines": 1697
     },
     {
       "name": "Security",
@@ -491,7 +491,7 @@
     },
     {
       "name": "AI/ML",
-      "headlines": 128
+      "headlines": 130
     },
     {
       "name": "Cloud",
@@ -503,11 +503,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-27",
-      "headlines": 49,
-      "sources": 25
-    },
     {
       "date": "2026-11-28",
       "headlines": 50,
@@ -652,6 +647,11 @@
       "date": "2026-12-26",
       "headlines": 20,
       "sources": 7
+    },
+    {
+      "date": "2026-12-27",
+      "headlines": 13,
+      "sources": 5
     }
   ]
 }

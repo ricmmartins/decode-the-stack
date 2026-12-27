@@ -1,0 +1,478 @@
+[
+  {
+    "id": "fabddf131394ce67",
+    "title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+    "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/types-make-agents-no-better/en/headerimage/generatedHeaderImage-1798329026199.jpg\" /><p>Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not extend beyond the studied samples, it encourages developers to contrast their assumptions regarding coding agents with the available evidence.</p> <i>By Bruno Couriol</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-27T00:40:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 19.98
+  },
+  {
+    "id": "b878bde7a586deca",
+    "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
+    "url": "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/claude-local-machine/en/headerimage/claude-1798269403127.jpeg\" /><p>Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root image only triggers a rebuild. Natili recommends extracting session outputs and configurations before removing the session disk.</p> <i>By Olimpiu Pop</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-27T06:06:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 19.64
+  },
+  {
+    "id": "1b676b8061366394",
+    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+    "summary": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p>\n<p>It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.</p>\n<p>Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/technical-debt\">technical-debt</a>, <a href=\"https://simonwillison.net/tags/hacker-news\">hacker-news</a>, <a href=\"https://simonwillison.",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-27T10:05:56+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "69d6410c6be0a4e8",
+    "title": "Wix Engineering Newsletter: December 2026 | Issue #94",
+    "url": "https://www.wix.engineering/post/wix-engineering-newsletter-december-2026-issue-94",
+    "summary": "Millions of businesses made discoverable by AI agents in a single day, a new image encoder trained on 136,000 web pages, isolated Kafka testing and engineering lessons from production: explore the December edition of the Wix Engineering newsletter. Read the full newsletter - Issue #94, December 27, 2026 Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production Assaf Jaffi and Avraham Rosenzweig explain how routing headers and commit-only consumer groups allow developers...",
+    "category": "dev",
+    "source_name": "Wix Engineering",
+    "published": "2026-12-27T11:34:12+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wix Engineering",
+        "url": "https://www.wix.engineering/post/wix-engineering-newsletter-december-2026-issue-94"
+      }
+    ],
+    "score": 17.98
+  },
+  {
+    "id": "e3c417662792c702",
+    "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+    "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered moving inference out of the JVM, replacing the Switchboard router with Lightbulb, and adding a Kubernetes backend for models too large for one eight-GPU node.</p> <i>By Andrew Hoblitzell</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-26T20:19:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 17.91
+  },
+  {
+    "id": "57b942391f1023f4",
+    "title": "Plot With pandas: Python Data Visualization for Beginners",
+    "url": "https://realpython.com/pandas-plot-python/",
+    "summary": "Create a pandas plot to explore your data. Learn which plot types pandas offers and when to use histograms, scatter plots, bar charts, and pie plots.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-27T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/pandas-plot-python/"
+      }
+    ],
+    "score": 17.49
+  },
+  {
+    "id": "320ee1e5dd492fa7",
+    "title": "MCP vs API Calls: Which Should You Use for Python LLM Apps?",
+    "url": "https://realpython.com/mcp-vs-api/",
+    "summary": "MCP vs API calls: build one Python tool, integrate it both ways, and compare. Learn what each approach costs and when an MCP server pays for itself.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-27T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/mcp-vs-api/"
+      }
+    ],
+    "score": 17.48
+  },
+  {
+    "id": "381bc423d25f2d15",
+    "title": "Generative Adversarial Networks: Build Your First Models",
+    "url": "https://realpython.com/generative-adversarial-networks/",
+    "summary": "Learn how generative adversarial networks work, then build your first GAN models in PyTorch, from a toy 2D example to handwritten digit images.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-27T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/generative-adversarial-networks/"
+      }
+    ],
+    "score": 17.43
+  },
+  {
+    "id": "e10cdc03cd2e18cc",
+    "title": "Flask Project Structure: Build a Scalable Web App",
+    "url": "https://realpython.com/flask-project/",
+    "summary": "Set up a scalable Flask project structure for your Python web app using packages, an application factory, blueprints, and Jinja templates.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-27T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/flask-project/"
+      }
+    ],
+    "score": 17.38
+  },
+  {
+    "id": "a5409d775bc6071d",
+    "title": "Python Polars: A Lightning-Fast DataFrame Library",
+    "url": "https://realpython.com/polars-python/",
+    "summary": "Learn how Polars, a lightning-fast DataFrame library for Python, uses expressions, contexts, and lazy queries to process large datasets.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-27T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/polars-python/"
+      }
+    ],
+    "score": 17.36
+  },
+  {
+    "id": "6726c56b0396d85c",
+    "title": "Python AI: How to Build a Neural Network & Make Predictions",
+    "url": "https://realpython.com/python-ai-neural-network/",
+    "summary": "Build a Python neural network from scratch as an introduction to AI. Train it on a dataset and use it to make accurate predictions.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-27T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-ai-neural-network/"
+      }
+    ],
+    "score": 17.31
+  },
+  {
+    "id": "9922d95f9f77110b",
+    "title": "How to Build a Python GUI Application With wxPython",
+    "url": "https://realpython.com/python-gui-with-wxpython/",
+    "summary": "Build a cross-platform Python GUI with wxPython in this tutorial, from buttons and sizers to a working MP3 tag editor application.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-27T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-gui-with-wxpython/"
+      }
+    ],
+    "score": 17.3
+  },
+  {
+    "id": "4d34c7311b370999",
+    "title": "Emacs: The Best Python Editor?",
+    "url": "https://realpython.com/emacs-the-best-python-editor/",
+    "summary": "Install and configure Emacs for Python development, then write, run, test, and debug your Python code without leaving the editor.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-27T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/emacs-the-best-python-editor/"
+      }
+    ],
+    "score": 17.29
+  },
+  {
+    "id": "6e34544b7e5ccde7",
+    "title": "If using Opus 5.6, check your projects and skills with a different provider",
+    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "summary": "<p>Article URL: <a href=\"https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/\">https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51062162\">https://news.ycombinator.com/item?id=51062162</a></p>\n<p>Points: 612</p>\n<p># Comments: 318</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-26T15:33:02+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+      }
+    ],
+    "score": 17.02
+  },
+  {
+    "id": "499fff0e4093ee39",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+    "url": "https://chunkofcoal.com/posts/gpu-json/",
+    "summary": "<p><a href=\"https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-27T16:49:14+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://chunkofcoal.com/posts/gpu-json/"
+      }
+    ],
+    "score": 16.97
+  },
+  {
+    "id": "4ab72a2258b37488",
+    "title": "\"Goodbye, World!\" A funeral for coding",
+    "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+    "summary": "<p><a href=\"https://lobste.rs/s/ztcmo5/goodbye_world_funeral_for_coding\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-27T13:49:48+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/"
+      }
+    ],
+    "score": 16.89
+  },
+  {
+    "id": "0ce06a5851c770c3",
+    "title": "ARMing Java: digging into an obscure hardware JVM",
+    "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+    "summary": "<p><a href=\"https://lobste.rs/s/vbndef/arming_java_digging_into_obscure\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-27T18:09:04+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://fractalfir.github.io/generated_html/jazelle.html"
+      }
+    ],
+    "score": 16.89
+  },
+  {
+    "id": "78cc71c95da51eac",
+    "title": "Windows 3.1 source code leaked",
+    "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+    "summary": "<p><a href=\"https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-27T16:16:47+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/"
+      }
+    ],
+    "score": 16.87
+  },
+  {
+    "id": "e8161f9dc5014ae4",
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "summary": "<p>Article URL: <a href=\"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063954\">https://news.ycombinator.com/item?id=51063954</a></p>\n<p>Points: 213</p>\n<p># Comments: 92</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-26T17:35:31+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+      }
+    ],
+    "score": 16.61
+  },
+  {
+    "id": "0e8528c427a3975d",
+    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "summary": "<p>Article URL: <a href=\"https://github.com/CyberTofue/Superintelligence-1\">https://github.com/CyberTofue/Superintelligence-1</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51062125\">https://news.ycombinator.com/item?id=51062125</a></p>\n<p>Points: 243</p>\n<p># Comments: 158</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-26T15:29:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/CyberTofue/Superintelligence-1"
+      }
+    ],
+    "score": 16.02
+  },
+  {
+    "id": "3f5aa41f5808816c",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "summary": "",
+    "category": "ai",
+    "source_name": "DeepMind Blog",
+    "published": "2026-12-27T14:50:31+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "DeepMind Blog",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "921431eabfb03831",
+    "title": "It’s Official. I’m a Widget Guy Now",
+    "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+    "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+    "category": "news",
+    "source_name": "Wired",
+    "published": "2026-12-27T10:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/"
+      }
+    ],
+    "score": 14.53
+  },
+  {
+    "id": "841fd41c744e183d",
+    "title": "Quiz: SimPy: Simulating Real-World Processes With Python",
+    "url": "https://realpython.com/quizzes/simpy-simulating-with-python/",
+    "summary": "Test your SimPy skills. Model resources, processes, and arrivals in Python, then tune the parameters to cut wait times in a simulated system.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-27T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/simpy-simulating-with-python/"
+      }
+    ],
+    "score": 14.41
+  },
+  {
+    "id": "ad987596d1938c82",
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-26T21:30:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      }
+    ],
+    "score": 14.08
+  },
+  {
+    "id": "9255064874b404d9",
+    "title": "Endings and Beginnings",
+    "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+    "summary": "<p>Looking back at this year, I was very wrong.  In January I was convinced that\nmodels had peaked and that we had already seen most of the change they would\nbring to software engineering.</p>\n<p>It felt this way because the way we wrote software throughout most of 2026 was\nmore or less the same and the code we produced looked similar too.  But the\nshift in capabilities of the models has fundamentally changed my view of the\nworld.  If I look at what models do today versus what they did a year ago, it&#8217;s\nclear that profound changes are happening to our industry.</p>\n<h2>New Bottlenecks</h2>\n<p>At the beginning of the year <a href=\"/2026/2/13/the-final-bottleneck/\">I wrote about</a>\nhow humans are now the bottleneck.  I&#8217;m ending the year realizing that&#8217;s no\nlonger true, because we are increasingly <a href=\"/2026/6/23/the-coming-loop/\">leaving the\nloop</a>.  What holds us back\nnow are our inefficient systems.  I cannot tell you how many times I entered a\nroom in the last ",
+    "category": "dev",
+    "source_name": "Armin Ronacher",
+    "published": "2026-12-27T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Armin Ronacher",
+        "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"
+      }
+    ],
+    "score": 14.0
+  },
+  {
+    "id": "cdd01b87852e4db5",
+    "title": "Asahi Linux Progress Report: Linux 7.4",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "summary": "<p><a href=\"https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-27T09:33:17+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
+      }
+    ],
+    "score": 13.94
+  },
+  {
+    "id": "db2848ab0fea2439",
+    "title": "Rust’s LLM policy doesn’t work",
+    "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+    "summary": "<p><a href=\"https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-27T08:19:01+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/"
+      }
+    ],
+    "score": 13.87
+  },
+  {
+    "id": "a8ffac40b8632dde",
+    "title": "conflagrate.software",
+    "url": "https://conflagrate.software",
+    "summary": "<p><a href=\"https://lobste.rs/s/v3eafa/conflagrate_software\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-27T10:43:16+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://conflagrate.software"
+      }
+    ],
+    "score": 13.77
+  }
+]
