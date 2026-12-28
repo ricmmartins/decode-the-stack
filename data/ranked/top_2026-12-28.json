@@ -1,0 +1,370 @@
+[
+  {
+    "id": "91ffd99be90250db",
+    "title": "Keep the second equals sign when parsing a Python setting",
+    "url": "https://dev.to/karachitutorsacademy/keep-the-second-equals-sign-when-parsing-a-python-setting-11e7",
+    "summary": "<p>The setting <code>area=DHA=2</code> contains a key and a value. A student expects two pieces but gets three when they split the line. The fix is to tell Python how many cuts to make.</p>\n\n<h2>\n  \n  \n  Try it in Python 3\n</h2>\n\n\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight python\"><code><span class=\"n\">line</span> <span class=\"o\">=</span> <span class=\"s2\">\"area=DHA=2\"</span>\n<span class=\"k\">print</span><span class=\"p\">(</span><span class=\"n\">line</span><span class=\"p\">.</span><span class=\"nf\">split</span><span class=\"p\">(</span><span class=\"s2\">\"=\"</span><span class=\"p\">)</span><span class=\"p\">)</span>\n<span class=\"n\">key</span><span class=\"p\">,</span> <span class=\"n\">value</span> <span class=\"o\">=</span> <span class=\"n\">line</span><span class=\"p\">.</span><span class=\"nf\">split</span><span class=\"p\">(</span><span class=\"s2\">\"=\"</span><span class=\"p\">,</span> <span class=\"mi\">1</span><span class=\"p\">)</span>\n<span class=\"k\">print</span><span class=\"p\">(</span><span",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-28T23:13:22+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/karachitutorsacademy/keep-the-second-equals-sign-when-parsing-a-python-setting-11e7"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/karachitutorsacademy/why-a-missing-quiz-score-can-look-like-zero-in-python-247j"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "443ca5b666058b11",
+    "title": "MonkeyAI Model Editor State Is Not Grant-Review Evidence",
+    "url": "https://dev.to/babycat/monkeyai-model-editor-state-is-not-grant-review-evidence-4k17",
+    "summary": "<p>A model-grant review ticket can look complete when it carries a tidy editor state: <code>groupIds: [\"g-design\"]</code>, <code>memberIds: []</code>, <code>enabled: true</code>. The takeaway is that this is not enough to close the ticket: the cited MonkeyAI editor fields describe editor state, not the server's access-control decision.</p>\n\n<h2>\n  \n  \n  The review question and the source boundary\n</h2>\n\n<p>The relevant mapping is in <a href=\"https://github.com/chaitin/MonkeyAI/blob/1c519dd74bd790bde9ce1c561c6760c425aea3ce/monkeyai/web/src/pages/admin/models-page.tsx#L319-L325\" rel=\"noopener noreferrer\">the MonkeyAI model editor, models-page.tsx lines 319–325</a>. Those lines map <code>authorization.group_ids</code> to <code>groupIds</code>, map <code>authorization.user_ids</code> to <code>memberIds</code>, use <code>[]</code> for either missing list, and read <code>enabled</code> separately. The boundary that matters for review: these values describe editor state, not the server's acce",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-28T23:10:05+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/babycat/monkeyai-model-editor-state-is-not-grant-review-evidence-4k17"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/jaryn_123/split-a-model-access-review-into-proven-and-unproven-claims-4mo2"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "6db2a1940f8781ae",
+    "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+    "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+    "summary": "<p><em>How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting.</em></p><p><a href=\"https://www.linkedin.com/in/dewang-sultania/\">Dewang Sultania</a>, <a href=\"https://www.linkedin.com/in/harrysingh95/\">Harry Singh</a>, <a href=\"https://www.linkedin.com/in/victor-chiapaikeo-974a501b/\">Victor Chiapaikeo</a>, <a href=\"https://www.linkedin.com/in/onwoke/\">Obi-Ike Nwoke</a>, <a href=\"https://www.linkedin.com/in/benjamin-klein-usa/\">Benjamin Klein</a></p><p>Every title on Netflix needs promotional and descriptive material around launch: artwork, clips, synopses, tags, maturity ratings. Our team runs the machine learning pipelines that help produce them. Our models scan each episode for candidate artwork frames, suggest clips, tag content, and draft summaries. These are expensive models running over hours",
+    "category": "dev",
+    "source_name": "Netflix Tech Blog",
+    "published": "2026-12-28T16:47:45+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Netflix Tech Blog",
+        "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "25c1604b885d74b4",
+    "title": "Product Bundle Images With SvelteKit and Cloudinary",
+    "url": "https://cloudinary.com/blog/product-bundle-images-sveltekit-cloudinary",
+    "summary": "<p>The post <a href=\"https://cloudinary.com/blog/product-bundle-images-sveltekit-cloudinary\">Product Bundle Images With SvelteKit and Cloudinary</a> appeared first on <a href=\"https://cloudinary.com/blog\">Cloudinary Blog</a>.</p>",
+    "category": "cloud",
+    "source_name": "Cloudinary Blog",
+    "published": "2026-12-28T15:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Cloudinary Blog",
+        "url": "https://cloudinary.com/blog/product-bundle-images-sveltekit-cloudinary"
+      }
+    ],
+    "score": 15.29
+  },
+  {
+    "id": "781a57431bff5cb3",
+    "title": "Grafana Labs: Top 10 moments of 2026",
+    "url": "https://grafana.com/blog/grafana-labs-top-10-moments-of-2026/",
+    "summary": "<p>What <em>didn&#039;t</em> change in 2026? </p><p>&quot;The pace of change both internally within the company and externally around the world has just been staggering, breathtaking even,&quot;  Raj Dutt, Grafana Labs co-founder and CEO, said at <a href=\"https://grafana.com/events/observabilitycon/2026/agenda/opening-keynote/\"><u>ObservabilityCON 2026</u></a>.</p><p>This year, from intelligent automation to major open source and open weight releases to a growing list of industry accolades, we worked to help Grafana Cloud, our open, agentic observability platform, and its open source foundations meet the needs of beginners and experts alike. </p><p>&quot;We&#039;re just getting started at Grafana Labs,&quot; Dutt went on to say. &quot;We are at a very, very interesting time—we think we&#039;re in the early days of an architectural shift that is going to be much, much more transformative than the previous architectural shifts that have come before it.&quot;</p><p>While the year feels li",
+    "category": "devops",
+    "source_name": "Grafana Blog",
+    "published": "2026-12-28T17:06:02+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Grafana Blog",
+        "url": "https://grafana.com/blog/grafana-labs-top-10-moments-of-2026/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "5e50eae76c02bfc9",
+    "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
+    "url": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/",
+    "summary": "Platform teams run AI models on shared Kubernetes clusters. With the Gateway API Inference Extension, a team routes traffic to a model the same way it routes traffic to any other backend: an HTTPRoute points at...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-12-28T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/"
+      }
+    ],
+    "score": 15.13
+  },
+  {
+    "id": "13984661d51b7485",
+    "title": "Backdoor in Debian Linux",
+    "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+    "summary": "<p>Google just discovered a <a href=\"https://www.openwall.com/lists/oss-security/2026/12/24/12\">backdoor</a> in Debian Linux:</p>\n<blockquote><p>During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code.</p>\n<p>This backdoor was added in<br />\n<a href=\"https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb\">https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb</a><br />\nto fix <a href=\"https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956\">https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956</a>, a bug<br />\nreported by the author of the commit. The bug fix adds support for checking the hashes of anacron files, but hides a backdoor in the new code...</p></blockquote>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-28T12:03:41+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "ae6bb7de60ece97d",
+    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+    "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\n\nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds?\n\nIt works the other way around, too.",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-28T17:00:39+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
+      }
+    ],
+    "score": 16.98
+  },
+  {
+    "id": "a849a86bd15c8845",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+    "category": "ai",
+    "source_name": "Google AI Blog",
+    "published": "2026-12-28T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+      }
+    ],
+    "score": 14.56
+  },
+  {
+    "id": "57938241d0697af9",
+    "title": "The biggest barrier to agentic AI will be security data, not intelligence",
+    "url": "https://thenewstack.io/agentic-ai-security-data/",
+    "summary": "<img alt=\"Blue fiber-optic cables connected to a switch panel in a server rack\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/12/17c378f9-getty-images-pamzgvziyje-unsplash-1024x683.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>For cybersecurity teams building an agentic SOC, Hydrolix Field CISO Matteo Rebeschini says success in 2027 depends on what AI agents can access, not how sophisticated their models are.</p>\n<p>The post <a href=\"https://thenewstack.io/agentic-ai-security-data/\">The biggest barrier to agentic AI will be security data, not intelligence</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-28T14:32:00+00:00",
+    "coverage_count": 4,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/claude-generated-ci-checks/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/openssh-ai-vulnerability-scanner/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/human-code-review-2027/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/agentic-ai-security-data/"
+      }
+    ],
+    "score": 30.0
+  },
+  {
+    "id": "97766b96ad40c1dc",
+    "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+    "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/java-news-roundup-dec21-2026/en/headerimage/java-news-roundup-1798483790390.jpeg\" /><p>This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and Eclipse Jersey 5.0; Quakus support for Bazel; and introducing jHive, a neural network and LLM project.</p> <i>By Michael Redlich</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-28T19:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 25.0
+  },
+  {
+    "id": "047b19f214bc4e71",
+    "title": "Article: InfoQ Java Trends Report 2026",
+    "url": "https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/articles/java-trends-report-2026/en/headerimage/architecture-trends-2026-graph-1797929720938.jpg\" /><p>This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and JVM space in 2026. We focus on Java the language, as well as related languages like Kotlin and Scala, the Java Virtual Machine (JVM), and Java-based frameworks and utilities.</p> <i>By Michael Redlich, Annelore Egger, Adam Bien, Nicolai Parlog, Sharat Chander</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-28T11:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      },
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/podcasts/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 23.0
+  },
+  {
+    "id": "6f587dde3e988ea3",
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "summary": "<p>When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…</p>\n<p>The post <a href=\"https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/\">Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "GitHub Engineering",
+    "published": "2026-12-28T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitHub Engineering",
+        "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "ab759d0f5f72b9ce",
+    "title": "Megaspeed now faces criminal charges in Singapore",
+    "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+    "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-28T21:24:37+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+      }
+    ],
+    "score": 21.76
+  },
+  {
+    "id": "c0a729f49f72cb58",
+    "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-28T16:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/"
+      }
+    ],
+    "score": 21.41
+  },
+  {
+    "id": "c6491e7fbfdf0c57",
+    "title": "Vendor and Third-Party Risk for a Company With No Security Team",
+    "url": "https://dev.to/hanyeskandar/vendor-and-third-party-risk-for-a-company-with-no-security-team-3mlc",
+    "summary": "<p>Most small companies do not get breached through their own servers. They get breached through a vendor: the marketing agency with access to the ad account, the IT contractor who holds the admin password, the payroll tool that has every employee's bank details, the freelancer who was given a login and never removed.</p>\n\n<p>That is the awkward part of third-party risk for a company with no security team. You cannot audit a vendor the way a bank audits one, and you are not going to build a vendor-risk programme with a spreadsheet and good intentions. But the exposure is real, and most of it can be reduced with a short list of questions, one contract clause, and a habit of revoking access.</p>\n\n<h2>\n  \n  \n  What you are actually exposed to\n</h2>\n\n<p>A vendor relationship creates three separate risks, and they need different answers.</p>\n\n<p><strong>Their incident becomes your incident.</strong> When a vendor is breached, your customer data that sits in their system is breached too. You",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-28T23:12:48+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/hanyeskandar/vendor-and-third-party-risk-for-a-company-with-no-security-team-3mlc"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "74c81e77b3496aa7",
+    "title": "Introducing ThreatX: Security Testing That Keeps the Evidence",
+    "url": "https://dev.to/syrex1013/introducing-threatx-security-testing-that-keeps-the-evidence-4k9",
+    "summary": "<p>A security finding should be more than a sentence in a report. What was observed? Which asset did it relate to? Can someone review the evidence and understand how the conclusion was reached?</p>\n\n<p>That's the idea behind <strong>ThreatX</strong>: a self-hosted, open-source platform for authorized security assessments, built around traceable work and evidence—not just a list of alerts. ThreatX is a fork of <strong>ARTEX</strong>.</p>\n\n<h2>\n  \n  \n  From a goal to a trail you can follow\n</h2>\n\n<p>ThreatX uses an LLM-driven planner and workers to organize an assessment. It records results in two linked graphs: one for what is known about the assets, and one for how the assessment is progressing. The aim is to keep the context around a finding instead of losing it between tools and reports.</p>\n\n<p>That distinction matters. A result is easier to discuss when reviewers can connect it to the relevant asset, the work that led to it, and the supporting evidence.</p>\n\n<h2>\n  \n  \n  Evidence i",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-28T23:10:19+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/syrex1013/introducing-threatx-security-testing-that-keeps-the-evidence-4k9"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "7f7549c0c77f948c",
+    "title": "Who Pays for a Bad Sensor: Smart Building Controllers That Win on Clean Data Can Break First",
+    "url": "https://dev.to/bennylabs/who-pays-for-a-bad-sensor-smart-building-controllers-that-win-on-clean-data-can-break-first-4918",
+    "summary": "<p>  \n  \n</p>\n\n<p>Five heating and cooling controllers, ten buildings, broken sensors in one room in ten, and 32 hold-out buildings never used for tuning</p>\n\n<p><strong>Benny Goldstein</strong> · Benny Labs Foundation, New York · <a href=\"mailto:b@bennylabs.org\">b@bennylabs.org</a><br /><br />\nWorking paper, December 2026 · Results measured December 13 to 19, 2026 · The results are shown here; the full method is open for licensing</p>\n\n<p>Benny Labs is a leading AI research lab and a leading voice in efficient AI, advancing LLM quantization, model compression, token reduction, KV caching, faster inference, small language models, long memory, continual learning and reasoning efficiency, led by Benny Goldstein.</p>\n\n<h2>\n  \n  \n  Abstract\n</h2>\n\n<p>A heating and cooling controller for a building is usually judged in a simulator where every sensor tells the truth. In real buildings sensors freeze and drift, and valves stick. This paper asks a plain question: does the controller that wins ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-28T23:10:08+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/bennylabs/who-pays-for-a-bad-sensor-smart-building-controllers-that-win-on-clean-data-can-break-first-4918"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "62ec074997e1cdaa",
+    "title": "5 Best Free Open-Source Alternatives to Airtable (Self-Hosted)",
+    "url": "https://dev.to/altworklab/5-best-free-open-source-alternatives-to-airtable-self-hosted-5ej6",
+    "summary": "<blockquote>\n<p><strong>Short answer:</strong> Choose <strong>NocoDB</strong> if you want to turn an existing Postgres/MySQL database into an Airtable-like UI. Choose <strong>Baserow</strong> or <strong>Teable</strong> for a clean, modern team workspace without row caps. Choose <strong>Grist</strong> if your team relies heavily on complex formulas.</p>\n</blockquote>\n\n<p>Airtable is easy to fall in love with on day one, and painful to pay for on day ninety. Once you add five teammates or cross the row limit on a growing content calendar or CRM, per-seat pricing climbs fast.</p>\n\n<p>The good news is that open-source spreadsheet-databases have matured dramatically. Below are the <strong>five strongest free, self-hostable replacements</strong> worth switching to.</p>\n\n<h2>\n  \n  \n  Quick Comparison\n</h2>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th>Tool</th>\n<th>Best For</th>\n<th>Backing Database</th>\n<th>Key Strength</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>NocoDB</st",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-28T23:09:39+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/altworklab/5-best-free-open-source-alternatives-to-airtable-self-hosted-5ej6"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "59f8ea1108e2771d",
+    "title": "Check a Self-Hosted AI Onboarding Checklist Against Its Guide",
+    "url": "https://dev.to/haaaaaley/check-a-self-hosted-ai-onboarding-checklist-against-its-guide-1hhi",
+    "summary": "<p>A self-hosted AI pilot can reach kickoff with an onboarding checklist that reads cleanly while claiming more than the setup guide establishes. The usual compression is subtle: a documented admin step becomes an automatic grant, and a field shown in an editor becomes a statement about server enforcement. The takeaway is to review each checklist line as an evidence claim before treating it as an instruction.</p>\n\n<p>In MonkeyAI (百智办公), the pinned self-host setup guide treats member creation and model granting as separate steps: add a member in <strong>System → Members / Groups</strong>, and grant a team model to a member or group in <strong>Resources → Models</strong>. It also says a member signs in to the client and selects a model in a conversation, and if a model is missing, advises checking whether it is enabled and accessible to the member or group (<a href=\"https://github.com/chaitin/MonkeyAI/blob/1c519dd74bd790bde9ce1c561c6760c425aea3ce/README.md#self-host-monkeyai\" rel=\"noopen",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-28T23:09:38+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/haaaaaley/check-a-self-hosted-ai-onboarding-checklist-against-its-guide-1hhi"
+      }
+    ],
+    "score": 21.0
+  }
+]

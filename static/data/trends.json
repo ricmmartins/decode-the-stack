@@ -1,34 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-27",
-      "tags": {
-        "microsoft": 2,
-        "claude": 2,
-        "dotnet": 3,
-        "api": 2,
-        "github": 4,
-        "linux": 1,
-        "llm": 1,
-        "google": 3,
-        "docker": 2,
-        "containers": 2,
-        "laravel": 2,
-        "python": 3,
-        "django": 1,
-        "zero-day": 1,
-        "open-source": 1,
-        "llama": 1,
-        "amd": 1,
-        "nvidia": 3,
-        "nginx": 1,
-        "kotlin": 1,
-        "rust": 1,
-        "php": 1,
-        "openai": 1
-      }
-    },
-    {
       "date": "2026-11-28",
       "tags": {
         "chatgpt": 1,
@@ -1127,19 +1099,55 @@
         "containers": 1,
         "anthropic": 1
       }
+    },
+    {
+      "date": "2026-12-28",
+      "tags": {
+        "python": 13,
+        "github": 5,
+        "netflix": 1,
+        "grafana": 1,
+        "open-source": 5,
+        "observability": 1,
+        "kubernetes": 1,
+        "api": 5,
+        "google": 5,
+        "linux": 1,
+        "soc": 1,
+        "llm": 3,
+        "java": 2,
+        "kotlin": 1,
+        "nvidia": 1,
+        "postgresql": 1,
+        "mysql": 1,
+        "azure": 1,
+        "openai": 3,
+        "claude": 2,
+        "anthropic": 4,
+        "gemini": 2,
+        "aws": 1,
+        "meta": 1,
+        "php": 2,
+        "laravel": 1,
+        "javascript": 1,
+        "apple": 1,
+        "spring": 1,
+        "nginx": 1,
+        "django": 1
+      }
     }
   ],
   "top_tags": [
-    "github",
     "python",
+    "github",
     "claude",
     "api",
     "google",
     "open-source",
     "dotnet",
     "microsoft",
-    "nvidia",
     "anthropic",
+    "nvidia",
     "golang",
     "aws",
     "vercel",
@@ -1148,7 +1156,7 @@
     "rust",
     "gemini",
     "cve",
-    "linux",
-    "meta"
+    "meta",
+    "linux"
   ]
 }

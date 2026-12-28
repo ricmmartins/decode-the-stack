@@ -1,0 +1,516 @@
+[
+  {
+    "id": "7af9cbbbd2e782b5",
+    "title": "Come stimare in Python quanto dura un testo letto ad alta voce quando contare le parole sbaglia del 40%",
+    "url": "https://dev.to/bestaitools-it/come-stimare-in-python-quanto-dura-un-testo-letto-ad-alta-voce-quando-contare-le-parole-sbaglia-del-4a2f",
+    "summary": "<p>Leggi ad alta voce queste due frasi in inglese.</p>\n\n<blockquote>\n<p>It is not a big thing, but on a wet day it is a kind one.</p>\n\n<p>Maintenance responsibilities require systematic documentation and periodic verification.</p>\n</blockquote>\n\n<p>La prima ha 16 parole, la seconda 8. Con la stessa voce e la stessa impostazione, la prima dura 3,39 secondi e la seconda 5,66. Qualsiasi stima che divida il numero di parole per le parole al minuto sbaglia perfino l'ordine.</p>\n\n<p>Contando invece le sillabe, con i numeri prima scritti in lettere, l'errore medio su 20 frasi di prova è sceso dal 39,5% all'11,2%. Aggiungendo un costo per le virgole è arrivato al 7,7%. Non servono né un dizionario né pacchetti.</p>\n\n<h2>\n  \n  \n  Da dove viene il 39,5%\n</h2>\n\n<p>Il riferimento è Samantha, una voce di sistema di macOS, alla velocità predefinita: <code>say -o</code> scrive l'audio, <code>afinfo</code> ne riporta la durata. Tre frasi pronunciate una seconda volta sono risultate identiche al millis",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-28T23:09:28+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/bestaitools-it/come-stimare-in-python-quanto-dura-un-testo-letto-ad-alta-voce-quando-contare-le-parole-sbaglia-del-4a2f"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "840075762b99d5b6",
+    "title": "PDF2CAD: Convert Vector PDF Drawings to Editable DXF with Preflight and Quality Reports",
+    "url": "https://dev.to/ly_zhang_b972d2280cbf9a68/pdf2cad-convert-vector-pdf-drawings-to-editable-dxf-with-preflight-and-quality-reports-ic5",
+    "summary": "<p>Vector PDF drawings often look precise, but they are not easy to edit in CAD. The geometry may be present as PDF paths and text, yet recovering an editable drawing from that representation takes more than a simple format conversion.</p>\n\n<p>PDF2CAD is an open-source project for converting vector PDF drawings into editable DXF files. It is released under the GPL-3.0 license, and the source code is available on GitHub: <a href=\"https://github.com/zly258/PDF2CAD\" rel=\"noopener noreferrer\">https://github.com/zly258/PDF2CAD</a></p>\n\n<h2>\n  \n  \n  Three ways to use it\n</h2>\n\n<p>PDF2CAD can be used in three forms:</p>\n\n<ul>\n<li>\n<strong>GUI</strong> for interactive conversion</li>\n<li>\n<strong>CLI</strong> for scripted or batch workflows</li>\n<li>\n<strong>API</strong> for integration into other Python tools and pipelines</li>\n</ul>\n\n<p>This makes it possible to use the same conversion approach interactively, from the command line, or as part of a larger document-processing workflow.</p>\n\n<h",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-28T23:08:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ly_zhang_b972d2280cbf9a68/pdf2cad-convert-vector-pdf-drawings-to-editable-dxf-with-preflight-and-quality-reports-ic5"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "e0afd63090dd90f9",
+    "title": "Cursor rate limited by model provider, retrying: 5 fixes",
+    "url": "https://dev.to/tokensafe/cursor-rate-limited-by-model-provider-retrying-5-fixes-41eh",
+    "summary": "<p>Mid-task, Cursor pauses with \"rate limited by model provider, retrying\". This is not your 500 fast requests running out. It is an upstream throttle from the provider serving your selected model (Anthropic, OpenAI, or xAI), and every retry re-sends the same oversized request.</p>\n\n<h2>\n  \n  \n  30-second triage checklist\n</h2>\n\n<p>Run through these in order to get unblocked right now:</p>\n\n<ol>\n<li>\n<strong>Check personal API keys (BYOK).</strong> Open <code>Settings &gt; Models &gt; API Keys</code>. If a personal Anthropic, OpenAI, or Azure key is toggled on, the limit may come from your own provider tier instead of Cursor's pool. Turn it off if you intended to use Cursor's included quota.</li>\n<li>\n<strong>Switch to <code>Auto</code> or another model.</strong> Upstream throttles are usually isolated to one provider endpoint during peak hours. Switching from Claude to GPT, Gemini, or <code>Auto</code> bypasses a congested route immediately.</li>\n<li>\n<strong>Check <code>status.cursor",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-28T23:08:35+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/tokensafe/cursor-rate-limited-by-model-provider-retrying-5-fixes-41eh"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "a8f8cc8002283676",
+    "title": "Debug email with webhooks and AI",
+    "url": "https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai",
+    "summary": "<p>Your app likely relies on email for account notifications, reminders, receipts, marketing, and even authentication. Sometimes seconds matter. Yet email is often a background player, silently doing its job. Until it doesn't.</p><p>Would you hear about it? A 200 OK from your email API only means it accepted the request. What happens next is out of sight unless your provider reports back. Webhooks do that, with real-time feedback on what your app sends. Without those reports, you're flying blind, and you may not hear about a problem until a customer complains.</p><p>Debugging email mostly comes down to deciding ahead of time what evidence you'll want later. Here's what to save, what to watch, and where an AI can do the digging.</p><h2>How would you know if email stopped working?</h2><p>If your database goes down, you'll probably know within minutes. Email is different. Your app keeps running, your API calls keep succeeding, and nothing on your dashboard turns red.</p><p>Email failures ",
+    "category": "dev",
+    "source_name": "Postmark Blog",
+    "published": "2026-12-28T19:12:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Postmark Blog",
+        "url": "https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "45ff4f5e2638df9b",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-28T20:33:01+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+      }
+    ],
+    "score": 20.85
+  },
+  {
+    "id": "f2997cec6ae3153f",
+    "title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
+    "url": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/lean-code-verification/en/headerimage/headerLean-1798420979896.jpg\" /><p>Levent Alpöge reports using Anthropic's Claude to produce a Lean-verified proof of the Riemann Hypothesis and its generalised form, and released only the machine-checkable formalisation. The case shows how formal verification can check complex AI-assisted work, as in AWS's Cedar. Verification confirms logical validity, not intent or maintainability.</p> <i>By Olimpiu Pop</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-28T06:06:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 19.95
+  },
+  {
+    "id": "5b7b7093780fac5c",
+    "title": "Astryx: Building a Design System With the Community",
+    "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+    "summary": "<p>In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community [...]</p>\n<p><a class=\"btn btn-secondary understrap-read-more-link\" href=\"https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/\">Read More...</a></p>\n<p>The post <a href=\"https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/\">Astryx: Building a Design System With the Community</a> appeared first on <a href=\"https://engineering.fb.com\">Engineering at Meta</a>.</p>",
+    "category": "dev",
+    "source_name": "Meta Engineering",
+    "published": "2026-12-28T17:00:17+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Meta Engineering",
+        "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "a2a555b5865e5bc7",
+    "title": "Cache Event and Command Discovery in Laravel PHP Tests",
+    "url": "https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/laravel-cache-events-commands-tests\"><img alt=\"Cache Event and Command Discovery in Laravel PHP Tests\" src=\"https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/laravel-cache-events-commands-tests-featured.png\" /></a></p>\n                                        <hr />\n\n                    <p>The WithCachedEvents and WithCachedCommands traits stop Laravel PHP tests from scanning listener and command directories for every test in the suite.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-cache-events-commands-tests\">Cache Event and Command Discovery in Laravel PHP Tests</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-12-28T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "e3fd77b35d811bec",
+    "title": "Full Stack Python: Why JavaScript Is Worth Learning",
+    "url": "https://realpython.com/full-stack-python/",
+    "summary": "Full stack Python keeps your backend in Python and adds the JavaScript your pages run on. Here's why it's worth learning, and where to start on RealJS.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-28T14:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/full-stack-python/"
+      },
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/full-stack-python/"
+      }
+    ],
+    "score": 17.51
+  },
+  {
+    "id": "6a413db108f41faa",
+    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+    "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+    "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI.\n\nTo that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-28T15:47:05+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+      }
+    ],
+    "score": 16.98
+  },
+  {
+    "id": "3b7ba1e9056f63ac",
+    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts.\n\nThe activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-28T16:27:40+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+      }
+    ],
+    "score": 16.97
+  },
+  {
+    "id": "bef600e49f3cdeee",
+    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT).\n\nThe malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-28T16:04:50+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+      }
+    ],
+    "score": 16.94
+  },
+  {
+    "id": "8565be87b0503101",
+    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.\n\nThe incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-28T16:09:24+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+      }
+    ],
+    "score": 16.93
+  },
+  {
+    "id": "407093e27f9849ce",
+    "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+    "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+    "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-28T15:46:39+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+      }
+    ],
+    "score": 16.82
+  },
+  {
+    "id": "368d85ab4bb9f1b2",
+    "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
+    "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/android-cli-skills-updates/en/headerimage/google-agetn-distraction-1798396090425.jpeg\" /><p>Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging, performance analysis, security, and Google Play compliance.</p> <i>By Sergio De Simone</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-27T19:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 16.29
+  },
+  {
+    "id": "b1fc5a500dd89bc5",
+    "title": "The Pixel Tag is almost the best Android tracker around",
+    "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+    "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-28T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review"
+      }
+    ],
+    "score": 16.08
+  },
+  {
+    "id": "73972b61a91f4813",
+    "title": "Column-based multitenancy with Spring and Hibernate",
+    "url": "https://vladmihalcea.com/column-based-multitenancy-spring-hibernate/",
+    "summary": "<p>Introduction In this article, I&#8217;m going to show you how to implement the column-based (discriminator) multitenancy strategy in a Spring application using @TenantId Hibernate annotation. There are multiple database multitenancy architectures you can choose from, and while Hibernate has offered the catalog-based and the schema-based multitenancy strategies via a custom MultiTenantConnectionProvider, the column-based strategy was missing. Fortunately, Hibernate now offers a @TenantId feature that allows us to implement column-based (discriminator) multitenancy fairly easy now, as you will see below. What is column-based multitenancy With column-based multitenancy, all tenants share the same database... <a class=\"read-more\" href=\"https://vladmihalcea.com/column-based-multitenancy-spring-hibernate/\">Read More</a></p>\n<p>The post <a href=\"https://vladmihalcea.com/column-based-multitenancy-spring-hibernate/\">Column-based multitenancy with Spring and Hibernate</a> appeared first on <a",
+    "category": "dev",
+    "source_name": "Vlad Mihalcea",
+    "published": "2026-12-28T07:41:07+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vlad Mihalcea",
+        "url": "https://vladmihalcea.com/column-based-multitenancy-spring-hibernate/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "c5ce793c4c509902",
+    "title": "Best of…: Best of 2026: We Get Spam",
+    "url": "https://thedailywtf.com/articles/best-of-2026-we-get-spam",
+    "summary": "<blockquote>It's that time to look back on the past year, and reflect. Like reflecting on how much spam arrives. <a href=\"https://thedailywtf.com/articles/we-get-spam\">Original</a>. -- <strong>Remy</strong></blockquote>\n\n<p>I recognize that our comments system here leaves much to be desired, especially with regards to the spam filter. Lots of good comments get moderated, an annoying quantity of spam gets through. But today, I want to take a moment to talk about some of the spam we get. Because we get <em>a lot</em>. And since most of you never see it as <em>most</em> of it hits our moderation queue, I don't think you can appreciate how <em>weird</em> some of the spam we get is. Formatting preserved, but links- where they were present- stripped.</p>\n<p>We'll start with one of my \"favorites\", the sycophant:</p>\n<blockquote>\n<p>That was a hilarious and painfully relatable read — nothing quite captures the chaos of legacy code and unexpected bugs like a situation that feels like it was scr",
+    "category": "dev",
+    "source_name": "The Daily WTF",
+    "published": "2026-12-28T06:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Daily WTF",
+        "url": "https://thedailywtf.com/articles/best-of-2026-we-get-spam"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "7af329d8075f258c",
+    "title": "Quiz: Python Keywords: An Introduction",
+    "url": "https://realpython.com/quizzes/python-keywords/",
+    "summary": "In this quiz, you'll test your understanding of Python keywords and soft keywords. These reserved words have specific functions and restrictions in Python, and understanding how to use them correctly is fundamental for building Python programs.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-28T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/python-keywords/"
+      }
+    ],
+    "score": 15.44
+  },
+  {
+    "id": "d6efae40f2cebc1a",
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.\n\nThe advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-28T05:46:55+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+      }
+    ],
+    "score": 14.96
+  },
+  {
+    "id": "d8648d9a04b42e2b",
+    "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+    "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+    "summary": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-12-28T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation"
+      }
+    ],
+    "score": 14.91
+  },
+  {
+    "id": "449ce1dbd360ef42",
+    "title": "A Tour of Hacktivism in the United States",
+    "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+    "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-12-28T14:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states"
+      }
+    ],
+    "score": 14.77
+  },
+  {
+    "id": "0c46b0fb0b046ef9",
+    "title": "What Is Python's __init__.py For?",
+    "url": "https://realpython.com/python-init-py/",
+    "summary": "Learn to declare packages with Python's __init__.py, set package variables, simplify imports, and understand what happens if this module is missing.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-28T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-init-py/"
+      }
+    ],
+    "score": 14.48
+  },
+  {
+    "id": "48a289d515f683ed",
+    "title": "Python and TOML: Read, Write, and Configure With tomllib",
+    "url": "https://realpython.com/python-toml/",
+    "summary": "Learn how to read, write, and manage TOML files in Python using tomllib and tomli. Parse config data, validate settings, and support pyproject.toml.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-28T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-toml/"
+      }
+    ],
+    "score": 14.48
+  },
+  {
+    "id": "aff4d62d593dd127",
+    "title": "Python's raise: Effectively Raising Exceptions in Your Code",
+    "url": "https://realpython.com/python-raise-exception/",
+    "summary": "Learn how to use Python's raise statement to trigger built-in and custom exceptions, chain and reraise errors, and write robust, maintainable code.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-28T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-raise-exception/"
+      }
+    ],
+    "score": 14.47
+  },
+  {
+    "id": "3cdd101218127e64",
+    "title": "Build a Maze Solver in Python Using Graphs",
+    "url": "https://realpython.com/python-maze-solver/",
+    "summary": "Build a Python maze solver using graph algorithms from NetworkX, store mazes in a custom binary file format, and visualize the solutions with SVG.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-28T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-maze-solver/"
+      }
+    ],
+    "score": 14.46
+  },
+  {
+    "id": "1e60b123f1208238",
+    "title": "Build Conway's Game of Life With Python",
+    "url": "https://realpython.com/conway-game-of-life-python/",
+    "summary": "Build Conway's Game of Life in Python with a curses view and a command-line interface that lets you run different life patterns in your terminal.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-28T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/conway-game-of-life-python/"
+      }
+    ],
+    "score": 14.45
+  },
+  {
+    "id": "727964236082d031",
+    "title": "How to Read User Input From the Keyboard in Python",
+    "url": "https://realpython.com/python-keyboard-input/",
+    "summary": "Learn how to handle Python keyboard input with input(), convert it to numbers, catch errors, and validate what your users type with PyInputPlus.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-28T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-keyboard-input/"
+      }
+    ],
+    "score": 14.44
+  },
+  {
+    "id": "870581047af15da9",
+    "title": "How to Write an Installable Django App",
+    "url": "https://realpython.com/installable-django-app/",
+    "summary": "Extract an installable Django app from a project, package it with pyproject.toml, test it across versions with nox, and publish it to PyPI.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-28T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/installable-django-app/"
+      }
+    ],
+    "score": 14.39
+  },
+  {
+    "id": "03328c6ec61ecd79",
+    "title": "Python Mappings: A Comprehensive Guide",
+    "url": "https://realpython.com/python-mappings/",
+    "summary": "Learn how Python mappings work, explore the Mapping and MutableMapping abstract base classes, and create your own custom mapping class.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-28T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-mappings/"
+      }
+    ],
+    "score": 14.35
+  }
+]

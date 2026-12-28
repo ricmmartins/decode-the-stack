@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-27T18:36:36.320771+00:00",
+  "updated_at": "2026-12-28T23:26:37.892833+00:00",
   "configured_feeds": 242,
-  "editions_published": 55,
-  "headlines_published": 2234,
+  "editions_published": 56,
+  "headlines_published": 2240,
   "sources_credited": 118,
-  "latest_edition_date": "2026-12-27",
-  "latest_headlines": 13,
+  "latest_edition_date": "2026-12-28",
+  "latest_headlines": 6,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 535
+      "headlines": 538
     },
     {
       "name": "InfoQ",
-      "headlines": 200
+      "headlines": 202
     },
     {
       "name": "The Hacker News",
@@ -105,7 +105,7 @@
     },
     {
       "name": "GitHub Engineering",
-      "headlines": 12
+      "headlines": 13
     },
     {
       "name": "LangChain Blog",
@@ -483,7 +483,7 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1697
+      "headlines": 1703
     },
     {
       "name": "Security",
@@ -503,11 +503,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-28",
-      "headlines": 50,
-      "sources": 19
-    },
     {
       "date": "2026-11-29",
       "headlines": 26,
@@ -652,6 +647,11 @@
       "date": "2026-12-27",
       "headlines": 13,
       "sources": 5
+    },
+    {
+      "date": "2026-12-28",
+      "headlines": 6,
+      "sources": 3
     }
   ]
 }

@@ -9,7 +9,7 @@
     <link>https://decodethestack.com/</link>
     <language>en-US</language>
     <description>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 18:38:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:27:33 +0000</lastBuildDate>
     <atom:link href="https://decodethestack.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Decode the Stack</itunes:author>
     <itunes:summary>A daily English-language technology briefing for software professionals. Anna, Maria, and Pedro connect the context behind engineering, cloud, DevOps, security, and AI/ML stories.</itunes:summary>
@@ -28,6 +28,20 @@
       <title>Decode the Stack</title>
       <link>https://decodethestack.com/</link>
     </image>
+    <item>
+      <title>Code parsing quirks, AI pipeline revamps, and a surge of security alerts</title>
+      <description>The day’s most notable threads converge on three fronts: developers are fine‑tuning everyday language‑level details (the Python split nuance and MonkeyAI’s editor state), large‑scale AI teams are slashing hours from costly ML pipelines, and a wave of…</description>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://decodethestack.com/podcast/audio/2026-12-28.mp3?v=aab2bf78f6ee" length="10384030" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://decodethestack.com/podcast/audio/2026-12-28.mp3</guid>
+      <link>https://decodethestack.com/posts/2026-12-28-daily/</link>
+      <itunes:author>Decode the Stack</itunes:author>
+      <itunes:summary>The day’s most notable threads converge on three fronts: developers are fine‑tuning everyday language‑level details (the Python split nuance and MonkeyAI’s editor state), large‑scale AI teams are slashing hours from costly ML pipelines, and a wave of…</itunes:summary>
+      <itunes:duration>865</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://decodethestack.com/podcast/chapters/2026-12-28.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>Infrastructure, AI, and Open Data Shape Development on Dec 27</title>
       <description>On Sunday, 2026‑12‑27 the developer community saw a surge of practical tooling: from static‑site tricks that sidestep cloud‑only workflows to new AI‑aware routing services: while open‑data analyses reminded us that geography still matters for web platforms.…</description>
