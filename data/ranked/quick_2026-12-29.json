@@ -1,0 +1,516 @@
+[
+  {
+    "id": "4cd0bf8b5357270a",
+    "title": "Debug SQL Like a Detective",
+    "url": "https://dev.to/melissaallen331/debug-sql-like-a-detective-53in",
+    "summary": "<p>When a query returns wrong numbers, the instinct is to rewrite the whole thing. This often makes things worse. Instead, treat debugging like a detective work session. You need to isolate the variable that is causing the error.</p>\n\n<h2>\n  \n  \n  Isolate the Logic Layer by Layer\n</h2>\n\n<p>Do not trust the final output until you have verified the intermediate steps. Break your complex query into small, testable chunks. Start with your <code>FROM</code> clause. Run a simple <code>SELECT *</code> with a <code>LIMIT 10</code>. Do the rows look correct? If yes, add your first <code>WHERE</code> condition. Run it again. If the count drops unexpectedly, your filter is too broad or too narrow. </p>\n\n<p>Continue this process. Add one <code>JOIN</code> at a time. After each addition, check the row count. If adding a <code>LEFT JOIN</code> does not change the count, you might be using an <code>INNER JOIN</code> by mistake, or your join key is missing values. This step-by-step isolation prevents ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-29T20:41:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/melissaallen331/debug-sql-like-a-detective-53in"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "2a4769c811b4bec5",
+    "title": "The XML Parsed, the App Opened It, the Data Was Gone: Validate LLM Files Against the Schema",
+    "url": "https://dev.to/techdraw/the-xml-parsed-the-app-opened-it-the-data-was-gone-validate-llm-files-against-the-schema-3fle",
+    "summary": "<p>In a TechDraw AI test on 29 December 2026, Claude Haiku 5.5 wrote three road files in LandXML. All three were well-formed XML, none was valid, and two of them opened in a civil engineering app with part of the road silently missing. A schema check takes 14 lines, so here it is.</p>\n\n<p>TechDraw AI is an AI CAD and technical drawing app at techdrawai.com that turns a photo of a part into a dimensioned drawing and a written description into a 3D STEP model.</p>\n\n<h2>\n  \n  \n  Three levels of \"it works\"\n</h2>\n\n<ol>\n<li>\n<strong>Well-formed:</strong> the parser does not complain. This is the cheap check.</li>\n<li>\n<strong>Valid:</strong> the file follows the schema of its format.</li>\n<li>\n<strong>Right:</strong> the content is what you asked for.</li>\n</ol>\n\n<p>It is easy to stop at level one, because that is all a quick <code>etree.parse()</code> tells you. In our road runs no model checked its file against the official schema, and at least two Opus runs said the download was blocked i",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-29T20:40:26+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/techdraw/the-xml-parsed-the-app-opened-it-the-data-was-gone-validate-llm-files-against-the-schema-3fle"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "a96a527fc65275a9",
+    "title": "Ask for Permissions at the Moment of Need, Not at First Launch",
+    "url": "https://dev.to/salmanrahman360/ask-for-permissions-at-the-moment-of-need-not-at-first-launch-59dh",
+    "summary": "<p>The first screen of an app should answer one simple question. What can I do here?</p>\n\n<p>Too many apps open with a different question. Can we have your location, your photos, your notifications, and your microphone? The user has not seen any value yet. They have no reason to trust the app, and every permission dialog feels like a demand.</p>\n\n<p>I learned to treat permissions as part of the feature, not part of the setup. The request should arrive when the reason is obvious.</p>\n\n<h2>\n  \n  \n  Context makes the request easy to understand\n</h2>\n\n<p>Imagine a user taps a button to attach a photo. That is the natural moment to ask for photo access. They already know why the app needs it, because they just asked the app to do something with a photo.</p>\n\n<p>The same idea works for location. If someone taps \"near me\", a location request makes sense. If the app asks for location before showing anything useful, the user has to guess. Guessing usually leads to denial.</p>\n\n<p>Good timing do",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-29T20:40:12+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/salmanrahman360/ask-for-permissions-at-the-moment-of-need-not-at-first-launch-59dh"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "aa2adb933f847738",
+    "title": "Why Windows Vista Failed: The Operating System That Tried Too Hard to Be the Future",
+    "url": "https://dev.to/viz-x/why-windows-vista-failed-the-operating-system-that-tried-too-hard-to-be-the-future-24kc",
+    "summary": "<p>When Microsoft released Windows Vista in 2007, the world expected a masterpiece.<br />\nIt had been five long years since Windows XP - an eternity in tech.<br />\nEveryone assumed Vista would be the polished, futuristic upgrade the world was waiting for.<br />\nInstead, it became one of the most controversial operating systems ever released.<br />\nVista wasn't just a bad update.<br />\nIt was a lesson.<br />\nA loud warning about what happens when ambition moves faster than reality.<br />\nHere's the real story of why Vista failed - not the memes, not the exaggerations - the actual reasons it fell apart.</p>\n\n<ol>\n<li>Vista Needed Computers That Didn't Exist&nbsp;Yet\nVista's biggest problem started before it even launched.\nMicrosoft built Vista for powerful machines:\nfast processors\ndedicated GPUs\nbig RAM\nmodern drivers</li>\n</ol>\n\n<p>The problem?<br />\nMost people still had early-2000s office PCs with barely 512 MB of RAM and integrated graphics.<br />\nVista wasn't slow because it was ba",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-29T20:39:44+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/viz-x/why-windows-vista-failed-the-operating-system-that-tried-too-hard-to-be-the-future-24kc"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "ea837e31768c6be8",
+    "title": "How I verify AI agent work before I trust it: a 5-step checklist",
+    "url": "https://dev.to/salaheddinee/how-i-verify-ai-agent-work-before-i-trust-it-a-5-step-checklist-ho4",
+    "summary": "<p>An AI agent can browse, draft, calculate, and organize faster than I can. It can also sound completely confident while being wrong. So I stopped asking, \"Can the agent do this task?\" and started asking, \"How will I verify the result before I trust it?\"</p>\n\n<p>Here is the 5-step checklist I now use for every delegated task.</p>\n\n<h2>\n  \n  \n  1. Write the brief before the prompt\n</h2>\n\n<p>A useful brief has four parts:</p>\n\n<ul>\n<li>\n<strong>Goal:</strong> the outcome in one sentence.</li>\n<li>\n<strong>Context:</strong> the facts, files, and constraints the agent must respect.</li>\n<li>\n<strong>Boundaries:</strong> what it may do on its own, and what needs my approval first (sending, publishing, buying, deleting).</li>\n<li>\n<strong>Done looks like:</strong> the evidence I will check at the end.</li>\n</ul>\n\n<p>If I cannot write \"done looks like,\" the task is not ready to delegate.</p>\n\n<h2>\n  \n  \n  2. Ask for a plan before execution\n</h2>\n\n<p>For anything non-trivial, I ask the agent ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-29T20:39:34+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/salaheddinee/how-i-verify-ai-agent-work-before-i-trust-it-a-5-step-checklist-ho4"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "a35e12dee06e80cd",
+    "title": "How to Catch One-Cent Pricing Bugs Before They Ship",
+    "url": "https://dev.to/aaron_watson/how-to-catch-one-cent-pricing-bugs-before-they-ship-14ie",
+    "summary": "<p><em>Exact-value regression checks for JSON and static HTML, with a reproducible example.</em></p>\n\n<p>Imagine a charter quotation for a trip that costs $790.00. At a 20% margin, its suggested price should be $987.50. Now change the output to $987.51. The page still loads, the results look plausible, and a test that only checks whether the result is positive would still pass. A deliberately chosen exact-value assertion catches the regression immediately.</p>\n\n<p>That is a fictional test, not a claim that a customer experienced a production incident. It captures a problem in software verification: a feature can work in the usual sense while still returning the wrong number.</p>\n\n<h2>\n  \n  \n  Start with test fixtures and independent expectations\n</h2>\n\n<p>Pick a small, synthetic, repeatable input. Calculate the expected result independently of the implementation under test. Store both the fixture and the expectation with the code so that a later change has to meet the same contract.</p",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-29T20:39:24+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/aaron_watson/how-to-catch-one-cent-pricing-bugs-before-they-ship-14ie"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "831e2f18ee4e0a7d",
+    "title": "TCP vs UDP for 8 tiny records: 18 segments and 360 header bytes against 8 and 64",
+    "url": "https://dev.to/shipstackai/tcp-vs-udp-for-8-tiny-records-18-segments-and-360-header-bytes-against-8-and-64-1f8b",
+    "summary": "<p>The <a href=\"https://www.youtube.com/shorts/SFTO1LApttE\" rel=\"noopener noreferrer\">Ship Stack Short</a> asks a narrow question: for the same eight tiny records, how much transport header does TCP pay compared with UDP? Its answer is 380 header bytes against 64, from a real Python loopback run with a 3-packet handshake and 19 TCP segments. Header bytes there are a lower bound, not a packet capture.</p>\n\n<p>I repeated it on my own machine with the same shape: 8 records, 32 payload bytes total, loopback sockets in Python 3.10.12. My run came out one segment and 20 header bytes smaller.</p>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th></th>\n<th>TCP</th>\n<th>UDP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Records</td>\n<td>8</td>\n<td>8</td>\n</tr>\n<tr>\n<td>Payload bytes</td>\n<td>32</td>\n<td>32</td>\n</tr>\n<tr>\n<td>Packets on the wire</td>\n<td>18 segments</td>\n<td>8 datagrams</td>\n</tr>\n<tr>\n<td>Transport header bytes (lower bound)</td>\n<td>360</td>\n<td>64</td>\n</tr>\n<tr>\n<td>Orde",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-29T20:39:01+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/shipstackai/tcp-vs-udp-for-8-tiny-records-18-segments-and-360-header-bytes-against-8-and-64-1f8b"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "0a4e270d51782387",
+    "title": "AI Coding Tools in 2027: How to Pick One Stack and Stop Paying for Five",
+    "url": "https://dev.to/hindidevguide/ai-coding-tools-in-2027-how-to-pick-one-stack-and-stop-paying-for-five-cj9",
+    "summary": "<h1>\n  \n  \n  ad disclosure: This post contains 1 affiliate/referral link. If you buy through it, I may earn a commission at no extra cost to you.\n</h1>\n\n<p><strong>AI coding tools in 2027</strong> is the search every developer is doing this week — and honestly, most of us do not need a new tool. We need fewer tools, used properly.</p>\n\n<h2>\n  \n  \n  Why your AI stack feels heavy\n</h2>\n\n<p>In 2026, AI coding tools shipped releases almost every week. Keeping up became a subscription problem: one tool for autocomplete, one for chat, one terminal agent, one research tool, one \"just in case\" backup. <strong>Overlap is the real leak</strong>, not the price of any single tool.</p>\n\n<h2>\n  \n  \n  Step-by-step: pick one stack in 7 days\n</h2>\n\n<h3>\n  \n  \n  Step 1: List every AI subscription you pay for\n</h3>\n\n<p>Write the tool, the monthly cost, and the last date you actually opened it. No guessing — check your bank statement or billing page.</p>\n\n<h3>\n  \n  \n  Step 2: Mark each tool daily, weekly,",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-29T20:38:42+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/hindidevguide/ai-coding-tools-in-2027-how-to-pick-one-stack-and-stop-paying-for-five-cj9"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "88d2038577540022",
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-29T20:15:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+      }
+    ],
+    "score": 20.87
+  },
+  {
+    "id": "41e4e211742657f8",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-29T16:05:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+      }
+    ],
+    "score": 20.6
+  },
+  {
+    "id": "202d774f634caedc",
+    "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+    "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/lightpanda-1-zig-browser/en/headerimage/generatedHeaderImage-1798034716585.jpg\" /><p>Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta. It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Selenium. Vendor benchmarks show faster crawls and lower memory use than headless Chrome, but protocol support is incomplete, so teams should test their own workloads.</p> <i>By Daniel Curtis</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-29T06:03:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 19.92
+  },
+  {
+    "id": "51e3a495b9b0ee6d",
+    "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+    "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+    "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.\n\nThe flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-29T16:07:53+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
+      }
+    ],
+    "score": 19.92
+  },
+  {
+    "id": "e69d6815e56d79d6",
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.\n\n\"The attacker exploited a vulnerability involving an employee",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-29T16:11:48+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+      }
+    ],
+    "score": 19.91
+  },
+  {
+    "id": "35d8011798ce45f3",
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "summary": "<p>Article URL: <a href=\"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51097445\">https://news.ycombinator.com/item?id=51097445</a></p>\n<p>Points: 1069</p>\n<p># Comments: 744</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-29T01:18:53+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      }
+    ],
+    "score": 17.89
+  },
+  {
+    "id": "ca35a60bd13291fe",
+    "title": "The results of the 2026 Developer Survey are here!",
+    "url": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+    "summary": "Below, we’ll highlight some of the results we found interesting about what&#x27;s going in the life of technologists, their technologies, AI usage, and more.",
+    "category": "dev",
+    "source_name": "Stack Overflow Blog",
+    "published": "2026-12-29T15:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Stack Overflow Blog",
+        "url": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/"
+      }
+    ],
+    "score": 17.57
+  },
+  {
+    "id": "7fe45424b1206689",
+    "title": "The Python Standard REPL: Try Out Code and Ideas Quickly",
+    "url": "https://realpython.com/python-repl/",
+    "summary": "The Python REPL gives you instant feedback as you code. Learn to use this powerful tool to type, run, debug, edit, and explore Python interactively.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-29T14:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-repl/"
+      },
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/python-repl/"
+      }
+    ],
+    "score": 17.48
+  },
+  {
+    "id": "38e838a2927abaef",
+    "title": "The recovery of the Morris Worm's original source code, after 38 years",
+    "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+    "summary": "<p>Article URL: <a href=\"https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm\">https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51095312\">https://news.ycombinator.com/item?id=51095312</a></p>\n<p>Points: 374</p>\n<p># Comments: 78</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-28T22:13:22+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+      }
+    ],
+    "score": 17.39
+  },
+  {
+    "id": "918444a5b1724f02",
+    "title": "Securing Android's network connections for the quantum era",
+    "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
+    "summary": "We are upgrading Android’s network stack to be quantum-resistant to help protect users against future quantum computing threats.",
+    "category": "dev",
+    "source_name": "Android Developers Blog",
+    "published": "2026-12-29T16:14:07+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Android Developers Blog",
+        "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+      }
+    ],
+    "score": 17.28
+  },
+  {
+    "id": "2ba8a0d72f90605a",
+    "title": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+    "category": "ai",
+    "source_name": "Google AI Blog",
+    "published": "2026-12-29T15:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+      }
+    ],
+    "score": 17.25
+  },
+  {
+    "id": "b4ec25cb57bd07c9",
+    "title": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+    "category": "ai",
+    "source_name": "Google AI Blog",
+    "published": "2026-12-29T15:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+      }
+    ],
+    "score": 17.22
+  },
+  {
+    "id": "bc6363445c860a9b",
+    "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+    "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+    "summary": "Migrating from a legacy data warehouse requires teams to navigate years of accumulated tables, views, stored procedures...",
+    "category": "dev",
+    "source_name": "Databricks Engineering",
+    "published": "2026-12-29T20:22:38+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Databricks Engineering",
+        "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally"
+      }
+    ],
+    "score": 17.22
+  },
+  {
+    "id": "32969085507b274f",
+    "title": "A Defensive Framework to Mitigate Agentic Attacks",
+    "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+    "summary": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-29T12:15:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
+      }
+    ],
+    "score": 16.98
+  },
+  {
+    "id": "4e0c6011470c5458",
+    "title": "The next wave of software innovation will come from removing layers",
+    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+    "summary": "<p><a href=\"https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-29T15:20:08+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
+      }
+    ],
+    "score": 16.96
+  },
+  {
+    "id": "dd9743224e1c78c8",
+    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+    "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.\n\nIt has been described as a shortcoming arising from the use of unvalidated external",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-29T12:31:15+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+      }
+    ],
+    "score": 16.94
+  },
+  {
+    "id": "f50940e095ce2d87",
+    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "summary": "<p><a href=\"https://lobste.rs/s/gr2lrw/google_says_attacker_copied_gemini_4\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-29T15:03:43+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      }
+    ],
+    "score": 16.93
+  },
+  {
+    "id": "20160dac5d1178ab",
+    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+    "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+    "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.\n\nThe flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-29T12:46:39+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+      }
+    ],
+    "score": 16.93
+  },
+  {
+    "id": "8de578ad8b98a284",
+    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-29T12:03:05+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+      }
+    ],
+    "score": 16.8
+  },
+  {
+    "id": "104e7ac3b2b1c52d",
+    "title": "A guide to Congress’ big plans for Big Tech",
+    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-29T13:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+      }
+    ],
+    "score": 16.41
+  },
+  {
+    "id": "35e562ce3f3df86c",
+    "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+    "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+    "summary": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibility testing can do, where each falls short, and why combining the two helps uncover more accessibility issues.",
+    "category": "dev",
+    "source_name": "Smashing Magazine",
+    "published": "2026-12-29T10:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Smashing Magazine",
+        "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/"
+      }
+    ],
+    "score": 16.28
+  },
+  {
+    "id": "5ee9a4b4fbf56cdd",
+    "title": "Claude’s office suite is a logical step toward workplace slopification",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-29T13:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+      }
+    ],
+    "score": 16.1
+  }
+]

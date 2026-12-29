@@ -1,45 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-28",
-      "tags": {
-        "chatgpt": 1,
-        "claude": 7,
-        "deno": 1,
-        "python": 2,
-        "gemini": 1,
-        "llm": 3,
-        "dotnet": 2,
-        "neon": 2,
-        "github": 6,
-        "google": 5,
-        "open-source": 2,
-        "aws": 2,
-        "golang": 1,
-        "serverless": 1,
-        "cve": 1,
-        "fastapi": 1,
-        "sqlite": 1,
-        "meta": 2,
-        "zig": 1,
-        "anthropic": 2,
-        "azure": 1,
-        "microsoft": 3,
-        "kubernetes": 1,
-        "containers": 1,
-        "postgresql": 1,
-        "openai": 1,
-        "uber": 1,
-        "netflix": 1,
-        "api": 1,
-        "vercel": 1,
-        "rust": 1,
-        "php": 1,
-        "laravel": 1,
-        "spotify": 1
-      }
-    },
-    {
       "date": "2026-11-29",
       "tags": {
         "javascript": 1,
@@ -1135,6 +1096,36 @@
         "nginx": 1,
         "django": 1
       }
+    },
+    {
+      "date": "2026-12-29",
+      "tags": {
+        "laravel": 2,
+        "golang": 2,
+        "github": 4,
+        "google": 6,
+        "meta": 1,
+        "kubernetes": 1,
+        "containers": 1,
+        "apple": 1,
+        "claude": 7,
+        "anthropic": 2,
+        "dotnet": 2,
+        "sre": 1,
+        "gemini": 4,
+        "rag": 1,
+        "sqlite": 1,
+        "llm": 2,
+        "microsoft": 1,
+        "python": 2,
+        "nvidia": 1,
+        "javascript": 1,
+        "zig": 1,
+        "databricks": 1,
+        "php": 1,
+        "cve": 1,
+        "linux": 1
+      }
     }
   ],
   "top_tags": [
@@ -1146,17 +1137,17 @@
     "open-source",
     "dotnet",
     "microsoft",
-    "anthropic",
     "nvidia",
+    "anthropic",
     "golang",
-    "aws",
     "vercel",
+    "aws",
     "openai",
     "llm",
     "rust",
     "gemini",
     "cve",
-    "meta",
-    "linux"
+    "linux",
+    "meta"
   ]
 }

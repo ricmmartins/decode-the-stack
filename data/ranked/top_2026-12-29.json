@@ -1,0 +1,370 @@
+[
+  {
+    "id": "091b178e0ca7e413",
+    "title": "Livewire 4.4.14 Fixes Critical Remote Code Execution Bug",
+    "url": "https://laravel-news.com/livewire-rce-vulnerability?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/livewire-rce-vulnerability\"><img alt=\"Livewire 4.4.14 Fixes Critical Remote Code Execution Bug\" src=\"https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/2026-12-29-livewire-critical-rce-vulnerability.png\" /></a></p>\n                                        <hr />\n\n                    <p>Livewire 4.4.14 patches a critical remote code execution vulnerability in paginated components. See which versions are affected and how to update.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/livewire-rce-vulnerability\">Livewire 4.4.14 Fixes Critical Remote Code Execution Bug</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-12-29T15:15:00+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/livewire-rce-vulnerability?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-go-passkeys?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      },
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/tungsten-laravel-go-admin-panel?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ],
+    "score": 27.0
+  },
+  {
+    "id": "51b42bf0d25570a7",
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "summary": "<p>The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.</p>\n<p>The post <a href=\"https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/\">Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "GitHub Engineering",
+    "published": "2026-12-29T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitHub Engineering",
+        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+      }
+    ],
+    "score": 24.8
+  },
+  {
+    "id": "60137aaea243b021",
+    "title": "Nucleul care merge offline: cum dai un verdict fără rețea (și ce rămâne nesincronizat)",
+    "url": "https://dev.to/bogdan_sambo_be2dc54ea397/nucleul-care-merge-offline-cum-dai-un-verdict-fara-retea-si-ce-ramane-nesincronizat-4n7o",
+    "summary": "<p>Aproape orice funcție „inteligentă\" moare la prima bară lipsă: fără rețea, fără răspuns. Motivul nu e romantic, e arhitectural — verdictul depinde de un model aflat în altă parte. Când scoți dependența aceea, se schimbă și ce poți promite.</p>\n\n<p>În Hydra-PSIE ordinea e inversă: <strong>întâi determinismul, apoi rețeaua</strong>. Nucleul citește textul prin organele lui, măsoară ce poate măsura și scrie verdictul cu baza lui — pe dispozitiv, cu zero apeluri către un model. Rețeaua e un transport, nu o condiție de funcționare.</p>\n\n<h2>\n  \n  \n  Ce rulează efectiv fără rețea\n</h2>\n\n<p>Pagina <a href=\"https://hidra-smart-core.com/nucleu-local\" rel=\"noopener noreferrer\">https://hidra-smart-core.com/nucleu-local</a> are un tab numit exact „Ce merge offline\", iar acolo scrie ce e disponibil, nu ce ar fi frumos să fie:</p>\n\n<ul>\n<li>citirea textului prin organe și verdictul de aliniere PSIE, calculate local;</li>\n<li>meta-harta de tipare, cu ce s-a descoperit pe dispozitiv;</li>\n<li>istor",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-29T20:41:49+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/bogdan_sambo_be2dc54ea397/nucleul-care-merge-offline-cum-dai-un-verdict-fara-retea-si-ce-ramane-nesincronizat-4n7o"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "4b2792dcd9a02042",
+    "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails",
+    "url": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/",
+    "summary": "Most teams start with AI coding agents the same way: a local markdown file in the repo, or a single-container Model Context Protocol (MCP) server on a laptop. For one engineer on one repo, that&#8217;s fine....",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-12-29T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/"
+      }
+    ],
+    "score": 15.1
+  },
+  {
+    "id": "957b0b80d5b3b8c3",
+    "title": "On the AI Cryptography “Crisis”",
+    "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+    "summary": "<p>I am not very worried about AIs &#8220;breaking&#8221; the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results&#8230;but conventional software security is so much worse.</p>\n<p>Peter Gutmann wrote a <a href=\"https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html\">nice essay</a> about this:</p>\n<blockquote><p> Let&#8217;s go back in time a bit. In 2012 a number of researchers independently discovered that the keys that a great many sites were using for DKIM email protection were extremely weak, going as low as 384 bits for RSA. This use of weak keys was pervasive across a who&#8217;s-who of sites that were tested, including Amazon, Apple, Dell, eBay, HP, HSBC, LinkedIn, Match.com, PayPal, SBCGlobal, Twitter, US Bank, and Yahoo. Out of a total of nearly 12,000 DKIM-using domains, over 4,000 were using keys so weak that they could be broken by a dedicated individual. A full fourteen ",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-29T12:04:28+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "80a0b1cdb68f1cb4",
+    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+    "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-29T16:11:45+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+      }
+    ],
+    "score": 19.96
+  },
+  {
+    "id": "b2457cf249323773",
+    "title": "Datasette video advent calendar retrospective",
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "summary": "<p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.</p>\n<p><img alt=\"A grid of 25 video thumbnails - day one is Large CSV imports in Datasette, then Datasette Charts, all the way through to day 25 which is How I build and release Datasette plugins\" src=\"https://static.simonwillison.net/static/2026/datasette-advent-grid.webp\" /></p>\n\n<ul>\n  <li><a href=\"https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/#project-goals\">Project goals</a></li>\n  <li><a href=\"https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/#big-feature-launches\">Big feature launches</a></li>\n  <li><a href=\"https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/#alex-garcia-s-video-contr",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-29T20:24:35+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "3cfbba6c8f51253f",
+    "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+    "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+    "summary": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend.",
+    "category": "ai",
+    "source_name": "LangChain Blog",
+    "published": "2026-12-29T20:05:45+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "LangChain Blog",
+        "url": "https://www.langchain.com/blog/engineering-leaders-roi"
+      }
+    ],
+    "score": 17.51
+  },
+  {
+    "id": "b2e99056518c74cc",
+    "title": "Should you still roll your own AI SRE?",
+    "url": "https://thenewstack.io/diy-ai-sre-limits/",
+    "summary": "<img alt=\"In this episode of The New Stack podcast, Palo Alto Networks&#039; Cortex XCOR Sam Farid, senior engineering manager, and Nate Heinrich, principal product manager, revisit their recommendation that companies experiment with building their own AI site reliability engineers (SREs) before investing in commercial solutions.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/6ec7538b-thumbnail-41-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Over the summer, Palo Alto Networks&#8217; Cortex XCOR joined The New Stack podcast to argue that companies should try building</p>\n<p>The post <a href=\"https://thenewstack.io/diy-ai-sre-limits/\">Should you still roll your own AI SRE?</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-29T17:28:17+00:00",
+    "coverage_count": 4,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/diy-ai-sre-limits/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/opencode-code-mode-api/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/opencode-blood-web-framework/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/future-ide-coding-agents/"
+      }
+    ],
+    "score": 33.0
+  },
+  {
+    "id": "dde97193495bd81b",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "summary": "<p><a href=\"https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\" rel=\"nofollow\">https://www.theguardian.com/technology/2026/dec/29/google-sa...</a><p><a href=\"https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html\" rel=\"nofollow\">https://www.nytimes.com/2026/12/29/technology/google-attacke...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51104011\">https://news.ycombinator.com/item?id=51104011</a></p>\n<p>Points: 1233</p>\n<p># Comments: 652</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-29T14:16:35+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      }
+    ],
+    "score": 26.0
+  },
+  {
+    "id": "8fe6f62e590bcdfc",
+    "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+    "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-29T15:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/"
+      }
+    ],
+    "score": 24.45
+  },
+  {
+    "id": "fdd543a3c8090d6c",
+    "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
+    "url": "https://thenewstack.io/claude-opus-vs-fable/",
+    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"768\" src=\"https://cdn.thenewstack.io/media/2026/12/7ebb29ba-anthropic-claude-wide-shot-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Last month, I tested Anthropic’s Claude Fable 5.2 against Claude Opus 5.5. They got nearly the same scores, even though</p>\n<p>The post <a href=\"https://thenewstack.io/claude-opus-vs-fable/\">Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-29T16:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/claude-opus-vs-fable/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "c7aa9b3786d36fc1",
+    "title": "QCon AI New York 2026: The Future of the Engineering Org",
+    "url": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/future-engineering-org/en/headerimage/generatedHeaderImage-1798560678206.jpg\" /><p>At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers.</p> <i>By Daniel Dominguez</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-29T18:06:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 23.76
+  },
+  {
+    "id": "430cedd12a1819da",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "summary": "<p>Article URL: <a href=\"https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html\">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51102198\">https://news.ycombinator.com/item?id=51102198</a></p>\n<p>Points: 640</p>\n<p># Comments: 360</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-29T11:37:46+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+      }
+    ],
+    "score": 22.58
+  },
+  {
+    "id": "1122ffcd39a582a2",
+    "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+    "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/en/headerimage/header-1798466130294.jpg\" /><p>This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rewriting, and incremental synchronization, followed by SQLite-based chunking and hybrid retrieval. An MCP integration exposes traceable search results to AI clients.</p> <i>By Gabor Koos</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-29T11:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "a0cfe32190212a9d",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "summary": "<p>Article URL: <a href=\"https://twitter.com/dennisivy11/status/2137618379943084101\">https://twitter.com/dennisivy11/status/2137618379943084101</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51104148\">https://news.ycombinator.com/item?id=51104148</a></p>\n<p>Points: 769</p>\n<p># Comments: 343</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-29T14:26:54+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://twitter.com/dennisivy11/status/2137618379943084101"
+      }
+    ],
+    "score": 21.2
+  },
+  {
+    "id": "fe371e9ef92577b5",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-29T15:45:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+      }
+    ],
+    "score": 21.17
+  },
+  {
+    "id": "909faeaec5abd51c",
+    "title": "Who Does a Model Record Name? Counting Seats Without Double-Counting",
+    "url": "https://dev.to/devio_2749/who-does-a-model-record-name-counting-seats-without-double-counting-2nfh",
+    "summary": "<p>An access review can start with one model record and a question: how many people does it name? The count is checkable, but a naive total can overcount. The takeaway: define the named set as the union of directly listed member IDs and the members of every listed group, report that set's size as editor state, and keep it separate from any authorization claim. Here, a <em>named seat</em> means one distinct member ID in that union—not a licensed seat or a proven grant.</p>\n\n<h2>\n  \n  \n  What the model record maps, and what it does not decide\n</h2>\n\n<p>In MonkeyAI's model editor, <code>authorization.group_ids</code> maps to <code>groupIds</code>, <code>authorization.user_ids</code> maps to <code>memberIds</code>, a missing list is replaced by <code>[]</code>, and <code>enabled</code> is read separately. The same source says these fields describe editor state, not the server's access-control decision (<a href=\"https://github.com/chaitin/MonkeyAI/blob/1c519dd74bd790bde9ce1c561c6760c425aea3",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-29T20:41:46+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/devio_2749/who-does-a-model-record-name-counting-seats-without-double-counting-2nfh"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "190f0c936aea00f0",
+    "title": "WatchingLog: one social tracker for movies and TV, and 4 design problems behind it",
+    "url": "https://dev.to/rtsr_obsidian/watchinglog-one-social-tracker-for-movies-and-tv-and-4-design-problems-behind-it-18fo",
+    "summary": "<p>Disclosure: WatchingLog is our product, and this post was drafted with AI assistance.</p>\n\n<p>Most tracking apps make you pick a side. Film diaries such as Letterboxd are built around films. TV trackers such as Serializd are built around episodes. People who watch both can end up with two profiles and two watchlists.</p>\n\n<p><a href=\"https://www.watchinglog.com/\" rel=\"noopener noreferrer\">WatchingLog</a> is the social network for movies and TV, and we are building it to be the best social tracking app for people who watch both. Here are four design problems it tackles.</p>\n\n<h2>\n  \n  \n  1. A film is one event, a show is many\n</h2>\n\n<p>A film usually gets one rating and one review. A 60 episode show can produce 60 small opinions, and posting each one would bury everyone else's feed.</p>\n\n<p><a href=\"https://www.watchinglog.com/features/show-capsules/\" rel=\"noopener noreferrer\">Show Capsules</a> handle this by grouping a show's activity. Season progress, episode ratings and short reac",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-29T20:41:17+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/rtsr_obsidian/watchinglog-one-social-tracker-for-movies-and-tv-and-4-design-problems-behind-it-18fo"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b8ad899f515acb04",
+    "title": "Claude Code kept forgetting, so I wrote a memory for it (no LLM involved)",
+    "url": "https://dev.to/wolfiowo/claude-code-kept-forgetting-so-i-wrote-a-memory-for-it-no-llm-involved-493b",
+    "summary": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fleixp7ma5ionb5tagqhu.png\"><img alt=\"memo: Claude Code forgets, memo writes it down without a language model\" height=\"336\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fleixp7ma5ionb5tagqhu.png\" width=\"800\" /></a></p>\n\n<p>Claude Code forgets. You close a session, open a new one the next day, and explain the same bug again.</p>\n\n<p>I tried memory tools for it. They used a language model to summarise every session, which eats quota and runs something in the background while you work. I didn't want either, so I wrote my own. It's called <a href=\"https://github.com/Wolfi-OwO/memo\" rel=\"noopener noreferrer\">memo</a>.</p>\n\n<h2>\n  \n",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-29T20:41:13+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/wolfiowo/claude-code-kept-forgetting-so-i-wrote-a-memory-for-it-no-llm-involved-493b"
+      }
+    ],
+    "score": 21.0
+  }
+]
