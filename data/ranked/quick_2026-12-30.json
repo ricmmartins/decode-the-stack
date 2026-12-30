@@ -1,0 +1,512 @@
+[
+  {
+    "id": "57511397a25558cf",
+    "title": "Networking Tutorial: Network Address Translation (NAT)",
+    "url": "https://dev.to/oualid_lamzawak_1f5c58638/networking-tutorial-network-address-translation-nat-g2e",
+    "summary": "<p>Network Address Translation (NAT) stands as one of the most vital architectural pillars in modern networking. Developed in the mid-1990s as a temporary stopgap to slow down the rapid exhaustion of IPv4 addresses, NAT has evolved into a fundamental mechanism for routing, security, and traffic management across local and wide-area networks. Without NAT, the global internet as we know it would have run out of routable addresses decades before the widespread adoption of IPv6. Understanding how NAT works under the hood—ranging from basic static mappings to complex port-based stateful transformations—is essential for any systems administrator, network engineer, or cybersecurity practitioner.</p>\n\n<p><strong>Key Takeaways from This Article:</strong></p>\n\n<ul>\n<li>NAT conserves IPv4 address space by mapping an entire local private network to a single or small pool of public IP addresses.</li>\n<li>Stateful NAT implementations track active TCP and UDP sessions using Network Address and Port T",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-30T20:00:13+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/oualid_lamzawak_1f5c58638/networking-tutorial-network-address-translation-nat-g2e"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "30b27dc4f626703b",
+    "title": "Idle game progression, measured in walking minutes",
+    "url": "https://dev.to/idlecultivation/idle-game-progression-measured-in-walking-minutes-4j4b",
+    "summary": "<p>Development covered <strong>16 Oct 2026 to 16 Oct 2026</strong> (commit dates).</p>\n\n<p>Two commits. When a window comes in this thin I would rather give each change the long treatment it earned than pad the stretch with filler, and both of these turn out to be about the same thing: idle game progression is made of minutes, and these each gave some back. It also feels honest to say why the day ended so light. The heavy windows around it were running their own review passes, and anything they shook loose went back where it belonged; what stayed here were two changes with no neighbors, so each gets the space it would have drowned in elsewhere.</p>\n\n<p><a href=\"https://idlecultivation.com/immortal-sect?src=devto\" rel=\"noopener noreferrer\"><img alt=\"Myriad Immortal Sect, the game this devlog is about. Play it free in the browser\" height=\"190\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-30T20:00:05+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/idlecultivation/idle-game-progression-measured-in-walking-minutes-4j4b"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "34d651dd0b5cba04",
+    "title": "Testing a Kotlin Multiplatform app on the Mac, the iOS simulator and the Apple TV simulator",
+    "url": "https://dev.to/yonto/testing-a-kotlin-multiplatform-app-on-the-mac-the-ios-simulator-and-the-apple-tv-simulator-58ao",
+    "summary": "<p>Yonto Player's core is Kotlin Multiplatform, so one test written in <code>commonTest</code> can run in several places: on the JVM, on the Mac it was written on, and on an iOS or Apple TV simulator. The Apple apps are not out yet, so this post is about how the code is checked while they are built, not about the apps themselves.</p>\n\n<p>I want to show how the pieces fit: which target is the fast loop, how a simulator test is pointed at a simulator you own, why the Xcode projects are generated, how a Swift test and a Kotlin test can agree on one data file, and what a scripted walk through the app looks like.</p>\n\n<h2>\n  \n  \n  One test, four places\n</h2>\n\n<p>The shared tests live in <code>commonTest</code>, and the full verification line runs them on more than one target. On the JVM they run through Android host tests (<code>testAndroidHostTest</code>, with Robolectric where a test needs Android classes). On the Mac they run as <code>macosArm64Test</code>, in <code>:core</code>, <code>:",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-30T20:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/yonto/testing-a-kotlin-multiplatform-app-on-the-mac-the-ios-simulator-and-the-apple-tv-simulator-58ao"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "b1f428a662752f1b",
+    "title": "Open Source Temporal Parser: Parse ISO 8601, RFC 3339, and IXDTF in TypeScript (2026)",
+    "url": "https://dev.to/taskade/open-source-temporal-parser-parse-iso-8601-rfc-3339-and-ixdtf-in-typescript-2026-4k0i",
+    "summary": "<p><em>Originally published on <a href=\"https://www.taskade.com/blog/open-source-temporal-parser\" rel=\"noopener noreferrer\">Taskade Blog</a>.</em></p>\n\n<p>Every calendar app, every scheduler, and every AI agent that promises to \"add this to my calendar\" eventually meets the same wall. A string arrives. It looks like a date. Something has to decide what it means.</p>\n\n<p>JavaScript's answer to that question has been the same for thirty years: hand it to <code>Date.parse</code> and hope. The specification says out loud that hoping is the right word. ECMA-262 clause 21.4.3.2 licenses every engine to fall back to \"any implementation-specific heuristics or implementation-specific date formats\" the moment your string leaves the narrow format it knows. Mozilla's own documentation says the unreliability of <code>Date.parse</code> is one of the reasons the Temporal API exists at all.</p>\n\n<p>So the obvious move is to wait for Temporal. Except Temporal's own design documents decline the job. The",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-30T20:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/taskade/open-source-temporal-parser-parse-iso-8601-rfc-3339-and-ixdtf-in-typescript-2026-4k0i"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "8f5398690319a6c9",
+    "title": "Review AI-Generated Code Without Losing the Skill: A PR Template and a gh Query",
+    "url": "https://dev.to/aptheparker/review-ai-generated-code-without-losing-the-skill-a-pr-template-and-a-gh-query-oel",
+    "summary": "<p>If AI writes most of your code and you only approve it, you can ship more and learn less. This post has two small tools against that. One is a pull request template that makes you explain a change before you merge it. The other is a <code>gh</code> query that counts linked issues next to lines of code.</p>\n\n<p>I recently read a Reddit post from a developer whose work had turned from writing code into prompting and reviewing, and it had stopped being fun. One reply said that the job is not writing code, it is building software. I agreed, so I asked an AI to argue against me. Its best point was a question: \"Don't you learn to review code by writing it yourself?\"</p>\n\n<p>My answer is that what matters is whether you can design and verify, not which path got you there. An engine can row the boat, but someone still has to steer. So the review is where you have to practice steering.</p>\n\n<p>The tools below are a proposal based on that answer and on published studies. I have not measured t",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-30T20:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/aptheparker/review-ai-generated-code-without-losing-the-skill-a-pr-template-and-a-gh-query-oel"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "fb892855ce631dfc",
+    "title": "Breaking a Year of Silence: My Engineering, Writing, and Shipping Goals for 2027",
+    "url": "https://dev.to/suvojimodak/breaking-a-year-of-silence-my-engineering-writing-and-shipping-goals-for-2027-2cli",
+    "summary": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/new-year-2026-12-30\">DEV New Year Challenge: Write About Your Goals for 2027</a></em></p>\n\n<p>A few weeks ago, my DEV profile crossed the <strong>Five Year Club</strong> mark (I joined back in November 2021). Around the same time, I opened my dashboard and noticed a quiet truth:</p>\n\n<p><strong>I published zero articles in all of 2026.</strong></p>\n\n<p>In 2024 and 2025, I wrote and shipped whenever inspiration or a challenge hit—CSS art like <a href=\"https://dev.to/suvojimodak/cup-cake-35if\">Cup Cake</a> and <a href=\"https://dev.to/suvojimodak/cssmas-magic-santa-delivering-code-sleighing-bugs-tree-mendous-vibes-39l7\">CSSmas Magic</a>, an <a href=\"https://dev.to/suvojimodak/audio-to-text-application-using-assemblyai-1pnf\">Audio to Text app with AssemblyAI</a>, a <a href=\"https://dev.to/suvojimodak/secure-data-encryption-in-javascript-with-cryptoswiftjs-1gck\">JavaScript encryption guide</a>, <a href=\"https://dev.to/su",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-30T19:59:40+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/suvojimodak/breaking-a-year-of-silence-my-engineering-writing-and-shipping-goals-for-2027-2cli"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "594f2a577e2b3fcd",
+    "title": "Post-Quantum Crypto Privacy Is Live: Inside Orbinum's Plonky3 STARKs, X-Wing Memos, and ML-DSA-44 Accounts",
+    "url": "https://dev.to/alishah/post-quantum-crypto-privacy-is-live-inside-orbinums-plonky3-starks-x-wing-memos-and-ml-dsa-44-325p",
+    "summary": "<blockquote>\n<p><strong>TL;DR:</strong> Most privacy chains still rely on elliptic curves (<code>BN254</code>, <code>BLS12-381</code>, <code>X25519</code>) and trusted setups, leaving encrypted on-chain history exposed to <em>Harvest Now, Decrypt Later</em> quantum attacks. Orbinum Network just shipped an end-to-end post-quantum shielded pool on testnet using <strong>Plonky3 STARKs over KoalaBear</strong>, <strong>Poseidon1 / SHAKE256 hash-only keys</strong>, <strong>X-Wing (<code>ML-KEM-768 + X25519</code>) encrypted memos</strong>, and <strong>in-place <code>ML-DSA-44</code> account upgrades</strong> — open-sourced under Apache-2.0 in <code>orbinum/crypto</code>.</p>\n</blockquote>\n\n\n\n\n<h2>\n  \n  \n  The Immediate Problem: \"Harvest Now, Decrypt Later\"\n</h2>\n\n<p>Almost every legacy privacy coin and ZK rollup relies on elliptic-curve cryptography (<code>secp256k1</code>, <code>ed25519</code>, <code>BN254</code>, <code>BLS12-381</code>). Against a cryptographically relevant quantum compute",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-30T19:59:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/alishah/post-quantum-crypto-privacy-is-live-inside-orbinums-plonky3-starks-x-wing-memos-and-ml-dsa-44-325p"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "ba53fe438c136a3b",
+    "title": "Run Text Embeddings Completely Offline with Python",
+    "url": "https://dev.to/doubblelili/run-text-embeddings-completely-offline-with-python-3jij",
+    "summary": "<blockquote>\n<p>Disclosure: I am affiliated with bendiai. This is an independent, hands-on tutorial; no bendiai product is required to follow it.</p>\n</blockquote>\n\n<p>Embeddings do not have to mean sending every document to a hosted API. With a small open model downloaded once, you can index private notes, search a codebase, or prototype RAG entirely on your own machine — no network calls at query time and no per-token bill.</p>\n\n<h2>\n  \n  \n  1. Install the runtime\n</h2>\n\n\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight shell\"><code>python -m venv .venv\n<span class=\"nb\">source</span> .venv/bin/activate  <span class=\"c\"># Windows: .venv\\Scripts\\activate</span>\npip install sentence-transformers numpy\n</code></pre>\n\n</div>\n\n\n\n<h2>\n  \n  \n  2. Download a model once, then go offline\n</h2>\n\n<p>Pick a compact model such as <code>all-MiniLM-L6-v2</code> (384 dimensions, fast on CPU). Run this once while online so the weights land in your local cache:<br />\n</p>\n\n<div class=\"hi",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-30T19:58:59+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/doubblelili/run-text-embeddings-completely-offline-with-python-3jij"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "d2e3349cce4d8014",
+    "title": "The worst hacks, breaches, and cyberattacks of 2026",
+    "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+    "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-30T17:05:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
+      }
+    ],
+    "score": 20.85
+  },
+  {
+    "id": "10e6f6d706c7fae3",
+    "title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
+    "url": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/parcel-3-alpha-rust/en/headerimage/generatedHeaderImage-1798044942573.jpg\" /><p>Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory use than Parcel 2. It supports native plugins and a QuickJS runtime for JavaScript plugins. Scope hoisting and some features are removed or missing. A December benchmark showed mixed results.</p> <i>By Daniel Curtis</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-30T07:52:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "fe78932c7d32f0f8",
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-30T15:27:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+      }
+    ],
+    "score": 19.85
+  },
+  {
+    "id": "8caf847901872f9c",
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-30T14:28:47+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      }
+    ],
+    "score": 19.47
+  },
+  {
+    "id": "116cf2138e1755b7",
+    "title": "OPcache Preloading and bootConsole() in Laravel PHP 13.50",
+    "url": "https://laravel-news.com/laravel-13-50-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/laravel-13-50-0\"><img alt=\"OPcache Preloading and bootConsole() in Laravel PHP 13.50\" src=\"https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/laravel-13-featured.png\" /></a></p>\n                                        <hr />\n\n                    <p>Laravel PHP 13.50 adds a command to generate an OPcache preload file, a bootConsole() method for service providers, and faster Postgres test suites.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-13-50-0\">OPcache Preloading and bootConsole() in Laravel PHP 13.50</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-12-30T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-13-50-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "075e330fd467b17f",
+    "title": "Building shared coding guidelines for AI (and people too)",
+    "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
+    "summary": "Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.",
+    "category": "dev",
+    "source_name": "Stack Overflow Blog",
+    "published": "2026-12-30T15:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Stack Overflow Blog",
+        "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/"
+      }
+    ],
+    "score": 17.27
+  },
+  {
+    "id": "84bcc3a0fceefbac",
+    "title": "New on the Creative Web: Blender to the Web, a Motion-First Astro Starter and a Font That Highlights Code",
+    "url": "https://tympanus.net/codrops/2026/12/30/new-on-the-creative-web-3/",
+    "summary": "Our picks from the newest Discover entries, from a chicken running against highway traffic to clay stop-motion made in code.",
+    "category": "dev",
+    "source_name": "Codrops",
+    "published": "2026-12-30T14:44:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Codrops",
+        "url": "https://tympanus.net/codrops/2026/12/30/new-on-the-creative-web-3/"
+      }
+    ],
+    "score": 17.24
+  },
+  {
+    "id": "8597385bd47ff873",
+    "title": "How DoorDash Uses a Transformer to Decide Which Stores We See First",
+    "url": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
+    "summary": "In this article, we&#8217;re going to look at how DoorDash developed its first Transformer for homepage store ranking.",
+    "category": "dev",
+    "source_name": "Alex Xu (ByteByteGo)",
+    "published": "2026-12-30T16:31:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Alex Xu (ByteByteGo)",
+        "url": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to"
+      }
+    ],
+    "score": 17.18
+  },
+  {
+    "id": "46a41454d213f6dd",
+    "title": "A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called",
+    "url": "https://thenewstack.io/vercel-sdk-event-loop/",
+    "summary": "<img alt=\"Neon\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"682\" src=\"https://cdn.thenewstack.io/media/2026/12/3bd0c9a4-getty-images-5sjdqfx79oc-unsplash-1024x682.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Vercel has patched a bug in its open source AI SDK that, under certain conditions, permitted a single chat request</p>\n<p>The post <a href=\"https://thenewstack.io/vercel-sdk-event-loop/\">A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-29T22:55:45+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/vercel-sdk-event-loop/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "66f454560e642977",
+    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
+    "category": "security",
+    "source_name": "Krebs on Security",
+    "published": "2026-12-29T23:17:21+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Krebs on Security",
+        "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "e7601576fb53fb69",
+    "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
+    "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
+    "summary": "<p><a href=\"https://lobste.rs/s/malllr/deep_dive_into_nso_zero_click_imessage\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-30T17:33:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html"
+      }
+    ],
+    "score": 16.95
+  },
+  {
+    "id": "5cafa3526c2d0118",
+    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.\n\nAccording to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-30T11:42:48+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+      }
+    ],
+    "score": 16.92
+  },
+  {
+    "id": "0b0339b06de16a19",
+    "title": "1700 rave tapes uploaded to the Internet Archive",
+    "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+    "summary": "<p>Article URL: <a href=\"https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html\">https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51104263\">https://news.ycombinator.com/item?id=51104263</a></p>\n<p>Points: 461</p>\n<p># Comments: 3</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-29T14:34:50+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html"
+      }
+    ],
+    "score": 16.76
+  },
+  {
+    "id": "2a4b3a736e4a6ec4",
+    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-30T13:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+      }
+    ],
+    "score": 16.48
+  },
+  {
+    "id": "52365ad213488e50",
+    "title": "Best of…: Best of 2026: It's all Parts 1 and 2 of the Process",
+    "url": "https://thedailywtf.com/articles/best-of-2026-it-s-all-parts-1-and-2-of-the-process",
+    "summary": "<blockquote>Originally, we split this up into a <a href=\"https://thedailywtf.com/articles/it-s-all-part-1-of-the-process\">two</a> <a href=\"https://thedailywtf.com/articles/it-s-all-part-2-of-the-process\">parter</a>, but for our best-of, let's put it all into one big piece. --<strong>Remy</strong></blockquote>\n\n<p>Our submitter <b>Tim C.</b> shares his tale of an especially brutal culture clash:</p>\n\n<blockquote>\n<p>I had co-founded a software startup doing stock market surveillance. In the early 2000s, the WTF Exchange (WTFX) was a major customer of ours. We were one part of a major project of theirs, a complete overhaul of their trading engine and IT systems.</p>\n\n<p>Compared to our other clients, WTFX was quite bureaucratic. There seemed to be a strong focus on the process, rather than the mission or the result. They were even explicit about this, telling us, \"The process <i>is</i> the deliverable.\"</p>\n\n<p style=\"float: right; padding-left: 10px; padding-bottom: 10px;\"><a href=\"http",
+    "category": "dev",
+    "source_name": "The Daily WTF",
+    "published": "2026-12-30T06:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Daily WTF",
+        "url": "https://thedailywtf.com/articles/best-of-2026-it-s-all-parts-1-and-2-of-the-process"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "2ae8389e3a644eac",
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nDetails of the flaws are below -\n\n\n  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-30T05:18:45+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+      }
+    ],
+    "score": 14.93
+  },
+  {
+    "id": "e541dfa65ba3cb57",
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.\n\nThe stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-30T07:57:59+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+      }
+    ],
+    "score": 14.92
+  },
+  {
+    "id": "7622c63b99abfff4",
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.\n\nThe demo gave visitors administrator credentials for",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-30T02:38:42+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+      }
+    ],
+    "score": 14.91
+  },
+  {
+    "id": "b93255abd30d440a",
+    "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
+    "url": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
+    "summary": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
+    "category": "news",
+    "source_name": "Wired",
+    "published": "2026-12-30T10:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/"
+      }
+    ],
+    "score": 14.87
+  },
+  {
+    "id": "1f712ddae69ec34f",
+    "title": "Quiz: Python Bytes",
+    "url": "https://realpython.com/quizzes/python-bytes/",
+    "summary": "In this quiz, you'll test your understanding of Python bytes objects. By working through this quiz, you'll revisit the key concepts related to this low-level data type.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-30T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/python-bytes/"
+      }
+    ],
+    "score": 14.68
+  },
+  {
+    "id": "333cba7e4235260d",
+    "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+    "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+    "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-12-30T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation"
+      }
+    ],
+    "score": 14.55
+  },
+  {
+    "id": "fb2ec48e558885c9",
+    "title": "Python's assert: Debug and Test Your Code Like a Pro",
+    "url": "https://realpython.com/python-assert-statement/",
+    "summary": "Use Python's assert statement to document, debug, and test your code, and learn why you shouldn't rely on assertions to validate data in production.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-30T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-assert-statement/"
+      }
+    ],
+    "score": 14.48
+  }
+]

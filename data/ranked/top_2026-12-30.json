@@ -1,0 +1,358 @@
+[
+  {
+    "id": "bbc3c31f0ebbac5a",
+    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+    "summary": "<p>Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/\">Coding agents, automation, and Git under the hood: Top blog posts of 2026</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "category": "dev",
+    "source_name": "GitHub Engineering",
+    "published": "2026-12-30T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "GitHub Engineering",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+      }
+    ],
+    "score": 24.07
+  },
+  {
+    "id": "ca8595b03c22f897",
+    "title": "Creating your own luck in the tech industry with swyx",
+    "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+    "summary": "Shawn &#8220;swyx&#8221; Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
+    "category": "dev",
+    "source_name": "Pragmatic Engineer",
+    "published": "2026-12-30T16:11:37+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Pragmatic Engineer",
+        "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech"
+      }
+    ],
+    "score": 22.2
+  },
+  {
+    "id": "d239b3b296c81027",
+    "title": "Concrete and Code: My Goals for 2027",
+    "url": "https://dev.to/aystar/concrete-and-code-my-goals-for-2027-4f3g",
+    "summary": "<p>This is a submission for the <a href=\"https://dev.to/challenges/new-year-2026-12-30\">DEV New Year Challenge</a></p>\n\n<p>I am Ayiri Ayeoritse Akuya, a civil engineering student at the University of Benin, a software developer, and an author. My days sit between two worlds that look different but reward the same habit: check your assumptions, show your working, and do not call something finished just because it looks finished.</p>\n\n<p>In 2026 I learned that lesson more than once. A demo can look complete on the screen while a missing database column quietly breaks the part nobody sees. A design can look beautiful and still take too much space on a phone. A project can be \"done\" in code and still not be ready for a real person to use. That is the mindset I am carrying into 2027: build, test, verify, then ship.</p>\n\n<p>Here are my goals for the year.</p>\n\n<h2>\n  \n  \n  1. Finish the Academic Hub properly\n</h2>\n\n<p>The Academic Hub is a project for my department, Civil Engineering at UNIB",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-30T20:01:22+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/aystar/concrete-and-code-my-goals-for-2027-4f3g"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "4f82b09c386df969",
+    "title": "6 Best Tools to Pair with Claude Code",
+    "url": "https://www.docker.com/blog/best-tools-claude-code/",
+    "summary": "Six tools that make Claude Code safer and more effective, with install commands: Docker Sandboxes, Context7, LSP plugins, Playwright MCP, gh, and ccusage.",
+    "category": "devops",
+    "source_name": "Docker Blog",
+    "published": "2026-12-30T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Docker Blog",
+        "url": "https://www.docker.com/blog/best-tools-claude-code/"
+      }
+    ],
+    "score": 17.54
+  },
+  {
+    "id": "32d0a8bc6fbf15c7",
+    "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+    "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+    "summary": "<p>Whenever a large Kubernetes cluster slows down, <a href=\"https://kubernetes.io/docs/concepts/architecture/#etcd\"><code>etcd</code></a> usually takes the blame. This however has not been the case for many years as Kubernetes <a href=\"https://kubernetes.io/blog/2025/09/09/kubernetes-v1-34-snapshottable-api-server-cache/\">stopped requesting multi-gigabyte unpaginated reads</a> from <code>etcd</code>. Closing this gap exposed a very different bottleneck. With enough disk performance headroom, <code>etcd</code> is able to sustain very large clusters, while <code>kube-apiserver</code> hits a hard Go garbage collection wall. Updating an object in Kubernetes requires decoding, converting, merging, and encoding the whole object, allocating up to 150× more bytes than the original object size. As a result, even a small update to Pod status can require <code>kube-apiserver</code> to allocate megabytes of data. In large clusters, this easily pushes Go's garbage collector against a contention cei",
+    "category": "devops",
+    "source_name": "Kubernetes Blog",
+    "published": "2026-12-29T18:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Kubernetes Blog",
+        "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/"
+      }
+    ],
+    "score": 13.0
+  },
+  {
+    "id": "c04d4e76bbffbcc8",
+    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.\n\nThe activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-30T15:18:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+      }
+    ],
+    "score": 19.95
+  },
+  {
+    "id": "a443f2b7f9664aa5",
+    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of critical- and high-severity flaws is below -\n\n\n  CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-30T15:07:26+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+      }
+    ],
+    "score": 19.95
+  },
+  {
+    "id": "cffb9eea3bca8489",
+    "title": "Quoting Helen Toner",
+    "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "summary": "<blockquote cite=\"https://twitter.com/hlntnr/status/2138042531569188966\"><p>If Google's model weights were <em>not</em> stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/hlntnr/status/2138042531569188966\">Helen Toner</a>, responding to Google's frustratingly vague announcement <a href=\"https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\">Unauthorized exfiltration from a testing environment</a></p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai-ethics\">ai-ethics</a>, <a href=\"https://simonwillison.net/tags/gemini\">gemini</a>, <a href=\"https://simonwillison.net/tags/google\">google</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simon",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-30T12:44:22+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "b691a46f0a30cbd9",
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "summary": "<p>Article URL: <a href=\"https://twitter.com/GeorgeLubaretsi/status/2138044288638337072\">https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51114459\">https://news.ycombinator.com/item?id=51114459</a></p>\n<p>Points: 1279</p>\n<p># Comments: 544</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-30T04:39:27+00:00",
+    "coverage_count": 3,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://ladybird.org/posts/windows-alpha/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/simeronAI/marlin"
+      }
+    ],
+    "score": 25.29
+  },
+  {
+    "id": "dae2b341a14b891b",
+    "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+    "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/uber-data-lake-migration/en/headerimage/uber-breach-mfa-fatigue-1798646340918.jpeg\" /><p>Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process. A key factor in its success was operating the data lake as a hybrid environment spanning on-premises and cloud infrastructure.</p> <i>By Sergio De Simone</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-30T17:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 24.84
+  },
+  {
+    "id": "2a63b3addd2f33e5",
+    "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
+    "url": "https://thenewstack.io/telegram-tinyasr-apache-license/",
+    "summary": "<img alt=\"Voice waveform\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"731\" src=\"https://cdn.thenewstack.io/media/2026/12/68debd54-beatriz-camaleao-nmqk1s30mj8-unsplash-1024x731.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>In early December, Kamoliddin Ashurov, a developer building an AI desktop assistant called Momiq, offered Telegram&#8217;s speech recognition library maintainer</p>\n<p>The post <a href=\"https://thenewstack.io/telegram-tinyasr-apache-license/\">A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-30T17:18:12+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/telegram-tinyasr-apache-license/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "33b6ac3438ccd65f",
+    "title": "The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic",
+    "url": "https://thenewstack.io/no-claude-license-mitnc/",
+    "summary": "<img alt=\"MITNC license terms\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"504\" src=\"https://cdn.thenewstack.io/media/2026/12/195898b4-screenshot-tool-20261230205955.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"897\" /><p>A new “No Claude” software license lets anyone use your code except Anthropic. A newer version could bar other AI labs, too. </p>\n<p>The post <a href=\"https://thenewstack.io/no-claude-license-mitnc/\">The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-30T16:42:24+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/no-claude-license-mitnc/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "88e3cf90b1324e0c",
+    "title": "In 2027, more AI will run on your laptop",
+    "url": "https://thenewstack.io/ai-models-predictions-2027/",
+    "summary": "<img alt=\"Two stacked NVIDIA DGX Spark computers against a colorful, flowing abstract background.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"578\" src=\"https://cdn.thenewstack.io/media/2026/08/7c1eaaeb-screenshot-2026-08-26-at-11.11.15-1024x578.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>While proprietary AI models continue to push the frontier forward, the more interesting story of 2026 was that open-weight models</p>\n<p>The post <a href=\"https://thenewstack.io/ai-models-predictions-2027/\">In 2027, more AI will run on your laptop</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-30T16:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/ai-models-predictions-2027/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "50feeea84abd0b72",
+    "title": "Why the most successful software factories in 2027 will be dim",
+    "url": "https://thenewstack.io/dim-software-factories-2027/",
+    "summary": "<img alt=\"A single beam of warm light breaking through dark storm clouds, illustrating the concept of a dim software factory.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/12/a2eb526f-annie-spratt-0x6cajhsemi-unsplash-1024x683.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Much of the conversation around AI-assisted software development this year centered on how much work coding agents could take on.</p>\n<p>The post <a href=\"https://thenewstack.io/dim-software-factories-2027/\">Why the most successful software factories in 2027 will be dim</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-30T15:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/dim-software-factories-2027/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "732c838b755e1fa6",
+    "title": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+    "url": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/en/mediumimage/medium-1795610225564.jpg\" /><p>Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modeling streams as queryable tables backed by Apache Arrow, RocksDB, and zero-copy lakehouse tiering simplifies stateful Flink processing, cuts network costs via server-side pruning, and unifies real-time analytics and AI workloads.</p> <i>By Giannis Polyzos, Anton Borisov</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-30T11:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "6adb4dc078479ad3",
+    "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2026-12-30T15:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
+      }
+    ],
+    "score": 21.34
+  },
+  {
+    "id": "7bcb1125669c2c9a",
+    "title": "Google says Gemini 4 code was stolen. It hasn’t said whether the weights were, too.",
+    "url": "https://thenewstack.io/google-gemini-code-theft/",
+    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"641\" src=\"https://cdn.thenewstack.io/media/2026/02/08eb79e4-mitchell-luo-jz4ca36oj_m-unsplash-scaled-1024x641.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Twas the night before Christmas. No, really it was! When somewhere at Google, security went wildly wrong. There may not</p>\n<p>The post <a href=\"https://thenewstack.io/google-gemini-code-theft/\">Google says Gemini 4 code was stolen. It hasn&#8217;t said whether the weights were, too.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-30T13:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/google-gemini-code-theft/"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "4e8c3960a29697b3",
+    "title": "Building a kinetic sand table in the browser with three.js",
+    "url": "https://dev.to/matthewverse/building-a-kinetic-sand-table-in-the-browser-with-threejs-1pi",
+    "summary": "<p>What makes a line in the sand look like sand rather than a stroke of paint? In Light Paths, a free browser-based sand table from MatthewVerse, most of the answer comes from two small details: each groove pushes up a ridge on both sides, and a ring of light sits very low around the edge of the table.</p>\n\n<p>This article walks through the 3D version, built with three.js and plain JavaScript modules. You can drag a polished steel ball through the sand, or choose a pattern and watch the ball draw it. There are no 3D model files. The table, the grain and the lighting are all generated in code.</p>\n\n<h2>\n  \n  \n  Store the sand as a grid of heights\n</h2>\n\n<p>Light Paths does not simulate individual grains of sand. The surface is a single <code>Float32Array</code> that stores how far each point is above or below the flat sand. The table is centered in world coordinates, and the sand has a radius of 1. The steel ball has a radius of 0.032.</p>\n\n<p>The grid is 1024 by 1024 on a capable deskt",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-30T20:00:33+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/matthewverse/building-a-kinetic-sand-table-in-the-browser-with-threejs-1pi"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "20965dea240acd44",
+    "title": "How to Fix Automation Handoffs in Startups Without Spreadsheets",
+    "url": "https://dev.to/nathanielbrooks/how-to-fix-automation-handoffs-in-startups-without-spreadsheets-197k",
+    "summary": "<p>Solo-founder operations fail when shared spreadsheets act as both database and message bus, because concurrent edits and unvalidated webhooks silently drop state. Replacing spreadsheet glue-code with an idempotent triage queue, a deterministic decision tree, and a 15-minute weekly audit rule restores predictable execution in under two hours of setup.</p>\n\n<h2>\n  \n  \n  Why Does Spreadsheet Glue-Code Fail When Startups Scale Past 50 Weekly Tasks?\n</h2>\n\n<p>Spreadsheet handoffs break at low volume because they lack atomic writes, schema enforcement, and retry semantics. Once a solo founder processes more than 50 inbound events per week, manual row reconciliation consumes 3 to 5 hours and masks silent ingestion failures.</p>\n\n<p>The operational bottleneck starts innocently: a billing webhook, a support form, and a CRM export all append rows to a central sheet. Within 30 days, three failure modes appear consistently:</p>\n\n<ul>\n<li>\n<strong>Silent schema drift:</strong> A renamed form fie",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-30T20:00:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/nathanielbrooks/how-to-fix-automation-handoffs-in-startups-without-spreadsheets-197k"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "aca4e86589c48235",
+    "title": "How to Specify Bare PCB Tolerances, IPC-6012/IPC-A-610 Class 2 vs. Class 3 Acceptance, and Incoming Component Inspection for Turnkey PCBA",
+    "url": "https://dev.to/ohyesglobal/how-to-specify-bare-pcb-tolerances-ipc-6012ipc-a-610-class-2-vs-class-3-acceptance-and-incoming-26e7",
+    "summary": "<p>When an overseas engineering or purchasing team sends a PCB assembly package to a turnkey supplier in China, most delivery delays and first-article rework loops trace back to ambiguous release criteria rather than line capability. A board can pass automated file checks on screen and still fail on the assembly line if impedance tolerances, IPC acceptance classes, hidden solder joint inspection, or component source rules were never put in writing before purchasing.</p>\n\n<p>This technical reference outlines the practical parameters engineers and buyers should define up front across three stages: <strong>bare PCB fabrication</strong>, <strong>turnkey SMT/THT assembly</strong>, and <strong>incoming component &amp; shipment inspection</strong>.</p>\n\n\n\n\n<h2>\n  \n  \n  1. Bare PCB Fabrication Specifications That Prevent Stack-Up Drift\n</h2>\n\n<p>A fabrication drawing should state exact geometry and qualification criteria rather than generic descriptors. Across multi-facility manufacturing netw",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-30T20:00:25+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ohyesglobal/how-to-specify-bare-pcb-tolerances-ipc-6012ipc-a-610-class-2-vs-class-3-acceptance-and-incoming-26e7"
+      }
+    ],
+    "score": 21.0
+  }
+]
