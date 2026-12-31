@@ -1,0 +1,350 @@
+[
+  {
+    "id": "86081d36c937ae21",
+    "title": "Fix Git Merge & Rebase Conflicts Fast: Step-by-Step CLI Guide",
+    "url": "https://dev.to/deskcheatsheet/fix-git-merge-rebase-conflicts-fast-step-by-step-cli-guide-23o1",
+    "summary": "<p>Merge and rebase conflicts happen whenever two branches change the same lines of a file or one branch deletes a file the other modified. This CLI cheat sheet gives you the exact commands to inspect, resolve, or safely abort any Git conflict without losing work.</p>\n\n<h2>\n  \n  \n  Quick Reference Cheat Sheet\n</h2>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th>Action</th>\n<th>Command</th>\n<th>When to Use</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>List conflicted files</td>\n<td><code>git status</code></td>\n<td>Immediately after a merge or rebase stops</td>\n</tr>\n<tr>\n<td>Show unmerged diff only</td>\n<td><code>git diff --name-only --diff-filter=U</code></td>\n<td>Pipe-friendly list of conflicted paths</td>\n</tr>\n<tr>\n<td>Keep current branch version</td>\n<td><code>git checkout --ours &lt;file&gt;</code></td>\n<td>Discard incoming changes in a file</td>\n</tr>\n<tr>\n<td>Keep incoming branch version</td>\n<td><code>git checkout --theirs &lt;file&gt;</code></td>\n<td>Accept incoming cha",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-31T20:24:39+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/deskcheatsheet/fix-git-merge-rebase-conflicts-fast-step-by-step-cli-guide-23o1"
+      },
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/deskcheatsheet/sql-case-when-cheat-sheet-bucketing-pivot-columns-null-safety-391m"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "925c8898bd484872",
+    "title": "What should a robotaxi log after a crash? Notes on the Waymo collision in Tampa",
+    "url": "https://dev.to/veritaschain/what-should-a-robotaxi-log-after-a-crash-notes-on-the-waymo-collision-in-tampa-2ee7",
+    "summary": "<p>On 28 December 2026 a driverless Waymo and a rental company's car collided in Tampa, Florida. <a href=\"https://www.fox13news.com/news/rental-company-employee-cited-tampa-red-light-waymo-crash\" rel=\"noopener noreferrer\">FOX 13</a>, which names the police among its sources, reports that the other driver was cited for running a red light and that police found the Waymo several blocks away.</p>\n\n<p><a href=\"https://x.com/ethanteicher/status/2137934520309383198\" rel=\"noopener noreferrer\">Waymo's statement</a> says that its team worked with 911 and that the car pulled over at a safe location nearby. It was a reply to someone asking whether a software error or a person had made the car drive on. It does not take that up, and it gives no time for the call and no distance.</p>\n\n<p>So there are three things a reader cannot check: when 911 was contacted, how far and for how long the car moved, and what decided the move. Here is what logging them would take.</p>\n\n<h2>\n  \n  \n  Why the call time ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-31T20:25:53+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/veritaschain/what-should-a-robotaxi-log-after-a-crash-notes-on-the-waymo-collision-in-tampa-2ee7"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "4e93deab0ce65abf",
+    "title": "How We Built a Public Retired-Password Archive (Without Breaking Browser Privacy)",
+    "url": "https://dev.to/tompope/how-we-built-a-public-retired-password-archive-without-breaking-browser-privacy-5ba7",
+    "summary": "<p>Most security tools focus on one moment in a password's lifecycle: creation. Almost nothing focuses on what happens when a password is <em>done</em>.</p>\n\n<p>When you rotate a leaked or reused credential, it usually disappears into mental limbo. Months later, people either accidentally recycle a slight variation of it, or pick a \"fresh\" string that someone else already burned years ago.</p>\n\n<p>Meanwhile, a surprising number of online password generators still load third-party analytics, run opaque scripts, or ask you to upload raw CSV exports from Chrome or Bitwarden just to audit old entries. That always felt backwards to us.</p>\n\n<p>So we built <a href=\"https://retireyourpassword.org/\" rel=\"noopener noreferrer\">https://retireyourpassword.org/</a> —  public archive for permanently discarded passwords paired with a strictly local, zero-telemetry password generator. Here is how we approached the architecture, the weird edge cases we hit along the way, and why we kept the stack delib",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-31T20:25:23+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/tompope/how-we-built-a-public-retired-password-archive-without-breaking-browser-privacy-5ba7"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "7b70260c1e14c7c9",
+    "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+    "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/moonshotai/kimi-k3.2-flash\">Kimi K3.2 Flash</a> from Moonshot AI is now available on <a href=\"https://vercel.com/ai-gateway\">AI Gateway's</a> <a href=\"https://vercel.com/docs/ai-gateway/security-and-compliance/audited-zdr\">Audited ZDR</a> tier.</p><p>Teams with Audited ZDR enabled can call <code>moonshotai/kimi-k3.2-flash</code> in both <b>Standard</b> and <b>Strict</b> modes, and requests will be routed through an audited provider. Requests route and fail over only to providers within the audited tier, with no fallback to non-ZDR endpoints.</p><p>Pricing is $0.30 per 1M input tokens, $1.20 per 1M output tokens, and $0.006 per 1M cached input tokens. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference.</p><p>Enable Audited ZDR for your team under <b>Policies</b> in <a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fai-gateway%2Fsettings&amp;title=AI+Gateway+Settings\">AI Gateway Settings",
+    "category": "cloud",
+    "source_name": "Vercel Blog",
+    "published": "2026-12-30T23:23:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Vercel Blog",
+        "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway"
+      }
+    ],
+    "score": 14.0
+  },
+  {
+    "id": "e531e6e73998e5b5",
+    "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
+    "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
+    "summary": "When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub. It is one of the most common startup bottlenecks in self-hosted inference: the weights of a...",
+    "category": "devops",
+    "source_name": "CNCF Blog",
+    "published": "2026-12-30T21:45:28+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "CNCF Blog",
+        "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/"
+      }
+    ],
+    "score": 11.04
+  },
+  {
+    "id": "470b77c93c798d1a",
+    "title": "Dutch Court Bans Meta Smart Glasses",
+    "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+    "summary": "<p>A Dutch court <a href=\"https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands\">banned</a> Meta&#8217;s smart glasses in Netherlands on privacy grounds.</p>",
+    "category": "security",
+    "source_name": "Schneier on Security",
+    "published": "2026-12-31T17:03:09+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html"
+      }
+    ],
+    "score": 21.85
+  },
+  {
+    "id": "486f52a3961c5e3a",
+    "title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+    "url": "https://www.troyhunt.com/weekly-update-536/",
+    "summary": "<p>We&apos;re ending the year in an extraordinary, unprecedented time for cybersecurity. Even since recording this video, there have been some gobsmackingly bad incidents, and I&apos;ll try and get one more video out from this end of the world with Scott so he can share the worst</p>",
+    "category": "security",
+    "source_name": "Troy Hunt",
+    "published": "2026-12-31T15:44:51+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Troy Hunt",
+        "url": "https://www.troyhunt.com/weekly-update-536/"
+      }
+    ],
+    "score": 21.84
+  },
+  {
+    "id": "9a696bb5727082d5",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "summary": "",
+    "category": "ai",
+    "source_name": "Hugging Face Blog",
+    "published": "2026-12-30T00:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/agentic-resource-discovery"
+      }
+    ],
+    "score": 8.0
+  },
+  {
+    "id": "5a1039f1e4c7fcde",
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "summary": "<p><a href=\"https://x.com/DavidRBellamy/status/2138458339247833340\" rel=\"nofollow\">https://x.com/DavidRBellamy/status/2138458339247833340</a><p><i>Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain</i>:<p><a href=\"https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers\" rel=\"nofollow\">https://www.tomshardware.com/tech-industry/cyber-security/cl...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51134890\">https://news.ycombinator.com/item?id=51134890</a></p>\n<p>Points: 306</p>\n<p># Comments: 479</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-31T16:22:24+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+      }
+    ],
+    "score": 26.0
+  },
+  {
+    "id": "73876b3bbb028405",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "summary": "<p><a href=\"https://github.com/openai/codex/issues/71902\" rel=\"nofollow\">https://github.com/openai/codex/issues/71902</a><p><a href=\"https://x.com/thsottiaux/status/2138705110570336332\" rel=\"nofollow\">https://x.com/thsottiaux/status/2138705110570336332</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51133672\">https://news.ycombinator.com/item?id=51133672</a></p>\n<p>Points: 1086</p>\n<p># Comments: 389</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-31T15:01:25+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      }
+    ],
+    "score": 25.37
+  },
+  {
+    "id": "40c2b3b8e9fecad1",
+    "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+    "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/google-harbor-atif-v20/en/headerimage/generatedHeaderImage-1798689296919.jpg\" /><p>Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories. OpenTelemetry mapping is unfinished, and only three agents convert natively. Harbor plans to default to v2.0 from April 1, 2027.</p> <i>By Hien Luu</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-31T15:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 24.74
+  },
+  {
+    "id": "cec3ed42c8bff45a",
+    "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+    "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/dbtrail-postgresql-analytics/en/headerimage/generatedHeaderImage-1797537312992.jpg\" /><p>DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint for reporting tools.</p> <i>By Renato Losio</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-31T19:52:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 24.35
+  },
+  {
+    "id": "762de9437678d5e7",
+    "title": "OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”",
+    "url": "https://thenewstack.io/brendan-gregg-performance-prompts/",
+    "summary": "<img alt=\"Illustration of a &#039;burnt out&#039; coder\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"768\" src=\"https://cdn.thenewstack.io/media/2026/12/eeb2ac4c-diliara-garifullina-gm80u6mw4zm-unsplash-1024x768.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>OpenAI performance engineer Brendan Gregg has shared the prompts he uses for AI agents to evaluate CPU profiles, rank potential</p>\n<p>The post <a href=\"https://thenewstack.io/brendan-gregg-performance-prompts/\">OpenAI engineer says AI helps fix dozens of bugs a week — &#8220;I’m working harder than ever&#8221;</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-31T18:05:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/brendan-gregg-performance-prompts/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "56cbe9225ed28e19",
+    "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+    "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+    "summary": "<p>Article URL: <a href=\"https://symbolic.software/blog/2026-12-30-whatsapp/\">https://symbolic.software/blog/2026-12-30-whatsapp/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51129195\">https://news.ycombinator.com/item?id=51129195</a></p>\n<p>Points: 421</p>\n<p># Comments: 157</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-31T06:05:35+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://symbolic.software/blog/2026-12-30-whatsapp/"
+      },
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://declauding.org/"
+      }
+    ],
+    "score": 22.06
+  },
+  {
+    "id": "e50964921890f5b2",
+    "title": "How Artificial Intelligence Changes the Work of Software Engineers",
+    "url": "https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/AI-work-software-engineer/en/headerimage/header-1798453493619.jpg\" /><p>Software engineers remain owners of the software that they produce and ship using artificial intelligence. Their focus shifts to building a software engineering system that reliably turns intents into outcomes.  The best engineer in the room is a force multiplier. They change, and they make it easier not just for everyone else to do their work, but for everyone to create more together.</p> <i>By Ben Linders</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-31T11:53:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "751b8baa89318f99",
+    "title": "Article: Building a Self-Service Performance Testing Platform",
+    "url": "https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/articles/performance-testing-platform-self-service/en/headerimage/header-1798464428627.jpg\" /><p>A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs. The team stabilized environments, automated reporting and deployment, stored baselines, and added AI-assisted analysis that matched manual review in over eighty percent of runs. They recommend prioritizing stability and reproducibility.</p> <i>By Raisa Lipatova</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-31T09:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 22.0
+  },
+  {
+    "id": "26c0d1e3e7d80e08",
+    "title": "Guide to Multilingual Voice AI Applications",
+    "url": "https://dev.to/voice_developer/guide-to-multilingual-voice-ai-applications-13ka",
+    "summary": "<h2>\n  \n  \n  What’s a Multilingual Voice AI App?\n</h2>\n\n<p>If you’ve ever built a chatbot, a virtual assistant, or a voice‑enabled game, you’ve probably thought about adding natural‑sounding speech. Voice AI lets you read out text, answer questions, or even clone a user’s voice—all in real time. The tech stack usually involves a <strong>Text‑to‑Speech (TTS)</strong> engine, a <strong>Speech‑to‑Text (STT)</strong> engine, and sometimes a voice‑cloning model that learns a speaker’s unique timbre.</p>\n\n<p>In this guide we’ll walk through the core concepts, show how to wire up a multilingual TTS pipeline, and demonstrate a quick voice‑cloning demo. We’ll keep the code lightweight so you can plug it into your own projects in minutes.</p>\n\n\n\n\n<h2>\n  \n  \n  1. Core Components\n</h2>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th>Component</th>\n<th>What it does</th>\n<th>Typical library / service</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>TTS</strong></td>\n<td>Converts text into",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-31T20:25:01+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/voice_developer/guide-to-multilingual-voice-ai-applications-13ka"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "1fb8eeec94fc9fb8",
+    "title": "WhatsApp message templates that do not read like a robot",
+    "url": "https://dev.to/whats360live/whatsapp-message-templates-that-do-not-read-like-a-robot-2955",
+    "summary": "<p>Most WhatsApp templates read like they were written by a committee: \"Dear customer, we are pleased to inform you that your order has been processed.\" Nobody talks like that, and on WhatsApp, where the same person is texting their family in the next thread, it stands out immediately.</p>\n\n<p><em>Disclosure: Whats360 provides an official WhatsApp Business API service through its own independent platform. The service we provide is our own official product. The partnership we do not have is a separate statement.</em></p>\n\n<p>Here are templates that do the job without sounding like a robot, with the reason each one works.</p>\n\n<h2>\n  \n  \n  1. The order update\n</h2>\n\n<blockquote>\n<p>Hi Sara, your order 4821 left our warehouse today. It should reach you Thursday. If the address is wrong, reply here in the next hour and I'll catch it.</p>\n</blockquote>\n\n<p>Why it works: a name, a number the customer can match to their own record, a specific day, and one action with a deadline. The deadline ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-31T20:24:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/whats360live/whatsapp-message-templates-that-do-not-read-like-a-robot-2955"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "6cf51afbd598723a",
+    "title": "Pentest Swarm AI ships a Go based local swarm of autonomous hackers",
+    "url": "https://dev.to/parasxagarwal/pentest-swarm-ai-ships-a-go-based-local-swarm-of-autonomous-hackers-2ooj",
+    "summary": "<p>The Armur Ai Pentest Swarm AI project just crossed 3900 GitHub stars. It ships as a single Go binary that spins up a swarm of autonomous AI agents to attack your web apps and REST or GraphQL APIs. No cloud subscription is required. The entire stack runs on your own machine.</p>\n\n<p>At its core, the tool is a local orchestration layer written in Go. It accepts prompts from four model backends. You can point it at Claude, Gemini, any OpenAI compatible endpoint, or a local Ollama instance. Each agent receives a target URL or API spec and begins autonomous reconnaissance. The swarm maps endpoints, infers parameters, and attempts injection or logic flaws without human intervention between steps. When an agent finds a weakness, it generates a working proof of concept. It then submits that proof back into the swarm so other agents can verify the finding or chain it with additional bugs.</p>\n\n<p>The setup is straightforward. You clone the repository, build the binary, and pass your API keys",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-31T20:24:17+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/parasxagarwal/pentest-swarm-ai-ships-a-go-based-local-swarm-of-autonomous-hackers-2ooj"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "1f2eb979e5d1837c",
+    "title": "When your agent decides where you eat",
+    "url": "https://dev.to/kirill_dedeshin/when-your-agent-decides-where-you-eat-19dn",
+    "summary": "<p>Search gave us links. Assistants give us names. Agents may simply act: book the table and put the walk in your calendar.</p>\n\n<p>Then the interesting question is the ranking function you never see. Inputs might be location, opening hours, price, past choices, language and a camera frame. Which of these are hard filters and which are weights? Who sets them? What happens to a place with missing data, is it scored low or never scored?</p>\n\n<p>A small warning from text answers today: in our London counts the five most named places at a landmark take between 28% and 46% of all mentions. That is what AI said, not where people went. An agent that acts on such lists could narrow choice further, though nobody has measured that yet.</p>\n\n<p>If you build agents, would you log the rejected options?</p>\n\n<p>Data: <a href=\"https://aimpex.co/data\" rel=\"noopener noreferrer\">https://aimpex.co/data</a></p>",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-31T20:23:58+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/kirill_dedeshin/when-your-agent-decides-where-you-eat-19dn"
+      }
+    ],
+    "score": 21.0
+  }
+]

@@ -1,0 +1,520 @@
+[
+  {
+    "id": "18146950cee179b5",
+    "title": "Go 1.23 Tenant Isolation in EdTech Uploads with Presigned URLs and Multipart",
+    "url": "https://dev.to/darianreed1254/go-123-tenant-isolation-in-edtech-uploads-with-presigned-urls-and-multipart-4e2n",
+    "summary": "<p>Use a presigned single-object upload for most lesson media, and reserve multipart for files whose size or network path makes a restart unacceptable. In an edtech system, tenant isolation decides the design: the backend must derive an object key from the authenticated school, issue a narrowly scoped capability, and record the completed object against that tenant. Multipart improves recovery for large recordings, but it creates upload state that needs the same ownership checks as the final object.</p>\n\n<p>I care about the page that fires at 3 a.m. A dashboard showing a green upload rate at noon does not tell me which school received another school's file. Direct browser upload removes media bytes from the application server, which is good capacity planning, but it moves part of your trust boundary into the browser and storage service.</p>\n\n<h2>\n  \n  \n  What failure are you trying to contain?\n</h2>\n\n<p>File size is a useful signal, not a policy by itself. A 40 MB worksheet may fail beh",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-31T20:22:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/darianreed1254/go-123-tenant-isolation-in-edtech-uploads-with-presigned-urls-and-multipart-4e2n"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "5c327da36367d77f",
+    "title": "36 Years of CBOE VIX vs. S&P 500 Forward Returns (1990–2026): Reproducible Python Analysis",
+    "url": "https://dev.to/stocksrankings/36-years-of-cboe-vix-vs-sp-500-forward-returns-1990-2026-reproducible-python-analysis-1c90",
+    "summary": "<p>Does elevated volatility signal danger for equity investors — or historically mark some of the strongest forward entry points?</p>\n\n<p>Using 36 years of daily <strong>CBOE Volatility Index (VIX)</strong> and <strong>S&amp;P 500</strong> price history (<strong>1990–2026</strong>), we ran a reproducible Python study measuring forward 1-year returns grouped by VIX regime.</p>\n\n<p><a href=\"https://colab.research.google.com/github/StocksRankings/vix-sp500-36yr-backtest/blob/main/vix_sp500_36yr_analysis.ipynb\" rel=\"noopener noreferrer\"><img alt=\"Open In Colab\" height=\"20\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fcolab.research.google.com%2Fassets%2Fcolab-badge.svg\" width=\"117\" /></a></p>\n\n<h2>\n  \n  \n  Key Findings (1990–2026)\n</h2>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th>VIX Regime</th>\n<th>Avg. Forward 1Y S&amp;P 500 Return</th>\n<th>Notes</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>VIX",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-31T20:22:15+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/stocksrankings/36-years-of-cboe-vix-vs-sp-500-forward-returns-1990-2026-reproducible-python-analysis-1c90"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "5b7ae2fa1cc2010f",
+    "title": "Your Gumroad Buyers Never Leave Reviews? Automate the Ask (Without Annoying Refunded Buyers)",
+    "url": "https://dev.to/mizukistudio/your-gumroad-buyers-never-leave-reviews-automate-the-ask-without-annoying-refunded-buyers-35hj",
+    "summary": "<h1>\n  \n  \n  Your Gumroad Buyers Never Leave Reviews? Automate the Ask (Without Annoying Refunded Buyers)\n</h1>\n\n<p>Most digital-product sellers I talk to have the same lopsided numbers: steady trickle of sales, rating count stuck in single digits. It's rarely a product problem. It's a sequence problem.</p>\n\n<p>The platform's built-in reminder fires around day 5 with fixed wording you can't change, and it asks a buyer who may not have even opened the file yet. Meanwhile the buyers who <em>did</em> get stuck in the first ten minutes — the ones most likely to leave a frustrated rating — never heard from you at all.</p>\n\n<p>Here's the sequence I automated instead, and what I learned testing it:</p>\n\n<p><strong>Help first (minute 10). Ask once (day 7). Never ask the refunded.</strong></p>\n\n<h2>\n  \n  \n  The two workflows\n</h2>\n\n<p>I run this as two n8n workflows with a shared Google Sheet as the single source of truth.</p>\n\n<p><strong>Workflow A — the welcome intercept (21 nodes).</strong> ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-31T20:22:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/mizukistudio/your-gumroad-buyers-never-leave-reviews-automate-the-ask-without-annoying-refunded-buyers-35hj"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "0721ed0267b35cc7",
+    "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+    "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/testmu-ai-embody/en/headerimage/generatedHeaderImage-1797946571695.jpg\" /><p>TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops.</p> <i>By Craig Risi</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-31T12:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 20.38
+  },
+  {
+    "id": "a6c3e8935cb78e75",
+    "title": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
+    "url": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://res.infoq.com/news/2026/12/nuxt-4-7-mcp/en/headerimage/generatedHeaderImage-1798045683037.jpg\" /><p>Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for in-browser AI agents and Standard Schema validation for runtime config. It changes route rule matching, improves SSR speed and reduces server output size, and patches three security issues, including a _payload.json leak. Vue ^3.5.46 is now required.</p> <i>By Daniel Curtis</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-31T07:06:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 20.0
+  },
+  {
+    "id": "0e58cbc6a0c5d6b5",
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.\n\nAccording to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories.\n\nIn",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-31T15:17:26+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+      }
+    ],
+    "score": 19.95
+  },
+  {
+    "id": "2710602b93945e45",
+    "title": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers",
+    "url": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>Symantec reported \"Mooncrack,\" a campaign against LiteLLM proxies and MCP tool interfaces, observed on one honeypot from a single IP. The actor attempted credential spraying, SSRF to AWS metadata, and SQL injection. No payloads executed or credentials left. Recommended controls include removing admin endpoints from public access, enforcing IMDSv2, and restricting egress.</p> <i>By Olimpiu Pop</i>",
+    "category": "news",
+    "source_name": "InfoQ",
+    "published": "2026-12-31T07:07:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "InfoQ",
+        "url": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      }
+    ],
+    "score": 19.79
+  },
+  {
+    "id": "77651f46c59dba65",
+    "title": "Detecting if an AI coding agent leaked your decoy credentials into local chat logs",
+    "url": "https://dev.to/ruvreldev/detecting-if-an-ai-coding-agent-leaked-your-decoy-credentials-into-local-chat-logs-263h",
+    "summary": "<p>Even with decoy .env files, how do you know if a prompt injection tricked your AI editor into copying your fake keys?</p>\n\n<p>ruvrel trap scans local agent session logs to alert you if decoy tokens were touched.</p>\n\n<p>Repo: <a href=\"https://github.com/ruvrel/ruvrel\" rel=\"noopener noreferrer\">https://github.com/ruvrel/ruvrel</a></p>",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2026-12-31T20:24:22+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ruvreldev/detecting-if-an-ai-coding-agent-leaked-your-decoy-credentials-into-local-chat-logs-263h"
+      }
+    ],
+    "score": 19.38
+  },
+  {
+    "id": "f0b19fcf282be811",
+    "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+    "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+    "summary": "<p>A review of Free Software philosophy, Copyright, Copyleft, local models and whether such local LLMs are a way to give the same freedoms for people to make computer more accessible to people rather than think about source code.</p>\n<p><a href=\"https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-31T16:59:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://www.youtube.com/watch?v=ec9bL6xDotI"
+      }
+    ],
+    "score": 19.27
+  },
+  {
+    "id": "3627a49a7382333d",
+    "title": "Cryptographic Algorithm Transitions",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "summary": "<p><a href=\"https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/\" rel=\"nofollow\">https://www.reuters.com/business/finance/after-weeks-specula...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125724\">https://news.ycombinator.com/item?id=51125724</a></p>\n<p>Points: 693</p>\n<p># Comments: 432</p>",
+    "category": "news",
+    "source_name": "Hacker News (Best)",
+    "published": "2026-12-30T22:47:32+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Hacker News (Best)",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions"
+      }
+    ],
+    "score": 18.03
+  },
+  {
+    "id": "43365b9a823a3156",
+    "title": "Lobsters Interview with Doug Moen",
+    "url": "https://alexalejandre.com/interviews/doug-moen/",
+    "summary": "<p><a href=\"https://lobste.rs/~doug-moen\" rel=\"ugc\">@doug-moen</a> created <a href=\"https://curv3d.org/\" rel=\"ugc\">Curv</a> to make and 3D print mathematical art. As a teenager, Doug learnt APL which influenced Curv along with Haskell and Scheme. In multiple 3-4 hour calls, we discussed:</p>\n<ul>\n<li>how computers could serve their users, like Alan Kay's STEPS sought</li>\n<li>document-oriented systems, where you can see and edit the source of anything on your screen</li>\n<li>whether abstractions must leak</li>\n<li>conviviality</li>\n<li>APL</li>\n<li>Haskell</li>\n<li>ways of seeing (engineering vs. math vs. Buddhist vs. bureaucratic perspectives...)</li>\n<li>how to reprogram your brain like a computer (jhana meditation)</li>\n</ul>\n<p>N.b. to avoid the length limit, I had to prune <code>~1/3</code> of the interview from here (non-programming/\"off-topic\" stuff)</p>\n<hr />\n<p>Programming since the 1970s as a kid, one of my early inspirations was Ted Nelson's \"Computer Lib/Dream Machines\", w",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-31T10:02:48+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://alexalejandre.com/interviews/doug-moen/"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "040e8c8ca2d6e6a0",
+    "title": "OPcache Preloading in Laravel PHP With preload:cache",
+    "url": "https://laravel-news.com/laravel-opcache-preload?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "summary": "<p><a href=\"https://laravel-news.com/laravel-opcache-preload\"><img alt=\"OPcache Preloading in Laravel PHP With preload:cache\" src=\"https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/laravel-opcache-preload-featured.png\" /></a></p>\n                                        <hr />\n\n                    <p>Laravel PHP 13.50 adds a preload:cache command that writes an OPcache preload file. See how to configure php.ini, update your deploy script, and test it.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-opcache-preload\">OPcache Preloading in Laravel PHP With preload:cache</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>",
+    "category": "dev",
+    "source_name": "Laravel News",
+    "published": "2026-12-31T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Laravel News",
+        "url": "https://laravel-news.com/laravel-opcache-preload?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews"
+      }
+    ],
+    "score": 18.0
+  },
+  {
+    "id": "52860e18fabc5e24",
+    "title": "How to Use Type Hints for Multiple Return Types in Python",
+    "url": "https://realpython.com/python-type-hints-multiple-types/",
+    "summary": "Learn to use Python type hints for multiple return types, including unions, tuples, callbacks, generators, and type aliases, and check them with mypy.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-31T14:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-type-hints-multiple-types/"
+      },
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/python-type-hints-multiple-types/"
+      }
+    ],
+    "score": 17.5
+  },
+  {
+    "id": "d273f32d4f633f24",
+    "title": "Python's __all__: Packages, Modules, and Wildcard Imports",
+    "url": "https://realpython.com/python-all-attribute/",
+    "summary": "Learn how the Python __all__ variable controls wildcard imports, so you can choose which names your modules and packages expose as their public API.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-31T14:00:00+00:00",
+    "coverage_count": 2,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-all-attribute/"
+      },
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/quizzes/python-all-attribute/"
+      }
+    ],
+    "score": 17.48
+  },
+  {
+    "id": "7a1dd22712635476",
+    "title": "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents",
+    "url": "https://thenewstack.io/github-stars-ai-agents/",
+    "summary": "<img alt=\"Illustration of an empty chair facing three computer monitors displaying code and application interfaces, depicting software development.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"614\" src=\"https://cdn.thenewstack.io/media/2026/12/7d56bce8-depot-visual-rozmlqwaie4-unsplash-1024x614.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>2026 was a momentous year for open source software, with the rise of AI agents fundamentally changing how software is</p>\n<p>The post <a href=\"https://thenewstack.io/github-stars-ai-agents/\">244,000 stars, just 28 commits: GitHub&#8217;s 10 hottest projects of 2026 are all about AI agents</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-31T00:16:29+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/github-stars-ai-agents/"
+      }
+    ],
+    "score": 17.0
+  },
+  {
+    "id": "5547aca91f13e6f9",
+    "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+    "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.\n\nTo that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-31T08:34:19+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+      }
+    ],
+    "score": 16.95
+  },
+  {
+    "id": "e54b1b453da87fb0",
+    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.\n\nThere is no evidence that the incident had any material impact, with no source code, customer or",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-31T08:51:31+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+      }
+    ],
+    "score": 16.93
+  },
+  {
+    "id": "f26972ea77040bc4",
+    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe Trellix HX Console flaws added to the KEV catalog are listed below -\n\n\n  CVE-2026-107101 (CVSS score: 9.2) - An",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-31T08:48:35+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+      }
+    ],
+    "score": 16.93
+  },
+  {
+    "id": "46f1f6b1faf371cc",
+    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.\n\n\"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post.\n\n\"We took",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2026-12-31T11:54:01+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+      }
+    ],
+    "score": 16.89
+  },
+  {
+    "id": "66ed96bafddb73d0",
+    "title": "The Hidden Infrastructure of the Internet",
+    "url": "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the",
+    "summary": "In this article, we&#8217;re going to look at this hidden layer in detail.",
+    "category": "dev",
+    "source_name": "Alex Xu (ByteByteGo)",
+    "published": "2026-12-31T16:31:08+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Alex Xu (ByteByteGo)",
+        "url": "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the"
+      }
+    ],
+    "score": 16.74
+  },
+  {
+    "id": "a0944bf8f30db2b2",
+    "title": "2026: a year in art on The Verge",
+    "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+    "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone [&#8230;]",
+    "category": "news",
+    "source_name": "The Verge - Tech",
+    "published": "2026-12-31T13:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Verge - Tech",
+        "url": "https://www.theverge.com/tech/1063368/art-2026-best"
+      }
+    ],
+    "score": 16.37
+  },
+  {
+    "id": "3650477f3277bb32",
+    "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
+    "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+    "summary": "<img alt=\"Red terminal code\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/07c9a2d6-boris-misevic-qheky2e9pmk-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Nearly six months after ByteDance merged a security fix on GitHub, the latest versions of two MCP servers bundled with</p>\n<p>The post <a href=\"https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/\">ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2026-12-30T20:16:11+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "b3f6fd1d73df1847",
+    "title": "Best of 2026: How Not to Get Honey-Trapped",
+    "url": "https://thedailywtf.com/articles/best-of-2026-how-not-to-get-honey-trapped",
+    "summary": "<blockquote>If you're looking for a resolution for the new year, consider getting a new GPU and monitor, which will allow you to increase that pixel count. I just hope someone hasn't illicitly sold a bunch of GPU components and violated export controls… <a href=\"https://thedailywtf.com/articles/how-not-to-get-honey-trapped\">Original</a>. --<strong>Remy</strong></blockquote>\n\n<p>At this point, each and every one of us knows more about Jensen Huang's sex life than I think any of us wanted to know. The <em>actual</em> scandal is the way he violated export controls to the tune of $12b in chips, but the scandal everyone is talking about is that he was \"honey-trapped\". A Chinese spy seduced him, got secrets out of him, and also he violated export controls for her. What can I say? People like thinking about attractive spies doing spy stuff.</p>\n<p>It's ripe for <a href=\"https://www.youtube.com/shorts/6F3iD0ITWZg\">joke</a> of course, but it's also ripe for <em>paranoia</em>. I mean, think abou",
+    "category": "dev",
+    "source_name": "The Daily WTF",
+    "published": "2026-12-31T06:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Daily WTF",
+        "url": "https://thedailywtf.com/articles/best-of-2026-how-not-to-get-honey-trapped"
+      }
+    ],
+    "score": 16.0
+  },
+  {
+    "id": "ef303c802673fd6c",
+    "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+    "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+    "summary": "<p>I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above link (which has a May '26 date). This is mostly a legal-only perspective on LLMs from GNU project.</p>\n<p><a href=\"https://lobste.rs/s/0fidy2/please_do_not_install_code_generated_by\">Comments</a></p>",
+    "category": "news",
+    "source_name": "Lobsters",
+    "published": "2026-12-31T07:19:44+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html"
+      }
+    ],
+    "score": 15.19
+  },
+  {
+    "id": "77954ec617b4d093",
+    "title": "The Wix Engineering 2026 Review: AI-Native Engineering, Building at Scale, and the Lessons Along the Way",
+    "url": "https://www.wix.engineering/post/the-wix-engineering-2026-review",
+    "summary": "Explore a year of engineering lessons at Wix: AI-native development, autonomous agents, migrations, distributed systems, frontend architecture and the developer community.",
+    "category": "dev",
+    "source_name": "Wix Engineering",
+    "published": "2026-12-31T13:09:44+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Wix Engineering",
+        "url": "https://www.wix.engineering/post/the-wix-engineering-2026-review"
+      }
+    ],
+    "score": 14.71
+  },
+  {
+    "id": "051179cca39538cf",
+    "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+    "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+    "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+    "category": "security",
+    "source_name": "Dark Reading",
+    "published": "2026-12-31T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026"
+      }
+    ],
+    "score": 14.62
+  },
+  {
+    "id": "5800f29fc7d99fcb",
+    "title": "When Do You Use an Ellipsis in Python?",
+    "url": "https://realpython.com/python-ellipsis/",
+    "summary": "Learn when to use the Python ellipsis literal as a placeholder for unwritten code, in type hints for tuples and callables, and to slice NumPy arrays.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-31T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-ellipsis/"
+      }
+    ],
+    "score": 14.49
+  },
+  {
+    "id": "962c4f8b3c3b14ba",
+    "title": "Bypassing the GIL for Parallel Processing in Python",
+    "url": "https://realpython.com/python-parallel-processing/",
+    "summary": "Learn Python parallel processing techniques that sidestep the GIL, from processes to NumPy, Cython, and ctypes, and speed up your CPU-bound code.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-31T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/python-parallel-processing/"
+      }
+    ],
+    "score": 14.45
+  },
+  {
+    "id": "220d27b1ddde2780",
+    "title": "Enhance Your Flask Web Project With a Database",
+    "url": "https://realpython.com/flask-database/",
+    "summary": "Connect your Flask app to a database with SQLite, hide secrets in environment variables, and build forms that receive and store posts from users.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-31T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/flask-database/"
+      }
+    ],
+    "score": 14.45
+  },
+  {
+    "id": "156aa808b7c02978",
+    "title": "Create and Modify PDF Files in Python",
+    "url": "https://realpython.com/creating-modifying-pdf/",
+    "summary": "Use Python to create PDF files and modify them. You'll extract text, merge files, crop and rotate pages, encrypt documents, and build new PDFs.",
+    "category": "dev",
+    "source_name": "Real Python",
+    "published": "2026-12-31T14:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/creating-modifying-pdf/"
+      }
+    ],
+    "score": 14.43
+  }
+]

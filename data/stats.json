@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-30T20:21:05.799045+00:00",
+  "updated_at": "2026-12-31T20:39:31.921473+00:00",
   "configured_feeds": 242,
-  "editions_published": 58,
-  "headlines_published": 2256,
+  "editions_published": 59,
+  "headlines_published": 2264,
   "sources_credited": 118,
-  "latest_edition_date": "2026-12-30",
-  "latest_headlines": 10,
+  "latest_edition_date": "2026-12-31",
+  "latest_headlines": 8,
   "source_counts": [
     {
       "name": "Dev.to (Top)",
-      "headlines": 546
+      "headlines": 550
     },
     {
       "name": "InfoQ",
-      "headlines": 202
+      "headlines": 203
     },
     {
       "name": "The Hacker News",
@@ -49,7 +49,7 @@
     },
     {
       "name": "Vercel Blog",
-      "headlines": 61
+      "headlines": 62
     },
     {
       "name": "Wired",
@@ -81,7 +81,7 @@
     },
     {
       "name": "CNCF Blog",
-      "headlines": 22
+      "headlines": 23
     },
     {
       "name": "Cloudflare Blog",
@@ -483,7 +483,7 @@
   "category_counts": [
     {
       "name": "Software Engineering",
-      "headlines": 1717
+      "headlines": 1722
     },
     {
       "name": "Security",
@@ -495,19 +495,14 @@
     },
     {
       "name": "Cloud",
-      "headlines": 87
+      "headlines": 88
     },
     {
       "name": "DevOps & SRE",
-      "headlines": 72
+      "headlines": 73
     }
   ],
   "history": [
-    {
-      "date": "2026-12-01",
-      "headlines": 50,
-      "sources": 23
-    },
     {
       "date": "2026-12-02",
       "headlines": 50,
@@ -651,6 +646,11 @@
     {
       "date": "2026-12-30",
       "headlines": 10,
+      "sources": 4
+    },
+    {
+      "date": "2026-12-31",
+      "headlines": 8,
       "sources": 4
     }
   ]
