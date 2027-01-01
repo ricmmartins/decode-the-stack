@@ -1,0 +1,342 @@
+[
+  {
+    "id": "5117b248e7d4eb99",
+    "title": "Secure the Repository collection resolution path",
+    "url": "https://dev.to/fredericktolliver/secure-the-repository-collection-resolution-path-4kkp",
+    "summary": "<h1>\n  \n  \n  Secure the Repository collection resolution path\n</h1>\n\n<p>The patch rejects unknown or unrelated target collections and conflicting collection selectors. That response is more useful than silently falling back to a caller-provided name because it makes invalid routing fail at the authorization boundary.</p>\n\n<h2>\n  \n  \n  Vulnerability and mechanism\n</h2>\n\n<p>CVE-2026-163905 is an incorrect-authorization flaw in NocoBase’s <code>@nocobase/database</code> Repository. The CVE record says a caller can supply <code>targetCollection</code> or <code>values.__collection</code> to reach collections outside the caller’s authorization boundary. It names the <code>uiSchemaTemplates:get</code> action as one route through which account data could be exposed. The reported consequences include reading other users’ email addresses and roles and assigning an account administrator privileges.</p>\n\n<p>The record’s access prerequisites need careful handling. Its narrative refers to authentica",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2027-01-01T20:41:23+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/fredericktolliver/secure-the-repository-collection-resolution-path-4kkp"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "9facfd98c1dcf5d3",
+    "title": "How to print PDF sewing patterns: the tiling pipeline behind SewDraft",
+    "url": "https://dev.to/jay_sewdraft/how-to-print-pdf-sewing-patterns-the-tiling-pipeline-behind-sewdraft-407m",
+    "summary": "<p>I'm the developer of SewDraft, a browser tool that drafts sewing patterns from your own measurements — circle, A-line and gathered skirts, a bodice block, a T-shirt, pyjama pants, a tote and an apron. Drafting and preview are free and unlimited with no sign-up; downloads are paid, and one download gives you a tiled home-print PDF, an A0 copy-shop file, a projector file and an SVG. This post is about the part people ask me about most: the mechanics of <a href=\"https://sewdraft.com/how-to-print-pdf-sewing-patterns?ref=devto\" rel=\"noopener noreferrer\">how to print pdf sewing patterns</a> when the pattern is generated in the browser rather than exported from a CAD package.</p>\n\n<h2>\n  \n  \n  The data: patterns are geometry, not files\n</h2>\n\n<p>Everything starts from a measurement object. A skirt needs a waist, hip and length; a bodice block needs a longer set; a tote needs dimensions. The drafter turns those numbers into a small set of pieces, and each piece is a closed path plus metadat",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2027-01-01T20:41:20+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/jay_sewdraft/how-to-print-pdf-sewing-patterns-the-tiling-pipeline-behind-sewdraft-407m"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "f5eacec3df44876b",
+    "title": "Switching VS Code Inline Completion from GPT to Claude",
+    "url": "https://dev.to/mtbdorion/switching-vs-code-inline-completion-from-gpt-to-claude-338i",
+    "summary": "<p>To change GitHub Copilot’s inline code completion model in VS Code, open the Command Palette and run GitHub Copilot: Change Completions Model. Select Claude only if it appears in that command’s list; the chat model picker controls chat, not gray inline suggestions. You can confirm a successful switch in Settings under GitHub &gt; Copilot: Selected Completion Model. An empty field means Copilot is still using its default completion model. The available choices depend on your Copilot plan, organization policy, and IDE, and enabling Editor Preview Features for a Business or Enterprise organization does not guarantee Claude will appear. If the list contains only gpt-4o-copilot, typing a Claude name into the setting will not make Copilot use it. Changing the completion model does not change the shortcut for accepting suggestions, normally Tab, or rewrite an existing completion prompt. After selecting a listed model, check the setting and accept a gray suggestion with your usual shortcut.",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2027-01-01T20:41:17+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/mtbdorion/switching-vs-code-inline-completion-from-gpt-to-claude-338i"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "c831c2c82a9ab41c",
+    "title": "The attacks aren't slowing down. Five-minute security checks to do today",
+    "url": "https://supabase.com/blog/five-minute-security-checks",
+    "summary": "Five-minute security checks to do today",
+    "category": "cloud",
+    "source_name": "Supabase Blog",
+    "published": "2027-01-01T07:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Supabase Blog",
+        "url": "https://supabase.com/blog/five-minute-security-checks"
+      }
+    ],
+    "score": 11.39
+  },
+  {
+    "id": "b589ec5e8a181836",
+    "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+    "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+    "summary": "<p>When a Kubernetes administrator runs <code>kubectl drain</code> on a Node, the operation is\nvisible through the command's output. There are also signs that the Node is\ncordoned and that Pods are being evicted, but there is no clear signal showing\nwhen the command completes or whether a drain is in fact ongoing. Other components\nwould benefit from knowing whether a Node is currently being drained and whether\nits drain criteria have been met.</p>\n<p>Kubernetes v1.38 adds an alpha capability that lets <code>kubectl drain</code> publish that\ncontext through two well-known <a href=\"https://kubernetes.io/docs/reference/node/node-lifecycle-conditions/\">Node lifecycle conditions</a>:\n<code>DrainInProgress</code> and <code>Drained</code>. This is the next step in\n<a href=\"https://www.kubernetes.dev/resources/keps/5683/\">Specialized Lifecycle Management</a>,\na broader effort to give cluster administrators and ecosystem components better\ntools to manage the Node's lifecycle.</p>\n<h2 id=\"a-shar",
+    "category": "devops",
+    "source_name": "Kubernetes Blog",
+    "published": "2026-12-31T18:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Kubernetes Blog",
+        "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/"
+      }
+    ],
+    "score": 13.0
+  },
+  {
+    "id": "638f50c5696ac9c0",
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2027-01-01T11:30:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+      }
+    ],
+    "score": 16.93
+  },
+  {
+    "id": "0b4f4e3f234dba1a",
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates.\n\nThe cybersecurity company blamed the incident on an internal red team exercise and",
+    "category": "security",
+    "source_name": "The Hacker News",
+    "published": "2027-01-01T11:20:28+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+      }
+    ],
+    "score": 16.92
+  },
+  {
+    "id": "d04361526025a8c5",
+    "title": "Quoting Ben Collins",
+    "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+    "summary": "<blockquote cite=\"https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q\"><p>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. </p>\n<p>A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q\">Ben Collins</a></p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ben-collins\">ben-collins</a></p>",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2027-01-01T01:39:12+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2027/Jan/1/ben-collins/"
+      }
+    ],
+    "score": 14.0
+  },
+  {
+    "id": "bb4f54f4299bba67",
+    "title": "unkernel",
+    "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+    "summary": "<p><strong><a href=\"https://github.com/pithings/unkernel\">unkernel</a></strong></p>\nunkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from <a href=\"https://github.com/pi0\">Pooya Parsa</a>, who has serious open source credentials as maintainer/creator of <a href=\"https://nitro.build/\">Nitro</a>, <a href=\"https://h3.dev/\">H3</a>, and <a href=\"https://github.com/unjs\">UnJS</a>.</p>\n<p>I've previously experimented with <a href=\"\">v86</a> for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.</p>\n<p>The project launched <a href=\"https://x.com/_pi0_/status/2122108016845566358\">in November</a> but is already attracting a flurry of activity.</p>\n<p>It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code.</p>\n<p><a href=\"https://github",
+    "category": "ai",
+    "source_name": "Simon Willison",
+    "published": "2026-12-31T23:47:39+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/31/unkernel/"
+      }
+    ],
+    "score": 14.0
+  },
+  {
+    "id": "9e0d789325975a74",
+    "title": "A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer",
+    "url": "https://thenewstack.io/openai-codex-analytics-bug/",
+    "summary": "<img alt=\"An illustration of a developer with a key windup\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"737\" src=\"https://cdn.thenewstack.io/media/2027/01/0fe63065-summertime-flag-yrygcv8nffq-unsplash-1024x737.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>OpenAI has started to delete over six months&#8217; worth of local code changes that its Codex desktop application mistakenly collected</p>\n<p>The post <a href=\"https://thenewstack.io/openai-codex-analytics-bug/\">A researcher typed &#8220;hi&#8221; into OpenAI’s Codex — and seven private credentials left his computer</a> appeared first on <a href=\"https://thenewstack.io\">The New Stack</a>.</p>",
+    "category": "news",
+    "source_name": "The New Stack",
+    "published": "2027-01-01T18:18:05+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/openai-codex-analytics-bug/"
+      }
+    ],
+    "score": 24.0
+  },
+  {
+    "id": "6e5ccebd1c83602d",
+    "title": "How to read a teleprompter naturally: the voice-follow engine I built for PrompterCue",
+    "url": "https://dev.to/jay_promptercue/how-to-read-a-teleprompter-naturally-the-voice-follow-engine-i-built-for-promptercue-88d",
+    "summary": "<p>I'm the developer of PrompterCue, a browser-based teleprompter that scrolls as you speak. The core problem I kept running into when I tried to read scripts on camera was that fixed-speed scrolling never matches your actual pace. You speed up, the text lags; you pause, it runs away. The answer people usually give is \"just practice,\" but the real fix is making the scroll follow the speaker. That's what voice-follow does, and this post is about how it works under the hood, including the parts I got wrong.</p>\n\n<h2>\n  \n  \n  The pipeline at a glance\n</h2>\n\n<p>Voice-follow is a loop that runs on the main thread but does its heavy lifting in a Web Worker. The stages are:</p>\n\n<ol>\n<li>\n<strong>Capture</strong> — <code>getUserMedia</code> feeds an <code>AudioContext</code> into a <code>MediaStreamAudioSourceNode</code>.</li>\n<li>\n<strong>Transcribe</strong> — the audio goes to the Web Speech API (<code>SpeechRecognition</code> / <code>webkitSpeechRecognition</code>) where available. This gi",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2027-01-01T20:41:10+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/jay_promptercue/how-to-read-a-teleprompter-naturally-the-voice-follow-engine-i-built-for-promptercue-88d"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "49a6f78048c383cf",
+    "title": "I made MxTune, a music player for Android",
+    "url": "https://dev.to/mixam/i-made-mxtune-a-music-player-for-android-3kf0",
+    "summary": "<p>Hey, I'm MiXam. I made MxTune, a free, open-source music player for Android 8 and up</p>\n\n<p>It plays the music on your phone offline without an account. There's an equalizer with simple controls and a 10-band mode, plus custom presets. You can search for and download tracks, share playlists by link, and change the colors, font, lyrics layout and progress bar</p>\n\n<p>The code and releases are here: <a href=\"https://github.com/m1xamm/MxTune\" rel=\"noopener noreferrer\">https://github.com/m1xamm/MxTune</a></p>\n\n<p>If you try it, let me know what you think :P</p>",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2027-01-01T20:40:56+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/mixam/i-made-mxtune-a-music-player-for-android-3kf0"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "de41d276c4d2eb04",
+    "title": "AI Agents Can Build Faster. Your Product Decisions Still Need to Slow Down.",
+    "url": "https://dev.to/salmanrahman360/ai-agents-can-build-faster-your-product-decisions-still-need-to-slow-down-lkn",
+    "summary": "<h1>\n  \n  \n  AI Agents Can Build Faster. Your Product Decisions Still Need to Slow Down.\n</h1>\n\n<p>A new year always brings a fresh list of tools to learn. This year the loudest promise is speed. AI agents can now draft screens, connect pieces of code, suggest fixes, and prepare work that used to take an afternoon.</p>\n\n<p>That speed is real, and it is useful. It also creates a quiet problem for solo developers and small teams. When building becomes cheap, adding one more feature starts to feel free. It is not free. Every feature still asks for attention from your users, space on the screen, testing time, support answers, and care in every future update.</p>\n\n<p>The hard part of building a good Android app is slowly moving. Writing the first version is getting easier. Deciding what deserves to exist is becoming the real skill.</p>\n\n<h2>\n  \n  \n  Fast building can hide a weak idea\n</h2>\n\n<p>An agent can make a polished screen for almost any idea you describe. The screen may look convinci",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2027-01-01T20:40:50+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/salmanrahman360/ai-agents-can-build-faster-your-product-decisions-still-need-to-slow-down-lkn"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "059e093c0711a0e8",
+    "title": "WebMCP (Bite-size Article)",
+    "url": "https://dev.to/koshirok096/webmcp-bite-size-article-445o",
+    "summary": "<h1>\n  \n  \n  Introduction\n</h1>\n\n<p>A little while ago, Meta released an AI agent called \"Muse,\" and it got a lot of attention. It's a pretty groundbreaking service: it takes care of online errands that people used to have to do by hand, like shopping or booking trips.</p>\n\n<p>I haven't used Muse myself, but I was curious whether you could really hand that much over to it, so I read a few articles by people who actually tried it. It sounded like there are still quite a few cases where things don't go well.</p>\n\n<p>While I was looking into that, I came across a concept, or mechanism, called WebMCP. I've mentioned MCP (Model Context Protocol) on this blog before; it's a set of rules for connecting AI with outside services. WebMCP comes from the same place in terms of its name and idea, but technically it's a different thing. In this post, I'll put together what I found out about WebMCP, partly as a study note and a record for myself.</p>\n\n<p>My own understanding isn't perfect yet, so som",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2027-01-01T20:39:44+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/koshirok096/webmcp-bite-size-article-445o"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "a293e5bb6c808d79",
+    "title": "The Best Violation Is the One That Never Happens: Proactive Guardrails Across 2,300 AWS Accounts",
+    "url": "https://dev.to/rahul_tulsian/the-best-violation-is-the-one-that-never-happens-proactive-guardrails-across-2300-aws-accounts-2o21",
+    "summary": "<p><em>Originally published on <a href=\"https://builder.aws.com/content/3OIb6lDoYjPGLFWcvtWb01Lnau3/the-best-violation-is-the-one-that-never-happens-proactive-guardrails-across-2300-aws-accounts\" rel=\"noopener noreferrer\">AWS Builder Center</a>.</em></p>\n\n<p>In <a href=\"https://builder.aws.com/content/3OCvfy23Ysbw5cxdojuU2ukHedF/from-periodic-checks-to-near-real-time-remediation-rebuilding-infrastructure-security-and-compliance-on-serverless\" rel=\"noopener noreferrer\">Part 1</a>, I rebuilt infrastructure security enforcement to react in near real time: CloudTrail → EventBridge → Lambda in each of 2,300+ accounts, 120 rules, down from a minimum 15-minute exposure window.</p>\n\n<p>But near real time is still <em>after</em>. The non-compliant configuration existed, briefly, live. When AI agents create infrastructure and AI attackers exploit misconfigurations in minutes, \"we fixed it almost immediately\" is weaker than \"it could never be created.\"</p>\n\n<p>This is the proactive layer — and th",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2027-01-01T20:39:30+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/rahul_tulsian/the-best-violation-is-the-one-that-never-happens-proactive-guardrails-across-2300-aws-accounts-2o21"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "211f77a00ce23ecc",
+    "title": "2인 팀이 만든 EXOSHOCK과 7년 차 약시 환자가 만난 Quest: VR이 '재미'를 넘어 '기능'이 되는 순간",
+    "url": "https://dev.to/ashish_624379625242c5d263/2in-timi-mandeun-exoshockgwa-7nyeon-ca-yagsi-hwanjaga-mannan-quest-vri-jaemireul-neomeo-gineungi-doeneun-sungan-4h14",
+    "summary": "<h1>\n  \n  \n  2인 팀이 만든 EXOSHOCK과 7년 차 약시 환자가 만난 Quest: VR이 '재미'를 넘어 '기능'이 되는 순간\n</h1>\n\n\n\n\n<h2>\n  \n  \n  7년째, 나는 한쪽 눈을 감고 살았다\n</h2>\n\n<p>2017년, 나는 서른두 살이었다. 안과 진단서에는 '약시(amblyopia)'라고 적혀 있었다. 왼쪽 눈의 시력은 0.15. 교정 안경을 써도 0.3이 한계였다. 의사는 \"성인이 되면 치료가 어렵다\"고 말했고, 나는 그 말을 7년 동안 매일 아침 거울 앞에서 되새겼다.</p>\n\n<p>나는 개발자다. 하루 10시간 이상 모니터를 본다. 코드 에디터의 글자가 흐릿하게 번지면, 오른쪽 눈을 감고 왼쪽 눈만으로 다시 읽는다. 그러다 보면 어느새 고개가 기울어져 있다. 목이 아프고, 눈이 충혈되고, 밤에는 편두통이 온다.</p>\n\n<p>약시 치료는 어릴 때 하는 것이다. 안대를 붙이고, 좋은 눈을 가리고, 나쁜 눈으로 세상을 보게 만드는 것. 그런데 나는 어른이었고, 안대를 붙이고 출근할 수는 없었다.</p>\n\n<p>그런데 2024년 가을, 나는 Hacker News에서 이상한 글 하나를 발견했다.</p>\n\n<p>\"2인 팀이 만든 VR 게임이 약시 치료 보조 도구로 쓰이고 있다\"</p>\n\n<p>솔직히 반신반의했다. VR은 어지럽고, 게임은 재미를 위한 것이고, 의료기기는 아니다. 그런데 댓글 창에서 누군가 이렇게 썼다.</p>\n\n<p>\"EXOSHOCK을 Quest로 3개월 했더니 입체시가 생겼어요.\"</p>\n\n<p>나는 그 링크를 클릭했다.</p>\n\n\n\n\n<h2>\n  \n  \n  EXOSHOCK: 2인 팀이 만든 게임, 그 이상의 무언가\n</h2>\n\n<p>EXOSHOCK은 대규모 스튜디오의 게임이 아니다. 개발자 두 명이 만든 VR 슈팅 게임이다. Meta Quest용으로 출시되었고, 빠른 움직임과 정밀한 조준, 그리고 공간 인지가 핵심 메커닉이다.</p>\n\n<p>내가 주목한 것은 그래픽이 아니었다. <strong>양안 시차(binoc",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2027-01-01T20:38:16+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/ashish_624379625242c5d263/2in-timi-mandeun-exoshockgwa-7nyeon-ca-yagsi-hwanjaga-mannan-quest-vri-jaemireul-neomeo-gineungi-doeneun-sungan-4h14"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "9c26bf1d3e72e0e3",
+    "title": "Kenny Workstation - v0.1.3 UPDATE",
+    "url": "https://dev.to/lowpolyman/kenny-workstation-v013-update-29fl",
+    "summary": "<p>Kenny Workstation v0.1.3 is out! This release focuses on expanding local model support, making lightweight local models much more reliable in agent workflows, adding safer file-change rollbacks, and polishing the UI.<br />\n**<br />\nAdded 3 new local GGUF models:** Granite 3.1 3B-A800M Instruct, LFM2.5-8B-A1B, Gemma 4 E2B Instruct</p>\n\n<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5wblduh4zyyyc2khoze2.png\"><img alt=\" \" height=\"401\" src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5wblduh4zyyyc2khoze2.png\" width=\"800\" /></a></p>\n\n<p>The local model installer now supports resumable downloads and SHA-256 verification—if your connection drops, you won't lose progress or end ",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2027-01-01T20:37:42+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/lowpolyman/kenny-workstation-v013-update-29fl"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "024a0b5fdbaebe19",
+    "title": "Merging WordPress posts? Core already redirects the old address, mostly",
+    "url": "https://dev.to/techvendorly-guides/merging-wordpress-posts-core-already-redirects-the-old-address-mostly-288a",
+    "summary": "<p>In December we merged eight overlapping guides into others on our WordPress site. Every old address had to keep working. We have no redirect plugin, and it turned out we did not need one. WordPress core sent a 301 for all of them, with one surprise along the way.</p>\n\n<p>Here is how that works, and the four cases where it will not save you.</p>\n\n<h2>\n  \n  \n  What core does\n</h2>\n\n<p>When you change the slug of a published post, WordPress saves the old one in a post meta field called <code>_wp_old_slug</code>. That happens in <a href=\"https://developer.wordpress.org/reference/functions/wp_check_for_changed_slugs/\" rel=\"noopener noreferrer\"><code>wp_check_for_changed_slugs()</code></a>.</p>\n\n<p>Later, when a request ends in a 404, <a href=\"https://developer.wordpress.org/reference/functions/wp_old_slug_redirect/\" rel=\"noopener noreferrer\"><code>wp_old_slug_redirect()</code></a> looks for a post that used to have that slug. If it finds one, it sends a 301 to the current permalink.</p>\n",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2027-01-01T20:37:06+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/techvendorly-guides/merging-wordpress-posts-core-already-redirects-the-old-address-mostly-288a"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "08513781c7c114e6",
+    "title": "How Do I Check If a Link Is a Phishing Link Before I Open It?",
+    "url": "https://dev.to/scouthublab/how-do-i-check-if-a-link-is-a-phishing-link-before-i-open-it-3iga",
+    "summary": "<p>People usually check a link by looking for a familiar name in it. That is exactly what a phishing link gives them. Here is a better order, with a small function you can reuse.</p>\n\n<h2>\n  \n  \n  Read the host, not the link\n</h2>\n\n<p>In <code>https://paypal.com.account-check.example/login</code>, the site is <code>account-check.example</code>. Everything before it is a subdomain that the attacker chose.</p>\n\n<p>The browser's own parser gives you the host, so there is no need for a regular expression:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pre class=\"highlight javascript\"><code><span class=\"kd\">function</span> <span class=\"nf\">inspect</span><span class=\"p\">(</span><span class=\"n\">link</span><span class=\"p\">)</span> <span class=\"p\">{</span>\n  <span class=\"kd\">const</span> <span class=\"n\">u</span> <span class=\"o\">=</span> <span class=\"k\">new</span> <span class=\"no\">URL</span><span class=\"p\">(</span><span class=\"n\">link</span><span class=\"p\">)</span><span class=\"p\">;</span",
+    "category": "dev",
+    "source_name": "Dev.to (Top)",
+    "published": "2027-01-01T20:36:42+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "Dev.to (Top)",
+        "url": "https://dev.to/scouthublab/how-do-i-check-if-a-link-is-a-phishing-link-before-i-open-it-3iga"
+      }
+    ],
+    "score": 21.0
+  },
+  {
+    "id": "215316f079864c52",
+    "title": "SPACs are back, and robot makers are lining up to use them",
+    "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+    "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+    "category": "news",
+    "source_name": "TechCrunch",
+    "published": "2027-01-01T17:00:00+00:00",
+    "coverage_count": 1,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+      }
+    ],
+    "score": 20.02
+  }
+]
